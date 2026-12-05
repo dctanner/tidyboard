@@ -1,0 +1,16 @@
+strip_id,signal,plane_near,plane_far,w_mid_nom_mm,gap_mid_nom_mm,side_clearance_mm,target_diff_ohm,role
+SV1,L1,L2_GND,,0.138,0.156,0.500,90,service-main
+SV6,L6,L5_GND,,0.138,0.156,0.500,90,service-main
+U1a,L1,L2_GND,,0.142,0.152,0.1015,90,USB-SS-HS-PCIe-close-pour-envelope
+U1b,L1,L2_GND,,0.142,0.152,3.000,90,USB-SS-HS-PCIe-open-envelope
+U6a,L6,L5_GND,,0.142,0.152,0.1015,90,USB-SS-HS-PCIe-close-pour-envelope
+U6b,L6,L5_GND,,0.142,0.152,3.000,90,USB-SS-HS-PCIe-open-envelope
+H1a,L1,L2_GND,,0.109,0.152,0.1015,100,HDMI-close-pour-envelope
+H1b,L1,L2_GND,,0.109,0.152,3.000,100,HDMI-open-envelope
+H6a,L6,L5_GND,,0.109,0.152,0.1015,100,HDMI-close-pour-envelope
+H6b,L6,L5_GND,,0.109,0.152,3.000,100,HDMI-open-envelope
+N530,L6,L5_GND,,0.160,0.240,0.200,90,J530-CM5-side
+W530,L1,L2_GND,,0.200,0.300,3.000,90,J530-start-of-split
+S530,L1,L2_GND,,0.200,1.700,3.000,90,J530-wide-ESD-split-diagnostic
+MUX3,L3,L4_5V_RF,L2_GND,0.142,0.152,0.1015,90,mux-diagnostic-not-a-HS-line-or-lower-target
+MUX1,L1,L2_GND,,0.142,0.212,0.200,90,mux-outer-escape-diagnostic

@@ -1,9 +1,17 @@
-hard fall: 9.465 .. 9.802 V at TP900
-hard rise: 9.849 .. 10.215 V at TP900
-warning fall: 10.559 .. 10.941 V at TP900
-warning rise: 11.003 .. 11.418 V at TP900
-warning to timer clear: 4.98 .. 14.08 s; minimum warning-to-hard at 40 mV/s = 18.91 s
+hard_V fall: 10.36845 .. 10.74262 V at TP900
+hard_V rise: 10.80267 .. 11.20889 V at TP900
+same-unit minimum hysteresis V 0.37312967581047385
+warning_V fall: 11.36715 .. 11.78207 V at TP900
+warning_V rise: 11.85629 .. 12.30733 V at TP900
+same-unit minimum hysteresis V 0.42033282756963025
+warning to timer clear: 4.98 .. 14.08 s ; minimum warning-to-hard s at 40mV/s 15.613125426346208
 breaker timer qualification window: 1.08024 .. 5.295541666666667 s
 1 mJ motor-end peak bound 12.449 V
-worst allocated pack at 9.0 V, Iservo=2 A: 8.928 A
-worst allocated pack at 9.0 V, Iservo=3 A: 10.529 A
+hard_fall_min_minus_path_sag_V 9.718451674962594
+converter_terminal_floor_V 9.7
+V5_max_V 5.25
+I5_max_A 8.5
+pack_steady_A 8.47072771376592
+pack_1s_A 9.956476652516677
+pack_repeating_rms_A 8.63081965597108
+output_headroom_to_9A_W 4.363849999999999

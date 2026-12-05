@@ -9,8 +9,8 @@ R48,4.7kΩ,usb-argo-lib:R0201,UNI-ROYAL(Uniroyal Elec),0201WMF4701TEE,native sch
 R51,604R 0.1%,usb-argo-lib:R0402,Panasonic,ERA-2AEB6040X,native schematic field,C2074775,604 ohm 0.1% 25ppm/C; sets U12 OC. No suffix substitution.
 U12,TPS22950CDDCR,usb-argo-lib:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,Texas Instruments,TPS22950CDDCR,native schematic field,C7587833,DDC0006A active-high auto-retry reverse blocking; do not substitute L (latch-off). Qualify hot leakage and fault transient.
 U22,HD3SS3220RNHR,usb-argo-lib:WQFN-30_L4.5-W2.5-P0.4-BL-EP,Texas Instruments,HD3SS3220RNHR,native schematic field,C165155,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-CN1,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,HOLD: native MPN field is footprint nickname. Six 0.3A-rated feeds cannot be signed off at 5A CM5; require qualified mated pair and permitted loading or revise. Check 3mm stack/pin1.
-CN2,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,"Native MPN field is footprint nickname. Verify 3.0mm mated stack, mating half, pin 1 and underside assembly."
+CN1,10164227-1004A1RLF,TidyJoined:Amphenol_10164227-1004A1RLF,Amphenol Communications Solutions,10164227-1004A1RLF,Raspberry Pi CM5 section 4.1.1 and Amphenol drawing 10164227 sheet 4,C7435219,HOLD: GS-12-1404 E has no six-positive grouped-current approval at 2.5 A or more.
+CN2,10164227-1004A1RLF,TidyJoined:Amphenol_10164227-1004A1RLF,Amphenol Communications Solutions,10164227-1004A1RLF,Raspberry Pi CM5 section 4.1.1 and Amphenol drawing 10164227 sheet 4,C7435219,HOLD: GS-12-1404 E has no six-positive grouped-current approval at 2.5 A or more.
 LED1,YLED0603R,argo-v2-easyedapro:LED0603-FD,YONGYUTAI,YLED0603R,native schematic field,C19171390,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R29,1kΩ,argo-v2-easyedapro:R0402,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,native schematic field,C11702,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R34,1kΩ,argo-v2-easyedapro:R0402,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,native schematic field,C11702,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
@@ -18,7 +18,7 @@ SW2,TS-1928-B,argo-v2-easyedapro:KEY-SMD_4P-L2.8-W2.0-P1.20-LS3.0-TL,XKB Connect
 SW3,TS35CA 250gf 031,TidyProcess:KEY-SMD_TS35CA-100GF-031,SHOU HAN,TS35CA 250gf 031,native schematic field,C39832523,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 U14,YLED0603G,argo-v2-easyedapro:LED0603-FD,YONGYUTAI,YLED0603G,engineering selection,C19273151,Native MPN field GREEN is not an MPN. Confirm K contact by drawing.
 U16,74LVC1G07SE-7,argo-v2-easyedapro:SC-88A_L2.0-W1.3-P0.65-LS2.1-BL,Diodes Incorporated,74LVC1G07SE-7,native schematic field,C67531,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-J610,TYPEC-304J-BCP16,usb-argo-lib:USB-C-SMD_TYPEC-304J-BCP16,XUNPU,TYPEC-304J-BCP16,native schematic field,C2835315,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+J610,TYPEC-304J-BCP16,TidyJoined:TYPEC-304J-NPTH,XUNPU,TYPEC-304J-BCP16,native schematic field,C2835315,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R6,5.1kΩ,usb-argo-lib:R0603,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,native schematic field,C23186,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R7,5.1kΩ,usb-argo-lib:R0603,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,native schematic field,C23186,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C30,10uF,argo-v2-easyedapro:C0805,Murata,GRM21BR71A106KE51L,engineering selection,C86038,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
@@ -30,7 +30,7 @@ C81,100nF,argo-v2-easyedapro:C0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,nat
 C82,100nF,argo-v2-easyedapro:C0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,native schematic field,C1525,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 HDMI1,HDMI-101W,TidyJoined:HDMI-SMD_HDMI-101W,XUNPU,HDMI-101W,native schematic field,C720619,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J102,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,JST,SM04B-SRSS-TB(LF)(SN),native schematic field,C160404,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-J103,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,JST,SM04B-SRSS-TB(LF)(SN),native schematic field,C160404,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+J103,SM04B-GHS-TB(LF)(SN),TidyJoined:GH4-SIDE,JST,SM04B-GHS-TB(LF)(SN),native schematic field,C189895,"1.25 mm GH only; GHR-04V-S housing. Verify key, crimp, orientation and rejection of J102 SH harness."
 J104,TF-123-ARP9H15,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,XUNPU,TF-123-ARP9H15,native schematic field,C2982547,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J105,HDGC0802WV-S-10P,argo-v2-easyedapro:CONN-SMD_10P-P0.80_HDGC0802WV-S-10P,HDGC,HDGC0802WV-S-10P,native schematic field,C3008688,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R12,12kΩ,argo-v2-easyedapro:R0603,UNI-ROYAL(Uniroyal Elec),0603WAF1202T5E,native schematic field,C22790,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
@@ -218,10 +218,10 @@ R900,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,engineering sel
 R901,1.00k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1001V,engineering selection,C118155,"0603 1%, 0.1 W; R912 use <=100ppm/K"
 R902,910R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF9100V,engineering selection,C403393,"0603 1%, 0.1 W; R912 use <=100ppm/K"
 R903,4.99k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4991V,engineering selection,C403253,"0603 1%, 0.1 W; R912 use <=100ppm/K"
-R904,29.4k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0729K4L,guard section BOM,C861288,"thin film 0.1%, <=25ppm/K"
+R904,33.2k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0733K2L,guard section BOM,C705767,"thin film 0.1%, <=25ppm/K"
 R905,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,guard section BOM,C95204,"thin film 0.1%, <=25ppm/K"
 R906,332k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD07332KL,guard section BOM,C861329,"thin film 0.1%, <=25ppm/K"
-R907,34.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0734KL,guard section BOM,C705770,"thin film 0.1%, <=25ppm/K"
+R907,37.4k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0737K4L,guard section BOM,C326727,"thin film 0.1%, <=25ppm/K"
 R908,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,guard section BOM,C95204,"thin film 0.1%, <=25ppm/K"
 R909,332k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD07332KL,guard section BOM,C861329,"thin film 0.1%, <=25ppm/K"
 R910,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,engineering selection,C192166,"0603 1%, 0.1 W; R912 use <=100ppm/K"

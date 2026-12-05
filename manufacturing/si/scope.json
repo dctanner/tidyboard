@@ -1,0 +1,1087 @@
+{
+  "before_sha256": "e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c",
+  "after_sha256": "fe7cab3ae7261ce635480a8b5cb8e76d8d773ad2255b451c62139e645a5e5d5b",
+  "unchanged_native_primitives": 3905,
+  "unchanged_footprints": 275,
+  "unchanged_zone_definitions": 47,
+  "new_pour_only_setbacks": 3,
+  "removed": {
+    "042418e1-dccb-4244-9707-e79efa41a04b": {
+      "net": "USB2_P",
+      "kind": "via",
+      "digest": "b0f81b6a6d3993405fc15cf137a1ec4de58d24ff34b4fa68667f2eaaf2d40647"
+    },
+    "04f627b6-32f6-4311-9b07-2db2007ee697": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "037a4b9a2e686fc4c88a6a56a4374c121bfdabc7e09465820bde4e2268808aa8"
+    },
+    "096937a2-98fb-4421-8c2e-3ce355ef026e": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "a5bb043ff7f2dbc04fcd5445559c6e5e42e0529e45443d4418dd96f04d1ce52f"
+    },
+    "10877c5a-1a89-4655-8f78-ea34b893ca97": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "8badc1ab007c5a138b03b9307d5b4edfcfda4922b6e009f6e2aa3844ce95bec7"
+    },
+    "12acc2be-b1a4-4c73-ad0f-4acfea02fc6f": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "2c4040a679468b21a8e9392cc36ab551ab3e260d08640b88f1e975b180b376c3"
+    },
+    "148a328e-e8b9-48d6-a9d4-28ca1b3e1c68": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "315e60b0712b3532d1d0f3962ac7812105757ec44e3579e1c15b05b66ab55620"
+    },
+    "17ac6274-d875-5fa6-81ed-f591ce3b4c8d": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "30b1433318346e1c9f1482e863f3fd2cb50fc6497fcd10108c8f2cf659d0b331"
+    },
+    "181d0f4d-5105-4af4-ac2f-4e71cdd1b0bf": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "ae2fc51cf945f6749bbb5290fc431697849a488c2a1f7721d436af33588c14ae"
+    },
+    "182893ea-f5bc-4a80-870a-b1c160cf6aba": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "eb47c8a107e2a0b8219f1e84e4fc61fa7602fac886e6a15e4af9806c77c40b60"
+    },
+    "1849e1c2-e766-4ed3-8190-78d9b3345c8e": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "f4c7e9774d73beab2b6b73c58f79e08c2b907b8a7379eb5558a7ff44af48543b"
+    },
+    "1d583652-0c33-4e58-b950-ce7bf4a08c40": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "2a4e3eb2113588f6ef22c4519c7150e816eb45e0788c62a42100eab8b1e89786"
+    },
+    "1dd96002-8b4f-44ee-922a-a7717c9814fb": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "7f21f748c77042146e854311e539158906d0c3ff6874a5bca219e7d4a7ec0b2b"
+    },
+    "22207fee-9b60-48ee-bf7a-913a63deb34b": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "f27714a691bdd884820d382bfa79fcbada251f4d21e1c90c2d5b53225041af6d"
+    },
+    "2636bc1c-7e2b-44a7-8a0f-903a04cfc5ca": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "b606f38957a481af166b10ed0bfb58a315f63f3110da8252c9bea4a2d9c21c4e"
+    },
+    "26f6a53a-32c6-47cb-a89c-0cd861d9956f": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "5745e8bb76643abb093160006be6c5af7c56d3be772645fce75b411452886184"
+    },
+    "2ef759ba-df64-4c48-ab2d-fae5857b6b56": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "a321d6975be9e87245bcec964e7d7081c0a9d5509571ec698fbea9cd3e79950b"
+    },
+    "31e7e89c-8ea6-4b20-b472-28d2d5accad5": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "0ace1317fc5b89a23773107ad01bde6bcb1df08f10ce5bb94137a388ef3f6351"
+    },
+    "3459b0f9-9fbd-4840-92d8-d96c14b01cbd": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "8bc8993d97e11337f4577e8a77ed71bf579118073e52662f4cffb8a4dac97c1f"
+    },
+    "3666b81c-f5cb-4e78-8bfd-5a713972c3e2": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "85acd90b714de331ff0c54add324700560343878f0ea5993d2e2a8201bb09c0e"
+    },
+    "37228f7a-8204-41d1-b638-6b482c26c814": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "5d7cd380c4180f5d001a305b10ecf92d60cf0a67daee878c64b201cf091364b0"
+    },
+    "38a18eb7-fa67-4cc1-a429-93e12525d2a5": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "a944057c6aaa1d9891cab07713b37388ed19dce28a4f84caf12f28cf07cb5ecc"
+    },
+    "3f321318-0e62-46d7-914c-38152faa310d": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "7622b85df595c7cb739848037c4ce17d964669198eeb8ee2550c35cbc66172ac"
+    },
+    "4119e68a-614d-4803-b6e5-d42c36b86706": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "96f32b5da5ebda4ec36fa9f4ac3827cc751a9adb01157190a51203b986e93a26"
+    },
+    "4253deb1-2a0e-40e0-a992-5f65dc0ec540": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "5cc290067dcd9c0523c6d754fee36dc76aa555c00c4a561ec286c6457f2de870"
+    },
+    "4315c2df-69f8-434a-9a11-11bd5d4734e8": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "38277eabee50f3b403d30e25e97e95ba4cf3315a1d69b53348fb247073c5cff5"
+    },
+    "45558582-1073-4d44-875a-3baf1c4e983a": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "a05ec0fb3852af04a733ccd6ae794d09d144c53eae636b026980ef7ca3e68599"
+    },
+    "45c11ab6-0679-53d2-b6fe-b35b25af270f": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "ddd96ea53e4def419160dcdd0ab4ab2e1e2b9acdacd45cafaad04433f77930e2"
+    },
+    "4847c2d7-6351-40ef-8d90-87c61047810b": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "1ef4f5d4ed0ae7207acc67c9784d86052f040a0f9190a75365868a5a1badc9e1"
+    },
+    "4f19af80-d487-433f-9d55-f28ef8227e0a": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "cf7921181fd2c71c84970eb3826816899bb483268451554ef8a7760c38f83ce2"
+    },
+    "4f59e850-d197-4d9b-a188-50d922669705": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "bee7b9ca9d0e5e800c7fab1273160b7449b405da3afc5016d013bb6ef1ba168d"
+    },
+    "53332553-85f4-4bd3-95b9-8a0357dd90f3": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "6f1e1f689ba9f22508753c25ad0ce3a3348ce6733f7424f875e5d836bc9ee722"
+    },
+    "55d84947-f303-40cf-906b-f325618d8edd": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "612b233026149a0dc70c1b5e8c89853841f14c04ca8494d0aa9eacac209f7e75"
+    },
+    "57d1ff42-ee2c-415d-b39f-8b41194d3665": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "fd5d4da30da298ee214e5f49d2bac89711e80bd1adffa0770601a86393853d96"
+    },
+    "58154022-1692-46d7-a64d-1923a27e124b": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "62d2dbee46e76a6ab96d054fad2272a1f1ae4b64ac8bfe2696ceecfb8d269485"
+    },
+    "5b510162-2909-4cbf-9ab1-41b2cfe0be69": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "f9374ba49805b345cc91ef52e17565454657ca0045e1fec8c6b2c83366287198"
+    },
+    "5c14689e-cba4-4ea2-ba98-9bd8baad5451": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "ce8f3b6f21aacec15002ed5ce81a412f312009216e6f68528c3593b7bfa53512"
+    },
+    "5e7fd860-bfbd-4f71-a8cc-7a030c1cf4f6": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "9edc83c5e04d1a12d08cd3f55ef4bdf0baba9a9ec43630aafe11af892f09b474"
+    },
+    "6313431f-0eec-40a4-ac87-79a3dd2afebe": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "de047d1f5822c4d54f8f8af9b6fe404f90fe73b5a9fe687f18ad589470ab6a23"
+    },
+    "64bac363-147f-4264-86b3-6ad359b3faa4": {
+      "net": "USB2_N",
+      "kind": "via",
+      "digest": "825ab15b2c47a77a13e22a46347ee8683133814169f5ef84d7d0d9848e66dab8"
+    },
+    "661eaabc-bdde-4797-bad8-8ccb7dea5f03": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "2c4f12d98dd1f987a877bc40e6ba617814d718399af85be5ce46fefbb43680ad"
+    },
+    "68e15e20-4fe8-4277-b14c-73ea3740f26f": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "827a2437c74f096f0837711252b947e5ed24aec7e36497754693408709c94411"
+    },
+    "69fab5c4-ab0f-471e-a68d-389b828fe47d": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "11fad48ecafc9bc0f090f15bc5b8e7716f64ffd380abc170dcef3f2d45042cdf"
+    },
+    "6cb074a3-f08e-477c-b741-c75a74c0e924": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "e0a7551c73dd4bb968b3bff0e315de03babb6d6fb071dae699f7586e2de7293e"
+    },
+    "6f8fa9ed-1f0e-4e40-9fae-db7ceeb6138b": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "99d71d78519a2c9bb620c64d14135e956ef056c44e9ce17f0a9d3be6240dbb09"
+    },
+    "708382d2-cd06-44ab-9f8f-7ba09f146d91": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "a0fdb424537b8e6f6eb90f84d4cd5a4e9f1d133d9d8e71ff7574a765818a8f84"
+    },
+    "70f42f05-a982-4675-bb11-5087bf500110": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "6b191063955bf6f367db7553a6b7febddb56f0c623dddbc5337f2598ae74745f"
+    },
+    "73f79e9d-95ae-4467-94ab-b0db1d1bc131": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "87cf2e3dbde190fe2fe3614528e480c18a563b98dea44a76ecf39f987d6136eb"
+    },
+    "741ec2ec-45d3-42e0-b3cc-8d613ddf0fdb": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "9e0ded9623d25c5a75a9cbf04bc90358a9bbbf9de977b7f593477e1399820485"
+    },
+    "8648900e-d8f7-4aea-9c1e-754a8e9adcf5": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "72b9f1d858522df4a2e00716649ff4526b20c51abb402c83527193b9f0de19f8"
+    },
+    "869cd9b7-713a-488c-8848-c309697097e5": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "eec633e3c41c6bc1f6387a502c381dd46152f40ec1e416ec09047ab55dddaefe"
+    },
+    "884add0a-6ee8-40ad-8c39-b8da85ff1a7c": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "06a5c94bc91cdbde81126591fd83248fc8d0a176ce4b7eb71fec7cc8a1d6146f"
+    },
+    "8a8d59d2-39fa-44c8-b12e-2418944812f5": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "f18884174ae658021a634c0beefb901c0839a4b0c9a31c398de7b8dafa6002ed"
+    },
+    "8a94328b-033f-47cf-acc4-c2d7317bad1d": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "026ccb6ff61bd8047778ef5fb656d1bb1963c91e44a6c86c6d5c052c2a9f4f83"
+    },
+    "8c1d5917-c1bd-4f91-a723-ca58b3f3c25c": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "33021294ba7d4b0ce4cd3d3287547768a4af0586a60c9ddd54e086d797dc80e6"
+    },
+    "8f3dd0c7-8ff9-4d36-82bd-91f17ed65e95": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "a05e4936b831344e1da3b0e25dd042eebc8985ae0d0899b31e9140c4e9af9992"
+    },
+    "973f9ce1-33e9-47e7-81ff-7787a0df3c17": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "cd788527549a727cfe93ed48a60a7629620735cfcf4fd9cdf5f5555ddf9250b4"
+    },
+    "983fd946-1f76-4bf4-b5c1-8d60d4c6b001": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "b6482bce1b5aab90140c2eefb803530e0600f4c89b537a9eebb9a9d6a501c0db"
+    },
+    "99419a9b-f997-4bd0-9449-65a2385d9ba5": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "326954a1a16427ca99ae6bc6bd241770d5b400f9532a3a3ba184b8cd54c04668"
+    },
+    "9c1105a2-84b0-435c-890b-1f4a48dafd7b": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "83a05350bae138c983bcef897128231d842e0f7350a7d606f21f29f0edce8a15"
+    },
+    "a2126698-9d37-4d33-b59f-67dd2d613ced": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "bcc489f29548736b0db959b390a6e1d2a8fdd00e552ba89a843b3c4674e1312e"
+    },
+    "a2a9e6c6-0bb0-4cf7-9b6f-fdc440400e02": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "866dbba7d8a603a038396652cb700a9ae52188097858a835e2c34ae45182bf1f"
+    },
+    "a90a98e0-fb7e-4ce6-bff0-8e946a5ca182": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "eb5054d1dd53e73f4f3bd85e13958e23b26c69acdd165ba3c842b1aeb4a89712"
+    },
+    "a9d3777a-8762-4bcf-aa38-a6b7bed82181": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "915d11229c7f980321b1681b0e58c94d57b18246e6fad51551682ad010976cc5"
+    },
+    "b458887a-bc18-4237-9a36-eadb3e61cbef": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "56077148ed9b088a1378128f531f3115c38118cbd67d89ccf8f476e35decd59b"
+    },
+    "b45bbfea-2c95-4fb2-83f9-0410fd95ce91": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "fe93271b9bfb6065ccd442c8a1dbc3f166da50e32fea7afcbd8b6050c5d8fa51"
+    },
+    "b688bea3-0c90-4226-a328-366d318b21df": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "e0166ec24fea33c735c65d3a12f7f45d6c2f4a9396276acaba57c70572b5f097"
+    },
+    "b70f6f81-7ecb-4f81-a626-c9e381803a27": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "d0ae5d2f562638c8760cb8cd68de1292d53532fa6e802a0e83de606404cce8b8"
+    },
+    "b8d1e10b-2323-4569-a241-3ba01b26ab20": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "68ae4ac08d9af6c5fb9ec2d3ef8c8cf04b3eaa55b156a312d0cf8f45ec66540a"
+    },
+    "bd29881c-9a26-596c-a45c-f1f162feeb00": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "b48b21b13b3831ae44bdab74b5a741614564bbc74897c7a1f12f888d2802ac2d"
+    },
+    "becf831e-b066-555d-a000-6cc40cbb285f": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "e2bfcf0ec1592be655247824f54d7f36f5b00056638a514ec1f72aae53998e49"
+    },
+    "bedc869e-d0e3-46d6-acb9-854bbebcadd8": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "9cac1762de54d003dd33e4d1efe2e6e65949c53a1026267bb29d0bfe1e9a3f6a"
+    },
+    "bf90c7be-ca18-4f99-87bb-57280b5af58d": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "d6fac5cdd3df98254eccc10cc970ce43e11f728d32bb9bbd30060d9f6f8648a3"
+    },
+    "c2c62ba3-1fd7-4566-bf8a-e5c2c72eb0b1": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "b2a81a1525b87b0dd366993ec92079dab0f0b022afe2d2f310dc5d10b6823899"
+    },
+    "c2e87319-3312-429b-aa2d-ab6b3c0cf65b": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "fbee357e7a81a66d0e9d9ba7522f6e132c287ccabc325c246a84efbd39dd1d55"
+    },
+    "c830da11-e4f3-406a-a88d-9f0c8903003b": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "58923bfff29c5608ca99045cb0acf74d2b70d49a9dfd2e49c2c02d59ac720141"
+    },
+    "c9988649-e66d-49e9-a890-e14a2372b0b1": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "c852a9d2281eb7bf11b1352f1950d67b8838525ece63800b6538766678158785"
+    },
+    "ca9637cb-4384-469c-b604-5ebec41f9480": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "df94e939a9dfa197a31921c5e8616d610cfda25bf75c73b10a13c3646e46ba41"
+    },
+    "cc2cc786-730d-45ae-a18a-cdd11f0667e3": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "f34b5c23a2d0347a13f11722e8541ccca4c401046169efcfa7c29aa7d2439bb0"
+    },
+    "cc8a3718-e721-4327-b1c1-3a358c6847cb": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "7a277bbf14e3652ef1cf37a59ec9de28408d40444f029f93f16fd181f36ec5c7"
+    },
+    "d013c364-16c8-4353-89f1-06400ac66184": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "bcda65ead893d271007be587c357dffd9277bb83d890426871dfdc64d9e3479d"
+    },
+    "d0a86c33-1be1-47c8-adc0-de4ac135b420": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "781bff754930ae543976fa8e4f4547c45bfee62f79e3b5ca931ff940bbdd26c9"
+    },
+    "d29b2ef8-7f6f-4aa0-ba7b-79bd5931e8b9": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "29ebdd132d8816f6ed629eb83b57d542f2dfdfa468c7acf5cd600d95894f311d"
+    },
+    "d3ce47e5-4ec1-411f-86c6-33b34f153df5": {
+      "net": "USB31_D_P",
+      "kind": "arc",
+      "digest": "a7a10f9ab506fa421657ab493259652d13511e15ea3e3830bc02a9a10a6edb90"
+    },
+    "d41c85df-6bc8-53c5-bf1b-eb245c2dbfd4": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "4a606b3213fbac04c75b523df646ae87b571a48f1e3cf53d4cd17f77e3e3c485"
+    },
+    "d55e52da-956c-49e7-b0f3-85e507f310f2": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "6f103c58ec68b6691f43ef52070bf3e58c6df0f346f8916308fb3e015a1df607"
+    },
+    "d5748ca0-97d3-402f-9c0f-a533ffd7d9ea": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "87f1ef33549f1d0b3e2e9b40bf5f41402f431b787d05d91de87cec9881e013d3"
+    },
+    "e47a9b0b-b9ec-4a64-9706-684a06098dc9": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "60cf0d307100900ab52ef875b3d0670b49fdd5c40dc9e62869613979482a7316"
+    },
+    "e6120ade-ab1d-4fa7-98e2-1b6ea1e48681": {
+      "net": "USB31_D_N",
+      "kind": "arc",
+      "digest": "ce44ef40b316637bde22dd6cd52f5b32a79519b51853999ced358b359b7b32f3"
+    },
+    "e783b1f3-9cce-4a86-aaca-a5e768cfc5cc": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "3604389d501b588853a54f9e7b71ae8bf528aa47fae4ca8b68d544f2bf275b09"
+    },
+    "ff005609-e0b7-44c1-ab03-5ff9ccf2f0fb": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "20ed69b4d6ce89ed57d54c50382b511e9fe9897d87ea0c2b41d684c80fd0f388"
+    }
+  },
+  "added": {
+    "000c8977-4113-5804-8ea7-58d093d55b9b": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "8d7fb874cfacc4378c75d51b3a7689e1e3a7dc5f39ba9be86afe8e86ac6741fa"
+    },
+    "00467f54-27ba-57bb-9ac6-a3baae37d11b": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "961a4a2a61c6a32e1b0e4dab32bd1157ef311929a189733d4ced73e22847c9de"
+    },
+    "02d6efbb-d39e-5600-9a34-f273bc25501c": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "4fd06c3baefe88e3f4d686e90612d64e25fda3f9d7041e1a6f7a6c47b60711a7"
+    },
+    "02e7a8d6-27f8-5154-8ac7-f4c0106c2236": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "ba2c89f1320fcfd791b0b18478bea73895348a935c2cf7ab39da93cf15de8217"
+    },
+    "04a88d8d-c160-5d1f-ad18-7182b0f5f7e6": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "425be3978422e7bea176db4ee6b2aabd841e34b1140e36ba32cd26987ff48e3c"
+    },
+    "06d7aa03-66a3-5fcb-ad03-429ba12e331f": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "c517dc31c49f15b9c0a885576805289217dbfd7c563b0bf377966a075a9ca661"
+    },
+    "07311749-4dcd-5731-b78a-5794257a6ab9": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "b59040b9b4b68f012e46fab6ddee3afffc6ba3e5bb75485ac7a4edab78442da8"
+    },
+    "0755b6da-d91d-59dd-8e14-db922c88dca6": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "f8e5681818c108bb5a2b70b2fce17d7237346833314c8ff8312b4e55c79836a3"
+    },
+    "09b9f383-e2d5-59be-8b56-158732af82bf": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "397f7aced838a61ebb8c0de13b8f9a67e2455da37ae864c0f572cced1684773d"
+    },
+    "09f321d4-a2e2-5cdb-86db-146c320f6d8f": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "2a97b4dfb36709cbad4fdcd1643b486ad08a6e1d64fcb78dce44473ce6d54b10"
+    },
+    "0a5d4f5c-bbeb-5e7b-b501-9b770386c723": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "9217466e34a8c38bbc8a8e4f74cab6fa77c17b1f2fa67df084a7fc18163211b7"
+    },
+    "0c401686-9ab4-5b81-9de7-2b37136efee4": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "c130bfa3c84610148d48293a802c0ee975a14e20fc3816b499a4df34a0e6cb2a"
+    },
+    "0c83e6ea-da02-5361-bc3e-fdc546ae055e": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "b24bd5d1962452d4380ccdaac3878f2570f606f2ad2227a3baed5dd6be69219b"
+    },
+    "0d5d1d5b-0d50-5bf0-a500-494b425b0efa": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "c31d9d7d396a3f8e0e61ee2e2a9afe54fcde080372f30ceb8cd08d8efdbaf4df"
+    },
+    "0f1759eb-9c73-53ae-a7ac-62ec8c23a357": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "74cfc3a2f6d27e12716c808bf2792fa28b7b365f7a492e14e44c058a481ebbd5"
+    },
+    "11e86440-118e-53af-831d-0897735f6557": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "92b3300f9a7ca5fb0f00c3cd179b94333f00bd5b6e7f3a4e1e79f2fb6c34d50b"
+    },
+    "13e31c7c-5ab8-500c-91e1-a7574c1ac895": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "b2c515b9bf7d5058873def7ed61587da09a96707a62059726a6111795007df02"
+    },
+    "15893e24-c11b-5569-a1bd-f471cea07dda": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "2807d8190f34985d916183541569601e300f533f07d8000c99605f3198b5012d"
+    },
+    "19281657-a5fd-5a69-9464-0c4652591a8a": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "4b8e07cc5bf617c062d6573d72e493fdad050db3169edc5f3497a2cf7d7075fb"
+    },
+    "1bc8b1b5-0117-5f9d-a1ab-bfa0db1c4eb9": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "69e347548f4977d40f811e4aa8cb9fd679108f4c539fa3e6bfc8a0428cd0159b"
+    },
+    "20d75646-06a0-5a68-a610-e91e32666ae7": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "aa1d2b1885b5a8e4775381a6a3f9357030dd1172e433a6cb22c639fd0d8eb065"
+    },
+    "2123acdf-6864-5d72-8b10-eed0618cbf85": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "1723f64bc22ff6fbffef8c58e422e044b7e0105453588e7655bbd4972d2e0063"
+    },
+    "22721997-f238-5762-8ea8-b142de4f9fb2": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "6462f159cb809f378a5138e33d84e62546a41bf41a1cf35a2df91f96d1d2831d"
+    },
+    "238832d1-9298-565d-89b7-252bec819dcf": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "37218be60344be7a7b92d9693742370be8722a9946811fa6848ff0bea364e119"
+    },
+    "25202ee8-a18f-5b5c-af32-669939b33c1f": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "5058603504fb55406ab97731c0c6c1f353164be2408493fc4adf01eebb5ba977"
+    },
+    "263b0c07-e72b-51ef-b9fb-5cb54333268a": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "3b14d00dcc5d7d03f66b1e1c97451757d31fe88a5e566d9a93b5a289d86ca6c6"
+    },
+    "27a91f43-e808-5e09-8160-ac93cdde52db": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "94706de7fda3a69aace5c834339779a7859c0a5a11d5c844a5d7b2d763b477be"
+    },
+    "290b20b8-4f42-55d8-b96f-e2cd61b2b9fb": {
+      "net": "GND",
+      "kind": "via",
+      "digest": "182cf57a5305c6dabeafe7a9e2d22b8e99d222f1b96977abf289ed86a1e39959"
+    },
+    "2a3ab528-7fbf-5f22-9080-85f40ca3baea": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "645e6b744bc6fc5ea382d974bc649ee46be9a83cbd5e721a9c81781be0d38ce6"
+    },
+    "2d3f1d8f-2a7c-57c6-8115-33563aed90a7": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "152fc1a22224119373e119013cda8a6cd977a74787f6d89a1b1958b49299263c"
+    },
+    "317a9de6-f04c-54f7-ab5c-c50abc4eb9e3": {
+      "net": "GND",
+      "kind": "via",
+      "digest": "a08b883f520cde302a8e490ff7a2f4e2425bc48b382b90870c66647edc08cf7d"
+    },
+    "324c4b47-aa54-5acb-9d1e-5b4424cd70cd": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "0768946d2c81e90da7f955a51d09d3aaee6bbd0cc65ec7f88f471888f4fd6c29"
+    },
+    "3677be57-d60f-5105-a08d-1f5e9fef6529": {
+      "net": "USB2_P",
+      "kind": "via",
+      "digest": "acf37970b76fe0727801fd20f998e63549a83008ed93e47ea6e77ad971cbb377"
+    },
+    "36d20844-6332-5dab-8076-5c8d2856bc8b": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "8ff7a2451c489f7e989af2c3a55fa30564b29798a58fd14249a1c7f5b90036d8"
+    },
+    "37476b44-e3ea-5eef-8e74-e3495a30b7a5": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "4d3ca19c6bd878acf50a0d90127fa627154171a2498a73db7883d32f016e6918"
+    },
+    "398cfb82-ba2a-55ba-96aa-8bfb2c90ac87": {
+      "net": "USB2_N",
+      "kind": "via",
+      "digest": "a8a5a6c2e352ff006fd934f2bf87aeee1473280d944d7f42b39ab693acf3ae74"
+    },
+    "39a49102-4bf9-537d-b2e6-0fb58e7b32a0": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "d0189a7c006e2c2b51047ce7d201ba41f14e9c00bea5189a94a70a6873e23a20"
+    },
+    "3aaa5862-11aa-5140-8448-97c665c4cb47": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "0b641ecbfa6d5c1db7231d618101dcee007a0751b4ff17b6d4807c0513399a50"
+    },
+    "3c47a3fc-1d6e-5540-824e-b3bc517827dd": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "9d29178fa174c19c53f7bed6d64b2eb5843376ffda590f83897aa2730914fafa"
+    },
+    "3e4ecfa1-5a25-5a7d-ade5-41da4ea8898a": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "bfefc7f5a3466e470feeea6dced7188b350e8f025f7413dac03e402f1996f148"
+    },
+    "4110c79f-6a53-52e9-8a57-287bad21a6e3": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "9a3565c3574582151e503c198bdbb9b3f6d04e12269df559b6702e2a76b0b0db"
+    },
+    "442a499c-f3f1-5d3a-b26b-1adb44da92cf": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "03e89e034bf0b637b5e9cd708dcfc6af321df7390e6840da79c5714ccf97ae2c"
+    },
+    "47c7ac59-ed3d-565a-958c-c6249a0c7891": {
+      "net": "USB31_D_P",
+      "kind": "via",
+      "digest": "9783a13a7c45d2cb5e59124bcda4c7bbfec4fb89ddf8c5638b1d717b2de1af2b"
+    },
+    "488e30db-6455-5feb-91ad-7aabae0b26c9": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "4d7a4a7b711a69f39cdaec3b8ee9419d72ea01ce32ccd1203e91493266cd4a87"
+    },
+    "4afb3486-110d-545e-a357-88880c733ef4": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "e4aebd5c00b8c07978b4dcd2c95129a282a6a5241c5e42f466083e84934e808c"
+    },
+    "4c6a0917-59f6-5fcd-b09b-4d73a3800e42": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "77ec87d1208aca594961348450650bfac1f786f04fd3950c36ac5a1aebe6715e"
+    },
+    "4e037e75-0f86-521d-9a4d-42332ea529b6": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "f7def2e0bb661d12dc5ef456811fe7174c0ace545bc0abaabe2fe32b8d7e7e6d"
+    },
+    "4fb70a45-c84e-53cd-8ae5-52c8d00360f0": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "f52f64e67160a4ba5d20bc854d3d9b7f5d62e59b657de6765df2ba05dc0140eb"
+    },
+    "513e9ac3-1830-5b3f-92e4-fc646374b692": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "0b31ee76360eddd23f26f2d5827bdc53c5e991f5411b55abb7cfff094594602a"
+    },
+    "53abd45e-b4b6-5206-94e8-9f1a79995258": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "703b349f67b5e5c903228ac376e3f8c524fa15ed278e9d3c4d89685d02df808d"
+    },
+    "5c1e7cce-4488-5142-99bc-5ab50e78b62e": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "528c8cc327be5b3bae75653a25047f5f4fff49e747017368a22ed12b1c77d1c5"
+    },
+    "5ddfe2d3-b15d-5575-91f9-d9838bb45434": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "54435111c4e0d456097a97c78e37bf5a55cd27283c4976b8d5b0bd04fe02705e"
+    },
+    "613af14d-9768-5d17-8747-49a57cb232d7": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "6e10bc94cc62c65dbf6fe143ad863a40328947c094235cb67c467de7bfe58e91"
+    },
+    "62f086ef-fcb1-50df-99d5-adc8e858081e": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "e6c365bafb261348991f4e99d819471ab4a22ffb3efe9b75014ff18d04f0927a"
+    },
+    "642aa50c-6cd5-5d8e-9183-e017da200dee": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "f82d1d5e90a845028dac0d320d922f9037ff3a7dc98e7b88a170c272e0d92774"
+    },
+    "68bf048a-e095-50eb-bf0b-01914e370380": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "d730ba20471fa8de7a9b5a964fa1dbf7815a0c8f17cfac5e0607343010f4f762"
+    },
+    "690070d2-379d-5e2d-903d-a0d673b69f80": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "a3cba8670d3cd6872211bc788e5f61ce48cfed5c03731c27e9cb6511d726b285"
+    },
+    "6c7c3b0c-720e-5011-8242-f9ce5ae5509a": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "cb2d6d2a2a42f218d89aa003c1a33012353b233e3183aaf0f5bf4d19dd3f6f04"
+    },
+    "708df7f2-7e61-546b-b311-d3a4f4cc6677": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "3c949774dadc14b4d47a66456a333771bd1dc52bcf6879781f65229d1c0d9abb"
+    },
+    "7191e526-87b5-5670-8fc4-8647ade7bf99": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "6a09ff235fc2c3b088448d0f98d24bfc6d5076fc2ba28dd6b0eaa2f12b77156f"
+    },
+    "72ed5d4c-6ac3-5329-86cd-6c2318f32088": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "f48578ba142225b4a6957aaf67bdb2e7336a6a4df58a4c2344a0c846d6d3d6f3"
+    },
+    "75706315-237d-5193-8762-65ff3f05c557": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "437e6878251fc0ffdd332de83126ea646985098ab0361ce3c3f4aac51598e6e8"
+    },
+    "757f136e-7743-5d1c-8058-3744dd5e39d5": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "7b984b650e6f74dac19512382be3cc2eb2e66df6a0c8f13eda5be554344bb7a0"
+    },
+    "76c9cb15-0c0d-5a3b-9db2-bc4476eb3006": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "6f36a0dbcf75b6efbd089ca10e9492a5dfeec7da133711b21c8d5f92b705e8a8"
+    },
+    "7d0d64ce-b0a7-520c-995f-7e361413daeb": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "aac3de3a9be24414ab5d95b3b3f08cba3e82aeb8ef3098081afadcff5939c651"
+    },
+    "7ef229c5-b014-5801-99a3-cf2ac00da02d": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "50a121ae3362e0a1226d4bbae0413c598390987b0cb8de881fa32f3bf7d35519"
+    },
+    "7f947dfc-5b81-5255-9d18-9ed3e3fd33bc": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "c7a63328e56db14894bf7648cde1af47b941a038e7021cb7028e6b7931fd551e"
+    },
+    "80b37fb9-49d5-5d5e-b1ac-198d68ba8670": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "6a5b5db8d4899b8cd151c07b50b76ace0872fb9e20eda2dabea20640a86e0a72"
+    },
+    "818efca2-59e3-5bea-849e-597e50e486db": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "5012e52cb71a85cd903e6454ab141f4c600481528db57d238c6ab999b6378b83"
+    },
+    "81a157fa-af13-58c5-a5b7-4cb95cf09236": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "3c93a91b3bd0c1880c32d90689f36e87b8b1a4d35ccc00445347cb0906a4bcee"
+    },
+    "88518369-2c68-5da6-a025-7bc534a72152": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "d97ef4c0da6b77218f56a3fbc9212d59e9a2151cdfbca7a586f0f9b97439aa64"
+    },
+    "89d972a5-09b0-5f04-bba5-2b6350edce5a": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "ee75473a862d27e4e34c58ee37bd264ce404deaab3b515fb0e0cb1497ff33fdb"
+    },
+    "8a94a00f-fbea-506e-a813-1ded40090741": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "a3586d13c3a4ea5607bcec0005151617aee636f69886e14fb34a6a524fb6484a"
+    },
+    "8c94175c-c6e3-520f-8c4f-46fe5db8e9f0": {
+      "net": "USB2_P",
+      "kind": "via",
+      "digest": "b2a3618a1273aa296081ef8634ab0e2696ac1f2858a13604f4c2ae140e61e074"
+    },
+    "8db30559-fac1-5717-b4ac-d560006b17aa": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "56a10ef03d955549b1074f8734a7554123f1f782ca3fe2d17b3ebddfda07c343"
+    },
+    "90012e26-1104-5df6-82ec-9ffdf9e1771d": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "a4bebf7271721022110e5be38a692015326e0c729b72bb102f4d66e607127548"
+    },
+    "91ebb2bb-38d9-5b10-9b5d-c1b28ea72ed5": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "5a6ea541c9c1674a6d1b9ec60df547c4db57b648bb6bfcdbd56e2c460924c134"
+    },
+    "91fef463-d3d4-582e-bf2f-19a0401634ac": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "95ba4ef984f8e1dd8cf2239b50d2273c5d48afba86c76cd8032e19cf85ed9ad0"
+    },
+    "95c2e239-42a2-5d3a-93ae-0f126d8ad195": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "f98c67838935c2aca73fd2f3c8bf99b79027d81345704eee6f79db2af6ff108d"
+    },
+    "95f18807-ad79-5d80-8a7d-6d461179823d": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "83784450a71490aa4d3b46d766aad58fe9914dec4ba26f46b37d919c52bf6563"
+    },
+    "99c03086-dfeb-5186-a8f3-7748430da2eb": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "82bc88674e3004448fc83d2e663b10f0b1df6307194b7e23acc1d17a4dbdb4bf"
+    },
+    "9baa1d43-e655-54df-8070-25a344f179d6": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "6a53c866741ca1ba30f5d6275f3c0490be2c2c5de8751466c7e23c1ed95a8434"
+    },
+    "9e7b09b3-6824-5522-a95d-6ef338918d14": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "771123e8a4a9bd555339fec050e63b61507ec19f3769589275f6d2ee91b8cddc"
+    },
+    "9f52f073-51ca-5b9e-909a-2f979ee195b8": {
+      "net": "USB2_N",
+      "kind": "via",
+      "digest": "38782f9eaf119b86f581309d09e1acd4f4db2211c81d44fcfd913f900936d6ee"
+    },
+    "a744cae0-a83a-5c5c-8ceb-0e03af5c8553": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "569b97ad73eb73dad0a8379d4773f4d7a2a16763e2855a314587d9be6dc493c0"
+    },
+    "aa386421-a176-5d49-b693-15444ce43b8b": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "b75e600e3a633c457371c9fa591263470acdfc99656b7bcaedddd3cbb00bf9c9"
+    },
+    "ad866fdb-78c7-5197-8c75-9bc2e2752c86": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "2f3038ef83630fc1e06e1eb5bb9fe1ffde6f6a8599563ada487ca93a490e8661"
+    },
+    "ae6bf31f-eca3-5cf8-939e-4c650c91f320": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "c5cc66d564268ec7e13780f317af65eeefa7b6e7ec372876e53766b400605079"
+    },
+    "b09ae721-c5c1-5502-856f-7e40f6ae818b": {
+      "net": "USB31_D_N",
+      "kind": "via",
+      "digest": "4aef6f1c30729644b2f2417eacec00bbd25857c49764dd6aa622771787cb49e1"
+    },
+    "b3e41b17-c1a9-5492-8afa-95d1db0d7310": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "2aeb26a4573a5f3a4b73d2e33d146c707b7e8af1ae92c221e4dfcad35556bcf1"
+    },
+    "b5e1b117-41d9-513b-9dec-786768ae4c20": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "c0e0164d6ab4c8ac1a589a964423edf0396a430920021a18269eed08e813ef24"
+    },
+    "b6eeb3d3-2d4e-526c-b72f-28a6007081da": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "a3e8ea00211deade56829f842709e2e120b7a7088d15b3032f572b20c61d77a3"
+    },
+    "b9649055-d400-5164-ac24-9fe9dbea3c4f": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "9c76844e16e5ca46f2b11b493c9c848ed476cc4de8ebdc7ea115af1261c0f017"
+    },
+    "ba74ce4c-8f9a-531a-8c1b-c29ee1251161": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "c0eca435d29f3a128f074e4562ec43dab18682ed740c361574cd16af2c1f0463"
+    },
+    "be6a6f98-adc2-5aa4-9521-8ffaaa8f05df": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "cb2c69c96d211ca319c580b98b705489b5eec8bedfc30eea1b401dde5a1b58b0"
+    },
+    "c6404e28-6656-583b-a560-7f80e72542e1": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "8b25c23d3a01e30d3373871e971e76173272183779b3a99999bee5b7dc9402f1"
+    },
+    "c658c0c1-1368-504a-aa9c-5e975f183e5d": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "b7cca19f3200d313da1c56a203fd9df3ff432aec7d890397d99083e6d788014f"
+    },
+    "ca52c22d-6ac9-508f-9c90-fd8587ae090b": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "eab506754e84296c22d05e5d57ba4d95d55bfabd575d4356a9a6313c798f9682"
+    },
+    "cf6e52af-191a-53c8-9793-4ce9193338b2": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "ee7f387a4d6faec144443e93f734bf8ed199ba746733ef56e8859ffbb817b9fe"
+    },
+    "d18711d9-aebc-530e-b854-3eec559f7e49": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "1341a50a29bb4bcf9ef8f0e51147c6524517bc689b20e92b7d7acff67230e02e"
+    },
+    "d20762df-555b-5242-9b94-3a73403ce062": {
+      "net": "GND",
+      "kind": "via",
+      "digest": "14fb80e10fc9c592e669004ad6d4297f81889271413b4d417f974d061cf26b76"
+    },
+    "d259ee20-0340-54cd-9978-001798110704": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "a2d00be348d95300d15379c12f641484a1e2826a5ec25f4ae2aaab5484070ae0"
+    },
+    "d459d1e0-abb2-5405-8822-dfb89812adb9": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "9df5ff0f09ff7a1d81faf3b5ff2552df03dbf5cae3ebc2c1a5f20a4bf08665ca"
+    },
+    "d6229512-0ef8-5a8d-ab2b-e785d984c8eb": {
+      "net": "USB31_D_P",
+      "kind": "segment",
+      "digest": "4dc72666e0881877257c8ba3b69034442458e0f16aefbcc3ef1da7cd554d1445"
+    },
+    "d729b99d-a4cd-5d4f-bd94-8689ca2c2e1b": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "959da390dd78c35d89bb2f1e05510dc4ec058bbc8b77d9f922b0137945705da7"
+    },
+    "d74ed8cb-573c-593d-a53b-a51bf8e36920": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "594db04afc421c8bf1221571327f9b8ee75138ce9ad2ac6b797050740bd1c87a"
+    },
+    "d7cab623-dd75-5784-9a76-1005e036c4b5": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "a20750b49461e9862e9460bf505b235b273f1adcd73678ee069a678c8a5e3998"
+    },
+    "dd524968-9df2-5570-8756-6368ee8b2a31": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "da2cce9338c29a7f0cd7ef3fad0bfb863920faf486946ca3a08b2a79d33138b9"
+    },
+    "dff74d11-b7c2-5e2e-9652-e8a3a5077524": {
+      "net": "USB31_D_N",
+      "kind": "segment",
+      "digest": "00e03b763e2f4f476b6a22ea1dc3c2f674ed4f9a88b164f513be37ac765ebf05"
+    },
+    "e0151b5e-a34e-5e0b-98dd-9a7b85f736a3": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "c132b779095eddca6781f63206282629deb5f70afbd283ddc3ff8842aad9b592"
+    },
+    "e5ceaea5-ab83-5cce-ac8c-afd74ce8cd2c": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "5c5eb3bd3e5ca7db030b935207055e3adbc3575b3c9ac18801d1e0b5d1449840"
+    },
+    "e5ff1c43-b1ac-5c18-9e01-f9a83660d7cb": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "1b435422a00617c54669b8bfc03bfde08c61f9ae753e2e28ff8c9eb0be0ddf6a"
+    },
+    "e60a96db-b3e3-5cdd-8450-13f515cac178": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "01e3a7cef18f7e7dcc30fae97a62cac014436927abbc8a8791fbe549ec78cc85"
+    },
+    "ebcdd681-3e35-5249-825c-e3a39aaf7542": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "e72eea10859e0cfa6fa4a5fca52713bd9f7f206a27621740b94d37c0314be1f7"
+    },
+    "f2680533-8538-5f77-b783-8ada05296210": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "35fec70ad732b2e9d0ea9fc95029f1fd3a5453073d186ee5154aa5c382ab5267"
+    },
+    "f3580ccf-acc7-5b9d-afbb-b1d9bb5d400e": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "136f683c607a1233ded7fac34083ad6bdef4053431b27f4b610cd3860930e132"
+    },
+    "f64c3cf6-757a-5798-be76-cfcc7ec6bbb2": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "4789093a49b13de1fe9548b4d31d9cfe81e85c645b1e6a17b31b4f6d458ca06b"
+    },
+    "f7c06158-4896-5208-9ca2-d10dd2bf99f5": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "2d103fb49900f89e55375183a329529eaa52e97d30513c1a322817f23bcbc958"
+    },
+    "f821f669-4de1-5d37-9dfc-bc3ac2f0e718": {
+      "net": "USB2_P",
+      "kind": "segment",
+      "digest": "c7e52569afcb3067ad3639408fffe21d45831fbc956c52914c11e4ba788399ef"
+    },
+    "f8756ee2-cc9b-55ac-8759-0fe17ede5673": {
+      "net": "GND",
+      "kind": "via",
+      "digest": "eb4fd8c2bd697062737364bbc6daa2e317afd525b8a7c76daf28eba42355c966"
+    },
+    "f8afc245-f1ba-59cd-9d68-7cabf0016ba3": {
+      "net": "USB2_P",
+      "kind": "arc",
+      "digest": "e59e2f108b47da7afdf292ddfbe2b80c7d4064d103b3f7fe308a5e9e1e829e0e"
+    },
+    "f9e60696-82ef-5d0e-8604-b829fcf3d32a": {
+      "net": "GND",
+      "kind": "via",
+      "digest": "f37e5d453521d4a4b58d09ae4df266d013732f3acdb12da4e1492a5341dac344"
+    },
+    "fd7fbd79-7214-5933-83d7-37f5e4dfff2d": {
+      "net": "USB2_N",
+      "kind": "segment",
+      "digest": "05d289457f602008dc028d57b663ceb50e9f359f016dea0fca9a108dcdc9654b"
+    },
+    "fe07ee85-1985-5f85-9c87-43363b38d5f5": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "d8af3b58b0fb526f662b7dc674792d108f07782391e0c1276a17f12c08998d9b"
+    },
+    "fe40b77c-c857-5166-92ac-56cafe35edc2": {
+      "net": "USB2_N",
+      "kind": "arc",
+      "digest": "12c6981d29510b1b3bd9334fa4591d16ae4d5834fda5cdd24e39bf0e68dc5996"
+    }
+  }
+}

@@ -55,6 +55,14 @@ reviewed=set(json.loads((D/'tools/process_scope.json').read_text())['redundant_c
 from fit_audit import audit_pcie
 from launch_audit import audit
 fit=audit_pcie(k.LoadBoard(str(file('carrier','pcb'))),b);assert len(fit)==133
+# Check the complete replacement geometry before classifying ANY retired source UUID.
+si_retired={}
+if any(z.GetZoneName()=='Service HS same-face pour setback' for z in b.Zones()):
+ import hashlib
+ from sexpr import dump
+ si=json.loads((H.parent/'manufacturing/si/scope.json').read_text());raw=load(D/'tidyboard.kicad_pcb');found={val(kid(obj,'uuid')[1]):hashlib.sha256(dump(obj).encode()).hexdigest() for kind in ('segment','arc','via') for obj in kids(raw,kind)}
+ assert len(si['added'])==125 and all(found.get(u)==r['digest'] for u,r in si['added'].items());assert len(si['removed'])==90 and not(found.keys()&si['removed'].keys());si_retired=si['removed']
+ assert not any(t.GetLayer()==k.In2_Cu and t.GetNetname() in {'USB2_P','USB2_N','USB31_D_P','USB31_D_N'} for t in tracks.values())
 terminal,skew=audit(k.LoadBoard(str(file('usb-argo','pcb'))),b);(C/'usb-lengths.json').write_text(json.dumps(skew,indent=2)+'\n')
 for mod in ('carrier','usb-argo'):
  src=k.LoadBoard(str(file(mod,'pcb')));original=k.LoadBoard(str(H.parent/'vendor/argo-v2/KiCad/argo-v2.kicad_pcb'));ids={ident(t):geo(t) for t in original.GetTracks()};n=collections.Counter()
@@ -64,6 +72,10 @@ for mod in ('carrier','usb-argo'):
   if net.startswith(('PCIE_','HDMI0_')) or (mod=='usb-argo' and net.startswith(('CTX','CRX','USB30_D','USB31_','USB2_'))):
    if not ok and mod=='carrier' and u in fit:n['fit_audited_0.70mm_move' if z is not None else 'fit_move_then_geometric_coverage']+=1
    elif not ok and mod=='usb-argo' and u in terminal:n['new_GCT_terminal_not_retained']+=1
+   elif not ok and mod=='usb-argo' and u in si_retired:
+    assert z is None and si_retired[u]['net']==net;n['SI_branch_replaced_not_retained']+=1
+   elif not ok and si_retired and u=='999db2a3-3d03-47cf-80c5-f5a9c9cf39f0':
+    assert z is None and u in reviewed and spur(t,list(src.GetTracks()));n['prior_dead_spur_on_replaced_branch']+=1
    elif not ok:
     assert z is None and u in reviewed,(mod,u,net)
     if covered(t,[*b.GetPads(),*tracks.values()]):n['critical_covered_by_same_net_copper']+=1

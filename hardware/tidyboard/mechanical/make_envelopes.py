@@ -6,6 +6,8 @@ Requires build123d 0.13. Do not use these solids as solder/terminal models.
 from pathlib import Path
 # xmin,ymin,xmax,ymax, min,max Z; maximum stated tolerance expanded around assembly datum.
 BODIES={
+    'Amphenol-1004':(-11.40,-1.79,11.40,1.79,0,4.10), # 10164227 Rev C sheet 4: upper socket-body tolerance, not board spacing
+    'CM5-stack4':(-3.50,-51.5,36.5,3.5,4.0,7.714),
     'DF40HC3-100':(-11.40,-1.79,11.40,1.79,0,3.05), # Hirose D=2.9±.15; includes unmated extremes
     'HC-FPC-05-20-16RLTAG':(-5.845,-1.60,5.845,3.85,0,2.15), # closed, not open latch
     'HDMI-101W':(-3.325,-2.886,3.325,5.214,0,3.65), # H3±.15 + mated spring travel .5
@@ -21,13 +23,14 @@ BODIES={
 }
 NAMES={'CN1':'DF40HC3-100','CN2':'DF40HC3-100','J101':'HC-FPC-05-20-16RLTAG','HDMI1':'HDMI-101W','J610':'TYPEC-304J-BCP16','J611':'USB4081','J104':'TF-123-ARP9H15','J105':'HDGC0802WV-S-10P','J201':'XT60PW-M','K301':'G2RL-1-E','U500':'OKR-T10-W12-C','MODULE1':'CM5-stack3'}
 
-def generate():
+def generate(only=None):
     from build123d import Box, Cylinder, Align, Pos, export_step
     for name,(x,y,X,Y,z,Z) in BODIES.items():
+        if only is not None and name not in only:continue
         s=Pos(x,-Y,z)*Box(X-x,Y-y,Z-z,align=(Align.MIN,)*3)
-        if name=='CM5-stack3':
+        if name.startswith('CM5-stack'):
             for xx in (0,33):
-                for yy in (0,48):s-=Pos(xx,yy,2.99)*Cylinder(1.35,Z-z+.02,align=(Align.CENTER,Align.CENTER,Align.MIN))
+                for yy in (0,48):s-=Pos(xx,yy,z-.01)*Cylinder(1.35,Z-z+.02,align=(Align.CENTER,Align.CENTER,Align.MIN))
         s.label='FIT ENVELOPE - '+name
         export_step(s,Path(__file__).parent/(name+'-envelope.step'))
 if __name__=='__main__':generate()

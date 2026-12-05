@@ -1,0 +1,36 @@
+{
+  "board_sha256": "d79d708c1206ee9b4b777b4b249bbcb6503d79ff14f2cc8a1c40d61e043aa239",
+  "CM5_and_guard_sch_sha256": {
+    "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+    "guard.kicad_sch": "0aa06958e06ea4a8793d26514c0af2b192d32b3228cff46f878e41caff422f2e",
+    "rail5.kicad_sch": "2462150ad0d410e13cd616b7213171694c7315ea1ffec119c36e1d4eed5f8ecc"
+  },
+  "KiCad": "10.0.8",
+  "DRC_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "ERC": {
+    "warning": 41
+  },
+  "separate_negative_extended_toe_trial": {
+    "clearance": 141,
+    "shorting_items": 50,
+    "tracks_crossing": 12,
+    "track_dangling": 72
+  },
+  "inspection_CAM_sha256": {
+    "tidyboard-Bottom Layer.gbl": "69b98aa35e2817e8def99406140199b162e87e48de582b1b706393edded82bb9",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "7204ea41a860e68a3ffe63687108fc35b96c834714b148d9a2ccce50f71b1f56",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "79889bdddb155a230fda638f109cead3090b5f478c39e01ae1d1d3d58ee00dad",
+    "tidyboard-Inner1.g1": "d27b8b26c10ed21fd8ea4de024d83d7e6b475d0bc095ffa18ce61b5323c0c397",
+    "tidyboard-Inner2.g2": "02dc625bf576746c78b285cf50814ac7439b162539f81500e2f89d80876d6719",
+    "tidyboard-Inner3.g3": "a4281354afcef5e5957ca11fc9ad5bfbed9cbc2adb934029c7081ae3648f0f10",
+    "tidyboard-Inner4.g4": "2f2742eb467f81ea277851f60afe6a8a3c3e107725371d7cc9546b782583ef2c",
+    "tidyboard-NPTH.drl": "6afef433735614bc8fc7133bc2b5afa78971a3f6129715da7054d2c00369582f",
+    "tidyboard-PTH.drl": "2dad4588c7a34b0ce051f58702e12e81770585fa309d6886a1e1e3d2fccd5d31",
+    "tidyboard-Top Layer.gtl": "3b1fa3fc95433490cdd011e6035a72a8f7b99f02f106c215c80a9f0f8310b8b3",
+    "tidyboard-Top Paste Mask Layer.gtp": "09e9942299c57989a84a394f3db89f8c9041251707fe71a28d12de696e8bccab",
+    "tidyboard-Top Solder Mask Layer.gts": "d8a01988f9bf6c7df05bfc866f07c373eb8e02fc01144ed8b91b669c05ec7687"
+  },
+  "replay": "dbadf3a archive + pack_eco.py + normal KiCad refill/save: byte-identical joined PCB d79d708c1206ee9b4b777b4b249bbcb6503d79ff14f2cc8a1c40d61e043aa239. Negative toe candidate is not the saved board."
+}

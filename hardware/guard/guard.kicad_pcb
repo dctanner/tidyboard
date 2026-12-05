@@ -566,7 +566,7 @@
 				)
 			)
 		)
-		(property "Value" "29.4k 0.1%"
+		(property "Value" "33.2k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -975,7 +975,7 @@
 				)
 			)
 		)
-		(property "Value" "34.0k 0.1%"
+		(property "Value" "37.4k 0.1%"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(hide yes)

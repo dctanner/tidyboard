@@ -27,6 +27,8 @@ def screen(b,cm5=None):
     # width x depth incl boot: engineering requirements for supported harness, not universal plug maxima.
     rows={'J530':(0,3.675,1,16,35,6),'J610':(0,5.0815,1,16,35,6),'J611':(0,4.715,1,16,35,6),'J201':(3.6,-16.35,-1,24,45,6),'HDMI1':(0,4.914,1,12,35,6),
           'J101':(0,3.70,1,8.57,39,1),'J104':(0,2.3075,1,11.4,25,2),'J102':(0,2.47,1,7.5,16,2),'J103':(0,2.47,1,7.5,16,2)}
+    keyed=fs['J103'].GetFPIDAsString()=='TidyJoined:GH4-SIDE'
+    if keyed:rows['J103']=(0,2.55,1,8.5,19,2) # GH side-entry, mating housing width 6.25; supported boot allocation 8.5
     ext={'J530','J610','J611','J201','HDMI1'}; sw={};records={};problems=[];top=k.F_Cu;topology=k.SHAPE_POLY_SET();assert b.GetBoardPolygonOutlines(topology,False) and topology.OutlineCount()==1;ch=topology.Outline(0);pcb=Polygon([(ch.CPoint(i).x/1e6,ch.CPoint(i).y/1e6) for i in range(ch.PointCount())]);assert pcb.is_valid
     for r,(x,y,d,w,dist,margin) in rows.items():
         f=fs[r]
@@ -49,14 +51,15 @@ def screen(b,cm5=None):
         # Report conservative lower-board projections explicitly rather than pretending
         # the connector mating-plane and wire-exit heights are known.
         zone=g[name].buffer(1.,join_style='mitre');vertical[name]={'axis':'+Z','straight_stroke_mm':30,'xy_grip_guard_mm':1,'adjacent_bodies_for_z_review':sorted(n for n,o in g.items() if n!=name and side(n)==top and zone.intersection(o).area>.001)}
-    underside={'revision':'CM5R5 only','stack_nominal_mm':3.0,'xy_guard_mm':.2,'z_stack_allowance_mm':.2,'cm5_bounds_loaded':cm5 is not None}
+    stack=4.0 if all(fs[r].GetValue()=='10164227-1004A1RLF' for r in ('CN1','CN2')) else 3.0
+    underside={'revision':'CM5R5 only','stack_nominal_mm':stack,'xy_guard_mm':.2,'z_stack_allowance_mm':.2,'cm5_bounds_loaded':cm5 is not None}
     if cm5 is not None:
         # Official STEP module x=0..55 and y=0..40. Register to four 3.5-inset holes. Top
         # of module faces down/out from carrier. With original carrier pose x+, y+ map to PCB x+, y+.
         mod=fs['MODULE1']; origin=project(mod,36.5,3.5);angle=math.radians(mod.GetOrientationDegrees()-90);c=math.cos(angle);s=math.sin(angle)
         def clear(region,h):
             xy=affinity.affine_transform(region,[c,-s,s,c,-c*origin[0]+s*origin[1],-s*origin[0]-c*origin[1]]).buffer(.20,join_style='mitre')
-            solids=[o for o in cm5 if xy.intersects(box(o[0],o[1],o[3],o[4]))];lowest=min(o[2] for o in solids);return round(3.+lowest-.20-h,3)
+            solids=[o for o in cm5 if xy.intersects(box(o[0],o[1],o[3],o[4]))];lowest=min(o[2] for o in solids);return round(stack+lowest-.20-h,3)
         undir={}
         for r,h in [('J101',2.15),('J104',1.70)]:
             undir[r]=dict(closed_body_margin_mm=clear(g[r],h),approach_margin_mm=clear(sw[r][0],h));
@@ -68,12 +71,16 @@ def screen(b,cm5=None):
         for r in ('J610','J611'):
             results=[]
             for p in fs[r].Pads():
-                if p.GetDrillSize().x<=0:continue
+                if p.GetDrillSize().x<=0 or p.GetAttribute()==k.PAD_ATTRIB_NPTH:continue
                 bb=p.GetBoundingBox();gpad=box(bb.GetLeft()/1e6,bb.GetTop()/1e6,bb.GetRight()/1e6,bb.GetBottom()/1e6)
                 if gpad.intersects(g['MODULE1']):results.append(clear(gpad,1.00))
             tails[r]={'through_lands_over_cm5':len(results),'min_margin_mm':min(results) if results else None}
             if results and min(results)<0:problems.append(f'{r}: USB tail/fillet conflicts with CM5')
-        underside['through_lands_1mm_allowance']=tails
+        underside['through_lands_1mm_allowance']=tails # legacy comparative screen, not the comprehensive dimensional result
+        if keyed:
+            assert len(cm5)==1076
+            from keyed_stack import all_intersections
+            underside['all_intersections']=all_intersections(b,fs,g,clear,problems,sw)
     return dict(paths=records,vertical_harness_review=vertical,underside=underside,objections=sorted(problems),limitations=['No case, heat sink, unmanaged cable bend, installed screw stack or live bench fit represented.','Pre-latch PCIe flex before seating CM5; reserve straight flex to free bend outside outline.','HDMI supported boot allocation ≤12 mm; larger boots require a larger port pitch. J102/J103 straight harness paths are checks, not permission to bend against a connector.'])
 
 if __name__=='__main__':

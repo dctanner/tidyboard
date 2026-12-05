@@ -1,0 +1,36 @@
+{
+  "public_package_sha256": "330970bcc1de3669b6d349995f8aff39b8756f9e32c53283ce5be68866cc5f85",
+  "numbering": "local i=1..50 -> supplier 2i-1; i=51..100 -> supplier 2(101-i); verify physical keyed face/mark on sample",
+  "release": "HOLD",
+  "results": [
+    {
+      "ref": "CN1",
+      "raw_residual_mm": 13.852166665537538,
+      "remapped_residual_mm": 0.21996203295148845,
+      "engineering_origin_mm": [
+        147.1165254,
+        125.48549999999999
+      ],
+      "positive_supplier_ids": [
+        88,
+        86,
+        84,
+        82,
+        80,
+        78
+      ],
+      "note": "Residual ~0.22 mm from covered-inward copper in catalog land vs exposed 0.70 mm land center on official R2. Not machine rotation approval."
+    },
+    {
+      "ref": "CN2",
+      "raw_residual_mm": 13.852166665537538,
+      "remapped_residual_mm": 0.21996203295148842,
+      "engineering_origin_mm": [
+        147.1290254,
+        91.48649999999999
+      ],
+      "positive_supplier_ids": [],
+      "note": "Residual ~0.22 mm from covered-inward copper in catalog land vs exposed 0.70 mm land center on official R2. Not machine rotation approval."
+    }
+  ]
+}

@@ -32,11 +32,20 @@ class Review(unittest.TestCase):
         self.assertAlmostEqual(v['usb']['J530_5V_minus_40mV_trough_V'],4.8025)
         self.assertAlmostEqual(v['usb']['J611_5V_minus_40mV_trough_V'],4.783)
         self.assertGreaterEqual(v['usb']['J611_5V_minus_40mV_trough_V'],4.75)
-        self.assertGreater(v['converter']['pack_A_5p19V_steady'],9)
+        c=v['converter'];self.assertGreater(c['legacy_rejected_at_9V_5p19V_A'],9)
+        self.assertAlmostEqual(c['pack_steady_A'],8.4707277138);self.assertAlmostEqual(c['pack_1s_A'],9.9564766525)
+        self.assertLess(c['pack_repeating_rms_A'],9);self.assertGreater(c['output_headroom_to_9A_W'],4)
+        self.assertGreater(c['hard_fall_min_minus_path_sag_V'],c['converter_terminal_floor_V']);self.assertGreater(c['warning_to_hard_min_s_at_40mV_s'],c['time_s'][1])
+        self.assertGreater(c['CM5_positive_contact_A']['6_equal_max_load'],c['series_test_limit_A'])
         self.assertLess(v['servo']['fast_bound_V'],12.6)
         self.assertLess(v['BMS']['UV_V_0to60C'][0],2.8)
         inspect(self.board,self.d/'hole-review.csv');self.assertEqual((self.d/'hole-review.csv').read_bytes(),(HERE/'data/hole-review.csv').read_bytes());
         c=compare(self.d);self.assertEqual(c['per_assembly_placed'],247);self.assertTrue(c['groups_missing_any_applicable_price']);self.assertEqual(str(unit('1-5:1.50,6-:1.00',5)),'1.50');self.assertEqual(str(unit('1-5:1.50,6-:1.00',6)),'1.00')
+    def test_xt60_unilateral_finished_range(self):
+        # Exact drawing minimum fails too: a ±.05 tool can go below it after plating.
+        for short in (2.90,3.01):
+            b=K.LoadBoard(str(self.board));p=b.FindFootprintByReference('J201').FindPadByNumber('1');p.SetDrillSize(K.VECTOR2I(round(1e6*short),round(1e6*short)));path=self.d/'test.kicad_pcb';K.SaveBoard(str(path),b)
+            with self.assertRaisesRegex(ValueError,'J201.1'):inspect(path,self.d/'bad-tools.csv')
     def test_orientation_transform(self):
         a={'1':1+2j,'2':3+2j,'3':1+4j};b={k:(4+5j)-1j*z for k,z in a.items()};o,r,e=fit(a,b);self.assertAlmostEqual(abs(o-4-5j),0);self.assertAlmostEqual(abs(r+1j),0);self.assertAlmostEqual(e,0)
         # Noncollinear mirrored clouds must NOT be silently accepted as proper rotations.

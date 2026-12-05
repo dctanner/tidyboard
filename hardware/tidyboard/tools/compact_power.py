@@ -5,14 +5,18 @@ bound on total loop R or thermal proof. No plane/current-sharing credit."""
 import argparse,collections,hashlib,heapq,json,math
 from pathlib import Path
 from compose import D,k,kid,kids,load,val
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'guard/tools'))
+from pack_contract import branch5,branch12,evaluate,BIAS,BLEED,IMOTOR,IPULSE,I5 as OUTPUT_I5
 
 def run(board):
  b=k.LoadBoard(str(board));stack=kid(kid(load(board),'setup'),'stackup');cu={val(v[1]):float(kid(v,'thickness')[1]) for v in kids(stack,'layer') if val(v[1]).endswith('.Cu')};assert list(cu.values())==[.035,.0152,.0152,.0152,.0152,.035],cu
  # Terminal references include the local DNP J301's still-plated feed/return pads.
  def pad(key):
     r,_,i=key.partition('.');return b.FindFootprintByReference(r).FindPadByNumber(i or '1')
- vias=[t for t in b.GetTracks() if isinstance(t,k.PCB_VIA)];rho=.01724*(1+.00393*(80-20));out=[];I5=5.07*8.5/(9*.85);Is=12.25*2.045/(9*.85);Ip=12.25*3.045/(9*.85);I=I5+Is+.020
- for a,c,n,w,ic,ip in [('Q202.3','@242,167','GND',2.2,I,I5+Ip+.020),('@242,167','J301.2','GND',6,I,I5+Ip+.020),('J301','TP900','+PACK_PROTECTED',4.6,I,I5+Ip+.020),('J301.2','TP901','GND',4.6,I,I5+Ip+.020),('TP902','TP500','+PACK_RUN',3.6,I5,I5),('TP901','TP501','GND',3.6,I5,I5),('TP902','TP510','+PACK_RUN',3.1,Is,Ip),('TP901','TP511','GND',3.1,Is,Ip),('TP512','TP903','+12V_SERVO',2.1,2.045,3.045),('TP904','J800.2','SERVO_12V_SW',2.1,2,3),('TP901','J800.1','GND',2.4,2,3),('TP904','TP803','SERVO_12V_SW',.55,.045,.045),('TP500','TP902','+PACK_RUN',2.2,I5,I5),('TP502','@140.7,130','+5V',3,8.5,8.5),('@140.7,130','@140.742,127.881','+5V',1.05,8.5,8.5),('TP502','@140.7,130','+5V',3.6,8.5,8.5),('@140.7,130','@140.742,127.881','+5V',1.5,8.5,8.5)]:
+ vias=[t for t in b.GetTracks() if isinstance(t,k.PCB_VIA)];rho=.01724*(1+.00393*(80-20));out=[];contract=evaluate();I5=branch5();Is=branch12(IMOTOR);Ip=branch12(IPULSE);I=contract['pack_steady_A']
+ peak=contract['pack_1s_A'];assert math.isclose(peak,I5+Ip+BIAS)
+ for a,c,n,w,ic,ip in [('Q202.3','@242,167','GND',2.2,I,peak),('@242,167','J301.2','GND',6,I,peak),('J301','TP900','+PACK_PROTECTED',4.6,I,peak),('J301.2','TP901','GND',4.6,I,peak),('TP902','TP500','+PACK_RUN',3.6,I5,I5),('TP901','TP501','GND',3.6,I5,I5),('TP902','TP510','+PACK_RUN',3.1,Is,Ip),('TP901','TP511','GND',3.1,Is,Ip),('TP512','TP903','+12V_SERVO',2.1,IMOTOR+BLEED,IPULSE+BLEED),('TP904','J800.2','SERVO_12V_SW',2.1,IMOTOR,IPULSE),('TP901','J800.1','GND',2.4,IMOTOR,IPULSE),('TP904','TP803','SERVO_12V_SW',.55,BLEED,BLEED),('TP500','TP902','+PACK_RUN',2.2,I5,I5),('TP502','@140.7,130','+5V',3,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.05,OUTPUT_I5,OUTPUT_I5),('TP502','@140.7,130','+5V',3.6,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.5,OUTPUT_I5,OUTPUT_I5)]:
     def pos(r):return tuple(round(float(v)*1e6) for v in r[1:].split(',')) if r.startswith('@') else tuple(pad(r).GetPosition())
     start,end=pos(a),pos(c);chains=[]
     for l,thick in zip([k.F_Cu,k.In1_Cu,k.In2_Cu,k.In3_Cu,k.In4_Cu,k.B_Cu],cu.values()):
@@ -36,6 +40,6 @@ def run(board):
     # diameter with guaranteed finished copper or use N*A as verified sharing.
     R=[rho*1.6/(math.pi*((d/2+.020)**2-(d/2)**2)) for d in drills];fields.append(dict(land=r,n=len(group),drill_mm=sorted(set(drills)),barrel_R80_mohm_20um=round(max(R),3),ideal_bank_mohm=round(1/sum(1/v for v in R),3)))
  from compact_pinpaths import measure
- return dict(subcell_paths=measure(b,rho),board_sha256=hashlib.sha256(board.read_bytes()).hexdigest(),stack_mm=cu,Cu_temperature_C=80,rho_ohm_mm2_per_m=rho,steady_pack_A=round(I,4),pulse_pack_A=round(I5+Ip+.020,4),trunks=out,via_fields=fields)
+ return dict(contract=contract,subcell_paths=measure(b,rho),board_sha256=hashlib.sha256(board.read_bytes()).hexdigest(),stack_mm=cu,Cu_temperature_C=80,rho_ohm_mm2_per_m=rho,steady_pack_A=round(I,4),pulse_pack_A=round(peak,4),trunks=out,via_fields=fields)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('pcb',nargs='?',default=D/'tidyboard.kicad_pcb',type=Path);a=p.parse_args();print(json.dumps(run(a.pcb),indent=2))

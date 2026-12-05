@@ -3,6 +3,9 @@
 import argparse,csv,itertools,json,math,re
 from pathlib import Path
 from statistics import mean
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'hardware/guard/tools'))
+from pack_contract import evaluate
 
 def csvrows(p):
     with p.open() as f:return list(csv.DictReader(f))
@@ -30,15 +33,18 @@ def calc(d):
         parallel=1/(1/ntc+1/r2) if ntc else 0;return parallel/(r1+parallel)
     def batt(i,a):return [i*(1-a)/(rs('R201')*1.01),i*(1+a)/(rs('R201')*.99)]
     r=rs('R500');vout=.591+1182/r; rmin=.999*r;rmax=1.001*r
-    power=lambda v5,servo: v5*8.5+12.25*(servo+.045)
-    pack=lambda v5,servo: power(v5,servo)/(.85*9)+.020
+    tree('+PACK_PROTECTED','R904.1 R907.1');tree('GND','R905.2 R908.2');tree('G9_HARD_IN','R904.2 R905.1 R906.1 U902.5');tree('G9_WARN_IN','R907.2 R908.1 R909.1 U902.7');tree('G9_CLEAR','R906.2 U903.1');tree('G9_WARN_OK','R909.2 U903.2 U903.13')
+    need([rs(r) for r in ['R905','R908','R906','R909']]==[10000,10000,332000,332000],'guard feedback/reference BOM')
+    converter=evaluate(rs('R904'),rs('R907'))
+    need(b['CN1']['candidate_mpn']==b['CN2']['candidate_mpn']=='10164227-1004A1RLF','wrong CM5 stack or manufacturer')
+    need(len([1 for (ref,_),net in n.items() if ref in ('CN1','CN2') and net=='GND'])==51,'CM5 return count')
     out={
        'pins_checked':len(set(hits)), 'limits_not_measurements':True,
        'usb': {'trim_only_V':[.591+1182/rmax,.591+1182/rmin], 'trim_nominal_V':vout,'simultaneous_current_A':3,'J530_switch_loss_W':1.5**2*.055,'J611_switch_loss_W':1.5**2*.068,'J530_min_at_switch_pin_for_75mV_board_contact_V':4.75+1.5*.055+.075,'J611_min_at_switch_pin_for_75mV_board_contact_V':4.75+1.5*.068+.075,'J530_5V_minus_40mV_trough_V':5-.040-1.5*.055-.075,'J611_5V_minus_40mV_trough_V':5-.040-1.5*.068-.075,'U22_min_VDD5_at_200mA_and_1R25_excl_contact_V':4.75+.2*1.25,'CN1_mean_per_5V_contact_at_5A_A':5/len(rails),'CN1_mean_per_5V_contact_at_2p5A_A':2.5/len(rails),'CN1_catalog_aggregate_before_sharing_derating_A':len(rails)*.3},
        'adapter':{'CV_V_0to85C':[12.6*.995,12.6*1.005],'CV_V_full_spec':[12.6*.993,12.6*1.007], 'Ichg_A':curr('R109','R110','R116',.08),'Iadapter_A':curr('R111','R112','R105',.10),'TS_over_VREF_at_25C':ts(10000,rs('R113'),rs('R114')),'TS_open_min_ratio':ts(math.inf,rs('R113')*1.01,rs('R114')*.99),'TS_short_ratio':0,'coil_V_room_corners':[14.25*324/(324+rs('R301')*1.01),15.75*396/(396+rs('R301')*.99)]},
        'BMS':{'OV_V_0to60C':[4.250-.028,4.250+.026],'UV_V_0to60C':[2.800-.028,2.800+.026],'OCD1_A':batt(.035,.20),'OCD2_A':batt(.060,.20),'SCD_A':batt(.120,.20),'OCC_A':batt(.020,.20),'shunt_W_11A':121*rs('R201'),'Rds_W_each_at_9A_4p5V_25C':81*.0029},
        'servo':{'CC_A':[.048/(rs('R510')*1.01),.052/(rs('R510')*.99)],'blank_s':[2.10*1.286/2.5,3.65*1.741/1.2],'initial_fast_energy_J':.001,'fast_bound_V':math.sqrt(12.25**2+2*.001/.000720)+.2*(.08+.10)+1e-6*.05e6,'bleed_min_A_at_12p25V':12.25/(rs('R921')*1.01),'bleed_max_W_at_12p6V':12.60**2/(rs('R921')*.99),'off_decay_s_12p25_to_1V_no_source_max_C':rs('R921')*1.01*.0012*math.log(12.25)},
-       'converter':{'power_5V_W_nominal':8.5*vout,'loss_5V_W_85percent':8.5*vout*(1/.85-1),'loss_servo_W_85percent_inc_bleed_steady':12.25*2.045*(1/.85-1),'guard_claim_A_5p07V_steady':pack(5.07,2),'pack_A_5p19V_steady':pack(5.19,2),'pack_A_5p19V_1s':pack(5.19,3),'min_Vdelivered_9A_steady_5p19V':power(5.19,2)/(.85*(9-.020)),'headroom_W_at9V_9A_5p19V':(9-.020)*9*.85-power(5.19,2)},
+       'converter':converter,
        'TO220':{'hole_CAD_mm':min(float(p['drill_x_mm']) for p in pads if p['ref'] in ('Q101','Q102','Q201','Q202','Q301')),'lead_max_diagonal_mm':math.hypot(.90,.47),'TI_example_hole_mm':1.2},
     };(d/'power-corners.json').write_text(json.dumps(out,indent=2)+'\n');return out
 
