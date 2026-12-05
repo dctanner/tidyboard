@@ -9,6 +9,7 @@ BODIES={
     'DF40HC3-100':(-11.40,-1.79,11.40,1.79,0,3.05), # Hirose D=2.9±.15; includes unmated extremes
     'HC-FPC-05-20-16RLTAG':(-5.845,-1.60,5.845,3.85,0,2.15), # closed, not open latch
     'HDMI-101W':(-3.325,-2.886,3.325,5.214,0,3.65), # H3±.15 + mated spring travel .5
+    'USB4081':(-4.62,-3.135,4.62,4.865,0,3.41), # GCT Rev A1 8.94 W, 7.05 shell, 3.26 H; expanded .15 mm, no fillets modeled
     'TYPEC-324-BCP24':(-4.90,-4.29,4.90,5.68,0,3.36),
     'TYPEC-304J-BCP16':(-4.57,-2.98,4.57,5.18,0,3.65), # includes rear solder feet; z shell allocation, not opening 2.52
     'TF-123-ARP9H15':(-5.725,-3.7925,5.725,2.4075,0,1.70),
@@ -18,7 +19,7 @@ BODIES={
     'OKR-T10-W12-C':(-5.46,-6.20,5.46,2.85,0,17.02), # flush seated C90, not an installed standoff
     'CM5-stack3':(-3.50,-51.5,36.5,3.5,3.0,6.714), # board and MAX component height, all top area conservatively filled
 }
-NAMES={'CN1':'DF40HC3-100','CN2':'DF40HC3-100','J101':'HC-FPC-05-20-16RLTAG','HDMI1':'HDMI-101W','J610':'TYPEC-304J-BCP16','J611':'TYPEC-324-BCP24','J104':'TF-123-ARP9H15','J105':'HDGC0802WV-S-10P','J201':'XT60PW-M','K301':'G2RL-1-E','U500':'OKR-T10-W12-C','MODULE1':'CM5-stack3'}
+NAMES={'CN1':'DF40HC3-100','CN2':'DF40HC3-100','J101':'HC-FPC-05-20-16RLTAG','HDMI1':'HDMI-101W','J610':'TYPEC-304J-BCP16','J611':'USB4081','J104':'TF-123-ARP9H15','J105':'HDGC0802WV-S-10P','J201':'XT60PW-M','K301':'G2RL-1-E','U500':'OKR-T10-W12-C','MODULE1':'CM5-stack3'}
 
 def generate():
     from build123d import Box, Cylinder, Align, Pos, export_step

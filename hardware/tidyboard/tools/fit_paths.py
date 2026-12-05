@@ -25,7 +25,7 @@ def screen(b,cm5=None):
     # mouth in unflipped footprint coordinates. Axial sweeps include full supported cable/plug bodies,
     # not a centerline ray. USB4105 and Xunpu are distinct native receptacles.
     # width x depth incl boot: engineering requirements for supported harness, not universal plug maxima.
-    rows={'J530':(0,3.675,1,16,35,6),'J610':(0,5.0815,1,16,35,6),'J611':(0,5.63,1,16,35,6),'J201':(3.6,-16.35,-1,24,45,6),'HDMI1':(0,4.914,1,12,35,6),
+    rows={'J530':(0,3.675,1,16,35,6),'J610':(0,5.0815,1,16,35,6),'J611':(0,4.715,1,16,35,6),'J201':(3.6,-16.35,-1,24,45,6),'HDMI1':(0,4.914,1,12,35,6),
           'J101':(0,3.70,1,8.57,39,1),'J104':(0,2.3075,1,11.4,25,2),'J102':(0,2.47,1,7.5,16,2),'J103':(0,2.47,1,7.5,16,2)}
     ext={'J530','J610','J611','J201','HDMI1'}; sw={};records={};problems=[];top=k.F_Cu;topology=k.SHAPE_POLY_SET();assert b.GetBoardPolygonOutlines(topology,False) and topology.OutlineCount()==1;ch=topology.Outline(0);pcb=Polygon([(ch.CPoint(i).x/1e6,ch.CPoint(i).y/1e6) for i in range(ch.PointCount())]);assert pcb.is_valid
     for r,(x,y,d,w,dist,margin) in rows.items():
