@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Servo")(type "KiCad")(uri "${KIPRJMOD}/Servo.kicad_sym")(options "")(descr "Original UART servo symbols")))
