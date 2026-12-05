@@ -1,0 +1,27 @@
+{
+  "drc": 1130,
+  "unconnected": 4,
+  "schematic_parity": 284,
+  "erc": 743,
+  "process_blocks": [
+    "no single outer perimeter enclosing all profile features",
+    "drill artwork outside candidate outer profile",
+    "plotted .gbrjob does not declare JLC06161H-3313 cross-section",
+    "gtl copper outside outer profile",
+    "gtl mask web candidates",
+    "gtl sub-limit feature pairs or edge/hole candidates",
+    "g1 copper outside outer profile",
+    "g1 sub-limit feature pairs or edge/hole candidates",
+    "g2 copper outside outer profile",
+    "g2 sub-limit feature pairs or edge/hole candidates",
+    "g3 copper outside outer profile",
+    "g3 sub-limit feature pairs or edge/hole candidates",
+    "g4 copper outside outer profile",
+    "g4 sub-limit feature pairs or edge/hole candidates",
+    "gbl copper outside outer profile",
+    "gbl mask web candidates",
+    "gbl sub-limit feature pairs or edge/hole candidates"
+  ],
+  "copper_layers": 6,
+  "explicit_stackup": false
+}

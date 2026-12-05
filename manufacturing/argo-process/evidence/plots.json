@@ -1,0 +1,2114 @@
+{
+  "blocks": [
+    "no single outer perimeter enclosing all profile features",
+    "drill artwork outside candidate outer profile",
+    "plotted .gbrjob does not declare JLC06161H-3313 cross-section",
+    "gtl copper outside outer profile",
+    "gtl mask web candidates",
+    "gtl sub-limit feature pairs or edge/hole candidates",
+    "g1 copper outside outer profile",
+    "g1 sub-limit feature pairs or edge/hole candidates",
+    "g2 copper outside outer profile",
+    "g2 sub-limit feature pairs or edge/hole candidates",
+    "g3 copper outside outer profile",
+    "g3 sub-limit feature pairs or edge/hole candidates",
+    "g4 copper outside outer profile",
+    "g4 sub-limit feature pairs or edge/hole candidates",
+    "gbl copper outside outer profile",
+    "gbl mask web candidates",
+    "gbl sub-limit feature pairs or edge/hole candidates"
+  ],
+  "drill_tool_hit_counts": {
+    "NPTH": {},
+    "PTH": {
+      "Flash:0.3050": 316,
+      "Flash:0.4000": 12,
+      "Flash:2.7000": 4,
+      "Line:0.4000": 2,
+      "Line:0.6000": 8
+    }
+  },
+  "job_cu_mm": [
+    0.035,
+    0.035,
+    0.035,
+    0.035,
+    0.035,
+    0.035
+  ],
+  "job_dielectric_mm": [
+    0.274,
+    0.274,
+    0.274,
+    0.274,
+    0.274
+  ],
+  "job_size_not_necessarily_outline": {
+    "X": 43.7737,
+    "Y": 29.9308
+  },
+  "largest_profile_shape_area_mm2": 0.4368,
+  "layers": {
+    "g1": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pad<0.3": 2,
+        "PTH to pour<0.3": 6,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 2,
+        "unassigned pad:pour<0.09": 2
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": null,
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.299,
+          "objects": [
+            "PTH:CTX2_N",
+            "pad:CTX2_P"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.801
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            124.036,
+            -105.618
+          ]
+        },
+        "edge": {
+          "mm": 0.173245,
+          "objects": [
+            "pad:GND",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            170.8042,
+            -96.6537
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.1995,
+          "objects": [
+            "pad:CTX2_P",
+            "pad:CTX2_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.502
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.253844,
+          "objects": [
+            "pad:VUSB",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            170.8221,
+            -102.063
+          ]
+        },
+        "pour:via": {
+          "mm": 0.253271,
+          "objects": [
+            "via:GPIO25",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            151.9509,
+            -113.3602
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.2,
+          "objects": [
+            "pad:N/C",
+            "pad:CRX1_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -101.702
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            123.986,
+            -105.468
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.253937,
+          "objects": [
+            "via:?",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            157.8545,
+            -94.2131
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {},
+      "projected_centerline_over_named_plane_percent": {},
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {},
+      "width_population": {}
+    },
+    "g2": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pad<0.3": 2,
+        "PTH to pour<0.3": 11,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 5,
+        "unassigned pad:pour<0.09": 2
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": null,
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.299,
+          "objects": [
+            "PTH:CTX2_N",
+            "pad:CTX2_P"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.801
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            124.036,
+            -105.618
+          ]
+        },
+        "edge": {
+          "mm": 0.165382,
+          "objects": [
+            "track:CAM_GPIO1",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            139.1722,
+            -125.8572
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.1995,
+          "objects": [
+            "pad:CTX2_P",
+            "pad:CTX2_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.502
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.196921,
+          "objects": [
+            "pad:CTX2_P",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            171.4631,
+            -97.9847
+          ]
+        },
+        "pour:track": {
+          "mm": 0.196793,
+          "objects": [
+            "track:MIPI0_D1_N",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            158.5698,
+            -110.5298
+          ]
+        },
+        "pour:via": {
+          "mm": 0.19383,
+          "objects": [
+            "via:$2N19130",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            126.378,
+            -117.823
+          ]
+        },
+        "track:track": {
+          "mm": 0.102,
+          "objects": [
+            "track:CAM_GPIO1",
+            "track:SDA0"
+          ],
+          "xy_plot_mm": [
+            167.08,
+            -127.082
+          ]
+        },
+        "track:via": {
+          "mm": 0.151776,
+          "objects": [
+            "via:GND",
+            "track:+3V3"
+          ],
+          "xy_plot_mm": [
+            148.1626,
+            -91.9937
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.2,
+          "objects": [
+            "pad:N/C",
+            "pad:CRX1_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -101.702
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            123.986,
+            -105.468
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.199027,
+          "objects": [
+            "via:?",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            158.0555,
+            -94.2822
+          ]
+        },
+        "unassigned track:via": {
+          "mm": 0.151998,
+          "objects": [
+            "via:?",
+            "track:USB2_N"
+          ],
+          "xy_plot_mm": [
+            157.6084,
+            -94.6874
+          ]
+        },
+        "via hole to track": {
+          "mm": 0.304001,
+          "objects": [
+            "PTH:NRPIBOOT",
+            "track:CAM_GPIO0"
+          ],
+          "xy_plot_mm": [
+            139.205,
+            -127.7455
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {
+        "MIPI0_C": {
+          "0.152": 4
+        },
+        "MIPI0_D0": {
+          "0.152": 4
+        },
+        "MIPI0_D1": {
+          "0.152": 3
+        },
+        "MIPI0_D2": {
+          "0.152": 4
+        },
+        "MIPI0_D3": {
+          "0.152": 4
+        },
+        "USB2": {
+          "0.152": 8
+        },
+        "USB31_D": {
+          "0.152": 3
+        }
+      },
+      "projected_centerline_over_named_plane_percent": {
+        "MIPI0_C_N": {
+          "g1": 96.6,
+          "g3": 96.6,
+          "g4": 96.6
+        },
+        "MIPI0_C_P": {
+          "g1": 96.6,
+          "g3": 96.6,
+          "g4": 96.6
+        },
+        "MIPI0_D0_N": {
+          "g1": 96.1,
+          "g3": 92.1,
+          "g4": 96.1
+        },
+        "MIPI0_D0_P": {
+          "g1": 96.1,
+          "g3": 95.2,
+          "g4": 96.1
+        },
+        "MIPI0_D1_N": {
+          "g1": 96.1,
+          "g3": 96.1,
+          "g4": 96.1
+        },
+        "MIPI0_D1_P": {
+          "g1": 96.1,
+          "g3": 96.1,
+          "g4": 96.1
+        },
+        "MIPI0_D2_N": {
+          "g1": 96.7,
+          "g3": 96.7,
+          "g4": 96.7
+        },
+        "MIPI0_D2_P": {
+          "g1": 96.7,
+          "g3": 96.7,
+          "g4": 96.7
+        },
+        "MIPI0_D3_N": {
+          "g1": 97.0,
+          "g3": 97.0,
+          "g4": 97.0
+        },
+        "MIPI0_D3_P": {
+          "g1": 97.0,
+          "g3": 97.0,
+          "g4": 97.0
+        },
+        "USB2_N": {
+          "g1": 97.7,
+          "g3": 97.7,
+          "g4": 97.7
+        },
+        "USB2_P": {
+          "g1": 97.7,
+          "g3": 97.7,
+          "g4": 97.7
+        },
+        "USB31_D_N": {
+          "g1": 92.6,
+          "g3": 92.6,
+          "g4": 92.6
+        },
+        "USB31_D_P": {
+          "g1": 92.6,
+          "g3": 92.6,
+          "g4": 92.6
+        }
+      },
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {},
+      "width_population": {
+        "0.1200": 167,
+        "0.1420": 139,
+        "0.2000": 32,
+        "0.2420": 84,
+        "0.3000": 36,
+        "0.5000": 25
+      }
+    },
+    "g3": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pad<0.3": 2,
+        "PTH to pour<0.3": 4,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 2
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": null,
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.299,
+          "objects": [
+            "PTH:CTX2_N",
+            "pad:CTX2_P"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.801
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.254024,
+          "objects": [
+            "PTH:?",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            174.966,
+            -124.966
+          ]
+        },
+        "edge": {
+          "mm": 0.173245,
+          "objects": [
+            "pad:GND",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            170.8042,
+            -96.6537
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.1995,
+          "objects": [
+            "pad:CTX2_P",
+            "pad:CTX2_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.502
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.25326,
+          "objects": [
+            "pad:GND",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            171.1366,
+            -96.9539
+          ]
+        },
+        "pour:via": {
+          "mm": 0.253108,
+          "objects": [
+            "via:SD_PWR_ON",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            146.2987,
+            -125.1015
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.2,
+          "objects": [
+            "pad:N/C",
+            "pad:CRX1_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -101.702
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.253905,
+          "objects": [
+            "pad:N/C",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            124.336,
+            -105.818
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.254068,
+          "objects": [
+            "via:?",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            157.7807,
+            -94.224
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {},
+      "projected_centerline_over_named_plane_percent": {},
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {},
+      "width_population": {}
+    },
+    "g4": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pad<0.3": 2,
+        "PTH to pour<0.3": 6,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 2,
+        "unassigned pad:pour<0.09": 2
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": null,
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.299,
+          "objects": [
+            "PTH:CTX2_N",
+            "pad:CTX2_P"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.801
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            124.036,
+            -105.618
+          ]
+        },
+        "edge": {
+          "mm": 0.173245,
+          "objects": [
+            "pad:GND",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            170.8042,
+            -96.6537
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.1995,
+          "objects": [
+            "pad:CTX2_P",
+            "pad:CTX2_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.502
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.253844,
+          "objects": [
+            "pad:VUSB",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            170.8221,
+            -102.063
+          ]
+        },
+        "pour:via": {
+          "mm": 0.253271,
+          "objects": [
+            "via:GPIO25",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            151.9509,
+            -113.3602
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.2,
+          "objects": [
+            "pad:N/C",
+            "pad:CRX1_N"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -101.702
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            123.986,
+            -105.468
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.253937,
+          "objects": [
+            "via:?",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            157.8545,
+            -94.2131
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {},
+      "projected_centerline_over_named_plane_percent": {},
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {},
+      "width_population": {}
+    },
+    "gbl": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pour<0.28": 6,
+        "PTH to track<0.28": 6,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 5,
+        "unassigned pad:pour<0.09": 2,
+        "unassigned pad:track<0.1": 1,
+        "unassigned track:track<0.09": 1,
+        "unassigned track:via<0.09": 1,
+        "via hole to track<0.2": 1
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": {
+        "counts": {
+          "opening pairs <0.10 including merged": 3
+        },
+        "minima": {
+          "web": {
+            "mm": 0.076935,
+            "objects": [
+              3,
+              4
+            ],
+            "xy_plot_mm": [
+              178.0869,
+              -127.4839
+            ]
+          }
+        }
+      },
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?:MODULE1,"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.299,
+          "objects": [
+            "PTH:CTX2_N",
+            "pad:CTX2_P:USB-C3.0,B2"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.801
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            124.036,
+            -105.618
+          ]
+        },
+        "PTH to track": {
+          "mm": 0.252003,
+          "objects": [
+            "PTH:GND",
+            "track:CTX2_P"
+          ],
+          "xy_plot_mm": [
+            171.0969,
+            -97.9566
+          ]
+        },
+        "edge": {
+          "mm": 0.167675,
+          "objects": [
+            "track:VUSB",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            169.817,
+            -104.0907
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.18,
+          "objects": [
+            "pad:VUSB:R48,1",
+            "pad:$5N17549:R48,2"
+          ],
+          "xy_plot_mm": [
+            159.814,
+            -101.835
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.149696,
+          "objects": [
+            "pad:SDA0:CN1,41",
+            "pour:+3V3"
+          ],
+          "xy_plot_mm": [
+            140.8215,
+            -124.2955
+          ]
+        },
+        "pad:track": {
+          "mm": 0.151683,
+          "objects": [
+            "pad:HDMI0_TX2_P:CN2,35",
+            "track:GND"
+          ],
+          "xy_plot_mm": [
+            143.234,
+            -89.5965
+          ]
+        },
+        "pad:via": {
+          "mm": 0.152,
+          "objects": [
+            "pad:ID_SD:CN1,18",
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            150.025,
+            -123.5955
+          ]
+        },
+        "pour:pour": {
+          "mm": 0.2018,
+          "objects": [
+            "pour:+5V",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            168.7966,
+            -91.685
+          ]
+        },
+        "pour:track": {
+          "mm": 0.196388,
+          "objects": [
+            "track:USB31_RX_N",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            146.0636,
+            -94.8343
+          ]
+        },
+        "pour:via": {
+          "mm": 0.15107,
+          "objects": [
+            "via:NRPIBOOT",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            139.51,
+            -127.8985
+          ]
+        },
+        "track:track": {
+          "mm": 0.100481,
+          "objects": [
+            "track:GND",
+            "track:HDMI0_TX1_N"
+          ],
+          "xy_plot_mm": [
+            138.4343,
+            -89.3245
+          ]
+        },
+        "track:via": {
+          "mm": 0.151682,
+          "objects": [
+            "via:GND",
+            "track:CTX1_P"
+          ],
+          "xy_plot_mm": [
+            167.6271,
+            -103.1692
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.2,
+          "objects": [
+            "pad:N/C:USB-C3.0,B8",
+            "pad:CRX1_N:USB-C3.0,B10"
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -101.702
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C:SW3,4",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            123.986,
+            -105.468
+          ]
+        },
+        "unassigned pad:track": {
+          "mm": 0.0,
+          "objects": [
+            "pad:USB_OTG_ID:CN2,100",
+            "track:?"
+          ],
+          "xy_plot_mm": [
+            156.9891,
+            -93.0421
+          ]
+        },
+        "unassigned pad:via": {
+          "mm": 0.159952,
+          "objects": [
+            "pad:N/C:CN1,9",
+            "via:FAN_PWM"
+          ],
+          "xy_plot_mm": [
+            153.8115,
+            -124.2955
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.198869,
+          "objects": [
+            "via:?",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            158.1466,
+            -94.6278
+          ]
+        },
+        "unassigned track:track": {
+          "mm": 0.0,
+          "objects": [
+            "track:?",
+            "track:?"
+          ],
+          "xy_plot_mm": [
+            157.2813,
+            -94.0227
+          ]
+        },
+        "unassigned track:via": {
+          "mm": 0.0,
+          "objects": [
+            "via:?",
+            "track:?"
+          ],
+          "xy_plot_mm": [
+            157.9044,
+            -94.4756
+          ]
+        },
+        "via hole to pad": {
+          "mm": 0.304322,
+          "objects": [
+            "PTH:GPIO3",
+            "pad:GND:U13,1"
+          ],
+          "xy_plot_mm": [
+            133.288,
+            -122.5134
+          ]
+        },
+        "via hole to pour": {
+          "mm": 0.30357,
+          "objects": [
+            "PTH:NRPIBOOT",
+            "pour:+5V"
+          ],
+          "xy_plot_mm": [
+            139.3575,
+            -127.898
+          ]
+        },
+        "via hole to track": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:?",
+            "track:?"
+          ],
+          "xy_plot_mm": [
+            157.9044,
+            -94.4756
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {
+        "CRX1": {
+          "0.152": 4,
+          "0.258": 1
+        },
+        "CRX2": {
+          "0.152": 1,
+          "0.258": 1
+        },
+        "CTX1": {
+          "0.152": 1
+        },
+        "CTX2": {
+          "0.152": 1
+        },
+        "HDMI0_CLK": {
+          "0.152": 3,
+          "0.291": 1
+        },
+        "HDMI0_TX0": {
+          "0.152": 3,
+          "0.291": 1
+        },
+        "HDMI0_TX1": {
+          "0.152": 5,
+          "0.291": 1
+        },
+        "HDMI0_TX2": {
+          "0.291": 1
+        },
+        "MIPI0_C": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "MIPI0_D0": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "MIPI0_D1": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "MIPI0_D2": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "MIPI0_D3": {
+          "0.291": 1
+        },
+        "MIPI1_C": {
+          "0.152": 4,
+          "0.291": 1
+        },
+        "MIPI1_D0": {
+          "0.152": 4,
+          "0.291": 1
+        },
+        "MIPI1_D1": {
+          "0.152": 3,
+          "0.291": 1
+        },
+        "MIPI1_D2": {
+          "0.152": 3,
+          "0.291": 1
+        },
+        "MIPI1_D3": {
+          "0.152": 2,
+          "0.291": 1
+        },
+        "PCIE_RX": {
+          "0.152": 5,
+          "0.258": 1
+        },
+        "PCIE_TX": {
+          "0.152": 3,
+          "0.258": 1
+        },
+        "USB2": {
+          "0.152": 1,
+          "0.258": 1
+        },
+        "USB31_D": {
+          "0.152": 2,
+          "0.258": 1
+        },
+        "USB31_RX": {
+          "0.152": 3,
+          "0.258": 2
+        },
+        "USB31_TX": {
+          "0.152": 4,
+          "0.258": 2
+        }
+      },
+      "projected_centerline_over_named_plane_percent": {
+        "CRX1_N": {
+          "g4": 97.2
+        },
+        "CRX1_P": {
+          "g4": 97.2
+        },
+        "CRX2_N": {
+          "g4": 84.5
+        },
+        "CRX2_P": {
+          "g4": 84.4
+        },
+        "CTX1_N": {
+          "g4": 85.7
+        },
+        "CTX1_P": {
+          "g4": 85.7
+        },
+        "CTX2_N": {
+          "g4": 89.3
+        },
+        "CTX2_P": {
+          "g4": 90.4
+        },
+        "HDMI0_CLK_N": {
+          "g4": 91.9
+        },
+        "HDMI0_CLK_P": {
+          "g4": 96.8
+        },
+        "HDMI0_TX0_N": {
+          "g4": 96.3
+        },
+        "HDMI0_TX0_P": {
+          "g4": 96.3
+        },
+        "HDMI0_TX1_N": {
+          "g4": 97.9
+        },
+        "HDMI0_TX1_P": {
+          "g4": 97.9
+        },
+        "HDMI0_TX2_N": {
+          "g4": 64.5
+        },
+        "HDMI0_TX2_P": {
+          "g4": 64.6
+        },
+        "MIPI0_C_N": {
+          "g4": 68.2
+        },
+        "MIPI0_C_P": {
+          "g4": 68.2
+        },
+        "MIPI0_D0_N": {
+          "g4": 68.2
+        },
+        "MIPI0_D0_P": {
+          "g4": 68.2
+        },
+        "MIPI0_D1_N": {
+          "g4": 82.0
+        },
+        "MIPI0_D1_P": {
+          "g4": 82.0
+        },
+        "MIPI0_D2_N": {
+          "g4": 79.6
+        },
+        "MIPI0_D2_P": {
+          "g4": 79.5
+        },
+        "MIPI0_D3_N": {
+          "g4": 70.2
+        },
+        "MIPI0_D3_P": {
+          "g4": 70.2
+        },
+        "MIPI1_C_N": {
+          "g4": 98.5
+        },
+        "MIPI1_C_P": {
+          "g4": 98.5
+        },
+        "MIPI1_D0_N": {
+          "g4": 98.6
+        },
+        "MIPI1_D0_P": {
+          "g4": 98.6
+        },
+        "MIPI1_D1_N": {
+          "g4": 98.5
+        },
+        "MIPI1_D1_P": {
+          "g4": 98.5
+        },
+        "MIPI1_D2_N": {
+          "g4": 98.5
+        },
+        "MIPI1_D2_P": {
+          "g4": 98.5
+        },
+        "MIPI1_D3_N": {
+          "g4": 95.0
+        },
+        "MIPI1_D3_P": {
+          "g4": 93.7
+        },
+        "PCIE_CLK_N": {
+          "g4": 49.1
+        },
+        "PCIE_CLK_P": {
+          "g4": 49.2
+        },
+        "PCIE_RX_N": {
+          "g4": 100.0
+        },
+        "PCIE_RX_P": {
+          "g4": 100.0
+        },
+        "PCIE_TX_N": {
+          "g4": 100.0
+        },
+        "PCIE_TX_P": {
+          "g4": 100.0
+        },
+        "USB2_N": {
+          "g4": 78.6
+        },
+        "USB2_P": {
+          "g4": 78.8
+        },
+        "USB31_D_N": {
+          "g4": 96.5
+        },
+        "USB31_D_P": {
+          "g4": 96.4
+        },
+        "USB31_RX_N": {
+          "g4": 98.1
+        },
+        "USB31_RX_P": {
+          "g4": 100.0
+        },
+        "USB31_TX_N": {
+          "g4": 100.0
+        },
+        "USB31_TX_P": {
+          "g4": 100.0
+        }
+      },
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {
+        "pad:GND:SD-CARD,12": 1,
+        "pad:GND:SD-CARD,6": 1,
+        "pad:GND:U13,1": 1,
+        "pad:GND:U7,2": 1
+      },
+      "width_population": {
+        "0.1090": 406,
+        "0.1200": 538,
+        "0.1420": 324,
+        "0.2000": 31,
+        "0.2500": 5,
+        "0.3000": 17,
+        "0.4000": 2,
+        "0.5000": 22,
+        "0.6000": 6
+      }
+    },
+    "gtl": {
+      "below_floor_pairs": {
+        "PTH ring below 0.15": 18,
+        "PTH to pad<0.28": 2,
+        "PTH to pour<0.28": 6,
+        "PTH:PTH hole-hole <0.45": 15,
+        "edge<0.2": 3,
+        "unassigned pad:pad<0.15": 2,
+        "unassigned pad:pour<0.09": 14,
+        "unassigned pour:pour<0.09": 1,
+        "unassigned pour:track<0.09": 7,
+        "unassigned pour:via<0.09": 1,
+        "via hole to pour<0.2": 1
+      },
+      "hole_to_hole": {
+        "PTH:PTH": {
+          "mm": 0.399,
+          "objects": [
+            322,
+            323
+          ],
+          "xy_plot_mm": [
+            171.67,
+            -98.402
+          ]
+        },
+        "via:via": {
+          "mm": 0.382848,
+          "objects": [
+            93,
+            95
+          ],
+          "xy_plot_mm": [
+            140.8216,
+            -124.9092
+          ]
+        }
+      },
+      "mask_openings": {
+        "counts": {
+          "opening pairs <0.10 including merged": 4
+        },
+        "minima": {
+          "web": {
+            "mm": 0.0,
+            "objects": [
+              17,
+              18
+            ],
+            "xy_plot_mm": [
+              123.236,
+              -105.818
+            ]
+          }
+        }
+      },
+      "min_ring": {
+        "PTH": {
+          "mm": 0.0,
+          "objects": [
+            "pad:?:MODULE1,"
+          ],
+          "xy_plot_mm": [
+            126.966,
+            -91.966
+          ]
+        },
+        "via": {
+          "mm": 0.151781,
+          "objects": [
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            123.2276,
+            -116.5148
+          ]
+        }
+      },
+      "minima_within_search": {
+        "PTH to pad": {
+          "mm": 0.1,
+          "objects": [
+            "PTH:N/C",
+            "pad:GND:SW3,4"
+          ],
+          "xy_plot_mm": [
+            123.336,
+            -105.818
+          ]
+        },
+        "PTH to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:N/C",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            124.036,
+            -105.618
+          ]
+        },
+        "edge": {
+          "mm": 0.173245,
+          "objects": [
+            "pad:GND:USB-C3.0,4",
+            "profile"
+          ],
+          "xy_plot_mm": [
+            170.8042,
+            -96.6537
+          ]
+        },
+        "pad:pad": {
+          "mm": 0.18,
+          "objects": [
+            "pad:$4N37129:R53,1",
+            "pad:+3V3:R53,2"
+          ],
+          "xy_plot_mm": [
+            147.241,
+            -109.455
+          ]
+        },
+        "pad:pour": {
+          "mm": 0.148122,
+          "objects": [
+            "pad:$2N5637:R45,1",
+            "pour:BAT+"
+          ],
+          "xy_plot_mm": [
+            137.462,
+            -123.982
+          ]
+        },
+        "pad:track": {
+          "mm": 0.151978,
+          "objects": [
+            "pad:VREF:R43,1",
+            "track:GND"
+          ],
+          "xy_plot_mm": [
+            135.938,
+            -123.982
+          ]
+        },
+        "pad:via": {
+          "mm": 0.151992,
+          "objects": [
+            "pad:VUSB:C53,1",
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            160.0865,
+            -103.8
+          ]
+        },
+        "pour:pour": {
+          "mm": 0.1518,
+          "objects": [
+            "pour:BAT+",
+            "pour:VSYS"
+          ],
+          "xy_plot_mm": [
+            138.485,
+            -122.0284
+          ]
+        },
+        "pour:track": {
+          "mm": 0.196449,
+          "objects": [
+            "track:TACHO",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            154.3619,
+            -96.3385
+          ]
+        },
+        "pour:via": {
+          "mm": 0.146215,
+          "objects": [
+            "via:LED_NPWR",
+            "pour:BAT+"
+          ],
+          "xy_plot_mm": [
+            138.0336,
+            -125.0952
+          ]
+        },
+        "track:track": {
+          "mm": 0.101629,
+          "objects": [
+            "track:GPIO21",
+            "track:GPIO20"
+          ],
+          "xy_plot_mm": [
+            153.1893,
+            -101.6744
+          ]
+        },
+        "track:via": {
+          "mm": 0.151488,
+          "objects": [
+            "via:MIPI0_D0_N",
+            "track:FAN_PWM"
+          ],
+          "xy_plot_mm": [
+            154.6177,
+            -94.7376
+          ]
+        },
+        "unassigned pad:pad": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C:SW3,4",
+            "pad:GND:SW3,4"
+          ],
+          "xy_plot_mm": [
+            123.236,
+            -105.818
+          ]
+        },
+        "unassigned pad:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pad:N/C:SW3,4",
+            "pour:GND"
+          ],
+          "xy_plot_mm": [
+            123.986,
+            -105.468
+          ]
+        },
+        "unassigned pad:track": {
+          "mm": 0.151976,
+          "objects": [
+            "pad:N/C:U24,8",
+            "track:GND"
+          ],
+          "xy_plot_mm": [
+            148.967,
+            -106.208
+          ]
+        },
+        "unassigned pad:via": {
+          "mm": 0.107,
+          "objects": [
+            "pad:N/C:HDMI1,20",
+            "via:GND"
+          ],
+          "xy_plot_mm": [
+            126.409,
+            -96.2875
+          ]
+        },
+        "unassigned pour:pour": {
+          "mm": 0.0,
+          "objects": [
+            "pour:?",
+            "pour:?"
+          ],
+          "xy_plot_mm": [
+            131.3944,
+            -118.5934
+          ]
+        },
+        "unassigned pour:track": {
+          "mm": 0.0,
+          "objects": [
+            "track:$2N18023",
+            "pour:?"
+          ],
+          "xy_plot_mm": [
+            134.4535,
+            -116.925
+          ]
+        },
+        "unassigned pour:via": {
+          "mm": 0.0,
+          "objects": [
+            "via:VBUS",
+            "pour:?"
+          ],
+          "xy_plot_mm": [
+            130.366,
+            -119.398
+          ]
+        },
+        "via hole to pad": {
+          "mm": 0.2595,
+          "objects": [
+            "PTH:GND",
+            "pad:N/C:HDMI1,20"
+          ],
+          "xy_plot_mm": [
+            126.1495,
+            -96.287
+          ]
+        },
+        "via hole to pour": {
+          "mm": 0.0,
+          "objects": [
+            "PTH:VBUS",
+            "pour:?"
+          ],
+          "xy_plot_mm": [
+            130.2135,
+            -119.398
+          ]
+        },
+        "via hole to track": {
+          "mm": 0.303488,
+          "objects": [
+            "PTH:MIPI0_D0_N",
+            "track:FAN_PWM"
+          ],
+          "xy_plot_mm": [
+            154.4661,
+            -94.7488
+          ]
+        },
+        "via hole to via": {
+          "mm": 0.303406,
+          "objects": [
+            "PTH:PCIE_NWAKE",
+            "via:PCIE_NCLKREQ"
+          ],
+          "xy_plot_mm": [
+            161.9833,
+            -96.3922
+          ]
+        },
+        "via:via": {
+          "mm": 0.151613,
+          "objects": [
+            "via:PCIE_NCLKREQ",
+            "via:PCIE_NWAKE"
+          ],
+          "xy_plot_mm": [
+            161.7341,
+            -96.2191
+          ]
+        }
+      },
+      "native_width_population_equal": true,
+      "parallel_pair_edge_gaps_mm": {
+        "CRX2": {
+          "0.152": 1
+        },
+        "HDMI0_CLK": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "HDMI0_TX0": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "HDMI0_TX1": {
+          "0.152": 1,
+          "0.291": 1
+        },
+        "HDMI0_TX2": {
+          "0.152": 4,
+          "0.291": 1
+        },
+        "MIPI1_D1": {
+          "0.152": 1
+        },
+        "MIPI1_D2": {
+          "0.152": 1
+        },
+        "MIPI1_D3": {
+          "0.152": 1
+        },
+        "PCIE_CLK": {
+          "0.152": 1
+        },
+        "USB2": {
+          "0.152": 1
+        },
+        "USB31_D": {
+          "0.152": 5
+        }
+      },
+      "projected_centerline_over_named_plane_percent": {
+        "CRX2_N": {
+          "g1": 82.4
+        },
+        "CRX2_P": {
+          "g1": 82.4
+        },
+        "CTX1_N": {
+          "g1": 64.5
+        },
+        "CTX1_P": {
+          "g1": 64.5
+        },
+        "HDMI0_CLK_N": {
+          "g1": 74.8
+        },
+        "HDMI0_CLK_P": {
+          "g1": 74.7
+        },
+        "HDMI0_TX0_N": {
+          "g1": 76.6
+        },
+        "HDMI0_TX0_P": {
+          "g1": 76.7
+        },
+        "HDMI0_TX1_N": {
+          "g1": 80.9
+        },
+        "HDMI0_TX1_P": {
+          "g1": 80.9
+        },
+        "HDMI0_TX2_N": {
+          "g1": 97.2
+        },
+        "HDMI0_TX2_P": {
+          "g1": 97.2
+        },
+        "MIPI0_C_N": {
+          "g1": 51.4
+        },
+        "MIPI0_C_P": {
+          "g1": 51.4
+        },
+        "MIPI0_D0_N": {
+          "g1": 51.4
+        },
+        "MIPI0_D0_P": {
+          "g1": 51.4
+        },
+        "MIPI0_D1_N": {
+          "g1": 74.9
+        },
+        "MIPI0_D1_P": {
+          "g1": 74.9
+        },
+        "MIPI0_D2_N": {
+          "g1": 80.2
+        },
+        "MIPI0_D2_P": {
+          "g1": 74.9
+        },
+        "MIPI0_D3_N": {
+          "g1": 51.4
+        },
+        "MIPI0_D3_P": {
+          "g1": 51.4
+        },
+        "MIPI1_C_N": {
+          "g1": 74.9
+        },
+        "MIPI1_C_P": {
+          "g1": 74.9
+        },
+        "MIPI1_D0_N": {
+          "g1": 74.9
+        },
+        "MIPI1_D0_P": {
+          "g1": 74.9
+        },
+        "MIPI1_D1_N": {
+          "g1": 83.9
+        },
+        "MIPI1_D1_P": {
+          "g1": 83.9
+        },
+        "MIPI1_D2_N": {
+          "g1": 83.9
+        },
+        "MIPI1_D2_P": {
+          "g1": 83.9
+        },
+        "MIPI1_D3_N": {
+          "g1": 81.8
+        },
+        "MIPI1_D3_P": {
+          "g1": 81.8
+        },
+        "PCIE_CLK_N": {
+          "g1": 91.9
+        },
+        "PCIE_CLK_P": {
+          "g1": 91.9
+        },
+        "USB2_N": {
+          "g1": 92.0
+        },
+        "USB2_P": {
+          "g1": 91.4
+        },
+        "USB31_D_N": {
+          "g1": 96.8
+        },
+        "USB31_D_P": {
+          "g1": 96.9
+        }
+      },
+      "registered_via_pad_drill": {
+        "0.6100/0.3050": 316
+      },
+      "via_drill_intersects_smd_land": {
+        "pad:+3V3:R32,1": 1,
+        "pad:+5V:C51,1": 1,
+        "pad:BAT+:CN6,2": 1,
+        "pad:GND:C2,1": 2,
+        "pad:GND:C74,2": 2,
+        "pad:GND:CN6,3": 2,
+        "pad:GND:CN6,4": 2,
+        "pad:GND:SPI,12": 1,
+        "pad:GND:U23,6": 1,
+        "pad:GND:U9,25": 9,
+        "pad:GPIO2:R41,2": 1,
+        "pad:REGN:C3,2": 1,
+        "pad:REGN:R45,2": 1,
+        "pad:VUSB:C53,1": 2
+      },
+      "width_population": {
+        "0.1090": 205,
+        "0.1200": 497,
+        "0.1420": 148,
+        "0.2000": 26,
+        "0.2300": 4,
+        "0.2500": 13,
+        "0.3000": 7,
+        "0.3500": 4,
+        "0.4000": 30,
+        "0.5000": 24
+      }
+    }
+  },
+  "profile_shape_count": 6
+}
