@@ -1,0 +1,33 @@
+document,sections,url,sha256,checked_utc
+TI BQ24133 SLUSAF7D,pin table; 8.5; Figs 10-1 and 10-5,https://www.ti.com/lit/ds/symlink/bq24133.pdf,e9edd50ef4421c1e48c2e0b5aa1a840caa013f78f8ea68726006f4b8e2a8203a,2026-12-05
+TI BQ77915 SLUSCU0L,Tables 6-1/2; 8.5; Fig 9-11,https://www.ti.com/lit/ds/symlink/bq77915.pdf,b4c3be4ca64c0bd08b725e53538382c59dcc25a5dc455ffb827b8216dd42930d,2026-12-05
+TI CSD18535KCS,electrical limits; KCS0003B board layout,https://www.ti.com/lit/ds/symlink/csd18535kcs.pdf,55894e8461dc3663fcd2eb1880b5dbd1056acc734b0b799e69c1faa305bd5e5b,2026-12-05
+TI LM74700-Q1,DBV pin table; gate and external caps,https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf,e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f,2026-12-05
+TI TPS25810 SLVSCR1C,6.5 power switch and VCONN,https://www.ti.com/lit/ds/symlink/tps25810.pdf,ccc31e3ad8b7970005e23ba8b6a165694f712e86fd337b9ba2fe117a98a2e13e,2026-12-05
+TI HD3SS3220 SLLSES1E,5 recommended conditions; VCONN; 6.3.9,https://www.ti.com/lit/ds/symlink/hd3ss3220.pdf,44ad645ff24f1bf27915a491df9af6d71812663cb14936a87b1e814ce8eeb108,2026-12-05
+TI TPS2559 SLVSCL5A,6 pin functions; 7.5 hot R/ILIM; 9,https://www.ti.com/lit/ds/symlink/tps2559.pdf,d1b12fdac16692d26b326940f9d34e6827ac11061e2badc1c8003d8419c57707,2026-12-05
+TI TPS552892 SLVSH28A,RYQ pins; peak/sense; thermal,https://www.ti.com/lit/ds/symlink/tps552892.pdf,e6c43e81cf061644829df94d5a31c01b3ed27999af6bbe71f8ea0837e32e2d92,2026-12-05
+TI TPS25947 SLVSFC9C,device table; RPW0010A; ITIMER; latch and reverse protection,https://www.ti.com/lit/ds/symlink/tps25947.pdf,8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4,2026-12-05
+TI TLV760,DBZ table; pin 1 OUT; 2 IN; 3 GND; Iq,https://www.ti.com/lit/ds/symlink/tlv760.pdf,cbc82492fc6f0dcb87f1be90aa1fea13134a65aa283ae048f4b5772d47b2d844,2026-12-05
+TI TPD1E05U06,4-1: DYA 1=IO 2=GND,https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf,798ab5d3cf58d18abb1de446de304b402e794f10dbdba0d04bc40ea256002df8,2026-12-05
+TI TLV803E,package suffix and TLV803EA43DBZR ordering,https://www.ti.com/lit/ds/symlink/tlv803e.pdf,63952e401ebc990645372b4c55ca3a5235da84aa004d68fd91d1d9c42bf96a18,2026-12-05
+TI TPS552892EVM-111 SLVUCM1,Table 4-1 (C526 height error checked against manufacturer),https://www.ti.com/lit/pdf/SLVUCM1,fcb1bb84a760d34aca9fb2cf8513c602a507126723bdcfaa59fa1eecc6ae7095,2026-12-05
+Diodes Inc AP22653 DS41186 rev 4-2,pin map; pp4–5 hot rating and Rlim; pp10–12,https://atta.szlcsc.com/upload/public/pdf/source/20241225/2E5C1C2F4550CC8FA46A8A9ED08F3F49.pdf,b4b0d9edc2556bf461ebc2028889fa7a78c889761d707accfb809faab0ab37d1,2026-12-05
+Omron G2RL,coil/contact ratings and test conditions; E vs standard,https://omronfs.omron.com/en_US/ecb/products/pdf/en-g2rl.pdf,89ce57abbc4b089234dd5e0d9dce7d6ea9e23765fbf01a64d1bf1252d96365fd,2026-12-05
+Murata OKR-T/10-W12 A09,"pp2-4,6-8 model spec; derating graph; lead/assembly; input capacitors",https://www.murata.com/-/media/webrenewal/products/power/datasheet/okr-t10-w12.ashx,5971f2898bf7744b50b399fd4ebfcd2957bb50ff53a2821e467f94ca50bc2f8b,2026-12-05
+Vishay IHLP2020CZ-01,3.3uH DCR/Isat and mechanical,https://www.vishay.com/docs/34280/ihlp-2020cz-01.pdf,b021d65734fb9fda4c277ec1d6516d6dd43bb73d84db80fae6223531d6acd0cb,2026-12-05
+Vishay SS32..36 doc 88751,"40V 3A SMC drawing, K mark",https://www.vishay.com/docs/88751/ss32.pdf,6042805475958630851bf8f949f4c0c3d9aa672c8c0a321645b7626177660288,2026-12-05
+Panasonic ZK series,D/D8 terminal dimensions; 35 V 100uF EEHZK1V101XP,https://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1229.pdf,3446295dcc92ffe919575111383fc11e94191ea3c9e9ab4a4344cd6cdcf7b5a1,2026-12-05
+Coilcraft XAL7070 doc 856,p2 B-to-C packing instruction; 472ME currents,https://www.coilcraft.com/pdfs/xal7070.pdf,9bb7b523fa75218340ed3f1fa1dd34674de3d991fa90295d25b8bb2dbfe1e0c7,2026-12-05
+Raspberry Pi CM5 datasheet,4.1.1; pin table; B.1.2 & B.3: mated connector and CM5 power,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf,47f4eada50a7e0cf4807ecb60a02774b9c151739e2d2b4df1c5315ac7ff21f92,2026-12-05
+Hirose DF40 series catalog,ratings and DF40HC 3.0mm 100DS 684-4151 part table,https://atta.szlcsc.com/upload/public/pdf/source/20190903/C424648_4BEB475664B3701E3114D0DD20EED667.pdf,b806e4a9a488507525fbc3174b2ad9273a08efcd24d151c45a3ccb3db540e19f,2026-12-05
+Amphenol CS 0.4mm BTB brochure,electrical performance 0.3A/contact WITH ALL contacts powered; GS-12-1404,https://datasheet.lcsc.com/datasheet/pdf/c43ad08293631af6ad28ff1436e87215.pdf?productCode=C6782225,825f39e43efc199fbc7346ec45a6dd3623e4ef38255edac8d69d435e854e4997,2026-12-05
+Taiyo Yuden MSASG32MSB5226MPNA01 / GMK325BJ226MM-P,p2 21HB07 reference DC bias & ripple curves,https://datasheet.lcsc.com/datasheet/pdf/776ebed0706950f79235bb85c9e20ba0.pdf?productCode=C778721,15e997bdad8a60462ee6631ae25d5d3ba9fff2d848f803a422ee6e33e12495bc,2026-12-05
+Littelfuse MINI 297,"15A current-time limits, interrupt and typical drop/I2t",https://datasheet.lcsc.com/datasheet/pdf/6640fa58723348e000da25e795536560.pdf?productCode=C151095,cfd43f753274bc97a027685b0a8a2867969272113cc8d41980242a1a949c2e9f,2026-12-05
+KEMET T520,dimensions; voltage derating guidelines,https://datasheet.lcsc.com/datasheet/pdf/ea611ecc296046c4563e3de7cccab79b.pdf?productCode=C600583,79bcd53293e6ee148cf10dbe87e29587eb1614fcb83ff89c6960949646aa6ea5,2026-12-05
+Panasonic FR series,EEUFR1E102 10x20mm & P5; 2.18Arms; .020ohm room frequency figure,https://datasheet.lcsc.com/datasheet/pdf/f3f2b63290a4195abf4c17dc03ac03cb.pdf?productCode=C407888,962e13cc92bcbf2f1582537263cbfab76845cf1e46ff2a6fa3d7b74e9c57f659,2026-12-05
+AMASS XT60PW-M30.G.Y.T 2025V0,"p2 land/slot dimensional limits, insertion and rating",https://datasheet.lcsc.com/datasheet/pdf/e258adf1ce44622bb05a5787d35fc0fa.pdf?productCode=C98732,4e04958c0b2b19e7b9ac339de51222ffa11bac660fd0327e53d571ed57f51dc0,2026-12-05
+DongGuan XunPu HDMI-101W,Type D pin map table and recommended footprint,https://datasheet.lcsc.com/datasheet/pdf/ad7c3b511ebbfb30749e5cb1ff6db355.pdf?productCode=C720619,14129b1e7be9374427985bea7b1630c7200e4c4ae9370c5faf8d980a3fc0d5ad,2026-12-05
+JLC PCB Assembly Cost,fee table from HTTP page (content/date may change),https://jlcpcb.com/help/article/pcb-assembly-price,701f3157673cf5416902d042799f915c33b905f33e8dc12419278e7c00822039,2026-12-05
+JLC PCB Assembly Capabilities,Economic vs Standard published comparison,https://jlcpcb.com/capabilities/pcb-assembly-capabilities,9a2ebc94d7fb9425dc5d0defe11cd5816571133ec093669807bd0ba86c03d75c,2026-12-05
+PCBWay PCB assembly public page,"20 pcs / $29 headline only, not this board",https://www.pcbway.com/pcb-assembly.html,9313f7f11af3f575ed1314887f80afeecd3ce9d72170e1942534889454ad1038,2026-12-05

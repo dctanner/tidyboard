@@ -1,0 +1,105 @@
+{
+  "pins_checked": 155,
+  "limits_not_measurements": true,
+  "usb": {
+    "trim_only_V": [
+      5.063799927345383,
+      5.072754481754482
+    ],
+    "trim_nominal_V": 5.068272727272728,
+    "simultaneous_current_A": 3,
+    "J530_switch_loss_W": 0.12375,
+    "J611_switch_loss_W": 0.30375,
+    "J530_min_at_switch_pin_for_75mV_board_contact_V": 4.9075,
+    "J611_min_at_switch_pin_for_75mV_board_contact_V": 5.0275,
+    "J530_5V_minus_40mV_trough_V": 4.8025,
+    "J611_5V_minus_40mV_trough_V": 4.6825,
+    "U22_min_VDD5_at_200mA_and_1R25_excl_contact_V": 5.0,
+    "CN1_mean_per_5V_contact_at_5A_A": 0.8333333333333334,
+    "CN1_mean_per_5V_contact_at_2p5A_A": 0.4166666666666667,
+    "CN1_catalog_aggregate_before_sharing_derating_A": 1.7999999999999998
+  },
+  "adapter": {
+    "CV_V_0to85C": [
+      12.536999999999999,
+      12.662999999999998
+    ],
+    "CV_V_full_spec": [
+      12.5118,
+      12.688199999999998
+    ],
+    "Ichg_A": [
+      1.791587805186621,
+      2.2671998902455757
+    ],
+    "Iadapter_A": [
+      1.7542470110878352,
+      2.3000341623394376
+    ],
+    "TS_over_VREF_at_25C": 0.5772995403306668,
+    "TS_open_min_ratio": 0.9503558691891119,
+    "TS_short_ratio": 0,
+    "coil_V_room_corners": [
+      11.348999557543877,
+      13.070539419087137
+    ]
+  },
+  "BMS": {
+    "OV_V_0to60C": [
+      4.222,
+      4.276
+    ],
+    "UV_V_0to60C": [
+      2.772,
+      2.8259999999999996
+    ],
+    "OCD1_A": [
+      13.861386138613863,
+      21.212121212121215
+    ],
+    "OCD2_A": [
+      23.762376237623762,
+      36.36363636363636
+    ],
+    "SCD_A": [
+      47.524752475247524,
+      72.72727272727272
+    ],
+    "OCC_A": [
+      7.920792079207921,
+      12.121212121212121
+    ],
+    "shunt_W_11A": 0.242,
+    "Rds_W_each_at_9A_4p5V_25C": 0.2349
+  },
+  "servo": {
+    "CC_A": [
+      3.1683168316831685,
+      3.5016835016835017
+    ],
+    "blank_s": [
+      1.08024,
+      5.295541666666667
+    ],
+    "initial_fast_energy_J": 0.001,
+    "fast_bound_V": 12.448858802792248,
+    "bleed_min_A_at_12p25V": 0.03675367536753675,
+    "bleed_max_W_at_12p6V": 0.4859504132231405,
+    "off_decay_s_12p25_to_1V_no_source_max_C": 1.0021101537588148
+  },
+  "converter": {
+    "power_5V_W_nominal": 43.080318181818186,
+    "loss_5V_W_85percent": 7.602409090909093,
+    "loss_servo_W_85percent_inc_bleed_steady": 4.420808823529413,
+    "guard_claim_A_5p07V_steady": 8.928006535947713,
+    "pack_A_5p19V_steady": 9.061339869281047,
+    "pack_A_5p19V_1s": 10.662647058823529,
+    "min_Vdelivered_9A_steady_5p19V": 9.061476483689244,
+    "headroom_W_at9V_9A_5p19V": -0.4692500000000024
+  },
+  "TO220": {
+    "hole_CAD_mm": 1.1,
+    "lead_max_diagonal_mm": 1.015332457867865,
+    "TI_example_hole_mm": 1.2
+  }
+}
