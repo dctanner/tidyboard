@@ -3,9 +3,9 @@
   "per_assembly_placed": 247,
   "distinct_catalog_ids": 151,
   "candidate_SMT_feeders": 140,
-  "candidate_SMT_extended_feeders": 135,
-  "catalog_material_priced_lines_USD": "463.810",
-  "catalog_material_priced_and_sufficient_snapshot_stock_USD": "302.855",
+  "candidate_SMT_extended_feeders": 136,
+  "catalog_material_priced_lines_USD": "470.615",
+  "catalog_material_priced_and_sufficient_snapshot_stock_USD": "309.660",
   "groups_missing_any_applicable_price": [
     "C103 C109",
     "C110 C111 C202 C203 C204 C205 C206 C803",
@@ -62,6 +62,6 @@
   "standard_fixture_2_if_required_USD": "16.42",
   "standard_feeders_if_all_individually_charged_USD": "214.20",
   "economic_setup_stencil_USD_not_eligible": "9.71",
-  "economic_feeders_if_all_extended_charged_USD_not_eligible": "414.45",
+  "economic_feeders_if_all_extended_charged_USD_not_eligible": "417.52",
   "quote": "NONE: partial materials and conditional published fee components only, not payable total"
 }

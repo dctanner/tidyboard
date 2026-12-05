@@ -1,5 +1,7 @@
 # Joined compact board — CAD checks pass; HOLD fabrication and full-load operation
 
+**Host ECO after the frozen inspection package below:** [U12/C53 native change, electrical evidence and unclosed VCONN/CM5 gates](HOST-ECO.md). The old board hash, CAM and renders are not release artifacts for this branch.
+
 Open `tidyboard.kicad_pro` with KiCad 10.0.8. This is one assembled, routed native design on the named 1.6 mm JLC06161H-3313 six-layer stack (35 µm outer / 15.2 µm inner copper), not a placement study. **Reviewed CAD commit `6c8139a00e5c346aa88a9a8395a3201fc3cf3e76`; board SHA-256 `e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c`.** [Exact manufacturing evidence, power limits, next actions](../../manufacturing/final/JOINED.md) · [native 3D views, labeled envelopes, missing models](../../review/README.md).
 
 **Size:** actual exterior 149.50 × 145.175 mm, 15,561.665 mm² of profile area vs. 18,230.59 mm² previously (−14.6%). Plot stroke bounds are slightly larger (149.55 × 145.225). The ≤120 × 110 mm stretch target was **not** attained. The 6 mm protected return backbone, 3D mounting/plug access, retained four-hole daughterboard spacing, and the separately routed 5 V feed are real. See [compact geometry](COMPACTION.md) and actual-board [`checks/compact-power.json`](checks/compact-power.json).

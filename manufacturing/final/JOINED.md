@@ -1,5 +1,7 @@
 # Inspection package — not a purchase, fabrication or assembly release
 
+**Frozen package below; host ECO supersedes its J611 population only.** See [U12/C53 replacement, separate release gate and exact-revision tests](../../hardware/tidyboard/HOST-ECO.md). The archived CAM is stale for the ECO.
+
 **Native CAD `6c8139a00e5c346aa88a9a8395a3201fc3cf3e76`, SHA-256 `e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c`.** `inspection-only-cam.tar.gz` holds exactly the six plotted copper layers, outline, two masks, two pastes, two silks, PTH/NPTH drills and Gerber job file. Extract locally, `sha256sum -c /path/to/hardware/tidyboard/checks/cam.sha256`. Do not send these files to production. Local process/continuity review is not panel-specific factory DFM. The [native board and interface report](../../hardware/tidyboard/README.md) lists CAD outcomes separately from the holds below.
 
 ## Fabrication and signaling

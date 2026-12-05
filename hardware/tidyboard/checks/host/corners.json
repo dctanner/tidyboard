@@ -1,0 +1,54 @@
+{
+  "board_sha256": "d073a3b90393e433243a8141e16f0c9387726025f3c1924e06f7155ef8ca4708",
+  "simultaneous_VBUS_A": [
+    1.5,
+    1.5
+  ],
+  "VCONN_A": [
+    0.25,
+    0.2
+  ],
+  "other_A": 5.05,
+  "mesh_pair_max_delta_V": 0.0024186862454262936,
+  "lowest_at_U500_4p96": {
+    "J530_V": 4.756069333823711,
+    "J611_V": 4.757968191187062,
+    "VCONN0_V": 4.69992754642941,
+    "VCONN1_V": 4.614682249492415,
+    "CM5_V": 4.8440453890307325
+  },
+  "required_U500_trough_V": {
+    "J530_V": 4.95393066617629,
+    "J611_V": 4.952031808812939,
+    "VCONN0_V": 5.010072453570591,
+    "VCONN1_V": 5.0953177505075855,
+    "CM5_V": 4.865954610969268
+  },
+  "transients": {
+    "C53_min_endurance_F": 0.00014080000000000003,
+    "J611_Cmax_with_10u_fixture_F": 0.00039225,
+    "VC53_over_rating": 0.525,
+    "C53_surge_test_V_not_operating_rating": 11.5,
+    "Q_to_5p25_C": 0.0020593125,
+    "stored_J": 0.0054056953125,
+    "powered_discharge_to_0p8_s": 0.13652408389438586,
+    "10to90_inrush_A_if_typical_slew": 2.7457500000000006,
+    "ILIM_R_hot_cold_ohm": [
+      601.88751,
+      606.1155099999999
+    ],
+    "OC_max_A_fit_not_guarantee": 2.495561374745959,
+    "coincident_fault_A_example": 10.150561374745958,
+    "both_host_step_A": 3.45,
+    "C_only_F_for_40us_40mV": 0.0034500000000000004,
+    "CM5_if_300mV_negative_step_V": 4.652315389030733,
+    "CM5_if_high_line_no_load_300mV_positive_step_V": 5.49
+  },
+  "release_holds": [
+    "VCONN0_V 4.6999 V at 4.960 V U500 trough <4.75 V",
+    "VCONN1_V 4.6147 V at 4.960 V U500 trough <4.75 V",
+    "OKR step envelope cannot establish CM5 voltage limits; 300mV is a datasheet example, not a worst-case bound.",
+    "CN1 current rating/grouped mating unresolved; 5 A load is a simulator condition only.",
+    "No guaranteed hot C-suffix power-off leakage, hard maximum fault peak, as-installed R/ESR or converter transient qualification."
+  ]
+}

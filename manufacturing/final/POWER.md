@@ -1,5 +1,7 @@
 # Electrical disposition — do not approve the current population at full load
 
+**Joined host ECO:** [actual new switch/cap, full copper/contact calculation, remaining holds](../../hardware/tidyboard/HOST-ECO.md). AP22653 and 6.3 V C53 references below document the old population, not the new BOM.
+
 `power.py` checks 155 named power/control pad endpoints against actual assembled lands and recomputes [`data/power-corners.json`](data/power-corners.json) using the per-ref values. This is a component and budget audit, **not** a measurement or a worst-case extracted PCB power network. See [primary-document identifiers](sources.csv), the [module-specific pin/schematic evidence](../../hardware/tidyboard/README.md), [guard fault protocol](../../hardware/guard/VERIFICATION.md) and open CAM/DFM gates. Requirements below are simultaneous unless stated otherwise. Keep protected GND separate from raw battery negative. No operation or procurement authorization.
 
 **Joined revision:** C107/C117, C500, C905, C526, J201, HDMI1 and the five TO-220 patterns have been updated on the saved board. See [joined same-revision dispositions and attainable budget](JOINED.md); the earlier component-specific diagnoses below explain why those ECOs were made. CN1 current, U12 headroom and high-load/thermal limitations have not been waived.
