@@ -42,7 +42,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20190903/C424648_4BEB475664B3701E3114D0DD20EED667.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C424649.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1991,7 +1991,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20190903/C424648_4BEB475664B3701E3114D0DD20EED667.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C424649.pdf"
 			(at 181.61 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -2013,7 +2013,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CONN-SMD_DF40HC-3.0-100DS-0.4V-51"
+		(property "Manufacturer Part" "DF40HC(3.0)-100DS-0.4V(51)"
 			(at 181.61 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -2422,7 +2422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20190903/C424648_4BEB475664B3701E3114D0DD20EED667.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C424649.pdf"
 			(at 95.25 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -2444,7 +2444,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CONN-SMD_DF40HC-3.0-100DS-0.4V-51"
+		(property "Manufacturer Part" "DF40HC(3.0)-100DS-0.4V(51)"
 			(at 95.25 241.3 0)
 			(hide yes)
 			(show_name no)

@@ -8,5 +8,12 @@
   (condition "A.hasNetclass('USB90')")
   (constraint track_width (min 0.20mm) (opt 0.20mm) (max 0.20mm))
   (constraint diff_pair_gap (min 0.20mm) (opt 0.25mm) (max 0.27mm))
-  (constraint skew (max 0.15mm))
   (constraint diff_pair_uncoupled (max 2mm)))
+# Skew is between P and N, not between unrelated ports or between TX and RX.
+(rule "USB30_D P/N skew" (condition "A.NetName == 'USB30_D_P' || A.NetName == 'USB30_D_N'") (constraint skew (max 0.15mm)))
+(rule "USB31_D P/N skew" (condition "A.NetName == 'USB31_D_P' || A.NetName == 'USB31_D_N'") (constraint skew (max 0.15mm)))
+(rule "USB30_RX P/N skew" (condition "A.NetName == 'USB30_RX_P' || A.NetName == 'USB30_RX_N'") (constraint skew (max 0.15mm)))
+(rule "USB30_TX P/N skew" (condition "A.NetName == 'USB30_TX_P' || A.NetName == 'USB30_TX_N'") (constraint skew (max 0.15mm)))
+(rule "USB31_RX P/N skew" (condition "A.NetName == 'USB31_RX_P' || A.NetName == 'USB31_RX_N'") (constraint skew (max 0.15mm)))
+(rule "USB31_TX P/N skew" (condition "A.NetName == 'USB31_TX_P' || A.NetName == 'USB31_TX_N'") (constraint skew (max 0.15mm)))
+(rule "USB2 P/N skew" (condition "A.NetName == 'USB2_P' || A.NetName == 'USB2_N'") (constraint skew (max 0.15mm)))

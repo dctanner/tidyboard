@@ -23,7 +23,7 @@ def key(c): return re.match(r'\(([^\s)]+)',c)[1]
 def wrap(kind,cs): return '('+kind+'\n'+'\n'.join(cs)+'\n)\n'
 def uid(s):return str(uuid.uuid5(uuid.NAMESPACE_URL,'argo-carrier-block:'+s))
 rows=list(csv.DictReader(io.StringIO(original('cm5-pads.csv'))))
-NAME='CONN-SMD_DF40HC-3.0-100DS-0.4V-51'; MNAME='CM5IO{colon}Raspberry-Pi-5-Compute-Module'
+NAME='CONN-SMD_DF40HC-3.0-100DS-0.4V-51'; MPN='DF40HC(3.0)-100DS-0.4V(51)'; DATA='https://www.lcsc.com/datasheet/C424649.pdf'; MNAME='CM5IO{colon}Raspberry-Pi-5-Compute-Module'
 LIB=D/'argo-v2-easyedapro.pretty'; LIB.mkdir(exist_ok=True)
 def sch():
     root=list(children(original('carrier.kicad_sch')))
@@ -45,7 +45,10 @@ def sch():
             c=f'(global_label "{n}" (shape bidirectional) (at {x:.2f} {y:.2f} {ang}) (effects (font (size 0.95 0.95)) (justify {"right" if left else "left"})) (uuid "{id}"))'
         result.append(c)
     result.append(f'(text "CM5 / eMMC — CN1 and CN2 are passive mating sockets.  +5V IN, GND RETURN, +3V3 OUT / GPIO_VREF." (exclude_from_sim no) (at 50 163 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "{uid("caption")}"))')
-    Path('cm5.kicad_sch').write_text(wrap('kicad_sch',result))
+    Path('cm5.kicad_sch').write_text(part_fields(wrap('kicad_sch',result)))
+
+def part_fields(s):
+    return re.sub(r'\(property "Datasheet" "[^"]*"',f'(property "Datasheet" "{DATA}"',s).replace(f'(property "Manufacturer Part" "{NAME}"',f'(property "Manufacturer Part" "{MPN}"')
 
 def field(k,v,pos,lay):return f'(property "{k}" "{v}" (at {pos} 0) (layer "{lay}") (effects (font (size 1 1) (thickness 0.15))))'
 def rect(x1,y1,x2,y2,layer,w):return f'(fp_rect (start {x1} {y1}) (end {x2} {y2}) (stroke (width {w}) (type solid)) (fill no) (layer "{layer}"))'
@@ -53,7 +56,7 @@ def footprint(name,body):
     path=LIB/(name+'.kicad_mod');path.write_text(wrap('footprint "'+name+'"',['(version 20260206)','(generator pcbnew)','(layer "F.Cu")',*body]))
 def lands():
     # Local Argo flat numbering, actual (rather than nominal drawing) pad rectangles.
-    body=['(attr smd)',field('Reference','REF**','-14.0 0','F.SilkS'),field('Value',NAME,'0 0','F.Fab'),rect(-11.3,-1.44,11.3,1.44,'F.Fab',0.1),rect(-11.8,-2.39,11.8,2.39,'F.CrtYd',0.05)]
+    body=['(attr smd)','(solder_mask_margin 0.05)','(solder_paste_ratio -0.052786)',field('Reference','REF**','-14.0 0','F.SilkS'),field('Value',NAME,'0 0','F.Fab'),rect(-11.3,-1.44,11.3,1.44,'F.Fab',0.1),rect(-11.8,-2.39,11.8,2.39,'F.CrtYd',0.05)]
     for x in (-11.42,11.42): body.append(f'(fp_line (start {x} -1.55) (end {x} 1.55) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))')
     # Physical MODULE pin 1/101 = Argo pad 100. Keep dot away from board edges.
     body.append('(fp_circle (center 10.55 -1.1) (end 10.75 -1.1) (stroke (width 0.12) (type solid)) (fill solid) (layer "F.SilkS"))')
@@ -99,7 +102,7 @@ def board():
         for fld in of.GetFields():
             k=fld.GetName()
             if k not in ('Reference','Value','Description') and not k.startswith('JLC_'):
-                f.SetField(k,fld.GetText());f.GetField(k).SetVisible(False)
+                value={'Datasheet':DATA, 'Manufacturer Part':MPN}.get(k,fld.GetText());f.SetField(k,value);f.GetField(k).SetVisible(False)
         for pad in f.Pads():
             op=of.FindPadByNumber(pad.GetNumber());n=op.GetNetname();pad.SetPinFunction(op.GetPinFunction());pad.SetPinType(op.GetPinType());pad.SetUuid(op.m_Uuid)
             if n not in netobjs:
@@ -116,7 +119,7 @@ def board():
                 pt=(x,y+toward*.85);track(n,(x,y),pt,.20);via(n,pt)
             if n=='+5V':
                 # Spread six 0.30-mm holes on two rows, common plate both before and after barrels.
-                busY=y-.76;pt=(x,y-(.9 if i%2 else 1.57));track(n,(x,y),(x,busY),.20);track(n,(x,busY),pt,.26);via(n,pt,.60); 
+                busY=y-.76;pt=(x,y-(.9 if i%2 else 1.57));track(n,(x,y),(x,busY),.20);track(n,(x,busY),pt,.26);via(n,pt,.60)
                 if i<62:track(n,(x,busY),(x+.4,busY),.55)
             if n=='+3V3':
                 pt=(x,y+.80);track(n,(x,y),pt,.20)
@@ -126,6 +129,15 @@ def board():
         z=p.ZONE(b);z.SetLayer(layer);z.SetNet(netobjs[name]);z.SetLocalClearance(nm(.25));z.SetPadConnection(p.ZONE_CONNECTION_FULL);z.SetMinThickness(nm(.25));outline=z.Outline();outline.NewOutline()
         for x,y in ((122.116,88.466),(177.116,88.466),(177.116,128.466),(122.116,128.466)):outline.Append(nm(x),nm(y))
         b.Add(z)
+    # Stable identities for new geometry; retain all original schematic/footprint/pad links.
+    for t in b.GetTracks():
+        t.SetUuid(p.KIID(uid(f'{t.GetClass()}-{t.GetNetname()}-{t.GetLayer()}-{t.GetStart()}-{t.GetEnd()}')))
+    for z in b.Zones():z.SetUuid(p.KIID(uid(f'plane-{z.GetLayer()}')))
+    for f in fds.values():
+        for pd in f.Pads():
+            if not pd.GetNumber():pd.SetUuid(p.KIID(uid(f'mount-{pd.GetPosition()}')))
+        for g in f.GraphicalItems():g.SetUuid(p.KIID(uid(f'{f.GetReference()}-{g.GetLayer()}-{g.GetShapeStr()}-{g.GetStart()}-{g.GetEnd()}')))
+        for g in f.GetFields():g.SetUuid(p.KIID(uid(f'{f.GetReference()}-field-{g.GetName()}')))
     b.BuildConnectivity();p.ZONE_FILLER(b).Fill(b.Zones());p.SaveBoard(str(W/'new.kicad_pcb'),b)
     Path('carrier.kicad_pcb').write_bytes((W/'new.kicad_pcb').read_bytes())
 
@@ -136,6 +148,6 @@ def project():
     cfg=j['net_settings'];cls=dict(cfg['classes'][0]);cls.update(name='USB90',priority=0,diff_pair_width=.20,diff_pair_gap=.25);cfg['classes'].append(cls)
     cfg['netclass_patterns']=[{'netclass':'USB90','pattern':f'{name}_{side}'} for name in ('USB30_D','USB31_D','USB30_RX','USB30_TX','USB31_RX','USB31_TX','USB2') for side in ('P','N')]
     Path('carrier.kicad_pro').write_text(json.dumps(j,indent=2,ensure_ascii=False)+'\n')
-    symbol='argo-v2-easyedapro.kicad_sym'; Path(symbol).write_text(wrap('kicad_symbol_lib',[c for c in children(original(symbol)) if key(c)!='symbol' or c.startswith('(symbol "DF40HC')]))
+    symbol='argo-v2-easyedapro.kicad_sym'; Path(symbol).write_text(part_fields(wrap('kicad_symbol_lib',[c for c in children(original(symbol)) if key(c)!='symbol' or c.startswith('(symbol "DF40HC')])))
 
 if __name__=='__main__':sch();lands();project();board()

@@ -3,6 +3,8 @@
 (generator pcbnew)
 (layer "F.Cu")
 (attr smd)
+(solder_mask_margin 0.05)
+(solder_paste_ratio -0.052786)
 (property "Reference" "REF**" (at -14.0 0 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
 (property "Value" "CONN-SMD_DF40HC-3.0-100DS-0.4V-51" (at 0 0 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
 (fp_rect (start -11.3 -1.44) (end 11.3 1.44) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
