@@ -7,8 +7,8 @@ import pcbnew as k
 D=Path(__file__).resolve().parents[1]; H=D.parent; W=D/'.work'; W.mkdir(exist_ok=True)
 modules={'carrier':H/'carrier','battery':H/'battery','rail5':H/'outputs/rail5','servo12':H/'outputs/servo12','usb-argo':H/'usb-argo','servo':H/'servo','guard':H/'guard'}
 # Transform x,y by rotation about (0,0), then translate, in mm.
-placements={'carrier':(0,0,0),'usb-argo':(0,0,0),'battery':(-2,134,0),'rail5':(176,155,180),'guard':(179,158,-90),'servo12':(209,150,-90),'servo':(79,110,0)}
-outline=[(121.6,87.8),(136.4,87.8),(136.4,68.325),(178,68.325),(178,87.8),(177.5,87.8),(177.5,130),(210,130),(210,212),(180,212),(180,219),(139,219),(139,247),(33,247),(33,169.65),(120,169.65),(120,130),(121.6,130)]
+# Fixed carrier RF/USB artwork; clockwise KiCad board axes are y-down.
+from compact_placement import placements,outline,bridge
 net_equiv={'guard':{'PACK_RUN':'+PACK_RUN','POWER_LOW_N':'GPIO23','SERVO_ENABLE':'GPIO22','HOST_3V3':'+3V3'},'rail5':{'+PACK_PROTECTED':'+PACK_RUN','+5V_CM5':'+5V'},'servo12':{'+PACK_PROTECTED':'+PACK_RUN'},'usbhosts':{'+5V_CM5':'+5V','CM5_VBUS_EN':'VBUS_EN'},'servo':{'HOST_3V3':'+3V3','UART_SERVO_TX':'GPIO14','UART_SERVO_RX':'GPIO15','SERVO_12V_SW':'SERVO_12V_SW','GND':'GND'}}
 def uid(s): return str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/integration/1/'+s))
 def symid(n):return val(kid(n,'uuid')[1])
@@ -186,7 +186,6 @@ def board():
     stack+=kids(outer,'layer')[-3:]+kids(outer,'copper_finish')+kids(outer,'dielectric_constraints');setup.insert(1,actual_stack)
     for i,(a,b) in enumerate(zip(outline,outline[1:]+outline[:1])):parts.append(parse(f'(gr_line(start {a[0]} {a[1]})(end {b[0]} {b[1]})(stroke(width 0.05)(type solid))(layer "Edge.Cuts")(uuid "{uid("edge:"+str(i))}"))'))
     # Wide L4 distribution neck joins existing local 5 V islands, without crossing battery input or the unsafe side of either guard.
-    bridge=[(138,68.5),(162,68.5),(162,146),(145,146),(145,121),(138,121)]
     parts.append(parse(f'(zone(net "+5V")(layer "In3.Cu")(priority 50)(uuid "{uid("5vbridge")}")(hatch edge 0.5)(connect_pads yes(clearance 0.22))(min_thickness 0.18)(fill yes(thermal_gap 0.3)(thermal_bridge_width 0.35))(polygon(pts '+''.join(f'(xy {x} {y})' for x,y in bridge)+')))'))
     for layer in ('In1.Cu','In4.Cu'):
         # Wrap the entire board; clearances around all non-GND pads/vias are applied by the native filler.
