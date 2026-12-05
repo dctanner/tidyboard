@@ -1,7 +1,7 @@
 {
   "board_sha256": "a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76",
   "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc",
-  "assembled_sha256": "b13aa86588cefaa8367537931b0ff3f1d3b178ff22b6c28c0686e597f6185f07",
+  "assembled_sha256": "f9cca3e19265cba6fd0f27afd7fd3e116ce03a0737cde73dea966a4a4b3a95c6",
   "occurrences": 248,
   "unresolved": [],
   "seating_planes_mm": {
@@ -9,5 +9,5 @@
     "top": 1.5534
   },
   "source": "KiCad native STEP component-only export; independent OpenCascade read",
-  "per_ref_sha256": "30b522f3dfa867be464343f800a8bc34f9cfc47d878f71e57ab5e748863d0743"
+  "per_ref_sha256": "24a70cfb696d61cfca30da5bb0b0aeae8cd1b591537e3d8fc7fa71d911b14ab2"
 }
