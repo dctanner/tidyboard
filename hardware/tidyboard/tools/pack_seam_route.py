@@ -8,7 +8,7 @@ import pcbnew as k
 import shapely as sh
 from shapely.geometry import Polygon,LineString,box,Point
 
-def route(b,delta):
+def route(b,delta,taps):
  ids=set();m=lambda x:k.FromMM(float(x));F,B,I=k.F_Cu,k.B_Cu,k.In2_Cu
  def cut(net,layer,pred):
   for t in list(b.GetTracks()):
@@ -22,10 +22,14 @@ def route(b,delta):
  cut('GND',I,lambda t:max(t.GetStartX(),t.GetEndX())>210e6 and max(t.GetStartY(),t.GetEndY())<161e6)
  cut(bat+'TS_BMS',I,lambda t:True)
  cut(bat+'RAW_NEG',I,lambda t:min(t.GetStartY(),t.GetEndY())<161e6 and min(t.GetStartX(),t.GetEndX())<(240-delta)*1e6)
+ if taps:
+  for i in range(4):
+   for l in (F,B,I):cut(bat+f'TAP{i}',l,lambda t:True)
  def path(net,l,a,e,width,gap=.4,step=.35):
   # Only search the battery bay; exact pad shapes + stroked tracks, bores,
   # all foreign nets. Region never overlaps CM5, RF, rule areas, or connectors off-board.
-  frame=box(180,130+width/2+.55,263-delta-width/2-.55,207.35-width/2-.55);obs=[]
+  frame=box(180,130+width/2+.55,(256 if taps else 263)-delta-width/2-.55,207.35-width/2-.55);obs=[]
+  if taps:frame=frame.union(box(208.5+width/2+.55,125.4+width/2+.55,256-delta-width/2-.55,132))
   for t in [*b.GetTracks(),*(p for f in b.GetFootprints() for p in f.Pads())]:
    if not t.IsOnLayer(l) or t.GetNetname()==net:continue
    r=t.GetBoundingBox();
@@ -40,9 +44,9 @@ def route(b,delta):
   if clear(a,e):res=[a,e]
   else:
    # raster used only to propose chords; every accepted segment is then checked.
-   X=np.arange(180,263-delta,step);Y=np.arange(130,207.35,step);xx,yy=np.meshgrid(X,Y);ok=sh.contains_xy(legal,xx,yy);xy=lambda n:(X[n[0]],Y[n[1]])
+   X=np.arange(180,263-delta,step);Y=np.arange(125,207.35,step);xx,yy=np.meshgrid(X,Y);ok=sh.contains_xy(legal,xx,yy);xy=lambda n:(X[n[0]],Y[n[1]])
    def near(a):
-    i,j=round((a[0]-180)/step),round((a[1]-130)/step);choices=[]
+    i,j=round((a[0]-180)/step),round((a[1]-125)/step);choices=[]
     for n in ((i+u,j+v) for u in range(-4,5) for v in range(-4,5)):
      if 0<=n[0]<len(X) and 0<=n[1]<len(Y) and ok[n[1],n[0]] and clear(a,xy(n)):choices.append((math.dist(a,xy(n)),n))
     assert choices,('no grid access',net,a);return min(choices)[1]
@@ -75,3 +79,10 @@ def route(b,delta):
    try:path(n,l,a,e,.2,.23);break
    except (AssertionError,ValueError):pass
   else:raise ValueError(('no signal path',n))
+ if taps:
+  for i in [1,0,2,3]:
+   a=(250-delta-2.5*i,130);e=(254.4625-delta,147+2.5*i)
+   for l in ([F] if i==1 else [I,k.In3_Cu,k.In4_Cu,B,F]):
+    try:path(bat+f'TAP{i}',l,a,e,.2,.23);break
+    except (ValueError,AssertionError):pass
+   else:raise ValueError(('no tap path',i))
