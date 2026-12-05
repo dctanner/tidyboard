@@ -1,0 +1,258 @@
+{
+  "retrieved_utc": "2026-12-05",
+  "source_page": "https://jlcpcb.com/impedance",
+  "method": "POST (read-only selector)",
+  "endpoint": "https://jlcpcb.com/api/overseas-core-platform/shoppingCart/getImpedanceTemplateSettings",
+  "templates": [
+    {
+      "name": "JLC041621-7628",
+      "templateCode": "20220617083632",
+      "request": {
+        "stencilLayer": 4,
+        "stencilPly": 1.6,
+        "cuprumThickness": 2.0,
+        "insideCuprumThickness": 1.0
+      },
+      "compressionThickness": 1.636,
+      "layers": [
+        {
+          "order": 1,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Top Layer",
+          "lineMaterialType": "Copper"
+        },
+        {
+          "order": 2,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 3,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "1.03mm",
+          "coreBoardLayer1": "Inner Layer L2",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "1.1mm 1/1OZ with copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L3"
+        },
+        {
+          "order": 4,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 5,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Bottom Layer",
+          "lineMaterialType": "Copper"
+        }
+      ]
+    },
+    {
+      "name": "JLC041621-3313",
+      "templateCode": "20220625043959",
+      "request": {
+        "stencilLayer": 4,
+        "stencilPly": 1.6,
+        "cuprumThickness": 2.0,
+        "insideCuprumThickness": 1.0
+      },
+      "compressionThickness": 1.614,
+      "layers": [
+        {
+          "order": 1,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Top Layer",
+          "lineMaterialType": "Copper"
+        },
+        {
+          "order": 2,
+          "preMaterialType": "3313*1",
+          "preThickness": "0.092mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 3,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "1.23mm",
+          "coreBoardLayer1": "Inner Layer L2",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "1.3mm 1/1OZ with copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L3"
+        },
+        {
+          "order": 4,
+          "preMaterialType": "3313*1",
+          "preThickness": "0.092mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 5,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Bottom Layer",
+          "lineMaterialType": "Copper"
+        }
+      ]
+    },
+    {
+      "name": "JLC061621-7628",
+      "templateCode": "20220712064302",
+      "request": {
+        "stencilLayer": 6,
+        "stencilPly": 1.6,
+        "cuprumThickness": 2.0,
+        "insideCuprumThickness": 1.0
+      },
+      "compressionThickness": 1.572,
+      "layers": [
+        {
+          "order": 1,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Top Layer",
+          "lineMaterialType": "Copper"
+        },
+        {
+          "order": 2,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 3,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "0.25mm",
+          "coreBoardLayer1": "Inner Layer L2",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "0.25mm 1/1OZ without copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L3"
+        },
+        {
+          "order": 4,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 5,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 6,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "0.25mm",
+          "coreBoardLayer1": "Inner Layer L4",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "0.25mm 1/1OZ without copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L5"
+        },
+        {
+          "order": 7,
+          "preMaterialType": "7628*1",
+          "preThickness": "0.203mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 8,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Bottom Layer",
+          "lineMaterialType": "Copper"
+        }
+      ]
+    },
+    {
+      "name": "JLC061621-3313",
+      "templateCode": "20221210124432935",
+      "request": {
+        "stencilLayer": 6,
+        "stencilPly": 1.6,
+        "cuprumThickness": 2.0,
+        "insideCuprumThickness": 1.0
+      },
+      "compressionThickness": 1.562,
+      "layers": [
+        {
+          "order": 1,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Top Layer",
+          "lineMaterialType": "Copper"
+        },
+        {
+          "order": 2,
+          "preMaterialType": "3313*1",
+          "preThickness": "0.092mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 3,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "0.45mm",
+          "coreBoardLayer1": "Inner Layer L2",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "0.45mm 1/1OZ without copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L3"
+        },
+        {
+          "order": 4,
+          "preMaterialType": "2116*1",
+          "preThickness": "0.109mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 5,
+          "preMaterialType": "2116*1",
+          "preThickness": "0.109mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 6,
+          "coreBoardThickness3": "0.03mm",
+          "coreBoardThickness2": "0.45mm",
+          "coreBoardLayer1": "Inner Layer L4",
+          "coreBoardThickness1": "0.03mm",
+          "coreBoardRemark": "0.45mm 1/1OZ without copper",
+          "coreBoardMaterialType1": "Copper",
+          "coreBoardMaterialType2": "Core",
+          "coreBoardMaterialType3": "Copper",
+          "coreBoardLayer2": "Core",
+          "coreBoardLayer3": "Inner Layer L5"
+        },
+        {
+          "order": 7,
+          "preMaterialType": "3313*1",
+          "preThickness": "0.092mm",
+          "preLayer": "Prepreg"
+        },
+        {
+          "order": 8,
+          "LineThickness": "0.07mm",
+          "LineLayer": "Bottom Layer",
+          "lineMaterialType": "Copper"
+        }
+      ]
+    }
+  ]
+}

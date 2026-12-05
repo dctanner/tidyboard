@@ -1,0 +1,77 @@
+scope,refs,lookup,identity_basis,gate
+battery,C101,GRM31CR71H225KA88L,candidate,Hot-plug damping and bias
+battery,C102,GRM188R71H472KA01D,candidate,Gate slew
+battery,C103 C109,GRM188R71H473KA61D,candidate,Gate or bootstrap effective capacitance
+battery,C104 C105 C108 C112 C113 C114 C207 C302,C14663,candidate,50V X7R; TTC timing tolerance on C112
+battery,C106 C201,GRM21BR71H105KA12L,candidate,Verify effective capacitance
+battery,C107,GRM32ER7YA226KE20L,candidate,At least 10uF effective at 15.75V and 1.15A rms
+battery,C110 C111 C202 C203 C204 C205 C206,GRM188R71C105KA12D,candidate,Verify effective capacitance
+battery,C115 C116,GRM32ER71H106KA12L,candidate,Sum effective 15.36-28.43uF across tolerances
+battery,C301 C303,GRM188R71H224KA88D,candidate,C303 >=100nF effective at 12.6V
+battery,D101,SS14,candidate,Check leakage forward loss and SMA polarity
+battery,D102,LTST-C170KGKT,candidate,0805 green Vf and polarity
+battery,D301,SMAJ15CA,candidate,Bidirectional only; clamp release transient
+battery,F201,3568,design,Keystone 3568 holder ONLY; fit separate 15A Littelfuse MINI fuse after soldering
+battery,J101,B2P-VH(LF)(SN),candidate,Manual fit; check exact finish and mate
+battery,J201,XT60PW-M,design,Manual fit; connector polarity strain relief and mate clearance
+battery,J202,B4B-XH-A(LF)(SN),candidate,Manual fit; check retention and cell-tap keying
+battery,J203,B4B-PH-K-S(LF)(SN),candidate,Manual fit; confirm posts and NTC keying
+battery,J301,1711725,candidate,Verify Phoenix MKDS 3/2-5.08 pitch drill torque and cable direction
+battery,K301,G2RL-1-E DC12,design,Manual fit; DC 12V SPDT 16A not -2 model
+battery,L101,IHLP2020CZER3R3M01,design,Validate EVM DCR and saturation at hot limit
+battery,Q101 Q102 Q201 Q202 Q301,CSD18535KCS,design,Manual fit; check body diode pin order and tab insulation
+battery,R102 R103,0603WAF4021T5E,candidate,1% and <=100ppm/C
+battery,R104,0603WAF5113T5E,candidate,1% and <=100ppm/C
+battery,R107 R203 R205,0603WAF1004T5E,candidate,1% and <=100ppm/C
+battery,R108 R111 R207,0603WAF1003T5E,candidate,1% and <=100ppm/C
+battery,R109,0603WAF2323T5E,candidate,1% and <=100ppm/C
+battery,R110 R112,0603WAF3242T5E,candidate,1% and <=100ppm/C
+battery,R113,0603WAF6811T5E,candidate,1% and <=100ppm/C
+battery,R114,0603WAF1333T5E,candidate,1% and <=100ppm/C
+battery,R115,0603WAF1501T5E,candidate,1% and <=100ppm/C
+battery,R117 R118 R119 R120,C21189,candidate,Fitted Kelvin links not bypass or DNP
+battery,R201,WSL25122L000FEA,candidate,Require >=2W 1%; do not approve from ohmic value alone
+battery,R202,0603WAF4531T5E,candidate,1% and <=100ppm/C
+battery,R204 R210,0603WAF1001T5E,candidate,1% and <=100ppm/C
+battery,R206,0603WAF4703T5E,candidate,1% and <=100ppm/C
+battery,R208 R209,0603WAF1002T5E,candidate,1% and <=100ppm/C
+battery,R211 R212 R213 R214,1206W4F330JT5E,candidate,Verify >=0.25W and balancing temperature
+battery,R215 R216,0603WAF1000T5E,candidate,1%; sense filter
+battery,R301,CRCW201082R0FKEF,candidate,Verify >=0.5W derating
+battery,U101,BQ24133RGYR,design,RGY EP stencil and via filling
+battery,U201,BQ7791501PWR,design,Exact OTP 01 threshold suffix only
+battery,U301,LM74700QDBVRQ1,design,Reverse blocking fault tests
+rail5,C500,GRM32ER71H226KE15L,candidate,Effective at full input; X7R 1210
+rail5,C501,GRM32ER71C226KE18L,candidate,Output ESR and effective capacitance
+rail5,F500,0451010.MRL,design,Interrupt rating and hot coordination
+rail5,U500,OKR-T/10-W12-C,design,Manual mount 16.5mm tall; standard positive logic only
+servo12,C510,EEHZA1H680P,design,Polarity ripple height and vibration
+servo12,C511 C512 C523 C524 C525,GRM31CR71H106KA12L,candidate,X7R 1206; DC-bias and capacitance bank stability
+servo12,C513 C522 C527,GRM188R61H105KAALD,candidate,Verify effective capacitance
+servo12,C514 C515 C520 C521,GRM155R71H104KE14D,candidate,50V; 16V basic 0402 not equivalent
+servo12,C516 C517,C14663,candidate,50V X7R
+servo12,C518,GRM188R61C475KE11D,candidate,Effective C at application voltage
+servo12,C519 C528 C531,C1525,candidate,Confirm 16V rating at each pin
+servo12,C526,EEHZK1V101XP,design,Compare body and vendor solder pad to CP_Elec_6.3x5.8 before quote
+servo12,C529,GRM155R71H472KA01D,candidate,Compensation tolerance and temperature
+servo12,C530,GRM1555C1H101JA01D,candidate,C0G compensation
+servo12,L510,XAL7070-472MEB,design,Isat at temperature; no size-only alternate
+servo12,R511 R512,0402WGF100JTCE,candidate,1% 10 ohms
+servo12,R513,0402WGF1023TCE,candidate,1% check divider extremes
+servo12,R514,0402WGF1132TCE,candidate,1% check divider extremes
+servo12,R515,0402WGF499JTCE,candidate,1% 49.9 ohms; check matched string
+servo12,R516,0402WGF1502TCE,candidate,Compensation tolerance
+servo12,R517,0402WGF4992TCE,candidate,Switching frequency
+servo12,R518,0402WGF1473TCE,candidate,1% threshold
+servo12,R519,0402WGF1153TCE,candidate,1% threshold
+servo12,U510,TPS552892RYQR,design,Check pin-1 EP mask windows and solder voids
+usbhosts,C530 C540,10TPB220ML,design,Verify case height polarity marked terminal and ESR
+usbhosts,C531 C541,GRM31CR71C106KA12L,candidate,Effective at 5V; X7R
+usbhosts,C532 C542,C1525,candidate,Verify rated voltage and effective C
+usbhosts,C533 C543,GRM188R61C475KE11D,candidate,Hot attach charge
+usbhosts,D530 D540,USBLC6-2SC6,design,ESD pin mapping and orientation
+usbhosts,J530 J540,USB4105-GF-A,design,Hybrid shield leads; edge direction and mating plug clearance
+usbhosts,R530 R540,ERJ-8BWFR100V,candidate,0.10 ohm >=0.25W pulsed inrush and damping
+usbhosts,R531 R541 R552,0402WGF1003TCE,candidate,1%; exact setpoint
+usbhosts,U530 U540,TPS25810RVCR,design,EP and 1.5A attach qualification
+carrier,C30,GRM21BR71A106KE51L,candidate,10uF 0805; verify voltage and bias at actual net
