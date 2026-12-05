@@ -1,4 +1,8 @@
-# Integrated ECO — ready for engineering review, not for fabrication or energization
+# Outline-only compaction trial — not for fabrication or energization
+
+On `minsize/envelope` the open project contains the **149.500 × 141.925 mm, 15,249.941 mm²** populated trial (`df7afbf2…`), not the older PCB hash below. [Exact native/plot/fit evidence, panel benchmarks, replay and holds](../../manufacturing/minsize/envelope/README.md). No rules, components, holes or tracks changed; only the profile and ground refill changed. Earlier renders/CAM/mesh results are revision-specific.
+
+## Original integrated ECO (baseline history)
 
 Open `tidyboard.kicad_pro` in KiCad 10.0.8. **Reviewed native CAD `c39e2b27b324a7e382dde0ffd0bbf395f20f8f54`, PCB SHA-256 `e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675`.** [Requirement decisions, evidence, acceptance limits and owners](../../manufacturing/final/INTEGRATED-ECO.md) · [native render review and labelled locator](../../review/README.md) · [material and inspection-only CAM package](../../manufacturing/final/).
 

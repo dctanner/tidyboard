@@ -1,0 +1,30 @@
+{
+  "footprints": 275,
+  "numbered_ref_pads": 1056,
+  "named_nets": 322,
+  "cm5": 200,
+  "usb_orientation_paths": 20,
+  "physical_joins": 58,
+  "artwork": {
+    "carrier": {
+      "checked": 1576,
+      "same": 1386,
+      "vendor_same": 1341,
+      "critical": 369,
+      "critical_covered_by_same_net_copper": 8,
+      "fit_audited_0.70mm_move": 130,
+      "fit_move_then_geometric_coverage": 3
+    },
+    "usb-argo": {
+      "checked": 822,
+      "same": 610,
+      "vendor_same": 388,
+      "critical": 362,
+      "critical_dead_end_spur_removed": 1,
+      "new_GCT_terminal_not_retained": 8,
+      "SI_branch_replaced_not_retained": 85,
+      "prior_dead_spur_on_replaced_branch": 1
+    }
+  }
+}
+Connectivity/retention subset only; see DRC, DFM, retention exclusions and NOT_READY decision.

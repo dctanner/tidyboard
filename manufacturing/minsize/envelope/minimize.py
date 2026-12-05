@@ -79,7 +79,7 @@ def search(initial,needed,angular=True,r=1.):
    if P.is_valid and needed.difference(P).area<1e-7:opts.append(P)
   assert opts,'sub-tool step cannot be simplified without moving protected geometry';v=normloop(min(opts,key=lambda x:x.area).exterior.coords)
  base=Polygon(v);added=base.difference(initial);assert added.area<25,'short-step repair adds too much material'
- needed=needed.buffer(.40,join_style='mitre').intersection(initial).intersection(base)
+ needed=needed.buffer(.125,join_style='mitre').intersection(initial).intersection(base)
  def safe(P):return P.is_valid and not P.interiors and needed.difference(P).area<1e-8
  # Search single-edge inward offsets at 0.25mm pitch. A notch is never punched into the middle of a long edge.
  # Check only removed local quadrilateral against the already unioned obligations.
@@ -88,7 +88,7 @@ def search(initial,needed,angular=True,r=1.):
    a=np.array(v[i]);j=(i+1)%len(v);b=np.array(v[j]);u=(b-a)/np.linalg.norm(b-a);n=np.array([-u[1],u[0]]);best=None
    for step in range(1,161):
     s=step*.25*n;vv=v.copy();vv[i],vv[j]=tuple(a+s),tuple(b+s);P=Polygon(vv)
-    if not P.is_valid or P.area>=Polygon(v).area or not Polygon(v).buffer(1e-8).covers(P) or math.dist(vv[i-1],vv[i])<2*r+2 or math.dist(vv[j],vv[(j+1)%len(v)])<2*r+2 or not safe(P):break
+    if not P.is_valid or P.area>=Polygon(v).area or not Polygon(v).buffer(1e-8).covers(P) or math.dist(vv[i-1],vv[i])<2*r+.55 or math.dist(vv[j],vv[(j+1)%len(v)])<2*r+.55 or not safe(P):break
     best=vv
    if best:v=best
  # Corner combinations restricted to 45° cuts. Leave load-bearing straight edges (at least 4mm). Rounded tips near blockers validated below.
@@ -109,6 +109,16 @@ def search(initial,needed,angular=True,r=1.):
  if delta>1e-7:raise ValueError(f'fillet removes {delta:.6f} mm² protected area; reject')
  return shapes,P
 
+def in_outline_frame(base,needed,angled):
+ # Align an oblique orthogonal profile into its own frame. Keep a world-frame
+ # bbox for conservative curved/body masks. Numeric guards never excuse a move
+ # of the original footprints. A true non-orthogonal/non-line source is rejected.
+ a,b=max(zip(base.exterior.coords,list(base.exterior.coords)[1:]),key=lambda ab:math.dist(*ab));angle=math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]));angle=(angle+45)%90-45
+ if abs(angle)<1e-7:return search(base,needed,angled)
+ x,y=base.centroid.coords[0];P=rotate(base,-angle,origin=(x,y));N=rotate(needed,-angle,origin=(x,y));shapes,polygon=search(P,N,angled);c,s=math.cos(math.radians(angle)),math.sin(math.radians(angle))
+ def back(q):return (x+c*(q[0]-x)-s*(q[1]-y),y+s*(q[0]-x)+c*(q[1]-y))
+ return [(m,*map(back,pts)) for m,*pts in shapes],rotate(polygon,angle,origin=(x,y))
+
 def emit(text,shapes,count):
  # Match only KiCad 10 serializer's board-level gr_line blocks. Assert against
  # native count so malformed/custom inputs can never leave duplicate cuts.
@@ -126,12 +136,12 @@ def emit(text,shapes,count):
 def go(inp,out,mode):
  assert inp.resolve()!=out.resolve() and not out.exists();b=k.LoadBoard(str(inp.resolve()));bs=boardpoly(b);edges=[d for d in b.GetDrawings() if d.GetLayer()==k.Edge_Cuts];assert len(edges)==len(bs.exterior.coords)-1 and all(d.GetShape()==k.SHAPE_T_SEGMENT for d in edges),'requires line-only input profile';needed,counts=constraints(b,bs)
  # Guard fillets during the search: expanding protected geometry then clipping to old shape does not waive any pre-existing overhang.
- shapes,p=search(bs,needed,mode=='angled');assert p.difference(bs).area<30
+ shapes,p=in_outline_frame(bs,needed,mode=='angled');assert p.difference(bs).area<30
  with tempfile.TemporaryDirectory(dir=out.resolve().parent) as tmp:
   tmp=Path(tmp);mid=tmp/inp.name;mid.write_text(emit(inp.read_text(),shapes,len(edges)))
   for ext in ('.kicad_pro','.kicad_dru'):shutil.copyfile(inp.with_suffix(ext),mid.with_suffix(ext))
-  rerun=k.LoadBoard(str(mid));actual=boardpoly(rerun);assert actual.symmetric_difference(p).area<.35,(actual.area,p.area);assert needed.difference(actual).area<.00001;assert actual.buffer(-3).geom_type=='Polygon','<6mm mechanical throat';rerun.BuildConnectivity();k.ZONE_FILLER(rerun).Fill(rerun.Zones());assert k.SaveBoard(str(mid),rerun);shutil.copyfile(mid,out)
+  rerun=k.LoadBoard(str(mid));actual=boardpoly(rerun);assert actual.symmetric_difference(p).area<.35,(actual.area,p.area);assert needed.difference(actual).area<.00001;assert not actual.buffer(-3).is_empty and actual.buffer(-3).geom_type=='Polygon','<6mm mechanical throat';rerun.BuildConnectivity();k.ZONE_FILLER(rerun).Fill(rerun.Zones());assert k.SaveBoard(str(mid),rerun);shutil.copyfile(mid,out)
  def summ(poly):return dict(area_mm2=round(poly.area,4),bounds_mm=poly.bounds,width_mm=round(poly.bounds[2]-poly.bounds[0],6),height_mm=round(poly.bounds[3]-poly.bounds[1],6),perimeter_mm=round(poly.length,4))
- return dict(input_sha256=hashlib.sha256(inp.read_bytes()).hexdigest(),output_sha256=hashlib.sha256(out.read_bytes()).hexdigest(),input=summ(bs),output=summ(actual),branch_method=mode,obligations=counts,protected_area_mm2=needed.area,removed_mm2=bs.difference(actual).area,added_concave_fillets_mm2=actual.difference(bs).area,native_primitives=len(shapes),nominal_fillet_radius_mm=1.,note='Topology check is not a stiffness analysis; unchanged mounts, static load/thermal and enclosure require qualification.')
+ return dict(input_sha256=hashlib.sha256(inp.read_bytes()).hexdigest(),output_sha256=hashlib.sha256(out.read_bytes()).hexdigest(),input=summ(bs),output=summ(actual),branch_method=mode,obligations=counts,protected_area_mm2=needed.area,obligation_bounds_mm=list(needed.bounds),fixed_obligation_width_lower_mm=round(needed.bounds[2]-needed.bounds[0],6),fixed_obligation_height_lower_mm=round(needed.bounds[3]-needed.bounds[1],6),removed_mm2=bs.difference(actual).area,added_concave_fillets_mm2=actual.difference(bs).area,native_primitives=len(shapes),nominal_fillet_radius_mm=1.,note='Topology check is not a stiffness analysis; unchanged mounts, static load/thermal and enclosure require qualification.')
 if __name__=='__main__':
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('input',type=Path);ap.add_argument('output',type=Path);ap.add_argument('--method',choices=['angled','rect'],default='angled');a=ap.parse_args();print(json.dumps(go(a.input,a.output,a.method),indent=2))

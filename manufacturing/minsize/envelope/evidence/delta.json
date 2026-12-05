@@ -1,0 +1,176 @@
+{
+  "input_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+  "candidate_sha256": "df7afbf2ca77c11a9108d11a7bf4abf66a9f95b339a71c595595c14490861ce6",
+  "non_edge_non_fill_object_count": 4435,
+  "invariant_multiset_sha256": "295e54a6772870f8d811646de04075a6dba84cb340c929f3feb848f3117a61dd",
+  "identical_artwork_except_headers": [
+    "tidyboard-Top Silkscreen Layer.gto",
+    "tidyboard-Bottom Silkscreen Layer.gbo",
+    "tidyboard-Top Solder Mask Layer.gts",
+    "tidyboard-Bottom Solder Mask Layer.gbs",
+    "tidyboard-Top Paste Mask Layer.gtp",
+    "tidyboard-Bottom Paste Mask Layer.gbp",
+    "tidyboard-PTH.drl",
+    "tidyboard-NPTH.drl"
+  ],
+  "max_plot_stroke_endpoint_delta_nm": 9.59,
+  "profile_true_plotted_area_mm2": 15249.9409,
+  "profile_true_plotted_length_mm": 571.2728,
+  "layers": {
+    "gtl": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 1.282622,
+          "removed_mm2": 233.104383
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.500499
+    },
+    "g1": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 1.282614,
+          "removed_mm2": 303.725288
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.500499
+    },
+    "g2": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 1.282614,
+          "removed_mm2": 11.33385
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.5005
+    },
+    "g3": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 0.0,
+          "removed_mm2": 214.755342
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.500499
+    },
+    "g4": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 1.282614,
+          "removed_mm2": 303.725288
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.500499
+    },
+    "gbl": {
+      "changed_nets": {
+        "GND": {
+          "added_mm2": 1.282621,
+          "removed_mm2": 232.469383
+        }
+      },
+      "native_chorded_min_edge_mm": 0.49812,
+      "plotted_min_edge_mm": 0.500499
+    }
+  },
+  "changed_copper_min_distance_to_all_HS_pads_and_routes_mm": 0.3136,
+  "changed_copper_union_area_within_HS_radius_mm2": {
+    "0.2": 0.0,
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.28706038,
+    "2.0": 0.42754248,
+    "3.0": 0.42754249
+  },
+  "thermal_body_to_plotted_change_mm": {
+    "Q202": 47.245,
+    "Q201": 53.289,
+    "U510": 24.324,
+    "K301": 24.633,
+    "U201": 35.426,
+    "U301": 23.894,
+    "L510": 22.875,
+    "Q900": 23.324,
+    "U500": 19.928
+  },
+  "footprint_envelope_overhang_mm2": {
+    "J800": 1.3687,
+    "J610": 10.047,
+    "H1": 0.8688,
+    "J201": 8.6888,
+    "J530": 5.6657,
+    "HDMI1": 5.5585,
+    "J611": 8.358
+  },
+  "mounts": {
+    "H3.0": {
+      "xy_mm": [
+        259.0,
+        134.0
+      ],
+      "hole_mm": 3.2,
+      "nearest_edge_rim_from_bore_mm": 2.4
+    },
+    "H2.0": {
+      "xy_mm": [
+        161.0,
+        204.0
+      ],
+      "hole_mm": 3.2,
+      "nearest_edge_rim_from_bore_mm": 4.0255
+    },
+    "H1.0": {
+      "xy_mm": [
+        259.0,
+        204.0
+      ],
+      "hole_mm": 3.2,
+      "nearest_edge_rim_from_bore_mm": 1.75
+    },
+    "H4.0": {
+      "xy_mm": [
+        161.0,
+        134.0
+      ],
+      "hole_mm": 3.2,
+      "nearest_edge_rim_from_bore_mm": 23.5997
+    },
+    "MODULE1.0": {
+      "xy_mm": [
+        125.616,
+        124.966
+      ],
+      "hole_mm": 2.7,
+      "nearest_edge_rim_from_bore_mm": 2.666
+    },
+    "MODULE1.1": {
+      "xy_mm": [
+        173.616,
+        124.966
+      ],
+      "hole_mm": 2.7,
+      "nearest_edge_rim_from_bore_mm": 9.1987
+    },
+    "MODULE1.2": {
+      "xy_mm": [
+        125.616,
+        91.966
+      ],
+      "hole_mm": 2.7,
+      "nearest_edge_rim_from_bore_mm": 2.666
+    },
+    "MODULE1.3": {
+      "xy_mm": [
+        173.616,
+        91.966
+      ],
+      "hole_mm": 2.7,
+      "nearest_edge_rim_from_bore_mm": 2.534
+    }
+  }
+}

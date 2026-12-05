@@ -1,0 +1,25 @@
+{
+  "selected": "df7afbf2ca77c11a9108d11a7bf4abf66a9f95b339a71c595595c14490861ce6",
+  "source_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+  "rectilinear_comparator": "4b059488486be0fe37214f382beb6cfaedb6db6344327eb7bc42a6f8e912e20f",
+  "both_replays_exact": true,
+  "both_methods_saved_refilled_drc_opens_parity": [
+    0,
+    0,
+    0
+  ],
+  "rect_continuity": "CAM PASS: six Gerber images, 664 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.",
+  "both_registered_drills": 676,
+  "both_registered_issues": 0,
+  "both_fit_objections": [],
+  "full_module_input_sha256": "345cff9ebe01c9bf778234ca0ff8c0e0393abf292c1c7974a1dbd810b9327cd8",
+  "erc_current_counts": {
+    "warning": 41
+  },
+  "paths_sha256_unchanged": "34c5e4c5fec6ca1198046f51c2eb20ac06a4d0a88c552fd8c0f2b70ff4ce22be",
+  "rules_and_project_sha256": {
+    "hardware/tidyboard/tidyboard.kicad_dru": "4550a4527e348400e65b9011c2e6cbca3377e4fafc576d6de4109bc3453d6297",
+    "hardware/tidyboard/tidyboard.kicad_pro": "7930c4f993272309d18b41d0c9596da68644357d82f983a1e5e05ee86f151bf1"
+  },
+  "inspection_cam_archive_sha256": "324fba08f64faa39e0b19b9183599e932790efe23975731db2f481b0da0b0acc"
+}

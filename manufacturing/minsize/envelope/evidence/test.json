@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "frames_deg": [
+    0,
+    90,
+    180,
+    270,
+    23
+  ],
+  "area_mm2": 15249.943503217712,
+  "protected_items": {
+    "conductor / via": 4047,
+    "mounted envelope": 275,
+    "pad / hole": 1117,
+    "printed legend": 997,
+    "mount / driver": 8,
+    "thermal room": 9,
+    "keepout / power": 32
+  },
+  "nonorthogonal_rejection": "pass",
+  "corner_collision": "pass"
+}
