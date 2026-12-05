@@ -18,3 +18,34 @@
 (rule "Argo PCIe data and clock artwork width"
     (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'PCIE_TX*' || A.NetName == 'PCIE_RX*' || A.NetName == 'PCIE_CLK*')")
     (constraint track_width (min 0.142mm) (max 0.142mm)))
+
+# BEGIN qualified-feature process scope
+# See PROCESS-CLOSURE.md; only applicable on this exact six-layer stack.
+(rule "3313: USB / integrated neck widths"
+    (condition "(A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes')) && A.Type != 'Via'")
+    (constraint track_width (min 0.10mm)))
+(rule "3313: reviewed copper spacing"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc' || A.Type == 'Via') && (B.Type == 'Track' || B.Type == 'Arc' || B.Type == 'Via') && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes') || A.memberOfGroup('Argo retained carrier')) && (B.memberOfGroup('USB30-HS') || B.memberOfGroup('USB31-SS') || B.memberOfGroup('SERVICE-OTG') || B.memberOfGroup('Process-reviewed integrated escapes') || B.memberOfGroup('Argo retained carrier'))")
+    (constraint clearance (min 0.10mm)))
+(rule "3313: land to reviewed copper"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('C51') || A.memberOfFootprint('C515') || A.memberOfFootprint('C517') || A.memberOfFootprint('C519') || A.memberOfFootprint('C520') || A.memberOfFootprint('C521') || A.memberOfFootprint('C530') || A.memberOfFootprint('C532') || A.memberOfFootprint('C602') || A.memberOfFootprint('C902') || A.memberOfFootprint('C903') || A.memberOfFootprint('C908') || A.memberOfFootprint('C910') || A.memberOfFootprint('J103') || A.memberOfFootprint('J611') || A.memberOfFootprint('Q903') || A.memberOfFootprint('R46') || A.memberOfFootprint('R48') || A.memberOfFootprint('R511') || A.memberOfFootprint('R513') || A.memberOfFootprint('R514') || A.memberOfFootprint('R515') || A.memberOfFootprint('R519') || A.memberOfFootprint('R531') || A.memberOfFootprint('R902') || A.memberOfFootprint('R905') || A.memberOfFootprint('R910') || A.memberOfFootprint('R911') || A.memberOfFootprint('R916') || A.memberOfFootprint('R918') || A.memberOfFootprint('SW900') || A.memberOfFootprint('U12') || A.memberOfFootprint('U22') || A.memberOfFootprint('U510') || A.memberOfFootprint('U530') || A.memberOfFootprint('U900') || A.memberOfFootprint('U902') || A.memberOfFootprint('U903') || A.memberOfFootprint('U905')) && (B.Type == 'Track' || B.Type == 'Arc' || B.Type == 'Via') && (B.memberOfGroup('USB30-HS') || B.memberOfGroup('USB31-SS') || B.memberOfGroup('SERVICE-OTG') || B.memberOfGroup('Process-reviewed integrated escapes') || B.memberOfGroup('Argo retained carrier'))")
+    (constraint clearance (min 0.10mm)))
+(rule "3313: reviewed mechanical via land"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint via_diameter (min 0.40mm)))
+(rule "3313: reviewed mechanical via tool"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint hole_size (min 0.20mm)))
+(rule "3313: reviewed mechanical via annulus"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint annular_width (min 0.10mm)))
+(rule "3313: J610 routed locator"
+    (condition "(A.memberOfGroup('SERVICE-OTG') || A.memberOfFootprint('J610')) && B.memberOfFootprint('J610')")
+    (constraint edge_clearance (min 0.20mm)))
+(rule "3313: J611 routed locator"
+    (condition "(A.memberOfGroup('USB31-SS') || A.memberOfFootprint('J611')) && B.memberOfFootprint('J611')")
+    (constraint edge_clearance (min 0.20mm)))
+(rule "3313: J611 mechanical hole wall"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J611') && B.memberOfFootprint('J611')")
+    (constraint hole_to_hole (min 0.45mm)))
+# END qualified-feature process scope
