@@ -3419,7 +3419,7 @@
   },
   "J104": {
    "asset": "catalog:C2982547",
-   "height_mm": 1.7143,
+   "height_mm": 1.5,
    "landmarks": [
     [
      "10",
@@ -3434,11 +3434,11 @@
      0.06
     ]
    ],
-   "notes": "Actual TF catalog BREP 714 faces in open shells (NOT a watertight mechanical solid); open card slot, gold fingers, 4 solder tabs. Catalog CAD, not independently authenticated manufacturer STEP.",
+   "notes": "C2982547 is H15 but underlying native STEP title is TF-123-ARP9H17: family CAD, not exact manufacturer geometry. Drawing-corrected Z to actual H15 nominal 1.50; XY of all contacts/stakes unchanged. 714 faces in 10 closed + 1 open shell, not a watertight mechanical model. Open card slot, gold fingers, 4 solder tabs.",
    "offset": [
     0.0859,
     0.3064,
-    0.1334
+    0.11675247
    ],
    "pad_sha256": "1346e865e7b3ddcabfbf518062b36c5a1013aa2116df01db6be8958ec4d64a41",
    "rotate": [
@@ -3449,7 +3449,7 @@
    "scale": [
     1,
     1,
-    1
+    0.87495398
    ]
   },
   "J105": {
@@ -3580,7 +3580,7 @@
   },
   "J401": {
    "asset": "catalog:C160315",
-   "height_mm": 10.3,
+   "height_mm": 10.9,
    "landmarks": [
     [
      "1",
@@ -3595,11 +3595,11 @@
      0.01
     ]
    ],
-   "notes": "2 tin-plated posts at 3.96 mm; catalog shows gold finish; 3.5 mm protrusion. Catalog CAD, not independently authenticated manufacturer STEP.",
+   "notes": "VH family catalog STEP (not authenticated maker geometry). JST VH sheet p3 top entry: 3.96 pitch, main pin 7.7 + wafer 3.2 to seating face = 10.9 high; 14.6 overall = 3.7 tail. Corrected Z only; original key and true XY pin pitch unchanged. Local RGB correction from gold to tin finish per (LF)(SN). Wafer contour/tolerances nominal, not clearance CAD. https://datasheet.lcsc.com/datasheet/pdf/f2527f0a1a0b17e099f1e5ddd7cdf9f3.pdf",
    "offset": [
     0,
     -4.05,
-    2.95
+    3.12392627
    ],
    "pad_sha256": "f42d54377d6a679f7ec62199a4dccab500862e6fb77a9723a24a0f9fdb86ba96",
    "rotate": [
@@ -3610,7 +3610,7 @@
    "scale": [
     1,
     1,
-    1
+    1.05797101
    ]
   },
   "J530": {
@@ -3859,7 +3859,7 @@
    "asset": "catalog:C19171390",
    "height_mm": 0.601,
    "landmarks": [],
-   "notes": "Unpowered LED; catalog package clear lens, not an emitted red light. 0603, cathode pad 1. Catalog CAD, not independently authenticated manufacturer STEP.",
+   "notes": "Unpowered LED; catalog package clear lens, not an emitted red light. YLED0603R LCSC symbol 1=+ (anode to +3V3), 2=- (cathode), unlike KiCad D102. Native/catalog footprint registration; lens is not a polarity certification. Catalog CAD, not independently authenticated manufacturer STEP.",
    "offset": [
     0,
     0,
@@ -6403,7 +6403,7 @@
      0.12
     ]
    ],
-   "notes": "Side actuator; 250gf 031 variant, three signal leads plus two short mounting stakes. Catalog CAD, not independently authenticated manufacturer STEP.",
+   "notes": "Side actuator, three signal leads plus two short mounting stakes. Catalog lists TS35CA-250GF-031, STEP header says 100GF-031: use only as matching TS35CA external housing/pins. Actuation force/internal spring not modeled. Not independently authenticated manufacturer STEP.",
    "offset": [
     0,
     -1.185,
@@ -6539,7 +6539,7 @@
    "asset": "catalog:C19273151",
    "height_mm": 0.601,
    "landmarks": [],
-   "notes": "Unpowered LED; catalog package clear lens, not an emitted green light. 0603, cathode pad 1. Catalog CAD, not independently authenticated manufacturer STEP.",
+   "notes": "Unpowered LED; catalog package clear lens, not an emitted green light. YLED0603G LCSC symbol 1=+ (anode to +3V3), 2=- (cathode), unlike KiCad D102. Native/catalog footprint registration; lens is not a polarity certification. Catalog CAD, not independently authenticated manufacturer STEP.",
    "offset": [
     0,
     0,

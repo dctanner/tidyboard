@@ -13,6 +13,7 @@ if [[ -f "$HOME/.local/share/seeed-kicad-mcp/env.sh" ]]; then source "$HOME/.loc
 [[ $(kicad-cli version) == 10.0.8 ]] || { echo 'requires checked KiCad 10.0.8' >&2; exit 65; }
 export KICAD10_3DMODEL_DIR=${KICAD10_3DMODEL_DIR:-/usr/share/kicad/3dmodels}; args=(); [[ ${FETCH:-0} != 1 ]] || args+=(--fetch)
 python3 "$D/overlay.py" --board "$B" --bom "$BOM" --cm5 "$CM5" --work "$W" --cache "$CACHE" "${args[@]}"
+python3 "$D/polarity.py" --work "$W"
 cadpy(){ env -u PYTHONPATH -u LD_LIBRARY_PATH "$CAD_PYTHON" "$@"; }
 cadpy "$D/sample_contacts.py" --work "$W" --cache "$CACHE" --lib "$KICAD10_3DMODEL_DIR"; python3 "$D/check_contacts.py" --work "$W"
 pre=(); if [[ -n ${TB_KI:-} && $TB_KI != /usr ]]; then pre=(bwrap --bind / / --ro-bind "$TB_KI/lib/x86_64-linux-gnu/kicad/plugins/3d" /usr/lib/x86_64-linux-gnu/kicad/plugins/3d); fi

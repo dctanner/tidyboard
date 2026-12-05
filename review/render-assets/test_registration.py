@@ -11,7 +11,9 @@ def test(board,bom,cm5,work,cache,lib):
     for r in ['CN1','CN2','MODULE1']:
         z=b.FindFootprintByReference(r);z.Flip(c,K.FLIP_DIRECTION_TOP_BOTTOM);z.Rotate(c,K.EDA_ANGLE(37.0,K.DEGREES_T));z.Move(K.VECTOR2I(5450000,-3670000))
     testboard=root/'placement-only.kicad_pcb';require(K.SaveBoard(str(testboard),b),'save');poses,_=run(testboard,bom,cm5,root/'good',cache,lib);require(poses['MODULE1']['side']=='top' and poses['J401']['side']=='bottom','expected face changes');bb=K.LoadBoard(str(testboard));bb.FindFootprintByReference('CN2').Move(K.VECTOR2I(1000000,0));bad=root/'wrong-socket.kicad_pcb';require(K.SaveBoard(str(bad),bb),'save');errs=[]
-    for candidate,table,why in [(bad,bom,'does not mate'),(testboard,root/'bad.csv','BOM changed')]:
+    for candidate,table,why in [(bad,bom,'does not mate'),(testboard,root/'bad.csv','BOM changed'),(root/'wrong-thickness.kicad_pcb',bom,'layer count/thickness')]:
+        if why=='layer count/thickness':
+            other=K.LoadBoard(str(testboard));other.GetDesignSettings().SetBoardThickness(1000000);require(K.SaveBoard(str(candidate),other),'save wrong-thickness fixture')
         if table!=bom:table.write_bytes(bom.read_bytes()+b'\n')
         try:run(candidate,table,cm5,root/'bad',cache,lib)
         except ValueError as e:require(why in str(e),str(e));errs.append(str(e))

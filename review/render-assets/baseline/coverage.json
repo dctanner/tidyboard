@@ -1,9 +1,9 @@
 {
-  "assembled_sha256": "b13aa86588cefaa8367537931b0ff3f1d3b178ff22b6c28c0686e597f6185f07",
-  "lifted_sha256": "aba4eef7cbccc0b9fd5e446f72f500f128773cbe8a63178e04ae3f04fd7d0dc4",
+  "assembled_sha256": "f9cca3e19265cba6fd0f27afd7fd3e116ce03a0737cde73dea966a4a4b3a95c6",
+  "lifted_sha256": "27bec1a116c30a34611592716ee499914ef40124b6a6a9a542abac39288fb9f4",
   "board_sha256": "a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76",
   "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc",
-  "lock_sha256": "ff2acd64f61e1762702b0b364e9a888d54490a3987b2219ffb634f17bc9d3130",
+  "lock_sha256": "cc68f46fb76c32121b04561488d9149125a184c5802b1f930d05826d3ad03a33",
   "model_stripped_pcb_sha256": "08e5cb61881c13cb1ed530831192716aa4af1d1c22006893aab994c8a5c774bd",
   "overlay_edit": "only model clauses differ (verified byte-for-byte after stripping)",
   "fitted_bom": 247,
@@ -52,6 +52,7 @@
   },
   "CM5_stack_mm": 4,
   "trimmed_to220_display_sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+  "tin_vh_display_sha256": "623e037fb90427ea3582ddd7ad4653aa09078902be95bd76bee3535c6486cc66",
   "cm5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
   "cm5_display_change": "one substrate COLOUR_RGB; no geometry, placement or other materials changed",
   "lifted_diagnostic_extra_mm": 24,
@@ -66,5 +67,5 @@
     ]
   },
   "unresolved": [],
-  "per_ref_sha256": "8a42e14de98df9daaf7969ae240c71431127de52c447a4f5148fd422f3cc8331"
+  "per_ref_sha256": "0ffffa9eba4e90afc1fb1a7faa09064d0cd7d9d5e0b924e55aad7db4dbe809fa"
 }
