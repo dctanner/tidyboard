@@ -17,6 +17,13 @@ LAY=[k.F_Cu,k.In1_Cu,k.In2_Cu,k.In3_Cu,k.In4_Cu,k.B_Cu]
 X0,Y0,X1,Y1=125.,154.,140.,172.
 BOX=box(X0,Y0,X1,Y1);RHO=.01724*(1+.00393*60) # 80 C; ohm mm²/m
 
+def register(b):
+ # Rigid translation of the U510 regulator: preserve the same physical crop
+ # relative to its terminal array and reject rotated assemblies needing review.
+ global X0,Y0,X1,Y1,BOX
+ u=b.FindFootprintByReference('U510');assert u.GetOrientationDegrees()==90 and not u.IsFlipped();p=u.GetPosition();dx=p.x/1e6-128;dy=p.y/1e6-157
+ X0,Y0,X1,Y1=125+dx,154+dy,140+dx,172+dy;BOX=box(X0,Y0,X1,Y1)
+
 def geom(poly):
  def ring(q):return [(p.x/1e6,p.y/1e6) for p in q.CPoints()]
  a=[]
@@ -28,6 +35,7 @@ def geom(poly):
  return union_all(a)
 
 def run(b,net,source,dest,h):
+ register(b)
  def point(p):return np.array([p.x,p.y])/1e6
  conduct=[[] for l in LAY];holes=[];vias=[]
  for z in b.Zones():

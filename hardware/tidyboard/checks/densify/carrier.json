@@ -1,0 +1,89 @@
+{
+  "audited_pcie_changed": 133,
+  "hdmi": {
+    "HDMI0_CEC": [
+      "CN2.75",
+      "HDMI1.15"
+    ],
+    "HDMI0_CLK_N": [
+      "CN2.45",
+      "HDMI1.14"
+    ],
+    "HDMI0_CLK_P": [
+      "CN2.44",
+      "HDMI1.12"
+    ],
+    "HDMI0_HOTPLUG": [
+      "CN2.74",
+      "HDMI1.1"
+    ],
+    "HDMI0_SCL": [
+      "CN2.50",
+      "HDMI1.17"
+    ],
+    "HDMI0_SDA": [
+      "CN2.51",
+      "HDMI1.18"
+    ],
+    "HDMI0_TX0_N": [
+      "CN2.42",
+      "HDMI1.11"
+    ],
+    "HDMI0_TX0_P": [
+      "CN2.41",
+      "HDMI1.9"
+    ],
+    "HDMI0_TX1_N": [
+      "CN2.39",
+      "HDMI1.8"
+    ],
+    "HDMI0_TX1_P": [
+      "CN2.38",
+      "HDMI1.6"
+    ],
+    "HDMI0_TX2_N": [
+      "CN2.36",
+      "HDMI1.5"
+    ],
+    "HDMI0_TX2_P": [
+      "CN2.35",
+      "HDMI1.3"
+    ],
+    "HDMI1_CEC": [
+      "CN2.76"
+    ],
+    "HDMI1_CLK_N": [
+      "CN2.33"
+    ],
+    "HDMI1_CLK_P": [
+      "CN2.32"
+    ],
+    "HDMI1_HOTPLUG": [
+      "CN2.79"
+    ],
+    "HDMI1_SCL": [
+      "CN2.77"
+    ],
+    "HDMI1_SDA": [
+      "CN2.78"
+    ],
+    "HDMI1_TX0_N": [
+      "CN2.30"
+    ],
+    "HDMI1_TX0_P": [
+      "CN2.29"
+    ],
+    "HDMI1_TX1_N": [
+      "CN2.27"
+    ],
+    "HDMI1_TX1_P": [
+      "CN2.26"
+    ],
+    "HDMI1_TX2_N": [
+      "CN2.24"
+    ],
+    "HDMI1_TX2_P": [
+      "CN2.23"
+    ]
+  }
+}

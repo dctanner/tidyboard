@@ -6,12 +6,13 @@ from pathlib import Path
 import pcbnew as k
 
 def vec(x,y):return k.VECTOR2I(round(x*1e6),round(y*1e6))
-import os
-DX,DY,FX,FY=[float(os.getenv(k,v)) for k,v in [('DX',-18),('DY',0),('FX',-6),('FY',4)]]
+# Frozen winning pilot. Re-run the native and plotted gates on any alteration.
+DX,DY,FX,FY=-18,0,-6,4
 def delta(p):
     x,y=(a/1e6 for a in p)
     if 222<x<245 and y<143:return vec(-4,0)
     if x>=255 and y>=200:return vec(DX,-26)
+    if (x,y) in [(176,194),(181.08,194)]:return vec(1.7,2.5)
     if (x,y)==(221.75,185.75):return vec(-6,-5)
     if (x,y)==(221.75,193.25):return vec(-6,4.5)
     if (x,y)==(218,196.25):return vec(-6,5)
@@ -23,13 +24,14 @@ def delta(p):
     if x>222:return vec(DX,DY)
     return vec(0,0)
 
-LIFT=float(os.getenv('LIFT','5'))
+LIFT,RIGHT=5,3
 def lift(p,n=''):
     x,y=(a/1e6 for a in p)
-    if n=='/battery/CHARGE_BAT' and (x,y)==(169.737501,175.2375):return vec(1.5,-3.8)
+    if n=='/battery/CHARGE_BAT' and (x,y)==(169.737501,175.2375):return vec(3.3,-5.1)
     if n.startswith('/battery/'):return vec(0,0)
-    if 136.15<y<174.9 and x<=160.9:return vec(0,-LIFT)
-    if y>=174.9 and x<174:return vec(0,-LIFT)
+    if n=='+12V_SERVO' and 138.8<x<140.2 and 137.7<y<139.1:return vec(0,-LIFT)
+    if 136.15<y<174.9 and x<=160.9:return vec(RIGHT,-LIFT)
+    if y>=174.9 and x<174:return vec(RIGHT,-LIFT)
     return vec(0,0)
 def find_path(b,a,c,layer,code,width):
     # Two/three straight trace legs in the probe fanout; reject foreign
@@ -58,10 +60,13 @@ def find_path(b,a,c,layer,code,width):
     raise ValueError(('probe routing blocked',aa,cc))
 
 def run(src,dst):
+    src,dst=Path(src),Path(dst)
+    assert src.resolve()!=dst.resolve() and src.with_suffix('.kicad_pro').is_file()
+    assert hashlib.sha256(src.read_bytes()).hexdigest()=='e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675','requires native d2847e3'
     b=k.LoadBoard(str(src));codes={p.GetNetname():p.GetNetCode() for p in b.GetPads()}
     for f in b.GetFootprints():
         if f.GetReference()=='J201':f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T))
-        p=f.GetPosition();f.Move(delta(p)+lift(p))
+        p=f.GetPosition();f.Move(delta(p)+lift(p,'+12V_SERVO' if f.GetReference()=='TP512' else ''))
     tracks=list(b.GetTracks())
     for t in tracks:
         a,c=t.GetStart(),t.GetEnd();n=t.GetNetname()
@@ -81,21 +86,25 @@ def run(src,dst):
         pts=[a,c] if layer==k.F_Cu else find_path(b,a,c,layer,codes[net],width)
         for i,(p,q) in enumerate(zip(pts,pts[1:])):
             t=k.PCB_TRACK(b);t.SetLayer(layer);t.SetNetCode(codes[net]);t.SetWidth(width);t.SetStart(p);t.SetEnd(q);t.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,f'densify:{layer}:{net}:{i}'))));b.Add(t)
-    reprobe={'55d77a6b-2c42-57ab-ae74-99653874cb63','d11aa470-42c0-50a8-9b85-136332629f02','23cb9818-10e0-5230-b507-4d073e7e60d7','20773f32-58f0-53c7-a46d-0f884a97110c','4531df2d-13ea-52e6-b6bd-c0f1357329a6'}
+    reprobe={'bbb850d6-3112-5e02-9b2e-67205c33a953','aa46d0f9-5e92-4af5-892b-a6b944e26783','a981eccd-9332-5b8f-98e5-ff6eb8c3d263','55d77a6b-2c42-57ab-ae74-99653874cb63','d11aa470-42c0-50a8-9b85-136332629f02','23cb9818-10e0-5230-b507-4d073e7e60d7','20773f32-58f0-53c7-a46d-0f884a97110c','4531df2d-13ea-52e6-b6bd-c0f1357329a6'}
     for t in tracks:
         key=t.m_Uuid.AsString()
         if key not in reprobe:continue
         a,c=(k.VECTOR2I(*p) for p in (t.GetStart(),t.GetEnd()))
-        bends={'4531':[(171,150.8)],'55d7':[(170,147)],'d11a':[(123,145),(114.672,156)],'23cb':[(145.4,129.262),(139,130.4),(136,132.0)],'2077':[(145.4,130.142),(140,131.1)]}
-        pts=[a,*[vec(*p) for p in bends[key[:4]]],c];t.SetEnd(pts[1]);
+        bends={'bbb8':[(141.3,135.3),(137,137)],'aa46':[(182.4,186.5)],'a981':[(178.5,186)],'4531':[(168,160.8),(171,150.8)],'55d7':[(170,147)],'d11a':[(123,145),(114.672,156)],'23cb':[(145.4,129.262),(139,130.4),(136,132.0)],'2077':[(145.4,130.142),(140,131.1)]}
+        pts=[a,*[vec(p[0]+(RIGHT if p[1]>=145 and p[0]<162 else 0),p[1]) for p in bends[key[:4]]],c];t.SetEnd(pts[1]);
         for i,(p,q) in enumerate(zip(pts[1:],pts[2:])):
             u=t.Duplicate();u.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,f'densify:{key}:{i}'))));u.SetStart(p);u.SetEnd(q);b.Add(u)
-    for s in b.GetDrawings():
+    drawings=list(b.GetDrawings())
+    for s in drawings:
         if s.GetLayer()==k.Edge_Cuts:
             a,c=s.GetStart(),s.GetEnd()
+            if a==vec(174.5,207.35) or a==vec(174.5,213.5):
+                b.Remove(s);s.thisown=False;continue
+            if c==vec(174.5,207.35):c=vec(113.5,213.5)
             def edge(p):
                 x,y=(v/1e6 for v in p)
-                return vec(263+DX if x==263 else x,213.5-LIFT if y==213.5 else 206.35 if y==207.35 else 130+min(0,DY) if x>=208.5 and y==130 else y)
+                return vec(263+DX if x==263 else x+RIGHT if x==113.5 else x,205.8 if y>=207.35 else 130+min(0,DY) if x>=208.5 and y==130 else y)
             s.SetStart(edge(a));s.SetEnd(edge(c))
         else:
             p=s.GetPosition();s.Move(delta(p)+lift(p))
@@ -104,7 +113,7 @@ def run(src,dst):
         poly=z.Outline();assert poly.OutlineCount()==1
         bb=z.GetBoundingBox()
         if bb.GetLeft()<174e6 and bb.GetTop()>135.1e6 and bb.GetRight()<175e6:
-            z.Move(vec(0,-LIFT));continue
+            z.Move(vec(RIGHT,-LIFT));continue
         for i,p in enumerate(list(poly.COutline(0).CPoints())):
             if p.x>=260e6:poly.SetVertex(i,p+vec(DX,min(0,DY) if p.y<=130e6 else 0))
     b.BuildConnectivity();k.ZONE_FILLER(b).Fill(b.Zones());assert k.SaveBoard(str(dst),b)

@@ -1,0 +1,14 @@
+{
+  "server": {
+    "name": "kicad-mcp-server",
+    "title": null,
+    "version": "3.4.13",
+    "websiteUrl": null,
+    "icons": null
+  },
+  "tool": "get_pcb_statistics",
+  "native_sha256": "aa0935425bcae73519fb8ec5bc24e602176d626e849bd1265f21ca0e50e81022",
+  "result": [
+    "# PCB Statistics: /home/dctanner/.cache/tidyboard-minsize-A4nFwY/densify/hardware/tidyboard/tidyboard.kicad_pcb\n\n## Board Information\n**Dimensions:** 128.55 x 137.53 mm\n**Copper Layers:** 6\n**Board Thickness:** 1.600 mm\n\n## Elements\n**Footprints:** 275\n**Track Segments:** 3465\n**Vias:** 587\n**Copper Zones:** 50\n**Nets:** 323\n\n## Design Rules\n**Smallest Clearance:** 0.2000 mm\n**Default Track Width:** 0.2000 mm\n**Default Via Size/Drill:** 0.6000 / 0.3000 mm\n**Diff Pair Width/Gap:** 0.2000 / 0.2500 mm"
+  ]
+}
