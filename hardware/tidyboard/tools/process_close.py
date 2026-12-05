@@ -58,7 +58,7 @@ def scope(board,tracks,manifest):
         add(what,f"A.Type == 'Via' && {member('A',groups)}",cons)
     # At the *internal locator cuts* only, never at the outer profile. unary edge
     # constraint is evaluated against the copper item with the edge as B.
-    for ref,name in [('J610','SERVICE-OTG'),('J611','USB31-SS')]:
+    for ref,name in [('J610','SERVICE-OTG')]:
         add(ref+' routed locator', f"(A.memberOfGroup('{name}') || A.memberOfFootprint('{ref}')) && B.memberOfFootprint('{ref}')",'edge_clearance (min 0.20mm)')
     add('J611 mechanical hole wall',"A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J611') && B.memberOfFootprint('J611')",'hole_to_hole (min 0.45mm)')
     return MARK+'\n# See PROCESS-CLOSURE.md; only applicable on this exact six-layer stack.\n'+''.join(rules)+'# END qualified-feature process scope\n'

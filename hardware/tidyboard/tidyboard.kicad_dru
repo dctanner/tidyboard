@@ -42,9 +42,6 @@
 (rule "3313: J610 routed locator"
     (condition "(A.memberOfGroup('SERVICE-OTG') || A.memberOfFootprint('J610')) && B.memberOfFootprint('J610')")
     (constraint edge_clearance (min 0.20mm)))
-(rule "3313: J611 routed locator"
-    (condition "(A.memberOfGroup('USB31-SS') || A.memberOfFootprint('J611')) && B.memberOfFootprint('J611')")
-    (constraint edge_clearance (min 0.20mm)))
 (rule "3313: J611 mechanical hole wall"
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J611') && B.memberOfFootprint('J611')")
     (constraint hole_to_hole (min 0.45mm)))
