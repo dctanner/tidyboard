@@ -1,41 +1,41 @@
 {
-  "board_sha256": "345951ad266a34d98fb2f47025e084010374b8cc6c74cb5d56af69b482245da9",
+  "board_sha256": "c07cac0b5a7af37c4c072f757424fbfe9c8fc4b0b6cf5295829b073b8609ff54",
   "sheet_sha256": {
-    "battery.kicad_sch": "1242f6c0b77c1dfa9f81678fa0652c3c3696e416e0c7819819773fd7b2a95dd0",
-    "cm5.kicad_sch": "fda6a2805ce6f50144bda5564946e96538884d7973b16ab3f0edcb823907206d",
-    "guard.kicad_sch": "eed6c108f0c5f4f21d147b1657b7e2bb5c66f0bb7897b672040f069e786ad0ae",
-    "io.kicad_sch": "03b8171f5054a0c65aed8a556a67d81b735ddb3df6bab5154c47ee53a2a675c1",
+    "battery.kicad_sch": "4e4fdce6344591a3513cb72abad24e4e8148d4acb9389d1ab793b6743d054997",
+    "cm5.kicad_sch": "515b196fe50450eabf344356103d9bb117498fd45cd84c6cfe9a64f4d3a4d26f",
+    "guard.kicad_sch": "29c24126f92c2e8ab3aa8f315a42d6183992b277502d618ec829acceb74d06bc",
+    "io.kicad_sch": "3de4367918bcb58e7993294f0be1aa78ebe745b0ea05a45b03e7b8efc187a758",
     "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
-    "rail5.kicad_sch": "401d793e58bda938e94b140c4f31a57ee50797f53858eba3145efe14756fff20",
+    "rail5.kicad_sch": "0b59f7a577669bec22ab4d96b0f21d5fdf114a0c81e7556b7a749562bffdde27",
     "service.kicad_sch": "7d4500bd1b1566a449316323e3c4d908ad1d3517d5eeac24a6c029adde77d9b6",
     "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
-    "servo12.kicad_sch": "582792451f9e6df458133418bd4a5ee519d2e1594be98938d1af55dd99c9a84a",
+    "servo12.kicad_sch": "97e90076402d6cab3bc9dc4b2d26e38e8bf8bad8f47b3115f518a7caa37efe9e",
     "tidyboard.kicad_sch": "68559bd2ae6999b05c91222a68f2122272ace6ba4b7a7ea77f2aae8762698299",
-    "usb-argo.kicad_sch": "0417a3dd4060f3d5f7ddbde3295e553abe44dd8aac62b2a9673a854baa70a92c",
-    "usb31.kicad_sch": "645d26302c016341a4bb05a6754e22f1caed021cafc08d918a236c0af0b8f902"
+    "usb-argo.kicad_sch": "9b791c95cd8b77c6da3c3be13bedc616fd41728b8eab55e9da7ec54e64fe0a3d",
+    "usb31.kicad_sch": "4ec705e0f90ec3910fda0d22d3cf8e148c15a03c76e728d00e6d7d7de42b2ed6"
   },
-  "selections_sha256": "b7dd7a29ffec79789a79c8eec528f30fdf81e3378bc3b059258f486a48e92583",
-  "catalog_sha256": "9c8f44f78416a43508fc168ebe04a4e4ea868e14045b4740ea84c34c49356bdd",
-  "schematic_refs": 269,
+  "selections_sha256": "8e98fa9335d8916ff989f2978c901ea96335bb7aa7f7622179b0a6a24abf529f",
+  "catalog_sha256": "b7279ce630d310101ff115824647879cc88da6bbeebb49a70183ba2d65db819e",
+  "schematic_refs": 270,
   "board_only": 5,
-  "numbered_land_instances": 1083,
-  "distinct_ref_pads": 1054,
+  "numbered_land_instances": 1085,
+  "distinct_ref_pads": 1056,
   "named_nets": 322,
   "population": {
-    "fit": 246,
+    "fit": 247,
     "DNP": 1,
     "copper only": 22
   },
   "assembly": {
-    "SMT": 227,
+    "SMT": 228,
     "secondary PTH": 15,
     "NO PLACE": 28,
     "SMT+shell PTH": 4
   },
   "side": {
-    "Top": 227,
-    "Bottom": 19
+    "Top": 172,
+    "Bottom": 75
   },
-  "lcsc_matched": 246,
+  "lcsc_matched": 247,
   "result": "engineering reconciliation only; NOT RELEASED"
 }

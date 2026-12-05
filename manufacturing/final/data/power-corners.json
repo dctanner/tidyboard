@@ -98,7 +98,7 @@
     "headroom_W_at9V_9A_5p19V": -0.4692500000000024
   },
   "TO220": {
-    "hole_CAD_mm": 1.1,
+    "hole_CAD_mm": 1.2,
     "lead_max_diagonal_mm": 1.015332457867865,
     "TI_example_hole_mm": 1.2
   }

@@ -2,20 +2,20 @@ ref,cad_value,footprint,manufacturer,mpn,basis,lcsc,needs
 C51,10uF,usb-argo-lib:C0805,Murata Electronics,GRM21BR71A106KE51L,native schematic field,C86038,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C52,10uF,usb-argo-lib:C0805,Murata Electronics,GRM21BR71A106KE51L,native schematic field,C86038,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C53,100uF,usb-argo-lib:CASE-B_3528,Kyocera AVX,TAJB107K006RNJ,engineering selection,C16133,REVIEW rated 6.3V MnO2 on 5V VBUS; approve pulse derating or replace (POWER.md); polarized + on land 1.
-J611,TYPEC-324-BCP24,usb-argo-lib:USB-C-SMD_TYPEC-324-BCP24,XUNPU,TYPEC-324-BCP24,native schematic field,C2835314,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+J611,USB4081-03-A,TidyJoined:USB4081-03-A,Global Connector Technology,USB4081-03-A,joined drawing-specific engineering selection,C7469868,"24 SMT plus four plated shell tabs; USB4081 A1. Not approved: shell fillet/retention at actual finished thickness, POFV, current/SI/availability."
 R46,200kΩ,usb-argo-lib:R0201,YAGEO,RC0201FR-07200KL,native schematic field,C138163,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R47,910kΩ,usb-argo-lib:R0201,YAGEO,RC0201FR-07910KL,native schematic field,C295818,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R48,4.7kΩ,usb-argo-lib:R0201,UNI-ROYAL(Uniroyal Elec),0201WMF4701TEE,native schematic field,C270346,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R51,15k 1%,usb-argo-lib:R0402,Yageo,RC0402FR-0715KL,engineering selection,C114761,"Check tolerance, power/voltage and hot drift for populated network; no generic substitutions."
 U12,AP22653W6-7,usb-argo-lib:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,Diodes Incorporated,AP22653W6-7,native schematic field,C2158037,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 U22,HD3SS3220RNHR,usb-argo-lib:WQFN-30_L4.5-W2.5-P0.4-BL-EP,Texas Instruments,HD3SS3220RNHR,native schematic field,C165155,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-CN1,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,"HOLD: native MPN field is footprint nickname. Six 0.3A-rated feeds cannot be signed off at 5A CM5; require qualified mated pair and permitted loading or revise. Check 3mm stack/pin1."
+CN1,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,HOLD: native MPN field is footprint nickname. Six 0.3A-rated feeds cannot be signed off at 5A CM5; require qualified mated pair and permitted loading or revise. Check 3mm stack/pin1.
 CN2,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,"Native MPN field is footprint nickname. Verify 3.0mm mated stack, mating half, pin 1 and underside assembly."
 LED1,YLED0603R,argo-v2-easyedapro:LED0603-FD,YONGYUTAI,YLED0603R,native schematic field,C19171390,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R29,1kΩ,argo-v2-easyedapro:R0402,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,native schematic field,C11702,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R34,1kΩ,argo-v2-easyedapro:R0402,UNI-ROYAL(Uniroyal Elec),0402WGF1001TCE,native schematic field,C11702,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 SW2,TS-1928-B,argo-v2-easyedapro:KEY-SMD_4P-L2.8-W2.0-P1.20-LS3.0-TL,XKB Connection,TS-1928-B,native schematic field,C1121891,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-SW3,TS35CA 250gf 031,argo-v2-easyedapro:KEY-SMD_TS35CA-100GF-031,SHOU HAN,TS35CA 250gf 031,native schematic field,C39832523,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+SW3,TS35CA 250gf 031,TidyProcess:KEY-SMD_TS35CA-100GF-031,SHOU HAN,TS35CA 250gf 031,native schematic field,C39832523,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 U14,YLED0603G,argo-v2-easyedapro:LED0603-FD,YONGYUTAI,YLED0603G,engineering selection,C19273151,Native MPN field GREEN is not an MPN. Confirm K contact by drawing.
 U16,74LVC1G07SE-7,argo-v2-easyedapro:SC-88A_L2.0-W1.3-P0.65-LS2.1-BL,Diodes Incorporated,74LVC1G07SE-7,native schematic field,C67531,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J610,TYPEC-304J-BCP16,usb-argo-lib:USB-C-SMD_TYPEC-304J-BCP16,XUNPU,TYPEC-304J-BCP16,native schematic field,C2835315,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
@@ -28,7 +28,7 @@ C77,100nF,argo-v2-easyedapro:C0402,YAGEO,CC0402KRX5R8BB104,native schematic fiel
 C78,100nF,argo-v2-easyedapro:C0402,YAGEO,CC0402KRX5R8BB104,native schematic field,C106256,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C81,100nF,argo-v2-easyedapro:C0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,native schematic field,C1525,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C82,100nF,argo-v2-easyedapro:C0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,native schematic field,C1525,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-HDMI1,HDMI-101W,argo-v2-easyedapro:HDMI-SMD_HDMI-101W,XUNPU,HDMI-101W,native schematic field,C720619,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+HDMI1,HDMI-101W,TidyJoined:HDMI-SMD_HDMI-101W,XUNPU,HDMI-101W,native schematic field,C720619,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J102,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,JST,SM04B-SRSS-TB(LF)(SN),native schematic field,C160404,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J103,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,JST,SM04B-SRSS-TB(LF)(SN),native schematic field,C160404,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 J104,TF-123-ARP9H15,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,XUNPU,TF-123-ARP9H15,native schematic field,C2982547,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
@@ -45,7 +45,7 @@ C103,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H473KA61D,engi
 C104,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C105,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C106,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105KA12L,engineering selection,C77083,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
-C107,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric,Taiyo Yuden,GMK325BJ226MM-P,engineering selection,C778721,REJECT single: Taiyo Yuden characteristic p2 shows ~8uF typical at 15.75V vs >=10uF. ECO two parallel locally or qualify a higher effective single; 1.15Arms envelope. Not released.
+C107,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric,Taiyo Yuden,GMK325BJ226MM-P,engineering selection,C778721,"Two fitted: C107 and C117 in parallel, typical ~16uF at 15.75V. Verify life/bias/temp/RMS; not guaranteed."
 C108,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C109,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H473KA61D,engineering selection,C86027,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C110,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71C105KA12D,engineering selection,C97890,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
@@ -69,17 +69,17 @@ D101,SS14,Diode_SMD:D_SMA,Vishay,SS14-E3/61T,engineering selection,C47460,"SMA S
 D102,GREEN / charge,LED_SMD:LED_0805_2012Metric,Lite-On,LTST-C170KGKT,engineering selection,C98221,"Green LED verify pad 1 cathode, forward voltage/current."
 D301,SMAJ15CA bidirectional,Diode_SMD:D_SMA,Vishay,SMAJ15CA-E3/61,engineering selection,C962580,"Bidirectional CA, not unidirectional. Verify coil turnoff stress."
 F201,15 A MINI 0297015,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Keystone,3568,engineering selection,C5249699,PCB-mounted MINI holder ONLY; populate separate 15A MINI fuse before operation. Confirm holder contact drop/temperature.
-J201,AMASS XT60PW-M,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,AMASS,XT60PW-M,engineering selection,C98732,HOLD C98732 linked drawing XT60PW-M30.G.Y.T requires larger holes/slots. Confirm exact tooling and fit before ordering. Pad1 RAW_NEG pad2 RAW_POS.
+J201,AMASS XT60PW-M,TidyJoined:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,AMASS,XT60PW-M,engineering selection,C98732,"Corrected native drill targets; qualify finished-hole/slot tolerance, mating, cable and force."
 J202,B4B-XH-A / cell taps,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,JST,B4B-XH-A(LF)(SN),engineering selection,C144395,"Cell taps: keyed, individually protect leads; verify routing/order."
 J203,B4B-PH-K / dual 103AT,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S(LF)(SN),engineering selection,C131334,2x independent NTCs; separate raw/protected returns. Verify exact key/pitch.
 J401,B2P-VH / 15 V DC,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,JST,B2P-VH(LF)(SN),engineering selection,C160315,"15V isolated adapter only, confirm key and polarity."
 K301,G2RL-1-E DC12,Relay_THT:Relay_SPDT_Omron_G2RL-1-E,Omron,G2RL-1-E-DC12,engineering selection,C58243,"SPDT 16 A DC resistive; pin 11 COM to FUSED, 12 NC RUN, 14 NO charger. Qualify inrush/hot contact."
 L101,IHLP2020CZER3R3M01,Inductor_SMD:L_Vishay_IHLP-2020,Vishay,IHLP2020CZER3R3M01,engineering selection,C553993,3.3uH +/-20%; qualify hot Isat/temp rise at peak and charge loop.
-Q101,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
-Q102,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
-Q201,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
-Q202,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
-Q301,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
+Q101,CSD18535KCS,TidyJoined:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
+Q102,CSD18535KCS,TidyJoined:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
+Q201,CSD18535KCS,TidyJoined:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
+Q202,CSD18535KCS,TidyJoined:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
+Q301,CSD18535KCS,TidyJoined:TO-220-3_Vertical,Texas Instruments,CSD18535KCS,engineering selection,C2859913,Pin1 G/2 D + tab/3 S. Live metal; check hot VGS/Rds/SOA.
 R101,2 Ω pulse,Resistor_SMD:R_2010_5025Metric,Vishay,CRCW20102R00FKEFHP,engineering selection,C4261947,High pulse; qualify single/repetitive adapter hotplug energy and pad heat.
 R102,4.02 k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K02L,engineering selection,C141679,"Check tolerance, power/voltage and hot drift for populated network; no generic substitutions."
 R103,4.02 k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K02L,engineering selection,C141679,"Check tolerance, power/voltage and hot drift for populated network; no generic substitutions."
@@ -120,7 +120,7 @@ R301,82 Ω / 0.5 W,Resistor_SMD:R_2010_5025Metric,Vishay,CRCW201082R0FKEFHP,engi
 U101,BQ24133RGYR,Package_DFN_QFN:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm_ThermalVias,Texas Instruments,BQ24133RGYR,native orderable value,C44478,"Check exact variant, land, pad 1, EP/stencil, temperature and pin functions."
 U201,BQ7791501PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,Texas Instruments,BQ7791501PWR,native orderable value,C2876947,"Check exact variant, land, pad 1, EP/stencil, temperature and pin functions."
 U301,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,Texas Instruments,LM74700QDBVRQ1,native orderable value,C2941042,"Check exact variant, land, pad 1, EP/stencil, temperature and pin functions."
-C500,22u 50V X7R,Capacitor_SMD:C_1210_3225Metric,Samsung Electro-Mechanics,CL32B226KAJNNNE,engineering selection,C309062,"HOLD: 1210 22uF 25V X7R is NOT the CAD 50V rating or 2x max-input recommendation. Reject silent substitution; prefer 50V X7R land ECO in POWER.md."
+C500,22u 50V X7R,Capacitor_SMD:C_2220_5750Metric,TDK,C5750X7R1H226M250KB,joined drawing-specific engineering selection,C3901066,"50V X7R 2220. Qualify biased input capacitance, RMS, ESR and short interconnect."
 C501,22u 16V X7R,Capacitor_SMD:C_1210_3225Metric,Murata,GRM32ER71C226KE18L,engineering selection,C711059,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 F500,10A fast 0451010.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Littelfuse,0451010.MRL,engineering selection,C44479,10 A fast branch fuse; compare time-current & interrupt capacity at pack fault.
 R500,264R 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,PAT0603E2640BST1,engineering selection,C1723227,"264ohm +/-0.1% 0.15W thin film +/-25ppm/K; check availability, module trim accuracy and load regulation."
@@ -141,7 +141,7 @@ C522,1u 50V,Capacitor_SMD:C_0603_1608Metric,Murata,GRT188R61H105ME13D,engineerin
 C523,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,TDK,CGA5L1X7R1H106K160AC,engineering selection,C2167742,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C524,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,TDK,CGA5L1X7R1H106K160AC,engineering selection,C2167742,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C525,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,TDK,CGA5L1X7R1H106K160AC,engineering selection,C2167742,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
-C526,100u 35V EEHZK1V101XP,Capacitor_SMD:CP_Elec_6.3x5.8,Panasonic,EEHZK1V101XP,engineering selection,C454360,"HOLD CAD Z: Panasonic D8 6.3x7.7 +/-0.3 mm NOT 5.8mm; same D/D8 XY terminals; confirm actual stencil, layout and 8.0mm max above PCB."
+C526,100u 35V EEHZK1V101XP,TidyJoined:CP_Elec_6.3x5.8,Panasonic,EEHZK1V101XP,engineering selection,C454360,"D8 7.7 mm nominal STEP now attached, reserve 8.0 mm max. Verify terminal and vent clearance."
 C527,1u 50V,Capacitor_SMD:C_0603_1608Metric,Murata,GRT188R61H105ME13D,engineering selection,C3011671,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C528,100n,Capacitor_SMD:C_0402_1005Metric,TDK,CGA2B3X7R1H104K050BB,engineering selection,C2167391,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C529,4700p,Capacitor_SMD:C_0402_1005Metric,TDK,CGA2B2X7R1H472K050BA,engineering selection,C3834822,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
@@ -167,7 +167,7 @@ C601,100n,Capacitor_SMD:C_0402_1005Metric,TDK,CGA2B3X7R1H104K050BB,engineering s
 C602,100n,Capacitor_SMD:C_0402_1005Metric,TDK,CGA2B3X7R1H104K050BB,engineering selection,C2167391,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C603,100u 10V,Capacitor_SMD:C_1210_3225Metric,Murata,GRM32ER61A107ME20L,engineering selection,C84455,100 uF effective at 5 V; include in module stability/inrush.
 D530,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,STMicroelectronics,USBLC6-2SC6,engineering selection,C2827654,Match TVS polarity/package pinout.
-J530,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,engineering selection,C3020560,"Mixed SMT/PTH shell, confirm edge and pin1/orientations."
+J530,USB4105-GF-A,TidyProcess:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,engineering selection,C3020560,"Mixed SMT/PTH shell, confirm edge and pin1/orientations."
 Q601,2N7002,Package_TO_SOT_SMD:SOT-23,Diodes Incorporated,2N7002-7-F,engineering selection,C85049,"G=1,S=2,D=3; CC attach logic thresholds/powered-off leakage."
 Q602,2N7002,Package_TO_SOT_SMD:SOT-23,Diodes Incorporated,2N7002-7-F,engineering selection,C85049,"G=1,S=2,D=3; CC attach logic thresholds/powered-off leakage."
 R530,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric,Yageo,RL1206FR-070R1L,engineering selection,C364357,0.10ohm 0.25 W min damping; include in ripple/inrush/stability.
@@ -199,7 +199,7 @@ C901,1u 50V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105KA12L,engineerin
 C902,1u 25V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105KA12L,engineering selection,C77083,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C903,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C904,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
-C905,47u 25V X7R,Capacitor_SMD:C_1210_3225Metric,Samwha Capacitor,CS3225X7R476K160NRL,engineering selection,C5440143,"HOLD ECO: 1210 47uF 16V X7R, NOT CAD 25V. Timer node <5.25V; require measured 35..52uF at 0..2.55V all corners, total leakage <=0.30uA, source and approve before populating."
+C905,47u 25V X7R,Capacitor_SMD:C_2220_5750Metric,TDK,C5750X7R1E476M230KB,joined drawing-specific engineering selection,C3836009,"25V X7R 2220. Verify 35–52uF effective, leakage <=0.30uA and timer corners."
 C906,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,engineering selection,C77055,"Check effective capacitance at operating bias, hot/cold and ageing; match land, thickness and termination."
 C907,3.3n C0G,Capacitor_SMD:C_0603_1608Metric,TDK,C1608C0G1H332J080AA,guard section BOM,C3839693,"C0G 3.3 nF 5%, dV/dt programming"
 C908,3.3u 25V X7R,Capacitor_SMD:C_1206_3216Metric,Murata,GRM31CR71E335KA88L,engineering selection,C668366,3.3uF 25V: REQUIRE 2.10–3.65uF effective at 0.6–2.75V over life
@@ -245,3 +245,4 @@ U903,SN74HC74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments,SN74HC74P
 U904,TLV803EA43DBZR,Package_TO_SOT_SMD:SOT-23,Texas Instruments,TLV803EA43DBZR,guard section BOM,C2864501,Exact grade/pinout; substitutes not approved
 U905,TPS259474LRPWR,GuardParts:RPW0010A,Texas Instruments,TPS259474LRPWR,guard section BOM,C2864845,Exact grade/pinout; substitutes not approved
 J101,HC-FPC-05-20-16RLTAG,argo-v2-easyedapro:FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG,HCTL,HC-FPC-05-20-16RLTAG,native schematic field,C19270551,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+C117,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric,Taiyo Yuden,GMK325BJ226MM-P,joined bank: second physical fit,C778721,"Two fitted: C107 and C117 in parallel, typical ~16uF at 15.75V. Verify life/bias/temp/RMS; not guaranteed."

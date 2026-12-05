@@ -35,7 +35,7 @@ class Review(unittest.TestCase):
         self.assertLess(v['servo']['fast_bound_V'],12.6)
         self.assertLess(v['BMS']['UV_V_0to60C'][0],2.8)
         inspect(self.board,self.d/'hole-review.csv');self.assertEqual((self.d/'hole-review.csv').read_bytes(),(HERE/'data/hole-review.csv').read_bytes());
-        c=compare(self.d);self.assertEqual(c['per_assembly_placed'],246);self.assertTrue(c['groups_missing_any_applicable_price']);self.assertEqual(str(unit('1-5:1.50,6-:1.00',5)),'1.50');self.assertEqual(str(unit('1-5:1.50,6-:1.00',6)),'1.00')
+        c=compare(self.d);self.assertEqual(c['per_assembly_placed'],247);self.assertTrue(c['groups_missing_any_applicable_price']);self.assertEqual(str(unit('1-5:1.50,6-:1.00',5)),'1.50');self.assertEqual(str(unit('1-5:1.50,6-:1.00',6)),'1.00')
     def test_orientation_transform(self):
         a={'1':1+2j,'2':3+2j,'3':1+4j};b={k:(4+5j)-1j*z for k,z in a.items()};o,r,e=fit(a,b);self.assertAlmostEqual(abs(o-4-5j),0);self.assertAlmostEqual(abs(r+1j),0);self.assertAlmostEqual(e,0)
         # Noncollinear mirrored clouds must NOT be silently accepted as proper rotations.

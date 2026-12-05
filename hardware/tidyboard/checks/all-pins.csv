@@ -1053,3 +1053,5 @@ guard,U905,6,SERVO_12V_SW,U905,SERVO_12V_SW
 guard,U905,7,G9_SLEW,U905,G9_SLEW
 guard,U905,8,GND,U905,GND
 guard,U905,9,G9_ILM,U905,G9_ILM
+joined-input-bank,C117,1,/battery/PVCC,C117,/battery/PVCC
+joined-input-bank,C117,2,GND,C117,GND

@@ -25,6 +25,8 @@ for m in modules:
  for (r,i),old in sorted(pins(xml(file(m,'sch'))).items()):
   if m=='usb-argo' and r=='J699':continue
   new=mapped(m,old);key=(rr(m,r),i);assert key not in keys and new==schem.get(key),(m,key,new,schem.get(key));keys.add(key);rows.append((m,r,i,old,key[0],new))
+for i in ('1','2'):
+ key='C117',i;assert key not in keys and schem[key]==schem['C107',i] and P[key].GetPosition()==P['C107',i].GetPosition() and fps['C117'].IsFlipped();keys.add(key);rows.append(('joined-input-bank','C117',i,schem[key],'C117',schem[key]))
 assert keys==set(P);table('all-pins.csv',['section','source_ref','pad','source_net','assembled_ref','assembled_pcb_net'],rows)
 cm=list(csv.DictReader((H/'carrier/cm5-pads.csv').open()));assert sorted(int(r['cm5_module_pin']) for r in cm)==list(range(1,201))
 for r in cm:
@@ -45,13 +47,19 @@ def geo(t):return(t.GetClass(),tuple(t.GetLayerSet().Seq()),tuple(t.GetStart()),
 ident=lambda t:t.m_Uuid.AsString();tracks={ident(t):t for t in b.GetTracks()};ret=[];results={}
 from process_redundant import covered,spur
 reviewed=set(json.loads((D/'tools/process_scope.json').read_text())['redundant_candidates']) if any(g.GetName()=='Process-reviewed integrated escapes' for g in b.Groups()) else set()
+from fit_audit import audit_pcie
+from launch_audit import audit
+fit=audit_pcie(k.LoadBoard(str(file('carrier','pcb'))),b);assert len(fit)==133
+terminal,skew=audit(k.LoadBoard(str(file('usb-argo','pcb'))),b);(C/'usb-lengths.json').write_text(json.dumps(skew,indent=2)+'\n')
 for mod in ('carrier','usb-argo'):
  src=k.LoadBoard(str(file(mod,'pcb')));original=k.LoadBoard(str(H.parent/'vendor/argo-v2/KiCad/argo-v2.kicad_pcb'));ids={ident(t):geo(t) for t in original.GetTracks()};n=collections.Counter()
  for t in src.GetTracks():
   u=ident(t);net=t.GetNetname();z=tracks.get(u);ok=z is not None and geo(t)==geo(z) and net==z.GetNetname();vendor=ids.get(u)==geo(t);ret.append((mod,u,net,vendor,ok));n['checked']+=1;n['same']+=ok
   if vendor:n['vendor_same']+=ok
   if net.startswith(('PCIE_','HDMI0_')) or (mod=='usb-argo' and net.startswith(('CTX','CRX','USB30_D','USB31_','USB2_'))):
-   if not ok:
+   if not ok and mod=='carrier' and u in fit:n['fit_audited_0.70mm_move' if z is not None else 'fit_move_then_geometric_coverage']+=1
+   elif not ok and mod=='usb-argo' and u in terminal:n['new_GCT_terminal_not_retained']+=1
+   elif not ok:
     assert z is None and u in reviewed,(mod,u,net)
     if covered(t,[*b.GetPads(),*tracks.values()]):n['critical_covered_by_same_net_copper']+=1
     elif spur(t,list(tracks.values())):n['critical_dead_end_spur_removed']+=1

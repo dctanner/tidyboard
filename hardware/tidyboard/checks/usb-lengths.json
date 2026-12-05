@@ -1,0 +1,42 @@
+[
+  {
+    "legs": [
+      "USB31_TX_P",
+      "CTX1_P",
+      "USB31_TX_N",
+      "CTX1_N"
+    ],
+    "planar_skew_mm": -0.004197,
+    "transitions_each": 3
+  },
+  {
+    "legs": [
+      "USB31_TX_P",
+      "CTX2_N",
+      "USB31_TX_N",
+      "CTX2_P"
+    ],
+    "planar_skew_mm": -1.2e-05,
+    "transitions_each": 3
+  },
+  {
+    "legs": [
+      "USB31_RX_P",
+      "CRX1_N",
+      "USB31_RX_N",
+      "CRX1_P"
+    ],
+    "planar_skew_mm": -1.7e-05,
+    "transitions_each": 1
+  },
+  {
+    "legs": [
+      "USB31_RX_P",
+      "CRX2_N",
+      "USB31_RX_N",
+      "CRX2_P"
+    ],
+    "planar_skew_mm": 0.001528,
+    "transitions_each": 1
+  }
+]
