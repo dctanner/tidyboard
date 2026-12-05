@@ -30,7 +30,8 @@ class Review(unittest.TestCase):
     def test_signed_arithmetic_and_holds(self):
         shutil.copytree(HERE/'data',self.d,dirs_exist_ok=True);v=calc(self.d)
         self.assertAlmostEqual(v['usb']['J530_5V_minus_40mV_trough_V'],4.8025)
-        self.assertLess(v['usb']['J611_5V_minus_40mV_trough_V'],4.75)
+        self.assertAlmostEqual(v['usb']['J611_5V_minus_40mV_trough_V'],4.783)
+        self.assertGreaterEqual(v['usb']['J611_5V_minus_40mV_trough_V'],4.75)
         self.assertGreater(v['converter']['pack_A_5p19V_steady'],9)
         self.assertLess(v['servo']['fast_bound_V'],12.6)
         self.assertLess(v['BMS']['UV_V_0to60C'][0],2.8)

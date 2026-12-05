@@ -24,7 +24,12 @@ rows=[];keys=set()
 for m in modules:
  for (r,i),old in sorted(pins(xml(file(m,'sch'))).items()):
   if m=='usb-argo' and r=='J699':continue
-  new=mapped(m,old);key=(rr(m,r),i);assert key not in keys and new==schem.get(key),(m,key,new,schem.get(key));keys.add(key);rows.append((m,r,i,old,key[0],new))
+  new=mapped(m,old)
+  if (m,r)==('usb-argo','U12'):
+   from host_eco import MAP
+   i=MAP[i][0] # map by pin function, not footprint-pad coincidence
+   if i=='6':assert new=='unconnected-(U12-FAULT#-Pad4)';new='unconnected-(U12-FLT-Pad6)'
+  key=(rr(m,r),i);assert key not in keys and new==schem.get(key),(m,key,new,schem.get(key));keys.add(key);rows.append((m,r,i,old,key[0],new))
 for i in ('1','2'):
  key='C117',i;assert key not in keys and schem[key]==schem['C107',i] and P[key].GetPosition()==P['C107',i].GetPosition() and fps['C117'].IsFlipped();keys.add(key);rows.append(('joined-input-bank','C117',i,schem[key],'C117',schem[key]))
 assert keys==set(P);table('all-pins.csv',['section','source_ref','pad','source_net','assembled_ref','assembled_pcb_net'],rows)
@@ -42,7 +47,7 @@ for row in csv.DictReader((H/'usb-argo/evidence/orientations.tsv').open(),delimi
   a,z=re.fullmatch(r'U22\.(\d+)↔(\d+)',t).groups();same('CN2',cn,('U22',a));same('U22',z,(j,land))
 for j,cc,rc in [('J611','U22',(2,1)),('J530','U530',(11,13))]:
  for side,p in zip('AB',rc):same(j,side+'5',(cc,p))
-same('J610','A5',('R6',1));same('J610','B5',('R7',1));same('J301',1,('Q900',3));same('Q900',2,('TP500',1),('TP510',1));same('TP512',1,('U905',5));same('U905',6,('J800',2));same('J301',2,('J800',1),('U500',3));same('U500',4,*[('CN1',i) for i in range(57,63)],('U530',2),('J102',1),('U12',1));same('CN2',95,('U530',6),('Q601',1));same('CN1',77,('Q902',3));same('CN1',23,('TP906',1));same('CN1',73,('U800',2));same('CN1',75,('U801',4));same('CN1',42,('U800',5),('U801',5));assert fps['J301'].IsDNP();assert [P[r,i].GetNetname() for r,i in [('J301','1'),('TP500','1'),('TP512','1'),('J800','2')]]==['+PACK_PROTECTED','+PACK_RUN','+12V_SERVO','SERVO_12V_SW'];assert {key for key,p in P.items() if p.GetNetname()=='SERVICE_VBUS_ISO'}=={('J610','A4B9'),('J610','B4A9')};table('paths.csv',['from','pin','to','pin','physical_net'],paths)
+same('J610','A5',('R6',1));same('J610','B5',('R7',1));same('J301',1,('Q900',3));same('Q900',2,('TP500',1),('TP510',1));same('TP512',1,('U905',5));same('U905',6,('J800',2));same('J301',2,('J800',1),('U500',3));same('U500',4,*[('CN1',i) for i in range(57,63)],('U530',2),('J102',1),('U12',2));same('CN2',95,('U530',6),('Q601',1));same('CN1',77,('Q902',3));same('CN1',23,('TP906',1));same('CN1',73,('U800',2));same('CN1',75,('U801',4));same('CN1',42,('U800',5),('U801',5));assert fps['J301'].IsDNP();assert [P[r,i].GetNetname() for r,i in [('J301','1'),('TP500','1'),('TP512','1'),('J800','2')]]==['+PACK_PROTECTED','+PACK_RUN','+12V_SERVO','SERVO_12V_SW'];assert {key for key,p in P.items() if p.GetNetname()=='SERVICE_VBUS_ISO'}=={('J610','A4B9'),('J610','B4A9')};table('paths.csv',['from','pin','to','pin','physical_net'],paths)
 def geo(t):return(t.GetClass(),tuple(t.GetLayerSet().Seq()),tuple(t.GetStart()),tuple(t.GetEnd()),tuple(t.GetMid()) if isinstance(t,k.PCB_ARC) else None,(t.GetWidth(k.F_Cu),t.GetDrillValue()) if isinstance(t,k.PCB_VIA) else t.GetWidth())
 ident=lambda t:t.m_Uuid.AsString();tracks={ident(t):t for t in b.GetTracks()};ret=[];results={}
 from process_redundant import covered,spur

@@ -1,5 +1,5 @@
 {
-  "board_sha256": "e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c",
+  "board_sha256": "d073a3b90393e433243a8141e16f0c9387726025f3c1924e06f7155ef8ca4708",
   "sheet_sha256": {
     "battery.kicad_sch": "4e4fdce6344591a3513cb72abad24e4e8148d4acb9389d1ab793b6743d054997",
     "cm5.kicad_sch": "515b196fe50450eabf344356103d9bb117498fd45cd84c6cfe9a64f4d3a4d26f",
@@ -12,10 +12,10 @@
     "servo12.kicad_sch": "97e90076402d6cab3bc9dc4b2d26e38e8bf8bad8f47b3115f518a7caa37efe9e",
     "tidyboard.kicad_sch": "68559bd2ae6999b05c91222a68f2122272ace6ba4b7a7ea77f2aae8762698299",
     "usb-argo.kicad_sch": "9b791c95cd8b77c6da3c3be13bedc616fd41728b8eab55e9da7ec54e64fe0a3d",
-    "usb31.kicad_sch": "4ec705e0f90ec3910fda0d22d3cf8e148c15a03c76e728d00e6d7d7de42b2ed6"
+    "usb31.kicad_sch": "48fe9e3de33ebcfe6770d7679c8978a324cadc7f32a37eeed7ab2603f90faa79"
   },
-  "selections_sha256": "8e98fa9335d8916ff989f2978c901ea96335bb7aa7f7622179b0a6a24abf529f",
-  "catalog_sha256": "b7279ce630d310101ff115824647879cc88da6bbeebb49a70183ba2d65db819e",
+  "selections_sha256": "c32194f083964a4ed88b519718c262e4546a07dcd3bb26209cdde632d3eb06eb",
+  "catalog_sha256": "722cc101e5ea72604616cf5428f989223d202f80e8a8abe9dc56c1ec2f3f350d",
   "schematic_refs": 270,
   "board_only": 5,
   "numbered_land_instances": 1085,

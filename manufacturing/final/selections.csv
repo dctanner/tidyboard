@@ -1,13 +1,13 @@
 ref,cad_value,footprint,manufacturer,mpn,basis,lcsc,needs
 C51,10uF,usb-argo-lib:C0805,Murata Electronics,GRM21BR71A106KE51L,native schematic field,C86038,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 C52,10uF,usb-argo-lib:C0805,Murata Electronics,GRM21BR71A106KE51L,native schematic field,C86038,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-C53,100uF,usb-argo-lib:CASE-B_3528,Kyocera AVX,TAJB107K006RNJ,engineering selection,C16133,REVIEW rated 6.3V MnO2 on 5V VBUS; approve pulse derating or replace (POWER.md); polarized + on land 1.
+C53,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,Panasonic,10TPB220ML,joined drawing-specific engineering selection,C347545,D3L polymer; 176–264uF initial; polarized positive pad 1. Qualify attach surge and discharge including cable.
 J611,USB4081-03-A,TidyJoined:USB4081-03-A,Global Connector Technology,USB4081-03-A,joined drawing-specific engineering selection,C7469868,"24 SMT plus four plated shell tabs; USB4081 A1. Not approved: shell fillet/retention at actual finished thickness, POFV, current/SI/availability."
 R46,200kΩ,usb-argo-lib:R0201,YAGEO,RC0201FR-07200KL,native schematic field,C138163,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R47,910kΩ,usb-argo-lib:R0201,YAGEO,RC0201FR-07910KL,native schematic field,C295818,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 R48,4.7kΩ,usb-argo-lib:R0201,UNI-ROYAL(Uniroyal Elec),0201WMF4701TEE,native schematic field,C270346,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
-R51,15k 1%,usb-argo-lib:R0402,Yageo,RC0402FR-0715KL,engineering selection,C114761,"Check tolerance, power/voltage and hot drift for populated network; no generic substitutions."
-U12,AP22653W6-7,usb-argo-lib:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,Diodes Incorporated,AP22653W6-7,native schematic field,C2158037,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
+R51,604R 0.1%,usb-argo-lib:R0402,Panasonic,ERA-2AEB6040X,native schematic field,C2074775,604 ohm 0.1% 25ppm/C; sets U12 OC. No suffix substitution.
+U12,TPS22950CDDCR,usb-argo-lib:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,Texas Instruments,TPS22950CDDCR,native schematic field,C7587833,DDC0006A active-high auto-retry reverse blocking; do not substitute L (latch-off). Qualify hot leakage and fault transient.
 U22,HD3SS3220RNHR,usb-argo-lib:WQFN-30_L4.5-W2.5-P0.4-BL-EP,Texas Instruments,HD3SS3220RNHR,native schematic field,C165155,"Verify exact orderable suffix, land pattern, polarity and tape orientation."
 CN1,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,HOLD: native MPN field is footprint nickname. Six 0.3A-rated feeds cannot be signed off at 5A CM5; require qualified mated pair and permitted loading or revise. Check 3mm stack/pin1.
 CN2,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,Hirose,DF40HC(3.0)-100DS-0.4V(51),engineering selection,C424649,"Native MPN field is footprint nickname. Verify 3.0mm mated stack, mating half, pin 1 and underside assembly."
