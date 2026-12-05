@@ -1,0 +1,20 @@
+(version 1)
+# JLCPCB JLC06161H-3313; 1 oz outer, 1/2 oz inner. See RETENTION.md.
+# Do not give future routes the inherited fine geometry by default.
+(rule "New routing minimum"
+    (constraint track_width (min 0.20mm)))
+(rule "Argo dense escape routing"
+    (condition "A.memberOfGroup('Argo retained carrier')")
+    (constraint track_width (min 0.10mm)))
+(rule "Argo dense escape spacing"
+    (condition "A.memberOfGroup('Argo retained carrier') && B.memberOfGroup('Argo retained carrier')")
+    (constraint clearance (min 0.10mm)))
+(rule "Surface lands different nets"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
+    (constraint clearance (min 0.15mm)))
+(rule "Argo HDMI TMDS artwork width"
+    (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'HDMI0_TX*' || A.NetName == 'HDMI0_CLK*')")
+    (constraint track_width (min 0.109mm) (max 0.109mm)))
+(rule "Argo PCIe data and clock artwork width"
+    (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'PCIE_TX*' || A.NetName == 'PCIE_RX*' || A.NetName == 'PCIE_CLK*')")
+    (constraint track_width (min 0.142mm) (max 0.142mm)))

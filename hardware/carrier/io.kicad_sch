@@ -3232,7 +3232,7 @@
 					)
 				)
 			)
-			(property "Footprint" "argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR"
+			(property "Footprint" "argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR_SD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8130,7 +8130,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR"
+		(property "Footprint" "argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR_SD"
 			(at 44.45 115.57 0)
 			(hide yes)
 			(show_name no)
