@@ -4,7 +4,7 @@ from dataclasses import dataclass
 class Part:
     ref:str; value:str; fp:str; pins:list; xy:tuple; rot:int=0
 G='GND'; PACK='+PACK_PROTECTED'; V5='+5V_CM5'; V12='+12V_SERVO'; EN='CM5_VBUS_EN'
-P={}; blocks={}; sizes={'rail5':(32,21),'servo12':(39,30),'usbhosts':(48,24)}
+P={}; blocks={}; sizes={'rail5':(32,24),'servo12':(39,30),'usbhosts':(51,24)}
 def put(ref,val,fp,names,nets,xy,rot=0,nums=None):
     assert len(names)==len(nets)
     P[ref]=Part(ref,val,fp,list(zip(map(str,nums or range(1,len(nets)+1)),names,nets)),xy,rot)
@@ -53,5 +53,14 @@ for i,(x,off) in enumerate([(12,0),(36,10)]):
     put('J'+str(n),'USB4105-GF-A','Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal',labs,[G,vb,c1,dp,dm,None,vb,G,G,vb,c2,dp,dm,None,vb,G,G],(x,20),0,nums)
     put('D'+str(n),'USBLC6-2SC6','Package_TO_SOT_SMD:SOT-23-6',['IO1','GND','IO2','IO2','VBUS','IO1'],[dp,G,dm,dm,vb,dp],(x+2.1,11.8),90)
     tp(n,dp,x+5.4,7.7,1);tp(n+1,dm,x+6.9,7.7,1)
-rp(552,'100k',EN,G,22,8);tp(552,EN,22,10,1);tp(553,V5,23.5,3);tp(554,G,23.5,14)
+rp(552,'100k',EN,G,22,8);tp(552,EN,22,10,1);tp(553,V5,22.8,20.5);tp(554,G,23.5,14)
 end('usbhosts')
+# Fine placement after mechanical clearance review. Greedy courtyard relaxation in layout.py
+# may move non-fixed parts slightly; all manual copper anchors use the placed pad centres.
+for block,coords in {
+    'rail5':{'TP500':(2.7,10),'TP501':(16,19),'R500':(23.4,12.1)},
+    'servo12':{'C515':(13.4,14.4),'C521':(22.4,16.6),'C516':(14.8,11.3),'C517':(21.2,11.3),'C510':(4.6,15),'C526':(34.4,12.5),'C514':(17.2,17.0),'C520':(19.3,17.0),'C522':(21.8,18.7),'C518':(24.1,14.2),'C519':(24.8,15.6),'TP512':(36.6,25.5)},
+    'usbhosts':{'D530':(12,11.7),'D540':(36,11.7),'TP530':(10.75,8.25),'TP531':(13.25,8.25),'TP540':(34.75,8.25),'TP541':(37.25,8.25),'C530':(16.8,4.4),'C540':(40.8,4.4),'C531':(2.3,8.9),'C541':(26.3,8.9),'C532':(2.3,13.1),'C542':(26.3,13.1)}
+}.items():
+    for r,xy in coords.items():blocks[block][r].xy=xy
+blocks['rail5']['C501'].rot=-90
