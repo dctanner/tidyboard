@@ -1,0 +1,9 @@
+{
+  "ports": [
+    {"ref": "J530", "datum": "USB4105", "type": "USB"},
+    {"ref": "J540", "datum": "USB4105", "type": "USB"},
+    {"ref": "J201", "datum": "XT60PW-M", "type": "XT60"}
+  ],
+  "reviewed_other_datums": {},
+  "obstacle_polygons_mm": {}
+}
