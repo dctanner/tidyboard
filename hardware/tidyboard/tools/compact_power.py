@@ -18,9 +18,20 @@ def run(board):
  peak=contract['pack_1s_A'];assert math.isclose(peak,I5+Ip+BIAS)
  # Locate the retained Q202 drain return's 2.2-to-6 mm transition by its
  # actual pad datum, not a hard-coded pre-compaction XY coordinate.
- q=pad('Q202.3').GetPosition();qret='@%g,%g'%(q.x/1e6-2,q.y/1e6+1)
- for a,c,n,w,ic,ip in [('Q202.3',qret,'GND',2.2,I,peak),(qret,'J301.2','GND',6,I,peak),('J301','TP900','+PACK_PROTECTED',4.6,I,peak),('J301.2','TP901','GND',4.6,I,peak),('TP902','TP500','+PACK_RUN',3.6,I5,I5),('TP901','TP501','GND',3.6,I5,I5),('TP902','TP510','+PACK_RUN',3.1,Is,Ip),('TP901','TP511','GND',3.1,Is,Ip),('TP512','TP903','+12V_SERVO',2.1,IMOTOR+BLEED,IPULSE+BLEED),('TP904','J800.2','SERVO_12V_SW',2.1,IMOTOR,IPULSE),('TP901','J800.1','GND',2.4,IMOTOR,IPULSE),('TP904','TP803','SERVO_12V_SW',.55,BLEED,BLEED),('TP500','TP902','+PACK_RUN',2.2,I5,I5),('TP502','@140.7,130','+5V',3,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.05,OUTPUT_I5,OUTPUT_I5),('TP502','@140.7,130','+5V',3.6,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.5,OUTPUT_I5,OUTPUT_I5)]:
-    def pos(r):return tuple(round(float(v)*1e6) for v in r[1:].split(',')) if r.startswith('@') else tuple(pad(r).GetPosition())
+ q=pad('Q202.3').GetPosition();ground_tracks=[t for t in b.GetTracks() if t.GetClass()=='PCB_TRACK' and t.GetNetname()=='GND'];ends=lambda t:(tuple(t.GetStart()),tuple(t.GetEnd()));q0=tuple(q);necks=[t for t in ground_tracks if t.GetWidth()==2200000 and q0 in ends(t)];assert len(necks)==1;neck=necks[0];end=next(e for e in ends(neck) if e!=q0);qret='@%.6f,%.6f'%(end[0]/1e6,end[1]/1e6)
+ # An offset broad trace can end *inside* the same plated electrode to clear its neighbour.
+ # Accept only its physical 6mm end cap covering the PTH centre, corroborated by a same-face
+ # copper segment to the pad centre. No series via/zone or invisible waypoint gets credit.
+ jp=pad('J301.2');jcenter=tuple(jp.GetPosition());jl=neck.GetLayer();land={e for t in ground_tracks if t.GetLayer()==jl and t.GetWidth()==6000000 for e in ends(t) if jp.GetEffectiveShape(jl).Collide(k.VECTOR2I(*e),0)};assert len(land)==1;je=land.pop();jret='J301.2'
+ if je!=jcenter:
+    assert math.dist(je,jcenter)<3000000 and any(t.GetLayer()==jl and set(ends(t))=={jcenter,je} and t.GetWidth()>=2100000 for t in ground_tracks);jret='@%.6f,%.6f'%(je[0]/1e6,je[1]/1e6)
+ for a,c,n,w,ic,ip in [('Q202.3',qret,'GND',2.2,I,peak),(qret,jret,'GND',6,I,peak),('J301','TP900','+PACK_PROTECTED',4.6,I,peak),('J301.2','TP901','GND',4.6,I,peak),('TP902','TP500','+PACK_RUN',3.6,I5,I5),('TP901','TP501','GND',3.6,I5,I5),('TP902','TP510','+PACK_RUN',3.1,Is,Ip),('TP901','TP511','GND',3.1,Is,Ip),('TP512','TP903','+12V_SERVO',2.1,IMOTOR+BLEED,IPULSE+BLEED),('TP904','J800.2','SERVO_12V_SW',2.1,IMOTOR,IPULSE),('TP901','J800.1','GND',2.4,IMOTOR,IPULSE),('TP904','TP803','SERVO_12V_SW',.55,BLEED,BLEED),('TP500','TP902','+PACK_RUN',2.2,I5,I5),('TP502','@140.7,130','+5V',3,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.05,OUTPUT_I5,OUTPUT_I5),('TP502','@140.7,130','+5V',3.6,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.5,OUTPUT_I5,OUTPUT_I5)]:
+    def pos(r):
+        if not r.startswith('@'):return tuple(pad(r).GetPosition())
+        x,y=map(float,r[1:].split(','))
+        if n=='+5V': # translation registered against the actual CM5 +5V pad/s, not global coordinates
+            mod=b.FindFootprintByReference('MODULE1');assert mod.GetOrientationDegrees()==90 and mod.IsFlipped();x+=mod.GetPosition().x/1e6-125.616;y+=mod.GetPosition().y/1e6-124.966
+        return round(x*1e6),round(y*1e6)
     start,end=pos(a),pos(c);chains=[]
     for l,thick in zip([k.F_Cu,k.In1_Cu,k.In2_Cu,k.In3_Cu,k.In4_Cu,k.B_Cu],cu.values()):
         adj=collections.defaultdict(list)
@@ -38,7 +49,11 @@ def run(board):
     out.append(dict(start=a,end=c,net=n,layer=k.LayerName(l),length_mm=round(d,3),width_mm=w,thickness_mm=t,R80_mohm=round(r,3),I_A=round(ic,3),drop80_mV=round(ic*r,1),loss80_W=round(ic*ic*r/1000,3),pulse_drop80_mV=round(ip*r,1)))
  fields=[]
  for r in ['TP900','TP901','TP902','TP903','TP904','TP500','TP501','TP502','TP510','TP511','TP512','TP803','TP804']:
-    p=pad(r);group=[v for v in vias if v.GetNetname()==p.GetNetname() and (v.GetPosition()-p.GetPosition()).EuclideanNorm()<=1.45e6];drills=[v.GetDrillValue()/1e6 for v in group];assert drills,r
+    p=pad(r);group=[v for v in vias if v.GetNetname()==p.GetNetname() and (v.GetPosition()-p.GetPosition()).EuclideanNorm()<=1.45e6];drills=[v.GetDrillValue()/1e6 for v in group]
+    if not drills and r=='TP803' and b.FindFootprintByReference(r).IsFlipped():
+        assert p.GetNetname()=='SERVO_12V_SW' and any(w['start']=='TP904' and w['end']==r and w['layer']=='B.Cu' and w['width_mm']==.55 for w in out)
+        fields.append(dict(land=r,n=0,same_face='B.Cu, entire 0.55-mm bias-only path; no series layer transfer or barrel credit'));continue
+    assert drills,r
     # D is assumed finished bore for this what-if. Do not confuse drill-tool
     # diameter with guaranteed finished copper or use N*A as verified sharing.
     R=[rho*1.6/(math.pi*((d/2+.020)**2-(d/2)**2)) for d in drills];fields.append(dict(land=r,n=len(group),drill_mm=sorted(set(drills)),barrel_R80_mohm_20um=round(max(R),3),ideal_bank_mohm=round(1/sum(1/v for v in R),3)))

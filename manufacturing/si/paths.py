@@ -7,7 +7,7 @@ import math,collections,heapq,json,sys
 from pathlib import Path
 import pcbnew as k
 from shapely.geometry import Point, LineString
-B=Path(__file__).resolve().parents[2]/'hardware/tidyboard';b=k.LoadBoard(str(B/'tidyboard.kicad_pcb'));xy=lambda v:tuple(i/1e6 for i in v);HEIGHT={k.F_Cu:0,k.B_Cu:1.5034,k.In2_Cu:.6897};
+B=Path(__file__).resolve().parents[2]/'hardware/tidyboard';src=Path(sys.argv[1]) if len(sys.argv)>1 else B/'tidyboard.kicad_pcb';b=k.LoadBoard(str(src));xy=lambda v:tuple(i/1e6 for i in v);HEIGHT={k.F_Cu:0,k.B_Cu:1.5034,k.In2_Cu:.6897};
 def graph(net):
     g=collections.defaultdict(list);via=[];pads={};segments=[];vertices=set()
     def join(a,b,d,h=0):g[a].append((b,d,h));g[b].append((a,d,h))
@@ -64,4 +64,11 @@ for stem in ['USB2','USB31_D','USB30_D','PCIE_TX','PCIE_RX','PCIE_CLK','HDMI0_CL
     for a,z in zip(pair['P'],pair['N']):
         if stem.startswith('USB'):assert a[1].split('.')[1][0]==z[1].split('.')[1][0]
         rows.append(dict(channel=stem,P=a,N=z,planar_P_minus_N_mm=round(a[2]-z[2],5),vertical_P_minus_N_mm=round(a[3]-z[3],5),length_proxy_skew_mm=round(a[2]+a[3]-z[2]-z[3],5)))
+if '--mux' in sys.argv[2:]:
+    # A switch is not a copper short: measure six distinct P/N spans to/from U22.
+    for stem in ['USB31_TX','USB31_RX','CTX1','CTX2','CRX1','CRX2']:
+        pair=[]
+        for pol in 'PN':
+            p,g=graph(stem+'_'+pol);endpoints=('CN2.','U22.') if stem.startswith('USB31_') else ('U22.','J611.');a,z=([i for i in p if i.startswith(pref)] for pref in endpoints);assert len(a)==len(z)==1;pair.append((a[0],z[0],*route(g,a[0],z[0])))
+        a,z=pair;rows.append(dict(channel=stem,P=a,N=z,planar_P_minus_N_mm=round(a[2]-z[2],5),vertical_P_minus_N_mm=round(a[3]-z[3],5),length_proxy_skew_mm=round(a[2]+a[3]-z[2]-z[3],5)))
 print(json.dumps(rows,indent=2))

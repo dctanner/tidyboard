@@ -27,7 +27,7 @@ def shape(p):
         return LineString(xy).buffer(p.width/2,quad_segs=48)
     poly=p.to_arc_poly();outline=poly.approximate_arcs(.001).outline if any(poly.arc_centers) else poly.outline
     return Polygon(outline).buffer(0)
-def main(cam,source):
+def main(cam,source,partitions=None):
     bypin={(r['assembled_ref'],r['pad']):r['assembled_pcb_net'] for r in csv.DictReader(source.open())};island=[];parents={};pin_islands=collections.defaultdict(set);drilled=[]
     for kind in ('PTH','NPTH'):
         file=next(cam.glob('*-'+kind+'.drl'));drilled.append([shape(p) for o in ExcellonFile.open(file).objects for p in o.to_primitives(MM)])
@@ -61,6 +61,13 @@ def main(cam,source):
     for p,ids in pin_islands.items():
         n=bypin[p]
         for i in ids:nets[n].add(root(i));tags[root(i)].add(n)
+    if partitions is not None:
+        import hashlib,json
+        groups=collections.defaultdict(list)
+        for p,ids in pin_islands.items():
+            for i in {root(i) for i in ids}:groups[i].append(list(p))
+        records=sorted([dict(pins=sorted(p),labels=sorted(tags[i])) for i,p in groups.items()],key=lambda r:r['pins'])
+        partitions.write_text(json.dumps(dict(components=records,film_sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(cam.iterdir()) if f.is_file()}),indent=1)+'\n')
     opens={n:sorted(v) for n,v in nets.items() if len(v)!=1};shorts={i:sorted(v) for i,v in tags.items() if len(v)!=1}
     print(f'{len(drilled[0])} plated and {len(drilled[1])} nonplated hits/slots; {len(nets)} distinct named nets. Geometric opens: {opens}; geometric shorts: {shorts}')
     assert not opens and not shorts,'Plotted artwork connectivity screen failed'
@@ -69,4 +76,4 @@ def main(cam,source):
     # Report all; never group an unlabelled island as ground or bridge it to a named net.
     print(f'CAM PASS: six Gerber images, {len(drilled[0])} plated / {len(drilled[1])} nonplated drill hits/slots. {len(bypin)} numbered pin identities, {len(nets)} distinct nets. Zero geometric open or short on named nets. Unlabelled islands: {len(orphans)}.')
     for i in sorted(orphans):print('  unlabelled area representative bounds (mm):',tuple(round(v,3) for v in island[i].bounds))
-if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]))
+if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None)

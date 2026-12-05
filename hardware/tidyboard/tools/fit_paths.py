@@ -50,7 +50,7 @@ def screen(b,cm5=None):
         # Vertical mated plug overlaps a package in XY need not mean contact in Z.
         # Report conservative lower-board projections explicitly rather than pretending
         # the connector mating-plane and wire-exit heights are known.
-        zone=g[name].buffer(1.,join_style='mitre');vertical[name]={'axis':'+Z','straight_stroke_mm':30,'xy_grip_guard_mm':1,'adjacent_bodies_for_z_review':sorted(n for n,o in g.items() if n!=name and side(n)==top and zone.intersection(o).area>.001)}
+        zone=g[name].buffer(1.,join_style='mitre');vertical[name]={'axis':'-Z' if fs[name].IsFlipped() else '+Z','straight_stroke_mm':30,'xy_grip_guard_mm':1,'adjacent_bodies_for_z_review':sorted(n for n,o in g.items() if n!=name and side(n)==side(name) and zone.intersection(o).area>.001)}
     stack=4.0 if all(fs[r].GetValue()=='10164227-1004A1RLF' for r in ('CN1','CN2')) else 3.0
     underside={'revision':'CM5R5 only','stack_nominal_mm':stack,'xy_guard_mm':.2,'z_stack_allowance_mm':.2,'cm5_bounds_loaded':cm5 is not None}
     if cm5 is not None:

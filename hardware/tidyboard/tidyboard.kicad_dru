@@ -46,3 +46,6 @@
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J611') && B.memberOfFootprint('J611')")
     (constraint hole_to_hole (min 0.45mm)))
 # END qualified-feature process scope
+
+(rule "3313 north perimeter USB coupons" (condition "A.memberOfGroup('North J611 coupon 0142')") (constraint track_width (min 0.142mm) (max 0.142mm)))
+(rule "3313 north paired conductor spacing" (condition "(A.memberOfGroup('North J611 coupon 0142') || B.memberOfGroup('North J611 coupon 0142')) && A.isCoupledDiffPair()") (constraint clearance (min 0.150mm)))

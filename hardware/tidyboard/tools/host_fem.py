@@ -15,7 +15,7 @@ def polys(geom):
         for g in geom.geoms:yield from polys(g)
 
 def assemble(d,area):
-    rows=[];cols=[];vals=[];term={};base=0;nd={};roi=box(113,68,178,163)
+    rows=[];cols=[];vals=[];term={};base=0;nd={};roi=box(*d.get('roi_mm',(113,68,178,163))) # optional explicit moved-port domain; legacy board unchanged
     def stamp(a,b,g):rows.extend([a,b,a,b]);cols.extend([a,b,b,a]);vals.extend([g,g,-g,-g])
     for key,items in d['planes'].items():
         net,layer=key.split(':');layer=int(layer);th=d['thickness'][layer]
