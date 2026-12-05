@@ -7,9 +7,9 @@ import pcbnew as k
 D=Path(__file__).resolve().parents[1]; H=D.parent; W=D/'.work'; W.mkdir(exist_ok=True)
 modules={'carrier':H/'carrier','battery':H/'battery','rail5':H/'outputs/rail5','servo12':H/'outputs/servo12','usbhosts':H/'outputs/usbhosts','servo':H/'servo'}
 # Transform x,y by rotation about (0,0), then translate, in mm.
-placements={'carrier':(-82.116,-30.466,0),'usbhosts':(91,58,180),'rail5':(87,14,0),'servo12':(120,9,0),'servo':(-38,18,0),'battery':(59,3,0)}
+placements={'carrier':(-82.116,-30.466,0),'usbhosts':(91,58,180),'rail5':(120,33,180),'servo12':(120,7,0),'servo':(-38,18,0),'battery':(59,3,0)}
 # One stepped board. USB cables enter from north, HDMI from west. Leave open bay for guard.
-outline=[(40,34),(86,34),(86,13),(119,13),(119,8),(200,8),(200,119),(40,119)]
+outline=[(40,34),(86,34),(86,6),(200,6),(200,119),(40,119)]
 net_equiv={'rail5':{'+PACK_PROTECTED':'+PACK_RUN','+5V_CM5':'+5V'},'servo12':{'+PACK_PROTECTED':'+PACK_RUN'},'usbhosts':{'+5V_CM5':'+5V','CM5_VBUS_EN':'VBUS_EN'},'servo':{'HOST_3V3':'+3V3','UART_SERVO_TX':'GPIO14','UART_SERVO_RX':'GPIO15','SERVO_12V_SW':'SERVO_12V_SW','GND':'GND'}}
 def uid(s): return str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/integration/1/'+s))
 def symid(n):return val(kid(n,'uuid')[1])
@@ -59,6 +59,8 @@ def schematic():
                 if a[0]=='label':a[0]='global_label';a.insert(2,['shape','bidirectional'])
             if a[0]=='symbol' and m=='servo' and val(kid(a,'lib_id')[1]) in ('Servo:HostTxLand','Servo:PowerLand'):
                 kid(a,'lib_id')[1]=q('Servo:Land') # actual upstream drivers in parent
+        for a in walk(sch):
+            if a[0]=='uuid':a[1]=q(uid(m+':sch:'+val(a[1])))
         save(D/(m+'.kicad_sch'),sch)
     root.append(parse(f'(text "TIDYBOARD  /  integrated engineering draft\\nGuard not populated: battery and motor feeds isolated. See README before editing." (at 25 20 0)(effects(font(size 2 2))(justify left))(uuid "{uid("title")}"))'));save(D/'tidyboard.kicad_sch',root)
     for table in ('sym-lib-table','fp-lib-table'):
@@ -73,7 +75,7 @@ def schematic():
     pro=json.loads(file('carrier','pro').read_text());pro['meta']['filename']='tidyboard.kicad_pro';pro['sheets']=[[rootid,'Root']]+[[symid(s),val(prop(s,'Sheetname')[2])] for s in kids(root,'sheet')];(D/'tidyboard.kicad_pro').write_text(json.dumps(pro,indent=2)+'\n')
 
 def board():
-    parts=[];base=None
+    parts=[];base=None;seen=set()
     for m,src in modules.items():
         b=k.LoadBoard(str(file(m,'pcb')));dx,dy,rot=placements[m];offset=k.VECTOR2I(k.FromMM(dx),k.FromMM(dy))
         for i in [*b.GetFootprints(),*b.GetDrawings(),*b.GetTracks(),*b.Zones()]:
@@ -84,7 +86,8 @@ def board():
         for a in doc[1:]:
             if a[0] not in ('footprint','segment','arc','via','zone','gr_line','gr_arc','gr_rect','gr_text','gr_poly','gr_circle'):continue
             if a[0].startswith('gr_'):
-                if kid(a,'layer')[1]==q('Edge.Cuts') or m!='carrier':continue
+                if kid(a,'layer')[1]!=q('Dwgs.User') or m!='carrier':continue # strip old standalone mask openings/logos, esp. across former edge
+            if a[0]=='via' and a[1]=='buried' and kid(a,'layers')[1:]==[q('F.Cu'),q('B.Cu')]:a.pop(1)
             if a[0]=='zone':
                 a[:]=[v for v in a if not isinstance(v,list) or v[0] not in ('filled_polygon','fill_segments','filled_areas_thickness')];ly=kid(a,'layer')[1];n=val(kid(a,'net')[1]);
                 if m=='carrier': # Old overhanging planes were cropped by the old frame. Constrain them explicitly.
@@ -92,7 +95,7 @@ def board():
                 if n=='GND' and ly in (q('In1.Cu'),q('In4.Cu')) and m!='battery':continue
             if a[0]=='footprint' and m!='carrier':
                 r=prop(a,'Reference');r[2]=q(rr(m,val(r[2])));
-                for pth in kids(a,'path'):pth[1]=q('/'+uid('sheet:'+m)+val(pth[1]))
+                for pth in kids(a,'path'):pth[1]=q('/'+uid('sheet:'+m)+'/'+uid(m+':sch:'+val(pth[1]).split('/')[-1]))
                 if kids(a,'path'):
                     a[:]=[v for v in a if not isinstance(v,list) or v[0] not in ('sheetname','sheetfile')];a.extend([['sheetname',q(m)],['sheetfile',q(m+'.kicad_sch')]])
             for v in walk(a):
@@ -101,10 +104,26 @@ def board():
                     lm={'In1.Cu':'In2.Cu','In2.Cu':'In3.Cu'} if m=='battery' else {'In2.Cu':'In3.Cu'}
                     for j in range(1,len(v)):
                         if isinstance(v[j],str) and val(v[j]) in lm:v[j]=q(lm[val(v[j])])
+            for v in walk(a):
+                if v[0]!='uuid':continue
+                old=val(v[1]);tag=old
+                if tag in seen:
+                    ctx=prop(a,'Reference')[2] if a[0]=='footprint' else str(len(parts));tag=uid(m+':pcb:'+ctx+':'+old);assert tag not in seen;v[1]=q(tag)
+                seen.add(tag)
             parts.append(a)
+    setup=kid(base,'setup');setup[:]=[v for v in setup if not isinstance(v,list) or v[0]!='stackup'];stack=copy.deepcopy(kid(kid(load(file('battery','pcb')),'setup'),'stackup'));s=kids(stack,'layer');stack.remove(s[7]);stack.remove(s[8]);stack.remove(s[9]);idx=stack.index(s[10]);stack[idx:idx]=[copy.deepcopy(t) for t in [s[7],s[8],s[7],s[6],s[7],s[8],s[9]]];die=0;cu=0
+    for v in kids(stack,'layer'):
+        if kid(v,'type')[1] in ('"core"','"prepreg"'):
+            die+=1;v[1]=q('dielectric '+str(die));kid(v,'type')[1]=q('prepreg' if die%2 else 'core');kid(v,'thickness')[1]=str([.105,.19,.73,.19,.105][die-1])
+        elif kid(v,'type')[1]==q('copper'):
+            v[1]=q(['F.Cu','In1.Cu','In2.Cu','In3.Cu','In4.Cu','B.Cu'][cu]);kid(v,'thickness')[1]='0.07' if cu in (0,5) else '0.035';cu+=1
+    assert (die,cu)==(5,6);setup.insert(1,stack)
     for i,(a,b) in enumerate(zip(outline,outline[1:]+outline[:1])):parts.append(parse(f'(gr_line(start {a[0]} {a[1]})(end {b[0]} {b[1]})(stroke(width 0.05)(type solid))(layer "Edge.Cuts")(uuid "{uid("edge:"+str(i))}"))'))
+    # Wide L4 distribution neck joins existing local 5 V islands, without crossing battery input or the unsafe side of either guard.
+    bridge=[(88.7,28),(98,28),(98,34),(91,41),(91,62),(64,62),(64,54),(85,54),(85,36),(88.7,32.3)]
+    parts.append(parse(f'(zone(net "+5V")(layer "In3.Cu")(priority 50)(uuid "{uid("5vbridge")}")(hatch edge 0.5)(connect_pads yes(clearance 0.22))(min_thickness 0.18)(fill yes(thermal_gap 0.3)(thermal_bridge_width 0.35))(polygon(pts '+''.join(f'(xy {x} {y})' for x,y in bridge)+')))'))
     for layer in ('In1.Cu','In4.Cu'):
         # Wrap the entire board; clearances around all non-GND pads/vias are applied by the native filler.
         parts.append(parse(f'(zone(net "GND")(layer "{layer}")(uuid "{uid(layer)}")(hatch edge 0.5)(connect_pads yes(clearance 0.22))(min_thickness 0.18)(fill yes(thermal_gap 0.3)(thermal_bridge_width 0.35))(polygon(pts '+''.join(f'(xy {x} {y})' for x,y in outline)+')))'))
-    p=D/'tidyboard.kicad_pcb';save(p,base+parts);b=k.LoadBoard(str(p));from routes import join;join(b);b.BuildConnectivity();k.ZONE_FILLER(b).Fill(b.Zones());k.SaveBoard(str(p),b)
+    p=D/'tidyboard.kicad_pcb';save(p,base+parts);b=k.LoadBoard(str(p));from routes import join;join(b);b.BuildConnectivity();k.ZONE_FILLER(b).Fill(b.Zones());assert k.SaveBoard(str(p),b),'Cannot save filled/routed PCB'
 if __name__=='__main__':schematic();board()
