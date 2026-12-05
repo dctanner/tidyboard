@@ -1,0 +1,7 @@
+*.kicad_prl
+*.kicad_pcb-bak
+*-backups/
+~*
+*.lck
+*.kicad_pcb_pro
+fp-info-cache
