@@ -1,0 +1,16 @@
+Reference,Qty,Manufacturer,MPN or selection,Package,Notes
+U800,1,Texas Instruments,SN74LVC1G07DBVR,SOT-23-5,Noninverting open drain; not push-pull
+U801,1,Texas Instruments,SN74LVC1G17DBVR,SOT-23-5,5.5V-input Schmitt; not an inverter
+U802,1,Texas Instruments,TLV76033DBZR,SOT-23,Pin 1 OUT; 2 IN; 3 GND. 3V3 bias only
+D800,1,Diodes Inc,BAT54WS-7-F,SOD-323,Pin 1 cathode at BIAS_K
+D801,1,Texas Instruments,TPD1E05U06DYAR,SOD-523,Pin 1 signal; 2 ground. External data ESD only
+J800,1,Molex,22-03-5035 (5267-03A),2.50 mm SPOX vertical,Qualify actual 3-way keyed mate contacts and cable
+R800,1,Yageo,RC0603FR-0747KL,0603,47k 1 percent; TX idle pull-up
+R801,1,Yageo,RC0603FR-0710RL,0603,10R 1 percent; series damping not current protection
+R802,1,Yageo,RC0603FR-071KL,0603,1k 1 percent; bus bias impedance
+R803,1,Yageo,RC0603FR-072K7L,0603,2.7k 1 percent; min load and discharge
+R804,1,Yageo,RC0603FR-07100KL,0603,100k 1 percent; defined bus with bias off
+C800 C801,2,Murata,GRM188R71C104KA01D,0603,100nF 16V X7R logic bypass
+C802,1,Murata,GRM21BR71H105KA12L,0805,1uF 50V X7R; verify effective capacitance at rail
+C803,1,Murata,GRM188R71C105KA12D,0603,1uF 16V X7R; require effective >=0.1uF
+TP800 TP801 TP802 TP803 TP804,5,PCB copper only,DO NOT POPULATE,1mm or 2.5mm round copper,Carrier integration/test lands; not wire power terminals
