@@ -59,29 +59,31 @@ def find_path(b,a,c,layer,code,width):
             if clear(p,q):return [a,k.VECTOR2I(*p),k.VECTOR2I(*q),c]
     raise ValueError(('probe routing blocked',aa,cc))
 
-def run(src,dst):
+def run(src,dst,packed=False):
     src,dst=Path(src),Path(dst)
     assert src.resolve()!=dst.resolve() and src.with_suffix('.kicad_pro').is_file()
-    assert hashlib.sha256(src.read_bytes()).hexdigest()=='e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675','requires native d2847e3'
+    assert hashlib.sha256(src.read_bytes()).hexdigest()==('09377850a92975ce88c9984c65c653c8288bc625ca8de2f8a652eb10bf9de452' if packed else 'e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675')
+    # Apply only densification west of the independently routed protection/charger seam.
+    move=lambda p: (vec(1.7,2.5) if tuple(p) in [(176000000,194000000),(181080000,194000000)] else vec(0,0)) if packed else delta(p)
     b=k.LoadBoard(str(src));codes={p.GetNetname():p.GetNetCode() for p in b.GetPads()}
     for f in b.GetFootprints():
-        if f.GetReference()=='J201':f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T))
-        p=f.GetPosition();f.Move(delta(p)+lift(p,'+12V_SERVO' if f.GetReference()=='TP512' else ''))
+        if not packed and f.GetReference()=='J201':f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T))
+        p=f.GetPosition();f.Move(move(p)+lift(p,'+12V_SERVO' if f.GetReference()=='TP512' else ''))
     tracks=list(b.GetTracks())
     for t in tracks:
         a,c=t.GetStart(),t.GetEnd();n=t.GetNetname()
-        if n=='/battery/RAW_NEG' and t.GetLayer()==k.F_Cu and max(a.y,c.y)>=190e6 and min(a.x,c.x)>240e6:
+        if not packed and n=='/battery/RAW_NEG' and t.GetLayer()==k.F_Cu and max(a.y,c.y)>=190e6 and min(a.x,c.x)>240e6:
             b.Remove(t);t.thisown=False;continue
-        if t.GetLayer()==k.In2_Cu and a.x>222e6 and max(a.y,c.y)<161e6 and (n in ('GND','/battery/TS_BMS') or n=='/battery/RAW_NEG' and max(a.x,c.x)<236e6):
+        if not packed and t.GetLayer()==k.In2_Cu and a.x>222e6 and max(a.y,c.y)<161e6 and (n in ('GND','/battery/TS_BMS') or n=='/battery/RAW_NEG' and max(a.x,c.x)<236e6):
             b.Remove(t);t.thisown=False;continue
-        a,c=t.GetStart(),t.GetEnd();d,e=delta(a)+lift(a,n),delta(c)+lift(c,n)
+        a,c=t.GetStart(),t.GetEnd();d,e=move(a)+lift(a,n),move(c)+lift(c,n)
         if d==e:t.Move(d)
         else:
             assert t.GetClass()=='PCB_TRACK';t.SetStart(a+d);t.SetEnd(c+e)
     # J203 is a low-current probe/thermistor socket. Re-land its three
     # severed branches to their original BMS vias, never to a remote return.
     import uuid
-    for net,start,end,layer in [('/battery/RAW_NEG',(243,191),(244,186.9625),k.F_Cu),('GND',(232,138),(235.175,158),k.In4_Cu),('/battery/TS_BMS',(230,138),(233.175,153),k.In1_Cu),('/battery/RAW_NEG',(228,138),(235.175,155),k.In4_Cu)]:
+    for net,start,end,layer in [] if packed else [('/battery/RAW_NEG',(243,191),(244,186.9625),k.F_Cu),('GND',(232,138),(235.175,158),k.In4_Cu),('/battery/TS_BMS',(230,138),(233.175,153),k.In1_Cu),('/battery/RAW_NEG',(228,138),(235.175,155),k.In4_Cu)]:
         a=vec(*start);c=vec(*end);a+=delta(a);c+=delta(c);width=3500000 if layer==k.F_Cu else 250000
         pts=[a,c] if layer==k.F_Cu else find_path(b,a,c,layer,codes[net],width)
         for i,(p,q) in enumerate(zip(pts,pts[1:])):
@@ -99,23 +101,24 @@ def run(src,dst):
     for s in drawings:
         if s.GetLayer()==k.Edge_Cuts:
             a,c=s.GetStart(),s.GetEnd()
-            if a==vec(174.5,207.35) or a==vec(174.5,213.5):
+            if a==vec(174.5,207.35) or a==vec(174.5,210.25 if packed else 213.5):
                 b.Remove(s);s.thisown=False;continue
             if c==vec(174.5,207.35):c=vec(113.5,213.5)
             def edge(p):
                 x,y=(v/1e6 for v in p)
+                if packed:return vec(x+RIGHT if x==113.5 else x,207.35 if y>=207.35 else y)
                 return vec(263+DX if x==263 else x+RIGHT if x==113.5 else x,205.8 if y>=207.35 else 130+min(0,DY) if x>=208.5 and y==130 else y)
             s.SetStart(edge(a));s.SetEnd(edge(c))
         else:
-            p=s.GetPosition();s.Move(delta(p)+lift(p))
-            if s.GetClass()=='PCB_TEXT' and s.GetText().startswith('J401 CHG'):s.Move(vec(-1,-.8))
+            p=s.GetPosition();s.Move(move(p)+lift(p))
+            if not packed and s.GetClass()=='PCB_TEXT' and s.GetText().startswith('J401 CHG'):s.Move(vec(-1,-.8))
     for z in b.Zones():
         poly=z.Outline();assert poly.OutlineCount()==1
         bb=z.GetBoundingBox()
         if bb.GetLeft()<174e6 and bb.GetTop()>135.1e6 and bb.GetRight()<175e6:
             z.Move(vec(RIGHT,-LIFT));continue
         for i,p in enumerate(list(poly.COutline(0).CPoints())):
-            if p.x>=260e6:poly.SetVertex(i,p+vec(DX,min(0,DY) if p.y<=130e6 else 0))
+            if not packed and p.x>=260e6:poly.SetVertex(i,p+vec(DX,min(0,DY) if p.y<=130e6 else 0))
     b.BuildConnectivity();k.ZONE_FILLER(b).Fill(b.Zones());assert k.SaveBoard(str(dst),b)
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);a=ap.parse_args();run(a.src,a.dst)
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);ap.add_argument('--packed',action='store_true');a=ap.parse_args();run(a.src,a.dst,a.packed)

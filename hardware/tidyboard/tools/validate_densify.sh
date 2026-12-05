@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../../.."; source "$HOME/.local/share/seeed-kicad-mcp/env.sh"
 W=$(realpath -m "${1:?fresh disk scratch}"); bounds=$(realpath "${2:?private measured CM5R5 bounds}"); [[ ! -e $W/cam ]]; mkdir -p "$W"; export TMPDIR="$W" PYTHONDONTWRITEBYTECODE=1
-H=hardware/tidyboard; T=$H/tools; O=$H/checks/densify; B=$H/tidyboard.kicad_pcb; mkdir -p "$O"
+H=hardware/tidyboard; T=$H/tools; O=${EVIDENCE:-$H/checks/densify}; B=$H/tidyboard.kicad_pcb; mkdir -p "$O"
 python3 -c 'import shapely,gerbonara;assert shapely.__version__=="2.2.0" and gerbonara.__version__=="1.6.3"'
 kicad-cli version
 for mode in saved refill; do opts=(); [[ $mode == saved ]] || opts+=(--refill-zones); kicad-cli pcb drc "${opts[@]}" --severity-all --schematic-parity --exit-code-violations --format json -o "$O/drc-$mode.json" "$B"; done

@@ -1,0 +1,48 @@
+{
+  "native_sha256": "506e8442a2ce5033b980297f614b025a9dda6b895bb0f9e788cc46e3f17ea401",
+  "copper_thickness_fraction": 0.8,
+  "min_hypothetical_barrel_wall_um": 15,
+  "Cu_degC": 80,
+  "results": [
+    {
+      "net": "+PACK_RUN",
+      "terminals": [
+        "TP510.1",
+        "U510.7"
+      ],
+      "h_mm": 0.075,
+      "connected_cells": 45524,
+      "R80_mohm": 28.454097125273982
+    },
+    {
+      "net": "GND",
+      "terminals": [
+        "TP511.1",
+        "U510.9"
+      ],
+      "h_mm": 0.075,
+      "connected_cells": 139667,
+      "R80_mohm": 8.147639858503794
+    },
+    {
+      "net": "+PACK_RUN",
+      "terminals": [
+        "TP510.1",
+        "U510.7"
+      ],
+      "h_mm": 0.05,
+      "connected_cells": 105825,
+      "R80_mohm": 26.91867093442194
+    },
+    {
+      "net": "GND",
+      "terminals": [
+        "TP511.1",
+        "U510.9"
+      ],
+      "h_mm": 0.05,
+      "connected_cells": 319722,
+      "R80_mohm": 7.79613657717906
+    }
+  ]
+}
