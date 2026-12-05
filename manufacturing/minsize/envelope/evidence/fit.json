@@ -1,0 +1,573 @@
+{
+  "paths": {
+    "J530": {
+      "mouth": [
+        150.0,
+        68.325
+      ],
+      "width": 16,
+      "axial": 35,
+      "grip_total_width": 22,
+      "polygon": [
+        [
+          161.0,
+          67.725
+        ],
+        [
+          139.0,
+          67.725
+        ],
+        [
+          139.0,
+          33.325
+        ],
+        [
+          161.0,
+          33.325
+        ]
+      ],
+      "intersect": []
+    },
+    "J610": {
+      "mouth": [
+        120.9155,
+        116.985
+      ],
+      "width": 16,
+      "axial": 35,
+      "grip_total_width": 22,
+      "polygon": [
+        [
+          120.3155,
+          105.985
+        ],
+        [
+          120.3155,
+          127.985
+        ],
+        [
+          85.91550000000001,
+          127.985
+        ],
+        [
+          85.91550000000001,
+          105.985
+        ]
+      ],
+      "intersect": []
+    },
+    "J611": {
+      "mouth": [
+        178.06,
+        100.832
+      ],
+      "width": 16,
+      "axial": 35,
+      "grip_total_width": 22,
+      "polygon": [
+        [
+          178.66,
+          111.832
+        ],
+        [
+          178.66,
+          89.832
+        ],
+        [
+          213.06,
+          89.832
+        ],
+        [
+          213.06,
+          111.832
+        ]
+      ],
+      "intersect": []
+    },
+    "J201": {
+      "mouth": [
+        239.4,
+        207.35
+      ],
+      "width": 24,
+      "axial": 45,
+      "grip_total_width": 30,
+      "polygon": [
+        [
+          254.4,
+          207.95
+        ],
+        [
+          224.4,
+          207.95
+        ],
+        [
+          224.4,
+          252.35
+        ],
+        [
+          254.4,
+          252.35
+        ]
+      ],
+      "intersect": []
+    },
+    "HDMI1": {
+      "mouth": [
+        121.21,
+        99.078
+      ],
+      "width": 12,
+      "axial": 35,
+      "grip_total_width": 18,
+      "polygon": [
+        [
+          120.61,
+          90.078
+        ],
+        [
+          120.61,
+          108.078
+        ],
+        [
+          86.21,
+          108.078
+        ],
+        [
+          86.21,
+          90.078
+        ]
+      ],
+      "intersect": []
+    },
+    "J101": {
+      "mouth": [
+        165.553,
+        89.464
+      ],
+      "width": 8.57,
+      "axial": 39,
+      "grip_total_width": 9.57,
+      "polygon": [
+        [
+          160.768,
+          88.864
+        ],
+        [
+          170.338,
+          88.864
+        ],
+        [
+          170.338,
+          50.464
+        ],
+        [
+          160.768,
+          50.464
+        ]
+      ],
+      "intersect": []
+    },
+    "J104": {
+      "mouth": [
+        131.4365,
+        107.46
+      ],
+      "width": 11.4,
+      "axial": 25,
+      "grip_total_width": 13.4,
+      "polygon": [
+        [
+          130.8365,
+          114.16
+        ],
+        [
+          130.8365,
+          100.75999999999999
+        ],
+        [
+          106.4365,
+          100.75999999999999
+        ],
+        [
+          106.4365,
+          114.16
+        ]
+      ],
+      "intersect": []
+    },
+    "J102": {
+      "mouth": [
+        169.0,
+        81.53
+      ],
+      "width": 7.5,
+      "axial": 16,
+      "grip_total_width": 9.5,
+      "polygon": [
+        [
+          173.75,
+          80.93
+        ],
+        [
+          164.25,
+          80.93
+        ],
+        [
+          164.25,
+          65.53
+        ],
+        [
+          173.75,
+          65.53
+        ]
+      ],
+      "intersect": []
+    },
+    "J103": {
+      "mouth": [
+        141.75,
+        81.65
+      ],
+      "width": 8.5,
+      "axial": 19,
+      "grip_total_width": 10.5,
+      "polygon": [
+        [
+          141.15,
+          76.4
+        ],
+        [
+          141.15,
+          86.9
+        ],
+        [
+          122.75000000000001,
+          86.9
+        ],
+        [
+          122.75000000000001,
+          76.4
+        ]
+      ],
+      "intersect": []
+    },
+    "J105": {
+      "axis": "+Z",
+      "approach_mm": 20,
+      "intersect": []
+    }
+  },
+  "vertical_harness_review": {
+    "J202": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "R211",
+        "R212",
+        "R213",
+        "R214"
+      ]
+    },
+    "J203": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J401": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "D101",
+        "Q101"
+      ]
+    },
+    "J800": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "D801",
+        "L510"
+      ]
+    }
+  },
+  "underside": {
+    "revision": "CM5R5 only",
+    "stack_nominal_mm": 4.0,
+    "xy_guard_mm": 0.2,
+    "z_stack_allowance_mm": 0.2,
+    "cm5_bounds_loaded": true,
+    "J101": {
+      "closed_body_margin_mm": 1.4,
+      "approach_margin_mm": 1.683,
+      "open_latch_margin_mm": 0.15
+    },
+    "J104": {
+      "closed_body_margin_mm": 1.27,
+      "approach_margin_mm": 1.27
+    },
+    "through_lands_1mm_allowance": {
+      "J610": {
+        "through_lands_over_cm5": 4,
+        "min_margin_mm": 2.833
+      },
+      "J611": {
+        "through_lands_over_cm5": 4,
+        "min_margin_mm": 2.25
+      }
+    },
+    "all_intersections": {
+      "pcb_min_mm": 1.44,
+      "installed_smt_standoff_budget_mm": 0.1,
+      "added_fillet_budget_mm": 0.35,
+      "projected_bodies": {
+        "C30": {
+          "mpn": "GRM21BR71A106KE51L",
+          "installed_max_mm": 1.55,
+          "margin_mm": 1.8
+        },
+        "C601": {
+          "mpn": "CGA2B3X7R1H104K050BB",
+          "installed_max_mm": 0.65,
+          "margin_mm": 2.7
+        },
+        "C602": {
+          "mpn": "CGA2B3X7R1H104K050BB",
+          "installed_max_mm": 0.65,
+          "margin_mm": 2.65
+        },
+        "J101": {
+          "mpn": "HC-FPC-05-20-16RLTAG",
+          "installed_max_mm": 2.25,
+          "margin_mm": 1.3
+        },
+        "J104": {
+          "mpn": "TF-123-ARP9H15",
+          "installed_max_mm": 1.8,
+          "margin_mm": 1.17
+        },
+        "R12": {
+          "mpn": "0603WAF1202T5E",
+          "installed_max_mm": 0.65,
+          "margin_mm": 3.183
+        },
+        "R46": {
+          "mpn": "RC0201FR-07200KL",
+          "installed_max_mm": 0.36,
+          "margin_mm": 2.86
+        },
+        "R47": {
+          "mpn": "RC0201FR-07910KL",
+          "installed_max_mm": 0.36,
+          "margin_mm": 2.94
+        },
+        "R48": {
+          "mpn": "0201WMF4701TEE",
+          "installed_max_mm": 0.36,
+          "margin_mm": 3.19
+        },
+        "R53": {
+          "mpn": "RC0201FR-0710KL",
+          "installed_max_mm": 0.36,
+          "margin_mm": 2.99
+        },
+        "R6": {
+          "mpn": "0603WAF5101T5E",
+          "installed_max_mm": 0.65,
+          "margin_mm": 3.183
+        },
+        "R601": {
+          "mpn": "RC0402FR-07499KL",
+          "installed_max_mm": 0.5,
+          "margin_mm": 2.85
+        },
+        "R602": {
+          "mpn": "RC0402FR-07100KL",
+          "installed_max_mm": 0.5,
+          "margin_mm": 2.8
+        },
+        "R603": {
+          "mpn": "RC0402FR-07100KL",
+          "installed_max_mm": 0.5,
+          "margin_mm": 2.8
+        },
+        "R7": {
+          "mpn": "0603WAF5101T5E",
+          "installed_max_mm": 0.65,
+          "margin_mm": 3.183
+        },
+        "U22": {
+          "mpn": "HD3SS3220RNHR",
+          "installed_max_mm": 0.9,
+          "margin_mm": 2.2
+        },
+        "U7": {
+          "mpn": "RT9742GGJ5",
+          "installed_max_mm": 1.1,
+          "margin_mm": 2.1
+        }
+      },
+      "projected_plated_lands": [
+        {
+          "ref": "J610",
+          "pad": "13",
+          "xy_mm": [
+            127.7155,
+            112.66
+          ],
+          "length_max_mm": 2.1,
+          "projection_max_mm": 1.01,
+          "margin_mm": 2.823
+        },
+        {
+          "ref": "J610",
+          "pad": "14",
+          "xy_mm": [
+            127.7155,
+            121.31
+          ],
+          "length_max_mm": 2.1,
+          "projection_max_mm": 1.01,
+          "margin_mm": 2.823
+        },
+        {
+          "ref": "J610",
+          "pad": "15",
+          "xy_mm": [
+            123.5155,
+            112.66
+          ],
+          "length_max_mm": 2.1,
+          "projection_max_mm": 1.01,
+          "margin_mm": 2.823
+        },
+        {
+          "ref": "J610",
+          "pad": "16",
+          "xy_mm": [
+            123.5155,
+            121.31
+          ],
+          "length_max_mm": 2.1,
+          "projection_max_mm": 1.01,
+          "margin_mm": 2.823
+        },
+        {
+          "ref": "J611",
+          "pad": "1",
+          "xy_mm": [
+            171.6,
+            105.152
+          ],
+          "length_max_mm": 1.85,
+          "projection_max_mm": 0.76,
+          "margin_mm": 2.59
+        },
+        {
+          "ref": "J611",
+          "pad": "2",
+          "xy_mm": [
+            175.6,
+            105.152
+          ],
+          "length_max_mm": 1.85,
+          "projection_max_mm": 0.76,
+          "margin_mm": 2.49
+        },
+        {
+          "ref": "J611",
+          "pad": "3",
+          "xy_mm": [
+            175.6,
+            96.512
+          ],
+          "length_max_mm": 1.85,
+          "projection_max_mm": 0.76,
+          "margin_mm": 2.54
+        },
+        {
+          "ref": "J611",
+          "pad": "4",
+          "xy_mm": [
+            171.6,
+            96.512
+          ],
+          "length_max_mm": 1.85,
+          "projection_max_mm": 0.76,
+          "margin_mm": 2.54
+        },
+        {
+          "ref": "SW3",
+          "pad": "4",
+          "xy_mm": [
+            123.786,
+            105.818
+          ],
+          "length_max_mm": 0.65,
+          "projection_max_mm": 0.35,
+          "margin_mm": 3.483
+        },
+        {
+          "ref": "SW3",
+          "pad": "4",
+          "xy_mm": [
+            123.786,
+            110.118
+          ],
+          "length_max_mm": 0.65,
+          "projection_max_mm": 0.35,
+          "margin_mm": 3.483
+        }
+      ],
+      "projected_locator_pegs": [
+        {
+          "ref": "J610",
+          "pad": "",
+          "xy_mm": [
+            127.2155,
+            114.095
+          ],
+          "length_max_mm": 1.0,
+          "projection_max_mm": 0,
+          "margin_mm": 3.833
+        },
+        {
+          "ref": "J610",
+          "pad": "",
+          "xy_mm": [
+            127.2155,
+            119.875
+          ],
+          "length_max_mm": 1.0,
+          "projection_max_mm": 0,
+          "margin_mm": 3.833
+        }
+      ],
+      "engaged_mating_interfaces_not_collisions": {
+        "CN1": [
+          147.1165,
+          125.4855
+        ],
+        "CN2": [
+          147.129,
+          91.4865
+        ]
+      },
+      "open_latch_margin_with_standoff_mm": 0.05,
+      "approach_margins_with_standoff_mm": {
+        "J101": 1.583,
+        "J104": 1.17
+      }
+    }
+  },
+  "objections": [],
+  "limitations": [
+    "No case, heat sink, unmanaged cable bend, installed screw stack or live bench fit represented.",
+    "Pre-latch PCIe flex before seating CM5; reserve straight flex to free bend outside outline.",
+    "HDMI supported boot allocation \u226412 mm; larger boots require a larger port pitch. J102/J103 straight harness paths are checks, not permission to bend against a connector."
+  ]
+}
