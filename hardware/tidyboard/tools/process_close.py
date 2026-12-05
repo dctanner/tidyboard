@@ -7,7 +7,6 @@ are supported for the connector land edits; via siting uses current obstacles.
 Recheck native DRC/parity, CAM islands, and plot dimensions on every output.
 """
 import argparse
-import hashlib
 import json
 import math
 import re
@@ -17,6 +16,8 @@ from pathlib import Path
 import pcbnew as k
 from clearance import Index, layers, pt
 from process_redundant import covered, spur
+from process_lands import REFS, edit_lands
+from process_stitches import add_returns
 
 HERE = Path(__file__).resolve().parent
 MANIFEST = HERE / 'process_scope.json'
@@ -31,8 +32,10 @@ def verify_stack(p):
     # Match the native stack section, not footprints/graphics with similar names.
     text=p.read_text().split('(stackup',1)[1].split('(copper_finish',1)[0]
     def values(name):return re.findall(r'\('+name+r' ([^\)]+)\)', text)
-    d=[float(n) for n in values('thickness')][:13]
-    if d != [.01524,.035,.0994,.0152,.55,.0152,.1088,.0152,.55,.0152,.0994,.035,.01524] or values('material')[:5]!=['"3313"','"FR4"','"2116"','"FR4"','"3313"']:raise ValueError('not selected JLC06161H-3313 / 1oz + 0.5oz stack')
+    d=list(map(float,values('thickness')))
+    if (d != [.01524,.035,.0994,.0152,.55,.0152,.1088,.0152,.55,.0152,.0994,.035,.01524]
+        or values('material')!=['"3313"','"FR4"','"2116"','"FR4"','"3313"']
+        or list(map(float,values('epsilon_r'))) != [4.1,4.6,4.16,4.6,4.1]):raise ValueError('not selected JLC06161H-3313 / 1oz + 0.5oz stack')
 
 def or_(terms): return '('+' || '.join(terms)+')'
 def scope(board,tracks,manifest):
@@ -89,23 +92,9 @@ def apply(src,dst):
     movevia('dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd','GND',.13)
     movevia('8ed711cb-34fb-4880-9d3d-c2eafa57ed4f','+5V',.11)
     def pad(r,n):return board.FindFootprintByReference(r).FindPadByNumber(n)
-    # B-row drills are fixed by the connector drawing. Add copper instead of
-    # shrinking the holes. The residual drill-wall compatibility is a HARD HOLD.
-    for i in range(1,13):
-        p=pad('J611','B'+str(i));assert tuple(p.GetDrillSize())==(400000,400000);p.SetSize(pt((.70,.70)))
-    p=pad('J611','4');assert tuple(p.GetDrillSize())==(600000,1200000);p.SetSize(pt((.96,1.52)))
-    for p in board.FindFootprintByReference('SW3').Pads():
-        if p.GetNumber()=='4' and p.GetAttribute()==k.PAD_ATTRIB_PTH:p.SetSize(pt((.72,1.22)))
-    # Round only the four duplicate ground land corners closest to the two
-    # USB4105 locating holes. Keep nominal 0.60 x 1.15 and the pad centers.
-    for s in ['A1','A12','B1','B12']:pad('J530',s).SetRoundRectRadiusRatio(.36)
+    for ref in REFS:edit_lands(ref,board.FindFootprintByReference(ref))
     for p in board.GetPads():
         if p.GetAttribute()==k.PAD_ATTRIB_NPTH:p.SetLocalClearance(k.FromMM(.205))
-    # B3 has a 0.5 um source-grid center error relative to the drawing's
-    # 0.8-mm pitch; derive its nominal location from the next two same-row lands.
-    p=pad('J611','B3');p.SetPosition((pad('J611','B2').GetPosition()+pad('J611','B5').GetPosition())/2)
-    # A direct GND plane connection is physical copper, not a lower spoke count.
-    for s in ['1','B1','B12']:pad('J611',s).SetLocalZoneConnection(k.ZONE_CONNECTION_FULL)
     # Pull the 0.60 mm VBUS feed away from the locator on the original arc's
     # inside corner. Chord keeps both endpoints / width; never narrows VBUS.
     u='e0062525-461f-4bb3-ac27-11f37056c1cc';old=tracks[u];assert old.GetNetname()=='H1_VBUS' and isinstance(old,k.PCB_ARC)
@@ -114,7 +103,7 @@ def apply(src,dst):
     # The old 0.40-mm-wide HDMI auxiliary 5V arc stopped 0.127 mm
     # short of the land center (only its round cap connected). Terminate on
     # the center of the 0.20-mm-wide pin with a matching short neck instead.
-    u='8b074c21-d757-4b6d-9c72-154f623d8c1e';old=tracks[u];p=pad('HDMI1','19');assert p.GetNetname()==old.GetNetname()
+    u='8b074c21-d757-4b6d-9c72-154f623d8c1e';old=tracks[u];p=pad('HDMI1','19');assert p.GetNetname()==old.GetNetname() and (p.GetPosition()-old.GetStart()).EuclideanNorm()<400000
     seg=k.PCB_TRACK(board);seg.SetStart(old.GetStart());seg.SetEnd(p.GetPosition());seg.SetWidth(k.FromMM(.20));seg.SetLayer(old.GetLayer());seg.SetNetCode(old.GetNetCode());seg.SetUuid(uid('aux5v:'+u));g=membership.get(u);remove(u,p.GetNetname());board.Add(seg)
     if g:g.AddItem(seg)
     # Pure overlap inside a barrel/land is checked against actual geometry, not
@@ -128,7 +117,11 @@ def apply(src,dst):
     for u in ['3bd3105b-311a-43e0-aef0-6b398884c556']:
         if u in tracks:remove(u,'VBUS_EN')
     rules=scope(board,tracks,m)
-    k.ZONE_FILLER(board).Fill(board.Zones());dst.parent.mkdir(parents=True,exist_ok=True);k.SaveBoard(str(dst),board,True);dst.with_suffix('.kicad_dru').write_text(base+'\n'+rules)
+    fill=k.ZONE_FILLER(board);fill.Fill(board.Zones());added,locations=add_returns(board,tracks,m['return_anchors'],uid);log+=locations
+    fill.Fill(board.Zones());board.BuildConnectivity();conn=board.GetConnectivity()
+    for v in added:
+        assert all(conn.IsConnectedOnLayer(v,l) for l in [k.In1_Cu,k.In4_Cu]),('return not connected on both GND planes',key(v))
+    dst.parent.mkdir(parents=True,exist_ok=True);k.SaveBoard(str(dst),board,True);dst.with_suffix('.kicad_dru').write_text(base+'\n'+rules)
     print(json.dumps(log,indent=2));return log
 
 if __name__=='__main__':
