@@ -1,10 +1,10 @@
 # TidyBoard
 
-**Current joined review:** [compact integrated board, native checks and release holds](hardware/tidyboard/README.md) · [3D review and proxy key](review/README.md) · [review-only manufacturing package](manufacturing/final/INTEGRATED-ECO.md). The clean CAD is not an approval to order or energize.
+**Selected engineering board: 120.000 × 137.375 mm, 12,761.394 mm².** [Open native KiCad project](hardware/tidyboard/tidyboard.kicad_pro) · [dimensions, comparison, costs, holds and clean-clone reproduction](manufacturing/minsize/selected/README.md) · [current native renders](review/selected/README.md) · [current inspection-only plots and checks](hardware/tidyboard/checks/selected/). **Do not order, manufacture or operate.** Earlier `manufacturing/final` plots, assembly coordinates and `review/` images outside `review/selected/` refer to previous revisions.
 
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 
-**[Independent Astra 6.2 extra-high review of the integrated ECO](review/ASTRA-ECO-XHIGH.md): pass for engineering review; hold fabrication, purchasing, assembly and powered operation.** Both host VBUS paths calculate above 4.75 V at 1.5 A simultaneously in the specified hot DC model (J530: 4.768 V; J611: 4.755 V). Loaded VCONN falls below target, converter transient limits are unverified, and the matched CM5 sockets lack grouped-current qualification. The conditional pack budget requires ≥9.70 V at both converters and ≥85% conversion efficiency. No live battery or actuator is approved. The [earlier review](review/ASTRA-6.2-XHIGH.md) applies to the superseded CAD.
+**[Historical independent Astra 6.2 extra-high review of the input integrated ECO](review/ASTRA-ECO-XHIGH.md): pass for engineering review; hold fabrication, purchasing, assembly and powered operation.** Both host VBUS paths calculate above 4.75 V at 1.5 A simultaneously in the specified hot DC model (J530: 4.768 V; J611: 4.755 V). Loaded VCONN falls below target, converter transient limits are unverified, and the matched CM5 sockets lack grouped-current qualification. The conditional pack budget requires ≥9.70 V at both converters and ≥85% conversion efficiency. No live battery or actuator is approved. The [earlier review](review/ASTRA-6.2-XHIGH.md) applies to the superseded CAD.
 
 ## Working on the design
 

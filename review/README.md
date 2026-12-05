@@ -1,4 +1,6 @@
-# Native 3D, keyed assembly and access — exact integrated ECO
+# Historical 3D, keyed assembly and access — input integrated ECO
+
+**For the current selected board use [review/selected](selected/README.md).** These older views and maps do not show the new outline, battery mounts, pack connector or converter positions.
 
 **CAD `c39e2b27b324a7e382dde0ffd0bbf395f20f8f54`; SHA-256 `e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675`.** The [top](top.png), [bottom](bottom.png), [angled](angled.png), [host/connector detail](connectors.png) and [installed underside](sockets.png) are native KiCad 10.0.8 ray traces of the *saved* final PCB, after three switch feed vias. Reviewed: stepped outline, connector metals and silk; bottom module against the power stage; indexed fan vs accessory header and GCT vs service fields. [Proxy key](proxy-key.png) labels the 12 major geometry proxies from actual footprint model paths **including 4 mm Amphenol sockets**. [Native interface locator](keyed/artwork-map.svg) distinguishes donor-only removed D-PHY in dashed lines, not physical ports. [Model inventory](models.csv): 220 resolved library instances, 12 drawing envelopes, 14 missing-file, 29 no declaration. No fabricated STEP models passed off as vendor parts.
 

@@ -1,6 +1,8 @@
-# Densify pilot — not for fabrication or energization
+# Selected compact PCB — not for fabrication or energization
 
-**This branch:** [`DENSIFY.md`](DENSIFY.md) is the current **128.5 × 137.475 mm** native-board handoff. Its Gerber/drill archive, mating checks, mounting coordinates and power models are in [`checks/densify/`](checks/densify/). The following integrated-ECO record and the `manufacturing/final` archive refer to the **input** PCB, not the current one.
+**Open `tidyboard.kicad_pro`** (KiCad 10.0.8). Current verified PCB: `b4ef9cf`, SHA-256 `a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76`. **120.000 × 137.375 mm; 12,761.394 mm².** [Decision and rebuild](../../manufacturing/minsize/selected/README.md), [current inspection checks and plotted fabrication images](checks/selected/), [current native 3D views](../../review/selected/README.md).
+
+[`DENSIFY.md`](DENSIFY.md) and [`checks/densify/`](checks/densify/) are the larger `a895306` fallback. Other sibling checks, `manufacturing/final` and the following ECO notes concern the **input** PCB. Do not mix their plots, placement coordinates, mounting holes, traveler or illustrations with the selected assembly.
 
 ## Baseline integrated ECO — historical engineering review
 

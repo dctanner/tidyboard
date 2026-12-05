@@ -1,4 +1,6 @@
-# Four-lane ECO disposition: engineering review candidate; fabrication and powered operation are on hold
+# Historical four-lane ECO disposition: engineering review candidate; fabrication and powered operation are on hold
+
+**Baseline evidence only.** For the new floorplan/profile see the [selected board and its exact inspection records](../minsize/selected/README.md). The original electrical, supplier and qualification holds have not been waived.
 
 CAD `c39e2b27b324a7e382dde0ffd0bbf395f20f8f54` — PCB SHA-256 `e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675`. On `eco/integrated`, based on `dbadf3a`. Original refs retained; original `vendor` tree `66a74e50146ee899be3ca92031b4730859f77100`. Reviewed lane heads: host `62552ee`, pack `7056a29`, keyed `4ac881f`, SI `129d9d3`. No supplier submission, purchase, power-on or push. [Native interface/retention evidence](../../hardware/tidyboard/README.md), [exact render and assembly review](../../review/README.md).
 

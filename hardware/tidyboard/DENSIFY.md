@@ -1,4 +1,6 @@
-# Densify lane — native engineering pilot, NOT RELEASED
+# Historical densify fallback — native engineering pilot, NOT RELEASED
+
+This document is for the larger `a895306` fallback. See the [active selected layout](../../manufacturing/minsize/selected/README.md) for current CAD, plots and fixture dimensions.
 
 Open **`hardware/tidyboard/tidyboard.kicad_pro`** on `minsize/densify`. Board SHA-256 `aa0935425bcae73519fb8ec5bc24e602176d626e849bd1265f21ca0e50e81022`, native/plots checkpoint `cd8d3d3`. Same schematic, 275 footprints, six layers, no extra board, no part substitutions, drill-class changes or DRC exceptions. **Do not order, manufacture or operate.** Other branches' or older manufacturing packages, renders, drill/traveler coordinates and test results are not evidence for this PCB. Use only [`checks/densify/`](checks/densify/) for this pilot.
 
