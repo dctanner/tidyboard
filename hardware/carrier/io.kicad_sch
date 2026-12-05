@@ -4250,16 +4250,10 @@
 		(at 328.93 114.3)
 		(uuid "297f9853-9341-46e2-939c-ba66090b2a7f")
 	)
-	(no_connect
-		(at 191.77 115.57)
-		(uuid "3c05ad9e-34e3-4eb1-8c65-bc829021f16a")
-	)
+	
 	(global_label "GND" (shape passive) (at 328.93 127.0 0) (effects (font (size 1 1)) (justify left)) (uuid "20d82081-ba3e-4c1f-985f-ec138accb15f"))
 	(global_label "GND" (shape passive) (at 369.57 124.46 0) (effects (font (size 1 1)) (justify left)) (uuid "942aad7f-8e3f-4400-b4ca-9755840f2074"))
-	(no_connect
-		(at 191.77 120.65)
-		(uuid "64402746-7a99-4e37-8871-37cdc9ec2d04")
-	)
+	
 	(no_connect
 		(at 50.8 62.23)
 		(uuid "69050bbf-1ba5-4dda-93c3-a5acc637f1c1")
@@ -4288,10 +4282,7 @@
 		(at 88.9 17.78)
 		(uuid "dc04040f-8091-4c3c-9706-eecebf535924")
 	)
-	(no_connect
-		(at 191.77 118.11)
-		(uuid "ea27137b-ccb2-4235-8eed-f98709532859")
-	)
+	
 	(wire
 		(pts
 			(xy 388.62 125.73) (xy 401.32 125.73)
@@ -10839,4 +10830,12 @@
 	)
 	(global_label "LIS3_C1" (shape passive) (at 353.06 149.86 0) (effects (font (size 1 1)) (justify left)) (uuid "e508aa44-6611-493a-bd24-f824915f0c6c"))
 	(global_label "GND" (shape passive) (at 353.06 160.02 0) (effects (font (size 1 1)) (justify left)) (uuid "7e540a17-aa12-4ad7-bd57-487cb89d4d5a"))
+
+(wire (pts (xy 189.23 115.57) (xy 191.77 115.57)) (stroke (width 0) (type default)) (uuid "1ec03b75-7d2d-4547-9da2-1808ede82b9e"))
+(wire (pts (xy 189.23 118.11) (xy 191.77 118.11)) (stroke (width 0) (type default)) (uuid "faaff37f-d8a2-402a-9aa5-55be7ef6866e"))
+(wire (pts (xy 189.23 120.65) (xy 191.77 120.65)) (stroke (width 0) (type default)) (uuid "4c485dab-f901-49c7-82b7-aec927d35de8"))
+(wire (pts (xy 189.23 115.57) (xy 189.23 118.11)) (stroke (width 0) (type default)) (uuid "344d0877-7727-4e7f-b315-bd4a61af696c"))
+(wire (pts (xy 189.23 118.11) (xy 189.23 120.65)) (stroke (width 0) (type default)) (uuid "aa7bce7e-7723-4e87-bf44-9e164fb5d31d"))
+(junction (at 189.23 118.11) (diameter 0) (color 0 0 0 0) (uuid "056a6e55-c525-4c17-8800-f4368b255ce5"))
+(global_label "GND" (shape passive) (at 189.23 115.57 180) (effects (font (size 1 1)) (justify right)) (uuid "c07ae724-6c21-43b8-9b48-4e85530a8086"))
 )
