@@ -5,7 +5,9 @@ from pathlib import Path
 import hashlib,json,sys,itertools
 D=Path(__file__).resolve().parents[1];C=D/'checks/eco';pins=['J530_V','J611_V','VCONN0_V','VCONN1_V','CM5_V']
 def run(model_dir=None):
- model_dir=Path(model_dir) if model_dir is not None else D/'checks/selected'
+ # The active project is the consolidated board. Legacy archives remain explicit inputs,
+ # and their board SHA must still match before any voltage can be reported.
+ model_dir=Path(model_dir) if model_dir is not None else D/'checks/consolidated/hot'
  sha=hashlib.sha256((D/'tidyboard.kicad_pcb').read_bytes()).hexdigest();result={}
  for k in ('stress','distributed'):
   ds=[json.loads((model_dir/(k+a+'.json')).read_text()) for a in ('.075','.30')];assert all(d['board_sha256']==sha and len(d['rows'])==24 for d in ds);assert all(d['load_case']==('distributed' if k=='distributed' else '5A-CM5-stress-not-rating') for d in ds)
