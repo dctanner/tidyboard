@@ -9,3 +9,4 @@ kicad-cli pcb export gerbers --check-zones -l F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B
 python3 "$T/process_holes.py" "$B" >"$W/holes.json"; python3 "$T/process_cam.py" "$W/films" "$W/holes.json" >"$E/features.json"
 python3 manufacturing/minsize/selected/panel.py "$B" >"$E/panel.json"; python3 "$T/fit_paths.py" "$B" --cm5-bounds "$CM5_BOUNDS" >"$E/fit.json"; python3 "$T/compact_power.py" "$B" >"$E/compact-power.json"; python3 "$T/pack_mesh.py" "$B" >"$E/pack-mesh.json"; python3 "$T/pack_loops.py" --checks "$E" >"$E/pack-loops.json"; python3 manufacturing/si/paths.py "$B" --mux >"$E/paths.json"; python3 manufacturing/final/reconcile.py --board "$B" --sch "$H/tidyboard.kicad_sch" --out "$E/bom"
 python3 "$T/process_returns.py" "$W/films" "$W/holes.json" >"$E/reference.json"; python3 manufacturing/assembly/shop.py "$W" "$E/shop" >"$E/shop.json"; cmp "$B" hardware/tidyboard/tidyboard.kicad_pcb
+python3 manufacturing/assembly/fresh.py "$E"
