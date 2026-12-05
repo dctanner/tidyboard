@@ -1,4 +1,8 @@
-# Integrated ECO — ready for engineering review, not for fabrication or energization
+# Densify pilot — not for fabrication or energization
+
+**This branch:** [`DENSIFY.md`](DENSIFY.md) is the current **128.5 × 137.475 mm** native-board handoff. Its Gerber/drill archive, mating checks, mounting coordinates and power models are in [`checks/densify/`](checks/densify/). The following integrated-ECO record and the `manufacturing/final` archive refer to the **input** PCB, not the current one.
+
+## Baseline integrated ECO — historical engineering review
 
 Open `tidyboard.kicad_pro` in KiCad 10.0.8. **Reviewed native CAD `c39e2b27b324a7e382dde0ffd0bbf395f20f8f54`, PCB SHA-256 `e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675`.** [Requirement decisions, evidence, acceptance limits and owners](../../manufacturing/final/INTEGRATED-ECO.md) · [native render review and labelled locator](../../review/README.md) · [material and inspection-only CAM package](../../manufacturing/final/).
 
