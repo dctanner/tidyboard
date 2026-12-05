@@ -38,7 +38,15 @@ for r in LABELS:
  for p in f.Pads():
   n=p.GetNumber();net=p.GetNetname();pos=p.GetPosition();
   if n.isdigit() and r in checks and 1<=int(n)<=len(checks[r]):assert net==checks[r][int(n)-1] and r+':1' in silk,(r,n,net)
-  rows.append(dict(ref=r,device=f.GetValue(),side='top',pad=n or '(locator)',net=net,x_mm=pos.x/1e6,y_mm_y_down=pos.y/1e6))
+  # Side denotes the fitted component face. XY is the same top-view board datum on both faces.
+  attr=p.GetAttribute()
+  if n: land=n
+  elif attr==k.PAD_ATTRIB_NPTH: land='(unplated locator hole)'
+  elif attr==k.PAD_ATTRIB_SMD and (p.IsOnLayer(k.F_Paste) or p.IsOnLayer(k.B_Paste)): land='(unnumbered SMT solder land)'
+  else: raise ValueError(f'Unclassified unnamed pad on {r}: {attr}')
+  rows.append(dict(ref=r,device=f.GetValue(),side='bottom' if f.IsFlipped() else 'top',pad=land,net=net,x_mm=pos.x/1e6,y_mm_y_down=pos.y/1e6))
+assert {v['side'] for v in rows if v['ref']=='SW900'}=={'bottom'}
+assert sum(v['ref']=='J611' and v['pad']=='(unnumbered SMT solder land)' for v in rows)==2
 table('assembly-pin-map.csv',rows)
 # Area ratio = open area/(wall perimeter x foil thickness). Actual paste, not Cu pad dimensions.
 # Merge intersecting exposures per opening (rects + regions). Report all candidates below 0.66;

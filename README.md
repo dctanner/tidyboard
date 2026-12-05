@@ -4,7 +4,7 @@
 
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 
-**Independent [Astra 6.2 extra-high board review](review/ASTRA-6.2-XHIGH.md): engineering review passed; fabrication and assembly on hold.** The reviewed revision does not meet the simultaneous full-load guarantee: J611 is calculated at 4.6825 V at 1.5 A at the specified hot corner, the CM5 connector current allocation is not supported by its published contact rating, and the modeled continuous pack load exceeds its allocation at low input voltage. Do not order, connect a live battery, or operate an actuator from this revision.
+**[Independent Astra 6.2 extra-high review of the integrated ECO](review/ASTRA-ECO-XHIGH.md): pass for engineering review; hold fabrication, purchasing, assembly and powered operation.** Both host VBUS paths calculate above 4.75 V at 1.5 A simultaneously in the specified hot DC model (J530: 4.768 V; J611: 4.755 V). Loaded VCONN falls below target, converter transient limits are unverified, and the matched CM5 sockets lack grouped-current qualification. The conditional pack budget requires ≥9.70 V at both converters and ≥85% conversion efficiency. No live battery or actuator is approved. The [earlier review](review/ASTRA-6.2-XHIGH.md) applies to the superseded CAD.
 
 ## Working on the design
 

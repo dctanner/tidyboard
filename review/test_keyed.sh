@@ -13,7 +13,7 @@ python3 "$t/test_keyed_parts.py" "$bounds"
 python3 "$t/fit_paths.py" "$b" --cm5-bounds "$bounds" > "$out/fit.json"
 python3 - "$out/fit.json" <<'PY'
 import json,sys
-f=json.load(open(sys.argv[1]));assert not f['objections'],f['objections'];a=f['underside']['all_intersections'];assert a['projected_bodies']['R53']['margin_mm']>0 and sum(r['ref']=='SW3' for r in a['projected_plated_lands'])==2 and len(a['projected_locator_pegs'])>=2;assert a['open_latch_margin_with_standoff_mm']<0 and min(a['approach_margins_with_standoff_mm'].values())>0
+f=json.load(open(sys.argv[1]));assert not f['objections'],f['objections'];a=f['underside']['all_intersections'];assert a['projected_bodies']['R53']['margin_mm']>0 and sum(r['ref']=='SW3' for r in a['projected_plated_lands'])==2 and len(a['projected_locator_pegs'])>=2;assert f['underside']['stack_nominal_mm']==4.0 and abs(a['open_latch_margin_with_standoff_mm']-.050)<.002 and min(a['approach_margins_with_standoff_mm'].values())>0  # pre-latch before module install even at nominal +0.05 mm
 PY
 kicad-cli pcb export gerbers --check-zones -l F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,Edge.Cuts,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste -o "$w/cam" "$b"; kicad-cli pcb export drill --excellon-separate-th -o "$w/cam" "$b"
 python3 "$t/process_holes.py" "$b" > "$w/holes.json"; python3 "$t/process_cam.py" "$w/cam" "$w/holes.json" > "$w/features.json"; python3 "$t/cam_audit.py" "$w/cam" "$d/checks/all-pins.csv" | tee "$out/cam.txt"; python3 "$t/keyed_inspect.py" "$w" "$out" | tee "$out/summary.json"
