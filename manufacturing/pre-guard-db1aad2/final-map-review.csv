@@ -1,0 +1,207 @@
+scope,ref,final_ref,status,source_value,final_value,source_footprint,final_footprint,supplier_code
+battery,C101,C101,matched,2.2 µF / 50 V,2.2 µF / 50 V,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C77095
+battery,C102,C102,matched,4.7 nF / 50 V,4.7 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C1621
+battery,C103,C103,matched,47 nF / 25 V,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C1622
+battery,C104,C104,matched,100 nF / 50 V,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C105,C105,matched,100 nF / 50 V,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C106,C106,matched,1 µF / 35 V,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,C77083
+battery,C107,C107,matched,22 µF / 35 V,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,C778721
+battery,C108,C108,matched,100 nF / 50 V,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C109,C109,matched,47 nF / 25 V,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C1622
+battery,C110,C110,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C111,C111,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C112,C112,matched,100 nF / 16 V,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C113,C113,matched,100 nF / 25 V,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C114,C114,matched,100 nF / 25 V,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C115,C115,matched,10 µF / 50 V,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,C77102
+battery,C116,C116,matched,10 µF / 50 V,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,C77102
+battery,C201,C201,matched,1 µF / 35 V,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,C77083
+battery,C202,C202,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C203,C203,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C204,C204,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C205,C205,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C206,C206,matched,1 µF / 16 V,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+battery,C207,C207,matched,100 nF / 16 V,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C301,C301,matched,220 nF / 25 V,220 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C669503
+battery,C302,C302,matched,100 nF / 25 V,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+battery,C303,C303,matched,220 nF / 50 V,220 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C669503
+battery,D101,D101,matched,SS14,SS14,Diode_SMD:D_SMA,Diode_SMD:D_SMA,C2480
+battery,D102,D102,matched,GREEN / charge,GREEN / charge,LED_SMD:LED_0805_2012Metric,LED_SMD:LED_0805_2012Metric,C98221
+battery,D301,D301,matched,SMAJ15CA bidirectional,SMAJ15CA bidirectional,Diode_SMD:D_SMA,Diode_SMD:D_SMA,C110044
+battery,F201,F201,matched,15 A MINI 0297015,15 A MINI 0297015,Fuse:Fuseholder_Blade_Mini_Keystone_3568,Fuse:Fuseholder_Blade_Mini_Keystone_3568,C5249699
+battery,H1,,board-only; outside XML,M3 NPTH,,MountingHole:MountingHole_3.2mm_M3,,
+battery,H2,,board-only; outside XML,M3 NPTH,,MountingHole:MountingHole_3.2mm_M3,,
+battery,H3,,board-only; outside XML,M3 NPTH,,MountingHole:MountingHole_3.2mm_M3,,
+battery,H4,,board-only; outside XML,M3 NPTH,,MountingHole:MountingHole_3.2mm_M3,,
+battery,J101,J401,matched,B2P-VH / 15 V DC,B2P-VH / 15 V DC,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,C160315
+battery,J201,J201,matched,AMASS XT60PW-M,AMASS XT60PW-M,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,C98732
+battery,J202,J202,matched,B4B-XH-A / cell taps,B4B-XH-A / cell taps,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,C144395
+battery,J203,J203,matched,B4B-PH-K / dual 103AT,B4B-PH-K / dual 103AT,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,C131334
+battery,J301,J301,matched,"MKDS 3/2-5,08 / LOAD","MKDS 3/2-5,08 / LOAD",TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,C89120
+battery,K301,K301,matched,G2RL-1-E DC12,G2RL-1-E DC12,Relay_THT:Relay_SPDT_Omron_G2RL-1-E,Relay_THT:Relay_SPDT_Omron_G2RL-1-E,C58243
+battery,L101,L101,matched,IHLP2020CZER3R3M01,IHLP2020CZER3R3M01,Inductor_SMD:L_Vishay_IHLP-2020,Inductor_SMD:L_Vishay_IHLP-2020,C553993
+battery,Q101,Q101,matched,CSD18535KCS,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Package_TO_SOT_THT:TO-220-3_Vertical,C2859913
+battery,Q102,Q102,matched,CSD18535KCS,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Package_TO_SOT_THT:TO-220-3_Vertical,C2859913
+battery,Q201,Q201,matched,CSD18535KCS,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Package_TO_SOT_THT:TO-220-3_Vertical,C2859913
+battery,Q202,Q202,matched,CSD18535KCS,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Package_TO_SOT_THT:TO-220-3_Vertical,C2859913
+battery,Q301,Q301,matched,CSD18535KCS,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,Package_TO_SOT_THT:TO-220-3_Vertical,C2859913
+battery,R101,R101,matched,2 Ω pulse,2 Ω pulse,Resistor_SMD:R_2010_5025Metric,Resistor_SMD:R_2010_5025Metric,C4261947
+battery,R102,R102,matched,4.02 k,4.02 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C23040
+battery,R103,R103,matched,4.02 k,4.02 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C23040
+battery,R104,R104,matched,511 k,511 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C23194
+battery,R105,R105,matched,20 mΩ / 1%,20 mΩ / 1%,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C441558
+battery,R106,R106,matched,10 Ω pulse,10 Ω pulse,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C4064522
+battery,R107,R107,matched,1.00 M,1.00 M,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22935
+battery,R108,R108,matched,100 k,100 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25803
+battery,R109,R109,matched,232 k,232 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22913
+battery,R110,R110,matched,32.4 k,32.4 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C13187
+battery,R111,R111,matched,100 k,100 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25803
+battery,R112,R112,matched,32.4 k,32.4 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C13187
+battery,R113,R113,matched,6.81 k,6.81 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C23211
+battery,R114,R114,matched,133 k,133 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22870
+battery,R115,R115,matched,1.50 k,1.50 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22843
+battery,R116,R116,matched,10 mΩ / 1%,10 mΩ / 1%,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C844910
+battery,R117,R117,matched,0 Ω Kelvin,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21189
+battery,R118,R118,matched,0 Ω Kelvin,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21189
+battery,R119,R119,matched,0 Ω Kelvin,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21189
+battery,R120,R120,matched,0 Ω Kelvin,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21189
+battery,R201,R201,matched,2 mΩ / 1% / 2 W,2 mΩ / 1% / 2 W,Resistor_SMD:R_2512_6332Metric,Resistor_SMD:R_2512_6332Metric,C2090981
+battery,R202,R202,matched,4.53 k,4.53 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25971
+battery,R203,R203,matched,1.00 M,1.00 M,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22935
+battery,R204,R204,matched,1.00 k,1.00 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21190
+battery,R205,R205,matched,1.00 M,1.00 M,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22935
+battery,R206,R206,matched,470 k,470 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C23178
+battery,R207,R207,matched,100 k,100 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25803
+battery,R208,R208,matched,10.0 k,10.0 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25804
+battery,R209,R209,matched,10.0 k,10.0 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C25804
+battery,R210,R210,matched,1.00 k,1.00 k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C21190
+battery,R211,R211,matched,33 Ω / 0.25 W,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C18005
+battery,R212,R212,matched,33 Ω / 0.25 W,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C18005
+battery,R213,R213,matched,33 Ω / 0.25 W,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C18005
+battery,R214,R214,matched,33 Ω / 0.25 W,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C18005
+battery,R215,R215,matched,100 Ω,100 Ω,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22775
+battery,R216,R216,matched,100 Ω,100 Ω,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22775
+battery,R301,R301,matched,82 Ω / 0.5 W,82 Ω / 0.5 W,Resistor_SMD:R_2010_5025Metric,Resistor_SMD:R_2010_5025Metric,C4247006
+battery,U101,U101,matched,BQ24133RGYR,BQ24133RGYR,Package_DFN_QFN:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm_ThermalVias,Package_DFN_QFN:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm_ThermalVias,C44478
+battery,U201,U201,matched,BQ7791501PWR,BQ7791501PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,C2876947
+battery,U301,U301,matched,LM74700QDBVRQ1,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,C2941042
+carrier,C30,C30,matched,10uF,10uF,argo-v2-easyedapro:C0805,argo-v2-easyedapro:C0805,C86038
+carrier,C40,C40,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C106256
+carrier,C41,C41,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C106256
+carrier,C77,C77,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C106256
+carrier,C78,C78,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C106256
+carrier,C81,C81,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C1525
+carrier,C82,C82,matched,100nF,100nF,argo-v2-easyedapro:C0402,argo-v2-easyedapro:C0402,C1525
+carrier,CN1,CN1,matched,DF40HC(3.0)-100DS-0.4V(51),DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,C424649
+carrier,CN2,CN2,matched,DF40HC(3.0)-100DS-0.4V(51),DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,C424649
+carrier,HDMI1,HDMI1,matched,HDMI-101W,HDMI-101W,argo-v2-easyedapro:HDMI-SMD_HDMI-101W,argo-v2-easyedapro:HDMI-SMD_HDMI-101W,C720619
+carrier,J101,J101,matched,HC-FPC-05-20-16RLTAG,HC-FPC-05-20-16RLTAG,argo-v2-easyedapro:FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG,argo-v2-easyedapro:FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG,C19270551
+carrier,J102,J102,matched,SM04B-SRSS-TB(LF)(SN),SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,C160404
+carrier,J103,J103,matched,SM04B-SRSS-TB(LF)(SN),SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,C160404
+carrier,J104,J104,matched,TF-123-ARP9H15,TF-123-ARP9H15,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,C2982547
+carrier,J105,J105,matched,HDGC0802WV-S-10P,HDGC0802WV-S-10P,argo-v2-easyedapro:CONN-SMD_10P-P0.80_HDGC0802WV-S-10P,argo-v2-easyedapro:CONN-SMD_10P-P0.80_HDGC0802WV-S-10P,C3008688
+carrier,LED1,LED1,matched,YLED0603R,YLED0603R,argo-v2-easyedapro:LED0603-FD,argo-v2-easyedapro:LED0603-FD,C19171390
+carrier,MODULE1,,board-only; outside XML,,,argo-v2-easyedapro:CM5IO{colon}Raspberry-Pi-5-Compute-Module,,
+carrier,R12,R12,matched,12kΩ,12kΩ,argo-v2-easyedapro:R0603,argo-v2-easyedapro:R0603,C22790
+carrier,R29,R29,matched,1kΩ,1kΩ,argo-v2-easyedapro:R0402,argo-v2-easyedapro:R0402,C11702
+carrier,R34,R34,matched,1kΩ,1kΩ,argo-v2-easyedapro:R0402,argo-v2-easyedapro:R0402,C11702
+carrier,R53,R53,matched,10kΩ,10kΩ,argo-v2-easyedapro:R0201,argo-v2-easyedapro:R0201,C106225
+carrier,SW2,SW2,matched,TS-1928-B,TS-1928-B,argo-v2-easyedapro:KEY-SMD_4P-L2.8-W2.0-P1.20-LS3.0-TL,argo-v2-easyedapro:KEY-SMD_4P-L2.8-W2.0-P1.20-LS3.0-TL,C1121891
+carrier,SW3,SW3,matched,TS35CA 250gf 031,TS35CA 250gf 031,argo-v2-easyedapro:KEY-SMD_TS35CA-100GF-031,argo-v2-easyedapro:KEY-SMD_TS35CA-100GF-031,C39832523
+carrier,U11,U11,matched,RT9742GGJ5,RT9742GGJ5,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,C250547
+carrier,U14,U14,matched,YLED0603G,YLED0603G,argo-v2-easyedapro:LED0603-FD,argo-v2-easyedapro:LED0603-FD,C19273151
+carrier,U16,U16,matched,74LVC1G07SE-7,74LVC1G07SE-7,argo-v2-easyedapro:SC-88A_L2.0-W1.3-P0.65-LS2.1-BL,argo-v2-easyedapro:SC-88A_L2.0-W1.3-P0.65-LS2.1-BL,C67531
+carrier,U23,U23,matched,LSM6DSV16XTR,LSM6DSV16XTR,argo-v2-easyedapro:LGA-14_L3.0-W2.5-P0.50-BR,argo-v2-easyedapro:LGA-14_L3.0-W2.5-P0.50-BR,C5267406
+carrier,U24,U24,matched,LIS3MDLTR,LIS3MDLTR,argo-v2-easyedapro:LGA-12_L2.0-W2.0-P0.50-BL,argo-v2-easyedapro:LGA-12_L2.0-W2.0-P0.50-BL,C478483
+carrier,U7,U7,matched,RT9742GGJ5,RT9742GGJ5,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,C250547
+rail5,C500,C500,matched,22u 50V X7R,22u 50V X7R,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,C55533070
+rail5,C501,C501,matched,22u 16V X7R,22u 16V X7R,Capacitor_SMD:C_1210_3225Metric,Capacitor_SMD:C_1210_3225Metric,C55530
+rail5,F500,F500,matched,10A fast 0451010.MRL,10A fast 0451010.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,Fuse:Fuse_Littelfuse-NANO2-451_453,C44479
+rail5,R500,R500,matched,264R 0.1%,264R 0.1%,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C1723227
+rail5,TP500,TP500,matched,+PACK_PROTECTED,+PACK_PROTECTED,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+rail5,TP501,TP501,matched,GND,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+rail5,TP502,TP502,matched,+5V_CM5,+5V_CM5,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+rail5,U500,U500,matched,OKR-T/10-W12-C,OKR-T/10-W12-C,OutputParts:OKR-T10-W12,OutputParts:OKR-T10-W12,C6248593
+servo,C800,C800,matched,100n 16V,100n 16V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C45000
+servo,C801,C801,matched,100n 16V,100n 16V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C45000
+servo,C802,C802,matched,1u 50V X7R,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,Capacitor_SMD:C_0805_2012Metric,C77083
+servo,C803,C803,matched,1u 16V X7R,1u 16V X7R,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C97890
+servo,D800,D800,matched,BAT54WS-7-F,BAT54WS-7-F,Diode_SMD:D_SOD-323,Diode_SMD:D_SOD-323,C124205
+servo,D801,D801,matched,TPD1E05U06DYAR,TPD1E05U06DYAR,Diode_SMD:D_SOD-523,Diode_SMD:D_SOD-523,C3702980
+servo,J800,J800,matched,5267-03A,5267-03A,Connector_Molex:Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,Connector_Molex:Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,C45581067
+servo,R800,R800,matched,47k,47k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C105579
+servo,R801,R801,matched,10R,10R,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C109318
+servo,R802,R802,matched,1k,1k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C22548
+servo,R803,R803,matched,2.7k,2.7k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C114612
+servo,R804,R804,matched,100k,100k,Resistor_SMD:R_0603_1608Metric,Resistor_SMD:R_0603_1608Metric,C14675
+servo,TP800,TP800,matched,Host logic rail,Host logic rail,TestPoint:TestPoint_Pad_D1.0mm,TestPoint:TestPoint_Pad_D1.0mm,
+servo,TP801,TP801,matched,Host TX,Host TX,TestPoint:TestPoint_Pad_D1.0mm,TestPoint:TestPoint_Pad_D1.0mm,
+servo,TP802,TP802,matched,Host RX,Host RX,TestPoint:TestPoint_Pad_D1.0mm,TestPoint:TestPoint_Pad_D1.0mm,
+servo,TP803,TP803,matched,Protected motor rail,Protected motor rail,TestPoint:TestPoint_Pad_D2.5mm,TestPoint:TestPoint_Pad_D2.5mm,
+servo,TP804,TP804,matched,Motor return,Motor return,TestPoint:TestPoint_Pad_D2.5mm,TestPoint:TestPoint_Pad_D2.5mm,
+servo,U800,U800,matched,SN74LVC1G07DBVR,SN74LVC1G07DBVR,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,C7829
+servo,U801,U801,matched,SN74LVC1G17DBVR,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,Package_TO_SOT_SMD:SOT-23-5,C7836
+servo,U802,U802,matched,TLV76033DBZR,TLV76033DBZR,Package_TO_SOT_SMD:SOT-23,Package_TO_SOT_SMD:SOT-23,C2683368
+servo12,C510,C510,matched,68u 50V EEHZA1H680P,68u 50V EEHZA1H680P,Capacitor_SMD:CP_Elec_8x10,Capacitor_SMD:CP_Elec_8x10,C542443
+servo12,C511,C511,matched,10u 50V X7R,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C694197
+servo12,C512,C512,matched,10u 50V X7R,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C694197
+servo12,C513,C513,matched,1u 50V,1u 50V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+servo12,C514,C514,matched,100n 50V,100n 50V,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77020
+servo12,C515,C515,matched,100n 50V,100n 50V,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77020
+servo12,C516,C516,matched,100n 50V,100n 50V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+servo12,C517,C517,matched,100n 50V,100n 50V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C14663
+servo12,C518,C518,matched,4.7u 16V,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C77045
+servo12,C519,C519,matched,100n,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C1525
+servo12,C520,C520,matched,100n 50V,100n 50V,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77020
+servo12,C521,C521,matched,100n 50V,100n 50V,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77020
+servo12,C522,C522,matched,1u 50V,1u 50V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+servo12,C523,C523,matched,10u 50V X7R,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C694197
+servo12,C524,C524,matched,10u 50V X7R,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C694197
+servo12,C525,C525,matched,10u 50V X7R,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C694197
+servo12,C526,C526,matched,100u 35V EEHZK1V101XP,100u 35V EEHZK1V101XP,Capacitor_SMD:CP_Elec_6.3x5.8,Capacitor_SMD:CP_Elec_6.3x5.8,C454360
+servo12,C527,C527,matched,1u 50V,1u 50V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C15849
+servo12,C528,C528,matched,100n,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C1525
+servo12,C529,C529,matched,4700p,4700p,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77024
+servo12,C530,C630,matched,100p,100p,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C77177
+servo12,C531,C631,matched,100n,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C1525
+servo12,L510,L510,matched,4.7uH XAL7070-472MEB,4.7uH XAL7070-472MEB,Inductor_SMD:L_Coilcraft_XAL7070-XXX,Inductor_SMD:L_Coilcraft_XAL7070-XXX,
+servo12,R510,R510,matched,15m 1% 1W,15m 1% 1W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C2908322
+servo12,R511,R511,matched,10R,10R,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25077
+servo12,R512,R512,matched,10R,10R,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25077
+servo12,R513,R513,matched,102k,102k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C26991
+servo12,R514,R514,matched,11.3k,11.3k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25851
+servo12,R515,R515,matched,49.9R,49.9R,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25120
+servo12,R516,R516,matched,15k,15k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25756
+servo12,R517,R517,matched,49.9k,49.9k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25897
+servo12,R518,R518,matched,147k,147k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C64171
+servo12,R519,R519,matched,115k,115k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25747
+servo12,TP510,TP510,matched,+PACK_PROTECTED,+PACK_PROTECTED,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+servo12,TP511,TP511,matched,GND,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+servo12,TP512,TP512,matched,+12V_SERVO,+12V_SERVO,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+servo12,U510,U510,matched,TPS552892RYQR,TPS552892RYQR,OutputParts:RYQ0021A,OutputParts:RYQ0021A,C19272254
+usbhosts,C530,C530,matched,220u 10V 10TPB220ML,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,C347545
+usbhosts,C531,C531,matched,10u 16V X7R,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C97954
+usbhosts,C532,C532,matched,100n,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C1525
+usbhosts,C533,C533,matched,4.7u 16V,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C77045
+usbhosts,C540,C540,matched,220u 10V 10TPB220ML,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,C347545
+usbhosts,C541,C541,matched,10u 16V X7R,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric,Capacitor_SMD:C_1206_3216Metric,C97954
+usbhosts,C542,C542,matched,100n,100n,Capacitor_SMD:C_0402_1005Metric,Capacitor_SMD:C_0402_1005Metric,C1525
+usbhosts,C543,C543,matched,4.7u 16V,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,Capacitor_SMD:C_0603_1608Metric,C77045
+usbhosts,D530,D530,matched,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,C7519
+usbhosts,D540,D540,matched,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,Package_TO_SOT_SMD:SOT-23-6,C7519
+usbhosts,J530,J530,matched,USB4105-GF-A,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560
+usbhosts,J540,J540,matched,USB4105-GF-A,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560
+usbhosts,R530,R530,matched,0.10R 0.25W,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C25334
+usbhosts,R531,R531,matched,100k 1%,100k 1%,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25741
+usbhosts,R540,R540,matched,0.10R 0.25W,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric,Resistor_SMD:R_1206_3216Metric,C25334
+usbhosts,R541,R541,matched,100k 1%,100k 1%,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25741
+usbhosts,R552,R552,matched,100k,100k,Resistor_SMD:R_0402_1005Metric,Resistor_SMD:R_0402_1005Metric,C25741
+usbhosts,TP530,TP530,matched,USB30_D_P,USB30_D_P,TestPoint:TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_1.0x1.0mm,
+usbhosts,TP531,TP531,matched,USB30_D_N,USB30_D_N,TestPoint:TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_1.0x1.0mm,
+usbhosts,TP540,TP540,matched,USB31_D_P,USB31_D_P,TestPoint:TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_1.0x1.0mm,
+usbhosts,TP541,TP541,matched,USB31_D_N,USB31_D_N,TestPoint:TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_1.0x1.0mm,
+usbhosts,TP552,TP552,matched,CM5_VBUS_EN,CM5_VBUS_EN,TestPoint:TestPoint_Pad_1.0x1.0mm,TestPoint:TestPoint_Pad_1.0x1.0mm,
+usbhosts,TP553,TP553,matched,+5V_CM5,+5V_CM5,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+usbhosts,TP554,TP554,matched,GND,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,TestPoint:TestPoint_Pad_3.0x3.0mm,
+usbhosts,U530,U530,matched,TPS25810RVCR,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,C473913
+usbhosts,U540,U540,matched,TPS25810RVCR,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,C473913

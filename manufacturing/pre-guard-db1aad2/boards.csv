@@ -1,0 +1,8 @@
+scope,layers,nominal_thickness_mm,edge_width_mm,edge_height_mm,top,bottom,min_outer_track_mm,outer_tracks_below_0p15,min_via_drill_mm,pcb_footprints,xml_components,native_pos_rows,pos_missing_fit,pos_nonfit
+carrier,6,1.6,55.0,40.0,21,7,0.109,813,0.305,29,28,28,,
+battery,4,1.6,106.0,78.0,82,0,0.2,0,0.3,86,82,82,,
+rail5,4,1.6,32.0,24.0,5,0,0.2,0,0.3,8,8,5,,
+servo12,4,1.6,39.0,30.0,34,0,0.2,0,0.3,37,37,34,,
+usbhosts,4,1.6,51.0,24.0,19,0,0.2,0,0.3,26,26,19,,
+servo,2,1.6,30.0,21.0,15,0,0.25,0,0.3,20,20,15,,
+final,6,1.6,160.0,111.0,176,7,0.109,813,0.3,206,201,183,,

@@ -1,0 +1,207 @@
+scope,ref,value,footprint,parity,purpose,side,native_x_mm,native_y_mm,native_deg,exclude_pos,min_nominal_pth_ring_mm,pad_tech,bbox_left,bbox_top,bbox_right,bbox_bottom,bbox_beyond_outline_mm,native_pos_side,native_pos_x,native_pos_y,native_pos_rot
+final,C101,2.2 µF / 50 V,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,139.5,107.0,0.0,0,,SMT,137.175,105.825,141.825,108.175,0,top,139.500000,-107.000000,0.000000
+final,C102,4.7 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,147.0,93.0,0.0,0,,SMT,145.495,92.245,148.505,93.755,0,top,147.000000,-93.000000,0.000000
+final,C103,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,151.0,90.0,0.0,0,,SMT,149.495,89.245,152.505,90.755,0,top,151.000000,-90.000000,0.000000
+final,C104,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,167.0,80.5,0.0,0,,SMT,165.495,79.745,168.505,81.255,0,top,167.000000,-80.500000,0.000000
+final,C105,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,167.0,78.4,0.0,0,,SMT,165.495,77.645,168.505,79.155,0,top,167.000000,-78.400000,0.000000
+final,C106,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric,match,review for fit,top,166.65,91.75,180.0,0,,SMT,164.925,90.745,168.375,92.755,0,top,166.650000,-91.750000,180.000000
+final,C107,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric,match,review for fit,top,170.4,88.2,90.0,0,,SMT,168.775,85.875,172.025,90.525,0,top,170.400000,-88.200000,90.000000
+final,C108,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,173.5,87.7,90.0,0,,SMT,172.745,86.195,174.255,89.205,0,top,173.500000,-87.700000,90.000000
+final,C109,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,178.6,90.7,-90.0,0,,SMT,177.845,89.195,179.355,92.205,0,top,178.600000,-90.700000,-90.000000
+final,C110,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,181.3,91.8,0.0,0,,SMT,179.795,91.045,182.805,92.555,0,top,181.300000,-91.800000,0.000000
+final,C111,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,173.1,98.5,90.0,0,,SMT,172.345,96.995,173.855,100.005,0,top,173.100000,-98.500000,90.000000
+final,C112,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,166.5,96.65,180.0,0,,SMT,164.995,95.895,168.005,97.405,0,top,166.500000,-96.650000,180.000000
+final,C113,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,191.0,79.0,0.0,0,,SMT,189.495,78.245,192.505,79.755,0,top,191.000000,-79.000000,0.000000
+final,C114,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,193.5,81.2,90.0,0,,SMT,192.745,79.695,194.255,82.705,0,top,193.500000,-81.200000,90.000000
+final,C115,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric,match,review for fit,top,191.0,86.7,-90.0,0,,SMT,189.375,84.375,192.625,89.025,0,top,191.000000,-86.700000,-90.000000
+final,C116,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric,match,review for fit,top,195.0,86.7,-90.0,0,,SMT,193.375,84.375,196.625,89.025,0,top,195.000000,-86.700000,-90.000000
+final,C201,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric,match,review for fit,top,113.2,86.0,90.0,0,,SMT,112.195,84.275,114.205,87.725,0,top,113.200000,-86.000000,90.000000
+final,C202,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,108.8,89.0,90.0,0,,SMT,108.045,87.495,109.555,90.505,0,top,108.800000,-89.000000,90.000000
+final,C203,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,108.0,92.0,0.0,0,,SMT,106.495,91.245,109.505,92.755,0,top,108.000000,-92.000000,0.000000
+final,C204,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,108.0,94.0,0.0,0,,SMT,106.495,93.245,109.505,94.755,0,top,108.000000,-94.000000,0.000000
+final,C205,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,108.0,96.0,0.0,0,,SMT,106.495,95.245,109.505,96.755,0,top,108.000000,-96.000000,0.000000
+final,C206,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,108.0,98.0,0.0,0,,SMT,106.495,97.245,109.505,98.755,0,top,108.000000,-98.000000,0.000000
+final,C207,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,111.8,98.4,0.0,0,,SMT,110.295,97.645,113.305,99.155,0,top,111.800000,-98.400000,0.000000
+final,C30,10uF,argo-v2-easyedapro:C0805,match,review for fit,bottom,55.692,69.755,-45.0,0,,SMT,53.6199,67.6829,57.7641,71.8271,0,bottom,55.692000,-69.755000,-45.000000
+final,C301,220 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,165.4,60.5,0.0,0,,SMT,163.895,59.745,166.905,61.255,0,top,165.400000,-60.500000,0.000000
+final,C302,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,171.0,58.5,0.0,0,,SMT,169.495,57.745,172.505,59.255,0,top,171.000000,-58.500000,0.000000
+final,C303,220 nF / 50 V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,172.5,64.5,0.0,0,,SMT,170.995,63.745,174.005,65.255,0,top,172.500000,-64.500000,0.000000
+final,C40,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,48.961,59.341,180.0,0,,SMT,47.746,58.7606,50.176,59.8915,0,top,48.961000,-59.341000,180.000000
+final,C41,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,51.755,63.405,180.0,0,,SMT,50.54,62.8246,52.97,63.9555,0,top,51.755000,-63.405000,180.000000
+final,C500,22u 50V X7R,Capacitor_SMD:C_1210_3225Metric,match,review for fit,top,100.3,29.4,-90.0,0,,SMT,98.675,27.075,101.925,31.725,0,top,100.300000,-29.400000,-90.000000
+final,C501,22u 16V X7R,Capacitor_SMD:C_1210_3225Metric,match,review for fit,top,106.4,29.4,-90.0,0,,SMT,104.775,27.075,108.025,31.725,0,top,106.400000,-29.400000,-90.000000
+final,C510,68u 50V EEHZA1H680P,Capacitor_SMD:CP_Elec_8x10,match,review for fit,top,124.6,24.0,90.0,0,,SMT,120.175,18.725,129.025,29.56,0,top,124.600000,-24.000000,90.000000
+final,C511,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,130.5,25.5,-90.0,0,,SMT,129.325,23.175,131.675,27.825,0,top,130.500000,-25.500000,-90.000000
+final,C512,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,133.05,25.5,-90.0,0,,SMT,131.875,23.175,134.225,27.825,0,top,133.050000,-25.500000,-90.000000
+final,C513,1u 50V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,135.1,26.65,-90.0,0,,SMT,134.345,25.145,135.855,28.155,0,top,135.100000,-26.649999,-90.000000
+final,C514,100n 50V,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,137.2,26.0,0.0,0,,SMT,136.265,25.515,138.135,26.485,0,top,137.200000,-26.000000,0.000000
+final,C515,100n 50V,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,133.4,22.4,0.0,0,,SMT,132.465,21.915,134.335,22.885,0,top,133.400000,-22.400000,0.000000
+final,C516,100n 50V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,132.8,20.3,90.0,0,,SMT,132.045,18.795,133.555,21.805,0,top,132.800000,-20.300000,90.000000
+final,C517,100n 50V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,141.95,21.55,-90.0,0,,SMT,141.195,20.045,142.705,23.055,0,top,141.950000,-21.550000,-90.000000
+final,C518,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,144.35,23.2,0.0,0,,SMT,142.845,22.445,145.855,23.955,0,top,144.350000,-23.200000,0.000000
+final,C519,100n,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,144.8,24.6,0.0,0,,SMT,143.865,24.115,145.735,25.085,0,top,144.800000,-24.600000,0.000000
+final,C520,100n 50V,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,139.3,26.0,180.0,0,,SMT,138.365,25.515,140.235,26.485,0,top,139.300000,-26.000000,180.000000
+final,C521,100n 50V,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,142.4,25.6,0.0,0,,SMT,141.465,25.115,143.335,26.085,0,top,142.400000,-25.600000,0.000000
+final,C522,1u 50V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,141.8,27.7,-90.0,0,,SMT,141.045,26.195,142.555,29.205,0,top,141.800000,-27.700000,-90.000000
+final,C523,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,144.85,27.75,-90.0,0,,SMT,143.675,25.425,146.025,30.075,0,top,144.850000,-27.750000,-90.000000
+final,C524,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,147.4,27.0,-90.0,0,,SMT,146.225,24.675,148.575,29.325,0,top,147.400000,-27.000000,-90.000000
+final,C525,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,149.95,27.0,-90.0,0,,SMT,148.775,24.675,151.125,29.325,0,top,149.950000,-27.000000,-90.000000
+final,C526,100u 35V EEHZK1V101XP,Capacitor_SMD:CP_Elec_6.3x5.8,match,review for fit,top,154.9,21.5,90.0,0,,SMT,151.325,16.775,158.475,26.225,0,top,154.900000,-21.500000,90.000000
+final,C527,1u 50V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,153.3,31.0,90.0,0,,SMT,152.545,29.495,154.055,32.505,0,top,153.299999,-31.000000,90.000000
+final,C528,100n,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,142.7,30.8,90.0,0,,SMT,142.215,29.865,143.185,31.735,0,top,142.700000,-30.800000,90.000000
+final,C529,4700p,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,147.0,21.0,0.0,0,,SMT,146.065,20.515,147.935,21.485,0,top,147.000000,-21.000000,0.000000
+final,C530,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,match,review for fit,top,74.2,53.6,180.0,0,,SMT,69.765,51.175,78.675,56.025,0,top,74.200000,-53.600000,180.000000
+final,C531,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,88.7,49.1,90.0,0,,SMT,87.525,46.775,89.875,51.425,0,top,88.700000,-49.100000,90.000000
+final,C532,100n,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,88.7,44.9,90.0,0,,SMT,88.215,43.965,89.185,45.835,0,top,88.700000,-44.900000,90.000000
+final,C533,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,86.15,41.6,180.0,0,,SMT,84.645,40.845,87.655,42.355,0,top,86.150000,-41.600001,180.000000
+final,C540,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,match,review for fit,top,50.2,53.6,180.0,0,,SMT,45.765,51.175,54.675,56.025,0,top,50.200000,-53.600000,180.000000
+final,C541,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric,match,review for fit,top,64.7,49.1,90.0,0,,SMT,63.525,46.775,65.875,51.425,0,top,64.700000,-49.100000,90.000000
+final,C542,100n,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,64.7,44.9,90.0,0,,SMT,64.215,43.965,65.185,45.835,0,top,64.700000,-44.900000,90.000000
+final,C543,4.7u 16V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,62.15,41.6,180.0,0,,SMT,60.645,40.845,63.655,42.355,0,top,62.150000,-41.600001,180.000000
+final,C630,100p,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,145.0,21.8,0.0,0,,SMT,144.065,21.315,145.935,22.285,0,top,145.000000,-21.800000,0.000000
+final,C631,100n,Capacitor_SMD:C_0402_1005Metric,match,review for fit,top,130.8,20.5,0.0,0,,SMT,129.865,20.015,131.735,20.985,0,top,130.800000,-20.500000,0.000000
+final,C77,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,68.544,80.2525,-90.0,0,,SMT,67.9636,79.0375,69.0945,81.4675,0,top,68.544000,-80.252500,-90.000000
+final,C78,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,69.306,80.2525,-90.0,0,,SMT,68.7256,79.0375,69.8565,81.4675,0,top,69.306000,-80.252500,-90.000000
+final,C800,100n 16V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,84.3,101.8,0.0,0,,SMT,82.795,101.045,85.805,102.555,0,top,84.300000,-101.800000,0.000000
+final,C801,100n 16V,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,85.8,110.05,0.0,0,,SMT,84.295,109.295,87.305,110.805,0,top,85.800000,-110.050000,0.000000
+final,C802,1u 50V X7R,Capacitor_SMD:C_0805_2012Metric,match,review for fit,top,73.25,116.6,0.0,0,,SMT,71.525,115.595,74.975,117.605,0,top,73.250000,-116.600000,0.000000
+final,C803,1u 16V X7R,Capacitor_SMD:C_0603_1608Metric,match,review for fit,top,76.9,110.0,0.0,0,,SMT,75.395,109.245,78.405,110.755,0,top,76.900000,-110.000000,0.000000
+final,C81,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,66.741,75.089,180.0,0,,SMT,65.526,74.5086,67.956,75.6395,0,top,66.741000,-75.089000,180.000000
+final,C82,100nF,argo-v2-easyedapro:C0402,match,review for fit,top,69.484,77.742,180.0,0,,SMT,68.269,77.1616,70.699,78.2925,0,top,69.484000,-77.742000,180.000000
+final,CN1,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,match,review for fit,bottom,65.0005,95.0195,0.0,0,,SMT,53.397,92.8545,76.6339,97.1845,0,bottom,65.000500,-95.019500,0.000000
+final,CN2,DF40HC(3.0)-100DS-0.4V(51),argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,match,review for fit,bottom,65.013,61.0205,0.0,0,,SMT,53.4095,58.8555,76.6464,63.1855,0,bottom,65.013000,-61.020500,0.000000
+final,D101,SS14,Diode_SMD:D_SMA,match,review for fit,top,159.0,107.0,0.0,0,,SMT,155.43,105.225,162.525,108.775,0,top,159.000000,-107.000000,0.000000
+final,D102,GREEN / charge,LED_SMD:LED_0805_2012Metric,match,review for fit,top,167.0,106.0,0.0,0,,SMT,165.255,104.98,168.705,107.02,0,top,167.000000,-106.000000,0.000000
+final,D301,SMAJ15CA bidirectional,Diode_SMD:D_SMA,match,review for fit,top,145.0,88.0,0.0,0,,SMT,141.43,86.225,148.525,89.775,0,top,145.000000,-88.000000,0.000000
+final,D530,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,match,review for fit,top,79.0,46.3,-90.0,0,,SMT,77.275,44.225,80.9,48.375,0,top,79.000000,-46.300000,-90.000000
+final,D540,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,match,review for fit,top,55.0,46.3,-90.0,0,,SMT,53.275,44.225,56.9,48.375,0,top,55.000000,-46.300000,-90.000000
+final,D800,BAT54WS-7-F,Diode_SMD:D_SOD-323,match,review for fit,top,73.8,109.6,180.0,0,,SMT,72.175,108.625,75.47,110.575,0,top,73.800000,-109.600000,180.000000
+final,D801,TPD1E05U06DYAR,Diode_SMD:D_SOD-523,match,review for fit,top,71.9,106.4,180.0,0,,SMT,70.625,105.675,73.22,107.125,0,top,71.900000,-106.400000,180.000000
+final,F201,15 A MINI 0297015,Fuse:Fuseholder_Blade_Mini_Keystone_3568,match,review for fit,top,130.0,55.0,0.0,0,0.5,PTH,126.685,53.055,143.235,60.345,0,top,130.000000,-55.000000,0.000000
+final,F500,10A fast 0451010.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453,match,review for fit,top,93.0,19.0,0.0,0,,SMT,89.285,17.145,96.715,20.855,0,top,93.000000,-19.000000,0.000000
+final,H1,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,board-only,board-only,top,98.0,42.0,0.0,1,,other,94.525,38.525,101.475,45.475,0,,,,
+final,H2,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,board-only,board-only,top,196.0,42.0,0.0,1,,other,192.525,38.525,199.475,45.475,0,,,,
+final,H3,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,board-only,board-only,top,98.0,112.0,0.0,1,,other,94.525,108.525,101.475,115.475,0,,,,
+final,H4,M3 NPTH,MountingHole:MountingHole_3.2mm_M3,board-only,board-only,top,196.0,112.0,0.0,1,,other,192.525,108.525,199.475,115.475,0,,,,
+final,HDMI1,HDMI-101W,argo-v2-easyedapro:HDMI-SMD_HDMI-101W,match,review for fit,top,44.008,68.612,-90.0,0,,SMT,38.7935,64.587,47.088,72.637,1.2065,top,44.008000,-68.612000,-90.000000
+final,J101,HC-FPC-05-20-16RLTAG,argo-v2-easyedapro:FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG,match,review for fit,bottom,82.737,62.698,0.0,0,,SMT,76.262,58.6975,89.212,65.273,0,bottom,82.737000,-62.698000,0.000000
+final,J102,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,match,review for fit,top,71.754,61.0505,180.0,0,,SMT,68.079,58.2375,75.429,64.0385,0,top,71.754000,-61.050500,180.000000
+final,J103,SM04B-SRSS-TB(LF)(SN),argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,match,review for fit,top,64.866,61.0505,180.0,0,,SMT,61.191,58.2375,68.541,64.0385,0,top,64.866000,-61.050500,180.000000
+final,J104,TF-123-ARP9H15,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,match,review for fit,bottom,51.628,76.994,90.0,0,,SMT,47.7605,70.969,55.6955,83.019,0,bottom,51.628000,-76.994000,90.000000
+final,J105,HDGC0802WV-S-10P,argo-v2-easyedapro:CONN-SMD_10P-P0.80_HDGC0802WV-S-10P,match,review for fit,top,68.265,67.596,180.0,0,,SMT,62.7155,65.996,73.815,69.146,0,top,68.265000,-67.596000,180.000000
+final,J201,AMASS XT60PW-M,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,match,review for fit,top,114.0,55.0,0.0,0,0.15,PTH,109.325,38.125,125.875,57.575,0,top,114.000000,-55.000000,0.000000
+final,J202,B4B-XH-A / cell taps,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,match,review for fit,top,98.0,92.0,-90.0,0,0.375,PTH,94.075,89.025,100.875,102.475,0,top,98.000000,-92.000000,-90.000000
+final,J203,B4B-PH-K / dual 103AT,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,match,review for fit,top,123.0,108.0,0.0,0,0.225,PTH,120.525,105.775,131.475,111.325,0,top,123.000000,-108.000000,0.000000
+final,J301,"MKDS 3/2-5,08 / LOAD",TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,match,review for fit,top,181.0,52.0,180.0,0,0.65,PTH,172.845,45.91,184.065,58.425,0,top,181.000000,-52.000000,180.000000
+final,J401,B2P-VH / 15 V DC,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,match,review for fit,top,148.0,108.0,0.0,0,0.5,PTH,145.08,103.775,154.435,113.325,0,top,148.000000,-108.000000,0.000000
+final,J530,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,match,review for fit,top,79.0,38.0,180.0,0,0.2,mixed,73.655,33.795,84.345,42.785,0,top,79.000000,-38.000000,180.000000
+final,J540,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,match,review for fit,top,55.0,38.0,180.0,0,0.2,mixed,49.655,33.795,60.345,42.785,0,top,55.000000,-38.000000,180.000000
+final,J800,5267-03A,Connector_Molex:Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,match,review for fit,top,67.0,103.0,0.0,0,0.425,PTH,64.025,99.375,74.975,105.335,0,top,67.000000,-103.000000,0.000000
+final,K301,G2RL-1-E DC12,Relay_THT:Relay_SPDT_Omron_G2RL-1-E,match,review for fit,top,161.0,82.0,180.0,0,0.35,PTH,150.725,55.225,163.9,84.7,0,top,161.000000,-82.000000,180.000000
+final,L101,IHLP2020CZER3R3M01,Inductor_SMD:L_Vishay_IHLP-2020,match,review for fit,top,178.7,85.8,0.0,0,,SMT,175.045,82.935,182.355,88.665,0,top,178.700000,-85.800000,0.000000
+final,L510,4.7uH XAL7070-472MEB,Inductor_SMD:L_Coilcraft_XAL7070-XXX,match,review for fit,top,138.0,15.55,0.0,0,,SMT,133.875,11.275,142.125,19.825,0,top,138.000000,-15.550000,0.000000
+final,LED1,YLED0603R,argo-v2-easyedapro:LED0603-FD,match,review for fit,top,47.056,78.645,180.0,0,,SMT,45.231,77.82,48.681,79.47,0,top,47.056000,-78.645000,180.000000
+final,MODULE1,,argo-v2-easyedapro:CM5IO{colon}Raspberry-Pi-5-Compute-Module,board-only,board-only,bottom,43.5,94.5,90.0,1,0.0,PTH,39.665,57.665,95.335,98.335,0.335,,,,
+final,Q101,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,match,review for fit,top,142.0,102.0,0.0,0,0.4025,PTH,139.265,97.85,149.815,103.525,0,top,142.000000,-102.000000,0.000000
+final,Q102,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,match,review for fit,top,158.0,95.0,180.0,0,0.4025,PTH,150.185,93.475,160.735,99.15,0,top,158.000000,-95.000000,180.000000
+final,Q201,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,match,review for fit,top,107.92,72.0,0.0,0,0.4025,PTH,105.185,67.85,115.735,73.525,0,top,107.920000,-72.000000,0.000000
+final,Q202,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,match,review for fit,top,107.92,80.0,0.0,0,0.4025,PTH,105.185,75.85,115.735,81.525,0,top,107.920000,-80.000000,0.000000
+final,Q301,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical,match,review for fit,top,173.0,68.0,180.0,0,0.4025,PTH,165.185,66.475,175.735,72.15,0,top,173.000000,-68.000000,180.000000
+final,R101,2 Ω pulse,Resistor_SMD:R_2010_5025Metric,match,review for fit,top,137.0,101.0,90.0,0,,SMT,135.395,97.795,138.605,104.205,0,top,137.000000,-101.000000,90.000000
+final,R102,4.02 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,163.0,95.0,0.0,0,,SMT,161.495,94.245,164.505,95.755,0,top,163.000000,-95.000000,0.000000
+final,R103,4.02 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,163.0,93.0,0.0,0,,SMT,161.495,92.245,164.505,93.755,0,top,163.000000,-93.000000,0.000000
+final,R104,511 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,151.0,92.0,0.0,0,,SMT,149.495,91.245,152.505,92.755,0,top,151.000000,-92.000000,0.000000
+final,R105,20 mΩ / 1%,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,165.5,87.5,0.0,0,,SMT,163.195,86.345,167.805,88.655,0,top,165.500000,-87.500000,0.000000
+final,R106,10 Ω pulse,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,163.0,103.0,0.0,0,,SMT,160.695,101.845,165.305,104.155,0,top,163.000000,-103.000000,0.000000
+final,R107,1.00 M,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,190.0,97.0,90.0,0,,SMT,189.245,95.495,190.755,98.505,0,top,190.000000,-97.000000,90.000000
+final,R108,100 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,190.0,94.0,90.0,0,,SMT,189.245,92.495,190.755,95.505,0,top,190.000000,-94.000000,90.000000
+final,R109,232 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,176.0,98.5,0.0,0,,SMT,174.495,97.745,177.505,99.255,0,top,176.000000,-98.500000,0.000000
+final,R110,32.4 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,179.0,98.5,0.0,0,,SMT,177.495,97.745,180.505,99.255,0,top,179.000000,-98.500000,0.000000
+final,R111,100 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,182.0,97.0,90.0,0,,SMT,181.245,95.495,182.755,98.505,0,top,182.000000,-97.000000,90.000000
+final,R112,32.4 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,185.0,97.0,90.0,0,,SMT,184.245,95.495,185.755,98.505,0,top,185.000000,-97.000000,90.000000
+final,R113,6.81 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,170.0,101.5,0.0,0,,SMT,168.495,100.745,171.505,102.255,0,top,170.000000,-101.500000,0.000000
+final,R114,133 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,173.5,101.5,0.0,0,,SMT,171.995,100.745,175.005,102.255,0,top,173.500000,-101.500000,0.000000
+final,R115,1.50 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,167.0,100.0,0.0,0,,SMT,165.495,99.245,168.505,100.755,0,top,167.000000,-100.000000,0.000000
+final,R116,10 mΩ / 1%,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,185.8,85.8,0.0,0,,SMT,183.495,84.645,188.105,86.955,0,top,185.800000,-85.800000,0.000000
+final,R117,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,165.0,84.1,90.0,0,,SMT,164.245,82.595,165.755,85.605,0,top,165.000000,-84.100000,90.000000
+final,R118,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,168.4,84.1,90.0,0,,SMT,167.645,82.595,169.155,85.605,0,top,168.400000,-84.100000,90.000000
+final,R119,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,183.9,82.35,90.0,0,,SMT,183.145,80.845,184.655,83.855,0,top,183.900000,-82.350000,90.000000
+final,R12,12kΩ,argo-v2-easyedapro:R0603,match,review for fit,bottom,60.645,74.327,45.0,0,,SMT,59.0641,72.7461,62.2221,75.9041,0,bottom,60.645000,-74.327000,45.000000
+final,R120,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,190.0,82.35,90.0,0,,SMT,189.245,80.845,190.755,83.855,0,top,190.000000,-82.350000,90.000000
+final,R201,2 mΩ / 1% / 2 W,Resistor_SMD:R_2512_6332Metric,match,review for fit,top,113.0,62.0,-90.0,0,,SMT,111.045,58.145,114.955,65.855,0,top,113.000000,-62.000000,-90.000000
+final,R202,4.53 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,107.0,83.0,90.0,0,,SMT,106.245,81.495,107.755,84.505,0,top,107.000000,-83.000000,90.000000
+final,R203,1.00 M,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,103.0,73.0,90.0,0,,SMT,102.245,71.495,103.755,74.505,0,top,103.000000,-73.000000,90.000000
+final,R204,1.00 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,107.0,87.0,90.0,0,,SMT,106.245,85.495,107.755,88.505,0,top,107.000000,-87.000000,90.000000
+final,R205,1.00 M,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,104.0,81.0,90.0,0,,SMT,103.245,79.495,104.755,82.505,0,top,104.000000,-81.000000,90.000000
+final,R206,470 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,121.0,88.0,0.0,0,,SMT,119.495,87.245,122.505,88.755,0,top,121.000000,-88.000000,0.000000
+final,R207,100 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,121.0,91.0,0.0,0,,SMT,119.495,90.245,122.505,91.755,0,top,121.000000,-91.000000,0.000000
+final,R208,10.0 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,123.0,93.0,0.0,0,,SMT,121.495,92.245,124.505,93.755,0,top,123.000000,-93.000000,0.000000
+final,R209,10.0 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,121.0,96.5,0.0,0,,SMT,119.495,95.745,122.505,97.255,0,top,121.000000,-96.500000,0.000000
+final,R210,1.00 k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,111.0,86.0,90.0,0,,SMT,110.245,84.495,111.755,87.505,0,top,111.000000,-86.000000,90.000000
+final,R211,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,104.0,99.0,0.0,0,,SMT,101.695,97.845,106.305,100.155,0,top,104.000000,-99.000000,0.000000
+final,R212,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,104.0,96.5,0.0,0,,SMT,101.695,95.345,106.305,97.655,0,top,104.000000,-96.500000,0.000000
+final,R213,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,104.0,94.0,0.0,0,,SMT,101.695,92.845,106.305,95.155,0,top,104.000000,-94.000000,0.000000
+final,R214,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,104.0,91.5,0.0,0,,SMT,101.695,90.345,106.305,92.655,0,top,104.000000,-91.500000,0.000000
+final,R215,100 Ω,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,116.5,59.0,0.0,0,,SMT,114.995,58.245,118.005,59.755,0,top,116.500000,-59.000000,0.000000
+final,R216,100 Ω,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,116.5,65.0,0.0,0,,SMT,114.995,64.245,118.005,65.755,0,top,116.500000,-65.000000,0.000000
+final,R29,1kΩ,argo-v2-easyedapro:R0402,match,review for fit,top,70.805,96.425,180.0,0,,SMT,69.8143,95.8446,71.7957,96.9755,0,top,70.805000,-96.425000,180.000000
+final,R301,82 Ω / 0.5 W,Resistor_SMD:R_2010_5025Metric,match,review for fit,top,145.0,83.0,0.0,0,,SMT,141.795,81.395,148.205,84.605,0,top,145.000000,-83.000000,0.000000
+final,R34,1kΩ,argo-v2-easyedapro:R0402,match,review for fit,top,46.04,76.486,-90.0,0,,SMT,45.4596,75.4952,46.5905,77.4767,0,top,46.040000,-76.486000,-90.000000
+final,R500,264R 0.1%,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,110.4,26.1,180.0,0,,SMT,108.895,25.345,111.905,26.855,0,top,110.400000,-26.100000,180.000000
+final,R510,15m 1% 1W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,149.8,31.0,0.0,0,,SMT,147.495,29.845,152.105,32.155,0,top,149.800000,-31.000000,0.000000
+final,R511,10R,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,148.3375,33.35,-90.0,0,,SMT,147.8425,32.395,148.8325,34.305,0,top,148.337500,-33.350000,-90.000000
+final,R512,10R,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,151.2625,33.35,-90.0,0,,SMT,150.7675,32.395,151.7575,34.305,0,top,151.262500,-33.350000,-90.000000
+final,R513,102k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,143.0,33.0,0.0,0,,SMT,142.045,32.505,143.955,33.495,0,top,143.000000,-33.000000,0.000000
+final,R514,11.3k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,140.7,33.0,0.0,0,,SMT,139.745,32.505,141.655,33.495,0,top,140.700000,-33.000000,0.000000
+final,R515,49.9R,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,146.2,33.0,0.0,0,,SMT,145.245,32.505,147.155,33.495,0,top,146.200000,-33.000000,0.000000
+final,R516,15k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,145.0,20.5,0.0,0,,SMT,144.045,20.005,145.955,20.995,0,top,145.000000,-20.500000,0.000000
+final,R517,49.9k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,134.0,28.95,0.0,0,,SMT,133.045,28.455,134.955,29.445,0,top,134.000000,-28.950000,0.000000
+final,R518,147k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,131.3,22.55,0.0,0,,SMT,130.345,22.055,132.255,23.045,0,top,131.300000,-22.550000,0.000000
+final,R519,115k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,130.8,19.35,0.0,0,,SMT,129.845,18.855,131.755,19.845,0,top,130.800000,-19.350000,0.000000
+final,R53,10kΩ,argo-v2-easyedapro:R0201,match,review for fit,top,64.963,78.899,90.0,0,,SMT,64.5125,78.231,65.4434,79.567,0,top,64.963000,-78.899000,90.000000
+final,R530,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,85.5,52.7,180.0,0,,SMT,83.195,51.545,87.805,53.855,0,top,85.500000,-52.700000,180.000000
+final,R531,100k 1%,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,85.05,43.9,0.0,0,,SMT,84.095,43.405,86.005,44.395,0,top,85.050000,-43.900000,0.000000
+final,R540,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric,match,review for fit,top,61.5,52.7,180.0,0,,SMT,59.195,51.545,63.805,53.855,0,top,61.500000,-52.700000,180.000000
+final,R541,100k 1%,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,61.05,43.9,0.0,0,,SMT,60.095,43.405,62.005,44.395,0,top,61.050000,-43.900000,0.000000
+final,R552,100k,Resistor_SMD:R_0402_1005Metric,match,review for fit,top,69.0,50.0,180.0,0,,SMT,68.045,49.505,69.955,50.495,0,top,69.000000,-50.000000,180.000000
+final,R800,47k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,80.8,100.5,180.0,0,,SMT,79.295,99.745,82.305,101.255,0,top,80.800000,-100.500000,180.000000
+final,R801,10R,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,86.6,105.95,0.0,0,,SMT,85.095,105.195,88.105,106.705,0,top,86.600000,-105.950000,0.000000
+final,R802,1k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,74.8,107.0,180.0,0,,SMT,73.295,106.245,76.305,107.755,0,top,74.800000,-107.000000,180.000000
+final,R803,2.7k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,76.9,114.9,0.0,0,,SMT,75.395,114.145,78.405,115.655,0,top,76.900000,-114.900000,0.000000
+final,R804,100k,Resistor_SMD:R_0603_1608Metric,match,review for fit,top,80.2,108.0,180.0,0,,SMT,78.695,107.245,81.705,108.755,0,top,80.200000,-108.000000,180.000000
+final,SW2,TS-1928-B,argo-v2-easyedapro:KEY-SMD_4P-L2.8-W2.0-P1.20-LS3.0-TL,match,review for fit,top,58.867,95.917,0.0,0,,SMT,56.942,94.6116,60.792,97.1925,0,top,58.867000,-95.917000,0.000000
+final,SW3,TS35CA 250gf 031,argo-v2-easyedapro:KEY-SMD_TS35CA-100GF-031,match,review for fit,top,41.595,77.502,-90.0,0,0.1,mixed,39.895,74.727,43.745,80.277,0.105,top,41.595000,-77.502000,-90.000000
+final,TP500,+PACK_PROTECTED,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,89.7,24.0,0.0,1,,SMT,87.675,21.975,91.725,26.025,0,,,,
+final,TP501,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,103.0,34.0,0.0,1,,SMT,100.975,31.975,105.025,36.025,0,,,,
+final,TP502,+5V_CM5,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,114.25,24.0,0.0,1,,SMT,112.225,21.975,116.275,26.025,0,,,,
+final,TP510,+PACK_PROTECTED,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,125.0,31.5,0.0,1,,SMT,122.975,29.475,127.025,33.525,0,,,,
+final,TP511,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,131.0,33.0,0.0,1,,SMT,128.975,30.975,133.025,35.025,0,,,,
+final,TP512,+12V_SERVO,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,156.6,34.5,0.0,1,,SMT,154.575,32.475,158.625,36.525,0,,,,
+final,TP530,USB30_D_P,TestPoint:TestPoint_Pad_1.0x1.0mm,match,no purchase,top,80.25,49.75,180.0,1,,SMT,79.225,48.725,81.275,50.775,0,,,,
+final,TP531,USB30_D_N,TestPoint:TestPoint_Pad_1.0x1.0mm,match,no purchase,top,77.75,49.75,180.0,1,,SMT,76.725,48.725,78.775,50.775,0,,,,
+final,TP540,USB31_D_P,TestPoint:TestPoint_Pad_1.0x1.0mm,match,no purchase,top,56.25,49.75,180.0,1,,SMT,55.225,48.725,57.275,50.775,0,,,,
+final,TP541,USB31_D_N,TestPoint:TestPoint_Pad_1.0x1.0mm,match,no purchase,top,53.75,49.75,180.0,1,,SMT,52.725,48.725,54.775,50.775,0,,,,
+final,TP552,CM5_VBUS_EN,TestPoint:TestPoint_Pad_1.0x1.0mm,match,no purchase,top,69.0,48.0,180.0,1,,SMT,67.975,46.975,70.025,49.025,0,,,,
+final,TP553,+5V_CM5,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,68.2,37.5,180.0,1,,SMT,66.175,35.475,70.225,39.525,0,,,,
+final,TP554,GND,TestPoint:TestPoint_Pad_3.0x3.0mm,match,no purchase,top,67.5,44.0,180.0,1,,SMT,65.475,41.975,69.525,46.025,0,,,,
+final,TP800,Host logic rail,TestPoint:TestPoint_Pad_D1.0mm,match,no purchase,top,89.5,101.0,0.0,1,,SMT,88.475,99.975,90.525,102.025,0,,,,
+final,TP801,Host TX,TestPoint:TestPoint_Pad_D1.0mm,match,no purchase,top,78.5,102.6,0.0,1,,SMT,77.475,101.575,79.525,103.625,0,,,,
+final,TP802,Host RX,TestPoint:TestPoint_Pad_D1.0mm,match,no purchase,top,89.5,113.0,0.0,1,,SMT,88.475,111.975,90.525,114.025,0,,,,
+final,TP803,Protected motor rail,TestPoint:TestPoint_Pad_D2.5mm,match,no purchase,top,69.5,115.0,0.0,1,,SMT,67.725,113.225,71.275,116.775,0,,,,
+final,TP804,Motor return,TestPoint:TestPoint_Pad_D2.5mm,match,no purchase,top,65.7,115.0,0.0,1,,SMT,63.925,113.225,67.475,116.775,0,,,,
+final,U101,BQ24133RGYR,Package_DFN_QFN:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm_ThermalVias,match,review for fit,top,175.0,93.0,0.0,0,0.15,mixed,172.595,89.595,177.405,96.405,0,top,175.000000,-93.000000,0.000000
+final,U11,RT9742GGJ5,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,match,review for fit,top,51.755,60.611,-90.0,0,,SMT,49.9746,58.492,53.5055,62.73,0,top,51.755000,-60.611000,-90.000000
+final,U14,YLED0603G,argo-v2-easyedapro:LED0603-FD,match,review for fit,top,67.8455,96.9675,0.0,0,,SMT,66.2205,96.1425,69.6705,97.7925,0,top,67.845500,-96.967500,0.000000
+final,U16,74LVC1G07SE-7,argo-v2-easyedapro:SC-88A_L2.0-W1.3-P0.65-LS2.1-BL,match,review for fit,top,46.675,73.946,180.0,0,,SMT,45.3745,72.204,48.0435,75.688,0,top,46.675000,-73.946000,180.000000
+final,U201,BQ7791501PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,match,review for fit,top,115.0,92.0,0.0,0,,SMT,110.75,87.825,118.875,96.175,0,top,115.000000,-92.000000,0.000000
+final,U23,LSM6DSV16XTR,argo-v2-easyedapro:LGA-14_L3.0-W2.5-P0.50-BR,match,review for fit,top,66.639,80.1255,-90.0,0,,SMT,65.0586,78.325,68.1895,82.0055,0,top,66.639000,-80.125500,-90.000000
+final,U24,LIS3MDLTR,argo-v2-easyedapro:LGA-12_L2.0-W2.0-P0.50-BL,match,review for fit,top,66.741,76.867,0.0,0,,SMT,65.341,75.467,68.141,78.4745,0,top,66.741000,-76.867000,0.000000
+final,U301,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6,match,review for fit,top,169.0,62.0,0.0,0,,SMT,166.925,60.1,171.075,63.725,0,top,169.000000,-62.000000,0.000000
+final,U500,OKR-T/10-W12-C,OutputParts:OKR-T10-W12,match,review for fit,top,103.0,24.0,0.0,0,0.235,PTH,97.195,17.925,108.605,26.815,0,top,103.000000,-24.000000,0.000000
+final,U510,TPS552892RYQR,OutputParts:RYQ0021A,match,review for fit,top,138.0,23.0,0.0,0,,SMT,134.775,20.775,141.025,25.025,0,top,138.000000,-23.000000,0.000000
+final,U530,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,match,review for fit,top,85.3,47.2,180.0,0,,SMT,83.325,44.725,87.275,49.7,0,top,85.300000,-47.200000,180.000000
+final,U540,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm,match,review for fit,top,61.3,47.2,180.0,0,,SMT,59.325,44.725,63.275,49.7,0,top,61.300000,-47.200000,180.000000
+final,U7,RT9742GGJ5,argo-v2-easyedapro:TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR,match,review for fit,bottom,58.74,72.422,135.0,0,,SMT,55.993,69.6962,61.4658,75.169,0,bottom,58.740000,-72.422000,135.000000
+final,U800,SN74LVC1G07DBVR,Package_TO_SOT_SMD:SOT-23-5,match,review for fit,top,83.0,105.0,0.0,0,,SMT,80.925,103.1,85.075,106.725,0,top,83.000000,-105.000000,0.000000
+final,U801,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,match,review for fit,top,82.0,111.0,0.0,0,,SMT,79.925,109.1,84.075,112.725,0,top,82.000000,-111.000000,0.000000
+final,U802,TLV76033DBZR,Package_TO_SOT_SMD:SOT-23,match,review for fit,top,74.0,113.0,0.0,0,,SMT,72.045,111.275,75.955,114.725,0,top,74.000000,-113.000000,0.000000

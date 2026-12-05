@@ -15,6 +15,9 @@ def write(path, rows, fields=None):
     with path.open('w',newline='') as f:
         w=csv.DictWriter(f,fields or list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
 
+def require(ok, message):
+    if not ok:raise ValueError(message)
+
 def read_csv(path):
     with path.open(newline='') as f:return list(csv.DictReader(f))
 
@@ -27,17 +30,17 @@ def native(scope, path, work):
     pos=work/(scope+'-pos.csv'); subprocess.run([os.environ.get('KICAD_CLI','kicad-cli'),'pcb','export','pos','--format','csv','--units','mm','--side','both','--exclude-dnp','-o',str(pos),str(path.with_suffix('.kicad_pcb'))],check=True,stdout=subprocess.DEVNULL)
     placements={}
     for row in read_csv(pos):
-        ref=row['Ref'];assert ref not in placements,('duplicate native position',scope,ref);placements[ref]=row
+        ref=row['Ref'];require(ref not in placements,('duplicate native position',scope,ref));placements[ref]=row
     doc=ET.parse(xml); comps={}
     for c in doc.findall('.//components/comp'):
-        ref=c.attrib['ref'];assert ref not in comps,(scope,'duplicate schematic ref',ref);comps[ref]=c
-    b=pcb.LoadBoard(str(path.with_suffix('.kicad_pcb')));poly=pcb.SHAPE_POLY_SET();assert b.GetBoardPolygonOutlines(poly,False), 'invalid outline '+scope
+        ref=c.attrib['ref'];require(ref not in comps,(scope,'duplicate schematic ref',ref));comps[ref]=c
+    b=pcb.LoadBoard(str(path.with_suffix('.kicad_pcb')));poly=pcb.SHAPE_POLY_SET();require(b.GetBoardPolygonOutlines(poly,False),'invalid outline '+scope)
     bounds=bbox(poly.BBox()); refs={};lines=[];outer=[];drills=[];ax,ay,bx,by=bounds
     for tr in b.GetTracks():
         if isinstance(tr,pcb.PCB_VIA):drills.append(mm(tr.GetDrillValue()))
         elif tr.GetLayer() in (pcb.F_Cu,pcb.B_Cu):outer.append(mm(tr.GetWidth()))
     for f in sorted(b.GetFootprints(),key=lambda t:t.GetReference()):
-        ref=f.GetReference();assert ref not in refs,(scope,'duplicate PCB ref',ref);refs[ref]=f
+        ref=f.GetReference();require(ref not in refs,(scope,'duplicate PCB ref',ref));refs[ref]=f
         c=comps.get(ref);fp=f.GetFPIDAsString(); x,y=f.GetPosition();l,t,r,bot=bbox(f.GetBoundingBox(False)); edge=max(0,ax-l,ay-t,r-bx,bot-by)
         holes=[p for p in f.Pads() if p.GetAttribute()==pcb.PAD_ATTRIB_PTH];pth=len(holes);rings=[mm(min(p.GetSize(pcb.F_Cu).x-p.GetDrillSize().x,p.GetSize(pcb.F_Cu).y-p.GetDrillSize().y)/2) for p in holes]; smd=sum(p.GetAttribute()==pcb.PAD_ATTRIB_SMD for p in f.Pads());
         prop={p.get('name') for p in c.findall('property')} if c is not None else set()
@@ -77,21 +80,22 @@ def reconcile(finalxml, assignment, bykey):
     """Explicit identity mapping (no value-based joins); every mapped row carries native value/package evidence."""
     cfinal={}
     for c in ET.parse(finalxml).findall('.//components/comp'):
-        ref=c.get('ref');assert ref not in cfinal,('duplicate final ref',ref);cfinal[ref]=c
+        ref=c.get('ref');require(ref not in cfinal,('duplicate final ref',ref));cfinal[ref]=c
     maps={};used=set(); problems=[];rows=[]
     for m in read_csv(assignment):
-        key=(m['scope'],m['ref']);dest=m['final_ref'].strip();assert key in bykey and key not in maps,('invalid source mapping',key);maps[key]=dest
+        key=(m['scope'],m['ref']);dest=m['final_ref'].strip();require(key in bykey and key not in maps,('invalid source mapping',key));maps[key]=dest
         if dest:
-            assert dest not in used,('duplicate final target',dest);used.add(dest)
+            require(dest not in used,('duplicate final target',dest));used.add(dest)
     for key,line in sorted(bykey.items()):
         dst=maps.get(key,'');c=cfinal.get(dst);fv=c.findtext('value') if c is not None else '';ff=c.findtext('footprint') if c is not None else ''
-        if key not in maps: status='unmapped'
+        if key not in maps and line['purpose']=='board-only': status='board-only; outside XML'
+        elif key not in maps: status='unmapped'
         elif not dst: status='omission requires disposition'
         elif c is None: status='missing final target'
         elif (line['value'],line['footprint'])!=(fv,ff): status='changed value or footprint'
-        elif any(p.get('name') in ('dnp','exclude_from_bom') for p in c.findall('property')) and line['purpose']=='review for fit':status='final DNP/excluded; review population change'
+        elif any(p.get('name') in ('dnp','exclude_from_bom') for p in c.findall('property')) != (line['purpose'] in ('do not fit','no purchase')):status='DNP/exclusion differs; review population change'
         else: status='matched'
-        if status!='matched' and line['purpose']=='review for fit':problems.append(f'{key}: {status}')
+        if status not in ('matched','board-only; outside XML'):problems.append(f'{key}: {status}')
         rows.append(dict(scope=key[0],ref=key[1],final_ref=dst,status=status,source_value=line['value'],final_value=fv,source_footprint=line['footprint'],final_footprint=ff,supplier_code=line.get('supplier_code','') if status=='matched' else ''))
     for dst in sorted(cfinal.keys()-used):
         c=cfinal[dst];problems.append(f'new final reference: {dst}');rows.append(dict(scope='',ref='',final_ref=dst,status='new final reference; source separately',source_value='',final_value=c.findtext('value'),source_footprint='',final_footprint=c.findtext('footprint'),supplier_code=''))
@@ -102,13 +106,13 @@ def main():
     if (args.final and args.final_xml) or (args.refmap and not(args.final or args.final_xml)): p.error('specify at most one final input; --refmap requires a final input')
     scopes=BASE.copy()
     for s in args.scope:
-        name,path=s.split('=',1);assert name not in scopes and name!='final' and name.isidentifier();scopes[name]=Path(path)
+        name,path=s.split('=',1);require(name not in scopes and name!='final' and name.isidentifier(),('invalid scope',name));scopes[name]=Path(path)
     work=HERE/'.work'; work.mkdir(exist_ok=True);args.out.mkdir(parents=True,exist_ok=True)
     rows=[];stats=[];xmlfiles={};cat={r['lookup']:r for r in read_csv(HERE/'catalog.csv')}
     for scope,path in scopes.items():
         xmlfiles[scope],r,st=native(scope,path,work);rows+=r;stats.append(st)
     write(args.out/'placements-review.csv',rows)
-    specs=choices(work/'carrier.xml');keys={(r['scope'],r['ref']) for r in rows};assert not specs.keys()-keys,('stale selection',specs.keys()-keys)
+    specs=choices(work/'carrier.xml');keys={(r['scope'],r['ref']) for r in rows};require(not specs.keys()-keys,('stale selection',specs.keys()-keys))
     pcba_evidence={r['supplier_code']:r for r in read_csv(HERE/'pcba-evidence.csv')}
     bom=[]
     for r in rows:
@@ -131,8 +135,19 @@ def main():
         refmap=args.refmap
         if not refmap:
             refmap=args.out/'inferred-refmap.csv'; infer_map(xmlfiles,xml,refmap)
-        mapped,problems=reconcile(xml,refmap,{(r['scope'],r['ref']):r for r in bom});write(args.out/'final-map-review.csv',mapped)
-        if args.final: problems.extend(f'final {r["ref"]}: {r["parity"]}' for r in fr if r['parity'] not in ('match','board-only'))
+        indexed={(r['scope'],r['ref']):r for r in bom};mapped,problems=reconcile(xml,refmap,indexed);write(args.out/'final-map-review.csv',mapped)
+        if args.final:
+            problems.extend(f'final {r["ref"]}: {r["parity"]}' for r in fr if r['parity'] not in ('match','board-only'))
+            if fs['pos_missing_fit'] or fs['pos_nonfit']:problems.append('final position/population discrepancy')
+        fitted=[];finalgroups=collections.defaultdict(list)
+        for m in mapped:
+            sr=indexed.get((m['scope'],m['ref']),{})
+            if (m['status']=='matched' and sr['purpose']!='review for fit') or m['status']=='board-only; outside XML':continue
+            # A discrepancy is reported without inheriting the old MPN / supplier code.
+            row={k:(v if m['status']=='matched' else '') for k,v in sr.items()};dst=m['final_ref'];row.update(scope=m['scope'],ref=m['ref'],final_ref=dst,match_status=m['status'],value=m['final_value'],footprint=m['final_footprint']);fitted.append(row)
+            if m['status']=='matched':finalgroups[(row['supplier_code'],row['mpn'],row['footprint'],row['value'] if not row['supplier_code'] else '')].append(dst)
+        write(args.out/'final-purchase-review.csv',fitted,['final_ref','match_status',*bom[0].keys()]);write(args.out/'final-groups.csv',[dict(supplier_code=k[0],mpn=k[1],footprint=k[2],unresolved_value=k[3],qty=len(v),final_refs=' '.join(sorted(v))) for k,v in sorted(finalgroups.items())],['supplier_code','mpn','footprint','unresolved_value','qty','final_refs'])
+        if problems:print('\n'.join(problems))
     write(args.out/'boards.csv',stats)
     mismatches=[r for r in rows if r['parity'] not in ('match','board-only')]
     state=f'{len(problems)} final problems' if args.final or args.final_xml else 'final not checked'

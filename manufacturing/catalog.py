@@ -18,7 +18,7 @@ def choices(carrier_xml):
     out = {}
     def put(scope, refs, lookup, basis, gate):
         for ref in refs.split():
-            assert (scope, ref) not in out, (scope, ref)
+            if (scope, ref) in out:raise ValueError(('duplicate procurement selection',scope,ref))
             out[scope, ref] = lookup, basis, gate
     for row in csv.DictReader((HERE / 'choices.csv').open()):
         put(*row.values())
@@ -42,7 +42,8 @@ def lookup(key):
     # with generic part numbers remain unqualified until engineer reviews the selected brand.
     resp = requests.post(URL, json=payload, timeout=22)
     if not resp.ok: return dict(row, result=f'query unavailable HTTP {resp.status_code}')
-    obj = resp.json(); assert obj['code'] == 200, obj.get('msg')
+    obj = resp.json()
+    if obj['code'] != 200:raise ValueError(obj.get('msg'))
     hits = [x for x in (obj['data']['componentPageInfo']['list'] or []) if key.casefold() in (str(x['componentCode']).casefold(), str(x['componentModelEn']).casefold())]
     # Device strings are not globally unique. Never let cheaper same-name clones
     # outrank the actual design manufacturer. Approved packaging aliases are explicit.

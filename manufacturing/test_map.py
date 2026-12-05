@@ -20,6 +20,6 @@ class MapTests(unittest.TestCase):
             infer_map({'a':a,'b':b},final,mp);lookup={('a','C530'):dict(value='100p',footprint='0402',purpose='review for fit',supplier_code='A'),('b','C530'):dict(value='220u',footprint='2917',purpose='review for fit',supplier_code='B')}
             rows,errors=reconcile(final,mp,lookup);self.assertEqual([],errors);self.assertEqual([(r['final_ref'],r['supplier_code']) for r in rows],[('C74','A'),('C78','B')]);
             altered=doc('changed',[('u','C74','100n','0402'),('x','R1','10R','0603')]);rows,errors=reconcile(altered,mp,lookup);self.assertEqual(len(errors),3);self.assertFalse(any(r['supplier_code'] for r in rows))
-            mp.write_text('scope,ref,final_ref\na,C530,C74\nb,C530,C74\n');self.assertRaises(AssertionError,reconcile,final,mp,lookup)
+            mp.write_text('scope,ref,final_ref\na,C530,C74\nb,C530,C74\n');self.assertRaises(ValueError,reconcile,final,mp,lookup)
 
 if __name__=='__main__':unittest.main()
