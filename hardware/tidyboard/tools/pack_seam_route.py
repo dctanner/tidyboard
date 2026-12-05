@@ -22,6 +22,14 @@ def route(b,delta,taps):
  cut('GND',I,lambda t:max(t.GetStartX(),t.GetEndX())>210e6 and max(t.GetStartY(),t.GetEndY())<161e6)
  cut(bat+'TS_BMS',I,lambda t:True)
  cut(bat+'RAW_NEG',I,lambda t:min(t.GetStartY(),t.GetEndY())<161e6 and min(t.GetStartX(),t.GetEndX())<(240-delta)*1e6)
+ bridges=[]
+ if delta>=17:
+  # Keep the output and four-terminal shunt on the tested 15-mm register;
+  # retarget individual landing stubs instead of stretching them past FET pins.
+  for t in list(b.GetTracks()):
+   u=t.m_Uuid.AsString()[:8]
+   if u in ('421546a2','24137310') or (t.GetNetname()==bat+'SHUNT_LOW' and t.GetLayer()==F and abs(t.GetStartY()-t.GetEndY())>6e6) or (t.GetNetname() in [bat+'BMS_SRP',bat+'BMS_SRN'] and t.GetLength()>20e6):
+    bridges.append((t.GetNetname(),t.GetLayer(),tuple(v/1e6 for v in t.GetStart()),tuple(v/1e6 for v in t.GetEnd()),w(t)));b.Remove(t);t.thisown=False
  if taps:
   for i in range(4):
    for l in (F,B,I):cut(bat+f'TAP{i}',l,lambda t:True)
@@ -72,8 +80,9 @@ def route(b,delta,taps):
    if math.dist(v,u)<1e-6:continue
    t=k.PCB_TRACK(b);t.SetStart(k.VECTOR2I(*(m(i) for i in v)));t.SetEnd(k.VECTOR2I(*(m(i) for i in u)));t.SetWidth(m(width));t.SetLayer(l);t.SetNet(b.FindNet(net));t.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,f'tidyboard:pack:seam:{net}:{l}:{a}:{e}:{j}'))));b.Add(t)
   print(net,l,round(sum(math.dist(i,j) for i,j in zip(res,res[1:])),3),len(res)-1,'segments',flush=True)
- lift=min(7,max(0,delta-6));
- for n,l,a,e,wid in [(bat+'FUSED_POS',B,(203.5,184),(217.08-delta,187.6+lift),2.8),(bat+'RAW_POS',F,(235.8-delta,191),(227-delta,187.6+lift),3),('GND',F,(242-delta,167),(185.75,196.25),6),('GND',B,(232-delta,166),(184.08,197),3)]:path(n,l,a,e,wid)
+ lift=min(7,max(0,delta-6));outdelta=min(15,delta) if delta>=17 else delta;
+ for n,l,a,e,wid in [(bat+'FUSED_POS',B,(203.5,184),(217.08-outdelta,187.6+lift),2.8),(bat+'RAW_POS',F,(235.8-outdelta,191),(227-outdelta,187.6+lift),3),('GND',F,(242-delta,167),(185.75,196.25),6),('GND',B,(232-delta,166),(184.08,197),3)]:path(n,l,a,e,wid)
+ for n,l,a,e,wid in bridges:path(n,l,a,e,wid,.21,.18)
  for n,a,e in [('GND',(227,138),(235.175-delta,158)),(bat+'RAW_NEG',(223,138),(235.175-delta,155)),(bat+'TS_BMS',(225,138),(233.175-delta,153))]:
   for l in (k.In4_Cu,k.In3_Cu,I,B):
    try:path(n,l,a,e,.2,.23);break

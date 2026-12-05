@@ -18,6 +18,7 @@ def run(src,dst,delta,taps):
   # Keep the probe plug clear of the charger; work the fuse down past the relay.
   if dx and mm(223)<x<mm(242) and mm(131)<y<=mm(142.2): dx=min(dx,5)
   if dx and mm(210)<x<mm(231) and mm(183)<=y<mm(197): dy=min(7,max(0,delta-6))
+  if delta>=17 and y>=mm(180) and dx:dx=15
   return vec(x-mm(dx),y+mm(dy))
  def outline(pt):
   if taps and pt.x in (mm(208.5),mm(263)) and pt.y==mm(130):pt=vec(pt.x,mm(125.4))
@@ -29,7 +30,9 @@ def run(src,dst,delta,taps):
   if taps:
    ref=f.GetReference()
    if ref=='J202':f.Rotate(f.GetPosition(),p.EDA_ANGLE(90,p.DEGREES_T));f.SetPosition(vec(mm(250-delta),mm(130)))
-   if ref in ('H1','H3'):f.SetPosition(vec(mm(252-delta),mm(204 if ref=='H1' else 139)))
+   if ref in ('H1','H3'):
+    x,y=((211.5,204) if ref=='H1' else (217,129)) if delta>=17 else (252-delta,204 if ref=='H1' else 139)
+    f.SetPosition(vec(mm(x),mm(y)))
  for t in b.GetTracks():
   a,e=t.GetStart(),t.GetEnd()
   if isinstance(t,p.PCB_VIA): t.SetPosition(shift(a))
@@ -42,7 +45,10 @@ def run(src,dst,delta,taps):
    if taps:
     if text.startswith('J202 3S'):d.SetPosition(vec(mm(216),mm(127.8)))
     if text=='J202:1':d.SetPosition(vec(mm(250-delta),mm(133.9)))
-    if text.startswith('J203 PROBES'):d.SetTextAngle(p.EDA_ANGLE(0,p.DEGREES_T));d.SetPosition(vec(mm(230),mm(144.2)))
+    if text.startswith('J203 PROBES'):d.SetTextAngle(p.EDA_ANGLE(0,p.DEGREES_T));d.SetPosition(vec(mm(227.25 if delta>=17 else 230),mm(144.2)))
+    if delta>=17:
+     if text.startswith('J401 CHG'):d.SetPosition(vec(mm(202),mm(144.75)))
+     if text.startswith('J202 3S'):d.SetTextAngle(p.EDA_ANGLE(90,p.DEGREES_T));d.SetPosition(vec(mm(253.6-delta),mm(140)))
   elif isinstance(d,p.PCB_SHAPE) and d.GetShape()==p.SHAPE_T_SEGMENT:
    a,e=d.GetStart(),d.GetEnd();d.SetStart(outline(a));d.SetEnd(outline(e))
  for z in b.Zones():
