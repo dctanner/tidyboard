@@ -8,7 +8,7 @@ D=Path(__file__).resolve().parents[1]; H=D.parent; W=D/'.work'; W.mkdir(exist_ok
 modules={'carrier':H/'carrier','battery':H/'battery','rail5':H/'outputs/rail5','servo12':H/'outputs/servo12','usb-argo':H/'usb-argo','servo':H/'servo','guard':H/'guard'}
 # Transform x,y by rotation about (0,0), then translate, in mm.
 # Fixed carrier RF/USB artwork; clockwise KiCad board axes are y-down.
-from compact_placement import placements,outline,bridge
+from compact_placement import placements,flipped,outline,bridge
 net_equiv={'guard':{'PACK_RUN':'+PACK_RUN','POWER_LOW_N':'GPIO23','SERVO_ENABLE':'GPIO22','HOST_3V3':'+3V3'},'rail5':{'+PACK_PROTECTED':'+PACK_RUN','+5V_CM5':'+5V'},'servo12':{'+PACK_PROTECTED':'+PACK_RUN'},'usbhosts':{'+5V_CM5':'+5V','CM5_VBUS_EN':'VBUS_EN'},'servo':{'HOST_3V3':'+3V3','UART_SERVO_TX':'GPIO14','UART_SERVO_RX':'GPIO15','SERVO_12V_SW':'SERVO_12V_SW','GND':'GND'}}
 def uid(s): return str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/integration/1/'+s))
 def symid(n):return val(kid(n,'uuid')[1])
@@ -121,6 +121,7 @@ def board():
         b=k.LoadBoard(str(file(m,'pcb')));dx,dy,rot=placements[m];offset=k.VECTOR2I(k.FromMM(dx),k.FromMM(dy))
         if m=='battery':b.FindFootprintByReference('J301').SetDNP(True) # replaced by internal pre-guard join, not a second DC outlet
         for i in [*b.GetFootprints(),*b.GetDrawings(),*b.GetTracks(),*b.Zones()]:
+            if m in flipped:i.Flip(k.VECTOR2I(0,0),k.FLIP_DIRECTION_LEFT_RIGHT)
             if rot:i.Rotate(k.VECTOR2I(0,0),k.EDA_ANGLE(rot,k.DEGREES_T))
             i.Move(offset)
         tmp=W/(m+'.kicad_pcb');k.SaveBoard(str(tmp),b);doc=load(tmp)
@@ -148,7 +149,14 @@ def board():
                 a[:]=[v for v in a if not isinstance(v,list) or v[0] not in ('filled_polygon','fill_segments','filled_areas_thickness')];ly=kid(a,'layer')[1];n=val(kid(a,'net')[1]);
                 if m=='carrier': # Old overhanging planes were cropped by the old frame. Constrain them explicitly.
                     pass # revised carrier has explicitly bounded islands
-                if n=='GND' and ly in (q('In1.Cu'),q('In4.Cu')) and m not in ('guard','battery','carrier'):continue
+                if n in ('GND','/GND') and ly in ((q('In2.Cu'),) if m in flipped else (q('In1.Cu'),q('In4.Cu'))) and m not in ('guard','battery','carrier'):continue
+                # Interlocked sections can have overlapping source polygon extents.
+                # Give section ground fills distinct low priorities; preserve the
+                # source ordering of functional islands above them. No DRC waiver.
+                if m not in ('usb-argo','carrier'):
+                    old=int(kid(a,'priority')[1]) if kids(a,'priority') else 0
+                    for v in kids(a,'priority'):a.remove(v)
+                    a.append(['priority',str((0 if n in ('GND','/GND') else 20)+old*10+list(modules).index(m))])
                 if m=='usb-argo' and n=='H1_VBUS':
                     for v in kids(a,'priority'):a.remove(v)
                     a.append(['priority','900'])
@@ -163,7 +171,7 @@ def board():
             for v in walk(a):
                 if v[0]=='net':v[1]=q(mapped(m,val(v[1])))
                 if v[0] in ('layer','layers') and m not in ('carrier','usb-argo'):
-                    lm={'In1.Cu':'In2.Cu','In2.Cu':'In3.Cu'} if m in ('battery','guard') else {'In2.Cu':'In3.Cu'}
+                    lm={'In1.Cu':'In2.Cu','In2.Cu':'In3.Cu'} if m in ('battery','guard') or m in flipped else {'In2.Cu':'In3.Cu'}
                     for j in range(1,len(v)):
                         if isinstance(v[j],str) and val(v[j]) in lm:v[j]=q(lm[val(v[j])])
             for v in walk(a):

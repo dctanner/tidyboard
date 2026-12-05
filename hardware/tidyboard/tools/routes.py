@@ -35,7 +35,19 @@ def join(b):
             try:path(n,l,w,a,c);return
             except ValueError:continue
         raise RuntimeError(('unroutable trunk',n,ra,rb))
-    trunk('+PACK_PROTECTED','J301','TP900',4.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP500',3.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP510',3.1,(F,B,L4,L3));trunk('+12V_SERVO','TP512','TP903',2.1,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','TP803',2.1,(B,F,L3,L4));trunk('GND','TP901','TP804',2.1,(B,F,L3,L4))
+    trunk('+PACK_PROTECTED','J301','TP900',4.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP500',3.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP510',3.1,(F,B,L4,L3));trunk('+12V_SERVO','TP512','TP903',2.1,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','TP803',2.1,(B,F,L3,L4));trunk('GND','TP901','TP804',2.4,(B,F,L3,L4))
+    # Positive feed alone is not a loop. Provide actual width-controlled return
+    # branches in parallel with the full-board planes. Use the real plated J301.2.
+    for ra,rb,width in [('TP901','TP501',3.6),('TP901','TP511',3.1)]:trunk('GND',ra,rb,width,(F,B,L3,L4))
+    for layer in (F,B,L3,L4):
+        try:path('GND',layer,4.6,point('J301',2),point('TP901'));break
+        except ValueError:continue
+    else:raise RuntimeError('No full-width return accessible from J301.2')
+    # Preserve a copper path through the bridge even when subsequent GPIO joins
+    # would have sliced an inner pour into islands. The landing is intentionally
+    # beyond the dense CN1 escapes, within the native +5V distribution zone.
+    path('+5V',L4,3.0,point('TP502'),(140.7,130.0),.25)
+    path('+5V',L4,1.05,(140.7,130.0),(140.742,127.881),.15)
     # The broad L4 polygon runs directly across TP502's own plated array to the carrier +5V island.
     def logic(n,a,c):
         for l in (L3,L4,B,F):
