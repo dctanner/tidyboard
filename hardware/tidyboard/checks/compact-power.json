@@ -1,0 +1,509 @@
+{
+  "subcell_paths": [
+    {
+      "start": "J201.2",
+      "end": "F201.1",
+      "net": "/battery/RAW_POS",
+      "single_path_R80_mohm": 1.7856,
+      "model": "centerlines"
+    },
+    {
+      "start": "F201.2",
+      "end": "K301.11",
+      "net": "/battery/FUSED_POS",
+      "single_path_R80_mohm": 3.2765,
+      "model": "centerlines"
+    },
+    {
+      "start": "K301.12",
+      "end": "Q301.3",
+      "net": "/battery/RUN",
+      "single_path_R80_mohm": 1.6457,
+      "model": "centerlines"
+    },
+    {
+      "start": "Q301.2",
+      "end": "J301.1",
+      "net": "+PACK_PROTECTED",
+      "single_path_R80_mohm": 4.6058,
+      "model": "centerlines"
+    },
+    {
+      "start": "J301.2",
+      "end": "Q202.3",
+      "net": "GND",
+      "single_path_R80_mohm": 8.4645,
+      "model": "centerlines"
+    },
+    {
+      "start": "Q202.2",
+      "end": "Q201.2",
+      "net": "/battery/FET_D",
+      "single_path_R80_mohm": 2.3189,
+      "model": "centerlines"
+    },
+    {
+      "start": "Q201.3",
+      "end": "R201.2",
+      "net": "/battery/SHUNT_LOW",
+      "single_path_R80_mohm": 1.6476,
+      "model": "centerlines"
+    },
+    {
+      "start": "R201.1",
+      "end": "J201.1",
+      "net": "/battery/RAW_NEG",
+      "single_path_R80_mohm": 0.7111,
+      "model": "centerlines"
+    },
+    {
+      "start": "TP900.1",
+      "end": "Q900.3",
+      "net": "+PACK_PROTECTED",
+      "single_path_R80_mohm": 1.3747,
+      "model": "centerlines"
+    },
+    {
+      "start": "Q900.2",
+      "end": "TP902.1",
+      "net": "+PACK_RUN",
+      "single_path_R80_mohm": 1.5305,
+      "model": "centerlines"
+    },
+    {
+      "start": "TP500.1",
+      "end": "F500.1",
+      "net": "+PACK_RUN",
+      "single_path_R80_mohm": 1.1068,
+      "model": "centerlines"
+    },
+    {
+      "start": "F500.2",
+      "end": "U500.2",
+      "net": "BUCK_VIN",
+      "single_path_R80_mohm": 2.9891,
+      "model": "centerlines"
+    },
+    {
+      "start": "U500.3",
+      "end": "TP501.1",
+      "net": "GND",
+      "single_path_R80_mohm": 3.6523,
+      "model": "centerlines"
+    },
+    {
+      "start": "U500.4",
+      "end": "TP502.1",
+      "net": "+5V",
+      "single_path_R80_mohm": 4.7964,
+      "model": "centerlines"
+    },
+    {
+      "start": "TP510.1",
+      "end": "U510.7",
+      "net": "+PACK_RUN",
+      "single_path_R80_mohm": null,
+      "model": "zone or non-endpoint geometry required; not estimated"
+    },
+    {
+      "start": "U510.9",
+      "end": "TP511.1",
+      "net": "GND",
+      "single_path_R80_mohm": 71.0428,
+      "model": "centerlines"
+    },
+    {
+      "start": "TP512.1",
+      "end": "R510.2",
+      "net": "+12V_SERVO",
+      "single_path_R80_mohm": 29.6751,
+      "model": "centerlines"
+    },
+    {
+      "start": "TP903.1",
+      "end": "U905.5",
+      "net": "+12V_SERVO",
+      "single_path_R80_mohm": 7.268,
+      "model": "centerlines"
+    },
+    {
+      "start": "U905.6",
+      "end": "TP904.1",
+      "net": "SERVO_12V_SW",
+      "single_path_R80_mohm": 8.1933,
+      "model": "centerlines"
+    }
+  ],
+  "board_sha256": "eefc898c988d9d7889dcc2f2ce09498fd8eb466a8484217d4d8c39ab29c59563",
+  "stack_mm": {
+    "F.Cu": 0.035,
+    "In1.Cu": 0.0152,
+    "In2.Cu": 0.0152,
+    "In3.Cu": 0.0152,
+    "In4.Cu": 0.0152,
+    "B.Cu": 0.035
+  },
+  "Cu_temperature_C": 80,
+  "rho_ohm_mm2_per_m": 0.021305191999999997,
+  "steady_pack_A": 8.928,
+  "pulse_pack_A": 10.5293,
+  "trunks": [
+    {
+      "start": "Q202.3",
+      "end": "@242,167",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 2.236,
+      "width_mm": 2.2,
+      "thickness_mm": 0.035,
+      "R80_mohm": 0.619,
+      "I_A": 8.928,
+      "drop80_mV": 5.5,
+      "loss80_W": 0.049,
+      "pulse_drop80_mV": 6.5
+    },
+    {
+      "start": "@242,167",
+      "end": "J301.2",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 77.334,
+      "width_mm": 6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 7.846,
+      "I_A": 8.928,
+      "drop80_mV": 70.0,
+      "loss80_W": 0.625,
+      "pulse_drop80_mV": 82.6
+    },
+    {
+      "start": "J301",
+      "end": "TP900",
+      "net": "+PACK_PROTECTED",
+      "layer": "B.Cu",
+      "length_mm": 12.665,
+      "width_mm": 4.6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 1.676,
+      "I_A": 8.928,
+      "drop80_mV": 15.0,
+      "loss80_W": 0.134,
+      "pulse_drop80_mV": 17.6
+    },
+    {
+      "start": "J301.2",
+      "end": "TP901",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 32.439,
+      "width_mm": 4.6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 4.293,
+      "I_A": 8.928,
+      "drop80_mV": 38.3,
+      "loss80_W": 0.342,
+      "pulse_drop80_mV": 45.2
+    },
+    {
+      "start": "TP902",
+      "end": "TP500",
+      "net": "+PACK_RUN",
+      "layer": "B.Cu",
+      "length_mm": 11.113,
+      "width_mm": 3.6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 1.879,
+      "I_A": 5.633,
+      "drop80_mV": 10.6,
+      "loss80_W": 0.06,
+      "pulse_drop80_mV": 10.6
+    },
+    {
+      "start": "TP901",
+      "end": "TP501",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 26.576,
+      "width_mm": 3.6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 4.494,
+      "I_A": 5.633,
+      "drop80_mV": 25.3,
+      "loss80_W": 0.143,
+      "pulse_drop80_mV": 25.3
+    },
+    {
+      "start": "TP902",
+      "end": "TP510",
+      "net": "+PACK_RUN",
+      "layer": "F.Cu",
+      "length_mm": 20.156,
+      "width_mm": 3.1,
+      "thickness_mm": 0.035,
+      "R80_mohm": 3.958,
+      "I_A": 3.275,
+      "drop80_mV": 13.0,
+      "loss80_W": 0.042,
+      "pulse_drop80_mV": 19.3
+    },
+    {
+      "start": "TP901",
+      "end": "TP511",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 24.882,
+      "width_mm": 3.1,
+      "thickness_mm": 0.035,
+      "R80_mohm": 4.886,
+      "I_A": 3.275,
+      "drop80_mV": 16.0,
+      "loss80_W": 0.052,
+      "pulse_drop80_mV": 23.8
+    },
+    {
+      "start": "TP512",
+      "end": "TP903",
+      "net": "+12V_SERVO",
+      "layer": "B.Cu",
+      "length_mm": 56.524,
+      "width_mm": 2.1,
+      "thickness_mm": 0.035,
+      "R80_mohm": 16.384,
+      "I_A": 2.045,
+      "drop80_mV": 33.5,
+      "loss80_W": 0.069,
+      "pulse_drop80_mV": 49.9
+    },
+    {
+      "start": "TP904",
+      "end": "J800.2",
+      "net": "SERVO_12V_SW",
+      "layer": "B.Cu",
+      "length_mm": 18.87,
+      "width_mm": 2.1,
+      "thickness_mm": 0.035,
+      "R80_mohm": 5.47,
+      "I_A": 2,
+      "drop80_mV": 10.9,
+      "loss80_W": 0.022,
+      "pulse_drop80_mV": 16.4
+    },
+    {
+      "start": "TP901",
+      "end": "J800.1",
+      "net": "GND",
+      "layer": "F.Cu",
+      "length_mm": 45.095,
+      "width_mm": 2.4,
+      "thickness_mm": 0.035,
+      "R80_mohm": 11.438,
+      "I_A": 2,
+      "drop80_mV": 22.9,
+      "loss80_W": 0.046,
+      "pulse_drop80_mV": 34.3
+    },
+    {
+      "start": "TP904",
+      "end": "TP803",
+      "net": "SERVO_12V_SW",
+      "layer": "B.Cu",
+      "length_mm": 90.132,
+      "width_mm": 0.55,
+      "thickness_mm": 0.035,
+      "R80_mohm": 99.755,
+      "I_A": 0.045,
+      "drop80_mV": 4.5,
+      "loss80_W": 0.0,
+      "pulse_drop80_mV": 4.5
+    },
+    {
+      "start": "TP500",
+      "end": "TP902",
+      "net": "+PACK_RUN",
+      "layer": "In2.Cu",
+      "length_mm": 11.113,
+      "width_mm": 2.2,
+      "thickness_mm": 0.0152,
+      "R80_mohm": 7.08,
+      "I_A": 5.633,
+      "drop80_mV": 39.9,
+      "loss80_W": 0.225,
+      "pulse_drop80_mV": 39.9
+    },
+    {
+      "start": "TP502",
+      "end": "@140.7,130",
+      "net": "+5V",
+      "layer": "In3.Cu",
+      "length_mm": 17.99,
+      "width_mm": 3,
+      "thickness_mm": 0.0152,
+      "R80_mohm": 8.405,
+      "I_A": 8.5,
+      "drop80_mV": 71.4,
+      "loss80_W": 0.607,
+      "pulse_drop80_mV": 71.4
+    },
+    {
+      "start": "@140.7,130",
+      "end": "@140.742,127.881",
+      "net": "+5V",
+      "layer": "In3.Cu",
+      "length_mm": 2.119,
+      "width_mm": 1.05,
+      "thickness_mm": 0.0152,
+      "R80_mohm": 2.829,
+      "I_A": 8.5,
+      "drop80_mV": 24.0,
+      "loss80_W": 0.204,
+      "pulse_drop80_mV": 24.0
+    },
+    {
+      "start": "TP502",
+      "end": "@140.7,130",
+      "net": "+5V",
+      "layer": "B.Cu",
+      "length_mm": 17.99,
+      "width_mm": 3.6,
+      "thickness_mm": 0.035,
+      "R80_mohm": 3.042,
+      "I_A": 8.5,
+      "drop80_mV": 25.9,
+      "loss80_W": 0.22,
+      "pulse_drop80_mV": 25.9
+    },
+    {
+      "start": "@140.7,130",
+      "end": "@140.742,127.881",
+      "net": "+5V",
+      "layer": "B.Cu",
+      "length_mm": 2.119,
+      "width_mm": 1.5,
+      "thickness_mm": 0.035,
+      "R80_mohm": 0.86,
+      "I_A": 8.5,
+      "drop80_mV": 7.3,
+      "loss80_W": 0.062,
+      "pulse_drop80_mV": 7.3
+    }
+  ],
+  "via_fields": [
+    {
+      "land": "TP900",
+      "n": 9,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.188
+    },
+    {
+      "land": "TP901",
+      "n": 9,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.188
+    },
+    {
+      "land": "TP902",
+      "n": 9,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.188
+    },
+    {
+      "land": "TP903",
+      "n": 9,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.188
+    },
+    {
+      "land": "TP904",
+      "n": 9,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.188
+    },
+    {
+      "land": "TP500",
+      "n": 4,
+      "drill_mm": [
+        0.35
+      ],
+      "barrel_R80_mohm_20um": 1.466,
+      "ideal_bank_mohm": 0.367
+    },
+    {
+      "land": "TP501",
+      "n": 4,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.424
+    },
+    {
+      "land": "TP502",
+      "n": 4,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.424
+    },
+    {
+      "land": "TP510",
+      "n": 4,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.424
+    },
+    {
+      "land": "TP511",
+      "n": 4,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.424
+    },
+    {
+      "land": "TP512",
+      "n": 4,
+      "drill_mm": [
+        0.3
+      ],
+      "barrel_R80_mohm_20um": 1.695,
+      "ideal_bank_mohm": 0.424
+    },
+    {
+      "land": "TP803",
+      "n": 1,
+      "drill_mm": [
+        0.35
+      ],
+      "barrel_R80_mohm_20um": 1.466,
+      "ideal_bank_mohm": 1.466
+    },
+    {
+      "land": "TP804",
+      "n": 1,
+      "drill_mm": [
+        0.35
+      ],
+      "barrel_R80_mohm_20um": 1.466,
+      "ideal_bank_mohm": 1.466
+    }
+  ]
+}

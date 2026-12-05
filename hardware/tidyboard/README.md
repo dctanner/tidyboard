@@ -1,4 +1,8 @@
-# Preserved integration candidate — NOT_READY
+# Compact-lane integration candidate — NOT_READY
+
+**Current saved CAD:** see [placement, dimensions and reproducible checks](COMPACTION.md) and [hot-loop feasibility and test gates](COMPACT-POWER.md). The text below describes **the inherited preservation checkpoint**, not the new dimensions, routes, CAM hit counts or current mechanical poses. Compact checks in `checks/` supersede archived numbers for the saved board. Earlier native renders are historical.
+
+## Historical preservation checkpoint
 
 Open **tidyboard.kicad_pro** (KiCad 10.0.8); see [native renders / missing models](../../review/README.md). Single routed PCB, 274 footprints, 6 layers, JLC06161H-3313, 1 oz outside / 0.5 oz inside. **Do not fabricate, power, purchase, or treat this as a compact enclosure release.** Nominal exterior bounds 177.0 × 178.675 mm, stepped nonrectangular outline ~18,231 mm²; still extensive unoptimized power-section area. CAD checkpoint `1867900ad91dcfc1979de2b70c0d8a8fed9cc838`. No old stripped carrier imported. `vendor/argo-v2` is unmodified.
 

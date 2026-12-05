@@ -12,6 +12,7 @@
     "g3 sub-limit feature pairs or edge/hole candidates",
     "g4 sub-limit feature pairs or edge/hole candidates",
     "gbl plated hole without concentric land: inspect registration",
+    "gbl mask web candidates",
     "gbl sub-limit feature pairs or edge/hole candidates"
   ],
   "copper_layers": 6,
