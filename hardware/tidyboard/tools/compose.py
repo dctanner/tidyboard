@@ -134,7 +134,7 @@ def board():
             if m=='usb-argo' and a[0] in ('segment','via','arc'):
                 net=val(kid(a,'net')[1]);pts=[kid(a,'at')] if a[0]=='via' else [kid(a,'start'),kid(a,'end')]
                 if net in ('SS_ATT_N','SS_VBUS_GATE') or (net=='VBUS_EN' and max(float(p[2]) for p in pts)>86.01) or (net=='+3V3' and min(float(p[2]) for p in pts)<96.6):continue
-            if m=='usb-argo' and a[0]=='via' and kid(a,'at')[1:] in (['159.52','96'],['154.0625','112.65'],['154.91','104.7'],['162.457','103.3425']):continue
+            if m=='usb-argo' and a[0]=='via' and kid(a,'at')[1:] in (['159.52','96'],['154.0625','112.65'],['154.91','104.7'],['162.457','103.3425'],['161.2745','108.274']):continue
             if m=='carrier' and a[0]=='footprint' and prop(a,'Reference')[2]==q('J102'):kid(a,'at')[1:3]=['169','84']
             if m=='carrier' and a[0] in ('segment','arc') and symid(a) in ('f25469e4-9a10-4257-9f12-3133b11e28fc','3cf52082-ec1b-4312-b0ad-912e90e1260e','c4fbd340-137a-455a-8a3d-3411a0bfc339'):continue
             if m=='carrier' and a[0]=='via' and symid(a)=='dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd':kid(a,'at')[1:]=['160.10','103.3']
@@ -155,7 +155,7 @@ def board():
             if a[0]=='footprint' and m!='carrier':
                 r=prop(a,'Reference');r[2]=q(rr(m,val(r[2])));
                 if m=='usb-argo':
-                    a[1]=a[1].replace('argo-v2-easyedapro:','usb-argo-lib:');at=kid(a,'at');r=val(prop(a,'Reference')[2]);dest={'R604':(157,118),'R605':(157,119.4),'Q602':(161,119.4),'C601':(165,116)}
+                    a[1]=a[1].replace('argo-v2-easyedapro:','usb-argo-lib:');at=kid(a,'at');r=val(prop(a,'Reference')[2]);dest={'R604':(157,118),'R605':(157,119.4),'Q602':(161,119.4),'C601':(165,116),'C53':(159.5,112)}
                     if r in dest:at[1:3]=list(map(str,dest[r]))
                 for pth in kids(a,'path'):pth[1]=q('/'+uid('sheet:'+m)+(val(pth[1]) if m=='usb-argo' else '/'+uid(m+':sch:'+val(pth[1]).split('/')[-1])))
                 if kids(a,'path'):
