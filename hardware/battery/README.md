@@ -2,6 +2,12 @@
 
 Open `battery.kicad_pro` in KiCad 10. The schematic, symbols, copper, board outline and footprint links are native files. This is a **standalone 106 × 78 mm board**, not copper integrated into the carrier. J301 supplies the carrier converters. No firmware, I²C, USB-C receptacle, PD contract or host boot is needed for battery safety. **Not released for fabrication, live-pack testing, unattended charging or protective certification.** The target is 9 A continuous, 11 A transient (one second) at the board output; these are design targets, not measured ratings.
 
+### Full-load operating floor: 9.0 V loaded
+
+The 9 A continuous / 11 A for ≤1 s allocation applies only at **≥9.0 V under load at the downstream converter inputs**. A 9 V reading at the raw XT60, or with no load, is not sufficient: allow for the fuse, relay, FET, shunt, PCB and harness drops. At the 85% assumed downstream efficiency, 43.08 W on 5 V (including VCONN) plus 24 W continuous / 36 W peak servo needs **8.77 A / 10.34 A at 9.0 V**, but **9.40 A / 11.08 A at 8.4 V**; neither full-load case is allocated at 8.4 V. The continuous headroom at the floor is only 0.23 A. See `DESIGN.md` for the protection boundary.
+
+**Rev A has no automatic 9 V low-bus cutoff or CM5 low-battery warning.** The carrier must monitor the loaded supply, shed/limit servo and peripheral loads and shut down the CM5 *before* the floor is reached, with enough reserve time/voltage for shutdown. A separate qualified hardware supervisor/disconnect must enforce the floor if software fails; do not operate at full load on the assumption that the BMS will do this. No autonomous battery-powered product operation until the policy is implemented and verified with load transients.
+
 ### Interfaces — connector pin numbers, not wire colours
 
 | Port | Board side | Mating requirement |
