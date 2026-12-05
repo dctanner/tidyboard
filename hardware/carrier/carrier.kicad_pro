@@ -123,7 +123,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -132,13 +132,13 @@
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
+        "min_silk_clearance": 0.1,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.55,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -492,6 +492,25 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -499,7 +518,64 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_D_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_D_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_D_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_D_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_RX_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_RX_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_TX_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB30_TX_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_RX_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_RX_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_TX_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB31_TX_N"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB2_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "USB2_N"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -633,22 +709,6 @@
     "variants": []
   },
   "sheets": [
-    [
-      "8beb2b6c-dda2-4711-9234-4aed6ee6d7ce",
-      "PCIe"
-    ],
-    [
-      "6ccf875e-555a-400e-bbac-5896b44f24c2",
-      "USB integration"
-    ],
-    [
-      "fb0e41d8-b560-43da-b67c-59d153557c2c",
-      "IO"
-    ],
-    [
-      "8170b26b-874b-4418-8a36-dcdb3e03031b",
-      "Power integration"
-    ],
     [
       "3d5fc253-2342-466e-898b-3c2706d3273b",
       "CM5 Connector"

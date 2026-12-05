@@ -1,5 +1,7 @@
 *.kicad_prl
 *.lck
 *-backups/
+.work/
+__pycache__/
 fp-info-cache
 ~*

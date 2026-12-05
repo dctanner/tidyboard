@@ -1,0 +1,12 @@
+(version 1)
+# Only a starting rule for F/B microstrip on the JLC06161H-2116A 1 oz stack.
+# Do not copy to a different dielectric/copper weight without re-solving.
+(rule "USB90 outer microstrip only"
+  (condition "A.hasNetclass('USB90') && A.Type == 'Track' && !(A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint disallow track))
+(rule "USB90 line geometry"
+  (condition "A.hasNetclass('USB90')")
+  (constraint track_width (min 0.20mm) (opt 0.20mm) (max 0.20mm))
+  (constraint diff_pair_gap (min 0.20mm) (opt 0.25mm) (max 0.27mm))
+  (constraint skew (max 0.15mm))
+  (constraint diff_pair_uncoupled (max 2mm)))
