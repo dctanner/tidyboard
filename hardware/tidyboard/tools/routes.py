@@ -94,5 +94,12 @@ def join(b):
     path('+5V',L4,.9,(170.5,85.938),(169,91.3),.22)
     a=point('R601',1);p=ix.viapos('+5V',a,B,(0,-1),.55,.20);line('+5V',B,.20,*p);vp('+5V',p[-1],.55,.30)
     escape('C53',2);a=escape('C53',1);q=escape('U12',6);path('H1_VBUS',L3,.64,a,q,.22)
-    from overlay import repair
-    repair(b,ix,line,vp)
+    # Non-release search mode uses KiCad's unordered connected-island choices.
+    # Default reproducibly restores only the frozen, input-bound control joins.
+    import os
+    if os.environ.get('TIDYBOARD_SEARCH_OVERLAY')=='1':
+        from overlay import repair
+        repair(b,ix,line,vp)
+    elif os.environ.get('TIDYBOARD_STOP_BEFORE_OVERLAY')!='1':
+        from compact_overlay import replay
+        replay(b,ix)

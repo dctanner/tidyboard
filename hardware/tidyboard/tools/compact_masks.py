@@ -3,16 +3,19 @@ Optional for floorplan exploration; native KiCad refill, DRC and plotted CAM
 remain authoritative. Reserve plated component tails on both faces. Power
 zone overlap is not treated as free area. Called with an ignored output dir.
 """
-import sys
+import sys,os
 from pathlib import Path
 from compose import file,k
 import numpy as np
 from PIL import Image,ImageDraw
 sources={'battery':(35,35,106,78),'guard':(0,0,60,38),'rail5':(0,0,32,24),'servo12':(0,0,39,30),'servo':(100,80,30,21)}
+if os.environ.get('COMPACT_CELLS'):
+    from battery_cells import make
+    sources.pop('battery');sources={'protect':(34,34,53,75),**sources,'charge':(75,66,64,45),'select':(81,42,45,46)}
 # Keep all power copper where present; the global GND layers and pour refill
 # around unrelated copper, so no need to treat their original outline as solid.
 def mask(m):
-    x,y,w,h=sources[m];b=k.LoadBoard(str(file(m,'pcb')));r=2
+    x,y,w,h=sources[m];b=make(m)[0] if m in ('protect','charge','select') else k.LoadBoard(str(file(m,'pcb')));r=2
     layers=[k.F_Cu,k.In1_Cu,k.In2_Cu,k.B_Cu];imgs=[Image.new('1',(int(w*r),int(h*r))) for i in range(6)]
     def draw(i,pts):ImageDraw.Draw(imgs[i]).polygon([(round((px-x)*r-.5),round((py-y)*r-.5)) for px,py in pts],fill=1)
     def poly(i,obj):
