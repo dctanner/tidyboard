@@ -4,7 +4,7 @@
 
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 
-**Design in progress.** No fabrication or battery connection is approved by this repository.
+**Independent [Astra 6.2 extra-high board review](review/ASTRA-6.2-XHIGH.md): engineering review passed; fabrication and assembly on hold.** The reviewed revision does not meet the simultaneous full-load guarantee: J611 is calculated at 4.6825 V at 1.5 A at the specified hot corner, the CM5 connector current allocation is not supported by its published contact rating, and the modeled continuous pack load exceeds its allocation at low input voltage. Do not order, connect a live battery, or operate an actuator from this revision.
 
 ## Working on the design
 
