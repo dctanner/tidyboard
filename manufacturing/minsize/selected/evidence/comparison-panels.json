@@ -1,0 +1,1111 @@
+[
+  {
+    "sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+    "actual_box_mm": [
+      149.5,
+      145.175
+    ],
+    "assembled_bbox_mm": [
+      149.625,
+      145.70499999999998
+    ],
+    "actual_area_mm2": 15561.665,
+    "nominal_route_per_board_mm": 590.35,
+    "settings": {
+      "route_channel_mm": 2.5,
+      "rails_each_side_mm": 5,
+      "additional_top_coupon_band_mm": 12,
+      "search_step_mm": 3
+    },
+    "panels": [
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 1,
+        "area_only_capacity_upper": 3,
+        "occupied_cell_mm": [
+          145.705,
+          149.625
+        ],
+        "array_pitch_mm": [
+          148.205,
+          152.125
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 22545.69,
+        "material_util_pct": 24.899,
+        "panels_for_qty": {
+          "5": 5,
+          "25": 25,
+          "100": 100
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 2,
+        "area_only_capacity_upper": 3,
+        "occupied_cell_mm": [
+          232.705,
+          162.26
+        ],
+        "array_pitch_mm": [
+          235.205,
+          164.76
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 19376.19,
+        "material_util_pct": 49.797,
+        "panels_for_qty": {
+          "5": 3,
+          "25": 13,
+          "100": 50
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            92.0,
+            17.635
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 4,
+        "area_only_capacity_upper": 9,
+        "occupied_cell_mm": [
+          145.705,
+          149.625
+        ],
+        "array_pitch_mm": [
+          148.205,
+          152.125
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 22545.69,
+        "material_util_pct": 39.522,
+        "panels_for_qty": {
+          "5": 2,
+          "25": 7,
+          "100": 25
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            90,
+            5.0,
+            157.125
+          ],
+          [
+            90,
+            153.205,
+            5.0
+          ],
+          [
+            90,
+            153.205,
+            157.125
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 4,
+        "area_only_capacity_upper": 9,
+        "occupied_cell_mm": [
+          245.6856,
+          149.625
+        ],
+        "array_pitch_mm": [
+          248.1856,
+          152.125
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 18877.62,
+        "material_util_pct": 39.522,
+        "panels_for_qty": {
+          "5": 2,
+          "25": 7,
+          "100": 25
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            104.98062,
+            5.0
+          ],
+          [
+            90,
+            5.0,
+            157.125
+          ],
+          [
+            270,
+            104.98062,
+            157.125
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 9,
+        "area_only_capacity_upper": 17,
+        "occupied_cell_mm": [
+          145.705,
+          149.625
+        ],
+        "array_pitch_mm": [
+          148.205,
+          152.125
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 22545.69,
+        "material_util_pct": 49.913,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 12
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            90,
+            5.0,
+            157.125
+          ],
+          [
+            90,
+            5.0,
+            309.25
+          ],
+          [
+            90,
+            153.205,
+            5.0
+          ],
+          [
+            90,
+            153.205,
+            157.125
+          ],
+          [
+            90,
+            153.205,
+            309.25
+          ],
+          [
+            90,
+            301.41,
+            5.0
+          ],
+          [
+            90,
+            301.41,
+            157.125
+          ],
+          [
+            90,
+            301.41,
+            309.25
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 12,
+        "area_only_capacity_upper": 17,
+        "occupied_cell_mm": [
+          217.092,
+          184.705
+        ],
+        "array_pitch_mm": [
+          219.592,
+          187.205
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 20554.36,
+        "material_util_pct": 66.55,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 9
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            44.0
+          ],
+          [
+            180,
+            72.46703,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            231.205
+          ],
+          [
+            180,
+            72.46703,
+            192.205
+          ],
+          [
+            0,
+            5.0,
+            418.41
+          ],
+          [
+            180,
+            72.46703,
+            379.41
+          ],
+          [
+            0,
+            224.59203,
+            44.0
+          ],
+          [
+            180,
+            292.05906,
+            5.0
+          ],
+          [
+            0,
+            224.59203,
+            231.205
+          ],
+          [
+            180,
+            292.05906,
+            192.205
+          ],
+          [
+            0,
+            224.59203,
+            418.41
+          ],
+          [
+            180,
+            292.05906,
+            379.41
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sha256": "09377850a92975ce88c9984c65c653c8288bc625ca8de2f8a652eb10bf9de452",
+    "actual_box_mm": [
+      123.5,
+      141.925
+    ],
+    "assembled_bbox_mm": [
+      123.625,
+      142.45499999999998
+    ],
+    "actual_area_mm2": 13511.915,
+    "nominal_route_per_board_mm": 531.8500000000001,
+    "settings": {
+      "route_channel_mm": 2.5,
+      "rails_each_side_mm": 5,
+      "additional_top_coupon_band_mm": 12,
+      "search_step_mm": 3
+    },
+    "panels": [
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 1,
+        "area_only_capacity_upper": 4,
+        "occupied_cell_mm": [
+          123.625,
+          142.455
+        ],
+        "array_pitch_mm": [
+          126.125,
+          144.955
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18282.45,
+        "material_util_pct": 21.619,
+        "panels_for_qty": {
+          "5": 5,
+          "25": 25,
+          "100": 100
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            5.0
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 2,
+        "area_only_capacity_upper": 4,
+        "occupied_cell_mm": [
+          239.713,
+          132.625
+        ],
+        "array_pitch_mm": [
+          242.213,
+          135.125
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 16364.51,
+        "material_util_pct": 43.238,
+        "panels_for_qty": {
+          "5": 3,
+          "25": 13,
+          "100": 50
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            102.25797,
+            14.0
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 6,
+        "area_only_capacity_upper": 10,
+        "occupied_cell_mm": [
+          142.455,
+          123.625
+        ],
+        "array_pitch_mm": [
+          144.955,
+          126.125
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18282.45,
+        "material_util_pct": 51.474,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 5,
+          "100": 17
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            90,
+            5.0,
+            131.125
+          ],
+          [
+            90,
+            5.0,
+            257.25
+          ],
+          [
+            90,
+            149.955,
+            5.0
+          ],
+          [
+            90,
+            149.955,
+            131.125
+          ],
+          [
+            90,
+            149.955,
+            257.25
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 6,
+        "area_only_capacity_upper": 10,
+        "occupied_cell_mm": [
+          239.713,
+          132.625
+        ],
+        "array_pitch_mm": [
+          242.213,
+          135.125
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 16364.51,
+        "material_util_pct": 51.474,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 5,
+          "100": 17
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            102.25797,
+            14.0
+          ],
+          [
+            90,
+            5.0,
+            140.125
+          ],
+          [
+            270,
+            102.25797,
+            149.125
+          ],
+          [
+            90,
+            5.0,
+            275.25
+          ],
+          [
+            270,
+            102.25797,
+            284.25
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 12,
+        "area_only_capacity_upper": 19,
+        "occupied_cell_mm": [
+          123.625,
+          142.455
+        ],
+        "array_pitch_mm": [
+          126.125,
+          144.955
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18282.45,
+        "material_util_pct": 57.784,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 9
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            149.955
+          ],
+          [
+            0,
+            5.0,
+            294.91
+          ],
+          [
+            0,
+            5.0,
+            439.865
+          ],
+          [
+            0,
+            131.125,
+            5.0
+          ],
+          [
+            0,
+            131.125,
+            149.955
+          ],
+          [
+            0,
+            131.125,
+            294.91
+          ],
+          [
+            0,
+            131.125,
+            439.865
+          ],
+          [
+            0,
+            257.25,
+            5.0
+          ],
+          [
+            0,
+            257.25,
+            149.955
+          ],
+          [
+            0,
+            257.25,
+            294.91
+          ],
+          [
+            0,
+            257.25,
+            439.865
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 12,
+        "area_only_capacity_upper": 19,
+        "occupied_cell_mm": [
+          132.092,
+          241.455
+        ],
+        "array_pitch_mm": [
+          134.592,
+          243.955
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 16417.2,
+        "material_util_pct": 57.784,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 9
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            104.0
+          ],
+          [
+            180,
+            13.46703,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            347.955
+          ],
+          [
+            180,
+            13.46703,
+            248.955
+          ],
+          [
+            0,
+            139.59203,
+            104.0
+          ],
+          [
+            180,
+            148.05906,
+            5.0
+          ],
+          [
+            0,
+            139.59203,
+            347.955
+          ],
+          [
+            180,
+            148.05906,
+            248.955
+          ],
+          [
+            0,
+            274.18406,
+            104.0
+          ],
+          [
+            180,
+            282.65109,
+            5.0
+          ],
+          [
+            0,
+            274.18406,
+            347.955
+          ],
+          [
+            180,
+            282.65109,
+            248.955
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sha256": "aa0935425bcae73519fb8ec5bc24e602176d626e849bd1265f21ca0e50e81022",
+    "actual_box_mm": [
+      128.5,
+      137.47500000000002
+    ],
+    "assembled_bbox_mm": [
+      129.15,
+      138.005
+    ],
+    "actual_area_mm2": 13361.490000000002,
+    "nominal_route_per_board_mm": 532.95,
+    "settings": {
+      "route_channel_mm": 2.5,
+      "rails_each_side_mm": 5,
+      "additional_top_coupon_band_mm": 12,
+      "search_step_mm": 3
+    },
+    "panels": [
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 1,
+        "area_only_capacity_upper": 4,
+        "occupied_cell_mm": [
+          129.15,
+          138.005
+        ],
+        "array_pitch_mm": [
+          131.65,
+          140.505
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18497.48,
+        "material_util_pct": 21.378,
+        "panels_for_qty": {
+          "5": 5,
+          "25": 25,
+          "100": 100
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            5.0
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          250.0,
+          250.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 2,
+        "area_only_capacity_upper": 4,
+        "occupied_cell_mm": [
+          230.813,
+          129.15
+        ],
+        "array_pitch_mm": [
+          233.313,
+          131.65
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 15357.83,
+        "material_util_pct": 42.757,
+        "panels_for_qty": {
+          "5": 3,
+          "25": 13,
+          "100": 50
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            97.80797,
+            5.0
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 6,
+        "area_only_capacity_upper": 10,
+        "occupied_cell_mm": [
+          129.15,
+          138.005
+        ],
+        "array_pitch_mm": [
+          131.65,
+          140.505
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18497.48,
+        "material_util_pct": 50.901,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 5,
+          "100": 17
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            145.505
+          ],
+          [
+            0,
+            5.0,
+            286.01
+          ],
+          [
+            0,
+            136.65,
+            5.0
+          ],
+          [
+            0,
+            136.65,
+            145.505
+          ],
+          [
+            0,
+            136.65,
+            286.01
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          350.0,
+          450.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 8,
+        "area_only_capacity_upper": 10,
+        "occupied_cell_mm": [
+          168.6098,
+          195.15
+        ],
+        "array_pitch_mm": [
+          171.1098,
+          197.65
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 16909.93,
+        "material_util_pct": 67.868,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 4,
+          "100": 13
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            90,
+            5.0,
+            5.0
+          ],
+          [
+            270,
+            35.60484,
+            71.0
+          ],
+          [
+            90,
+            5.0,
+            202.65
+          ],
+          [
+            270,
+            35.60484,
+            268.65
+          ],
+          [
+            90,
+            176.10984,
+            5.0
+          ],
+          [
+            270,
+            206.71469,
+            71.0
+          ],
+          [
+            90,
+            176.10984,
+            202.65
+          ],
+          [
+            270,
+            206.71469,
+            268.65
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "rectangular-grid",
+        "achieved": 12,
+        "area_only_capacity_upper": 19,
+        "occupied_cell_mm": [
+          129.15,
+          138.005
+        ],
+        "array_pitch_mm": [
+          131.65,
+          140.505
+        ],
+        "pcbs_per_cell": 1,
+        "mm2_per_unit_repeated_cell": 18497.48,
+        "material_util_pct": 57.141,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 9
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            145.505
+          ],
+          [
+            0,
+            5.0,
+            286.01
+          ],
+          [
+            0,
+            5.0,
+            426.515
+          ],
+          [
+            0,
+            136.65,
+            5.0
+          ],
+          [
+            0,
+            136.65,
+            145.505
+          ],
+          [
+            0,
+            136.65,
+            286.01
+          ],
+          [
+            0,
+            136.65,
+            426.515
+          ],
+          [
+            0,
+            268.3,
+            5.0
+          ],
+          [
+            0,
+            268.3,
+            145.505
+          ],
+          [
+            0,
+            268.3,
+            286.01
+          ],
+          [
+            0,
+            268.3,
+            426.515
+          ]
+        ]
+      },
+      {
+        "panel_mm": [
+          460.0,
+          610.0
+        ],
+        "method": "best-grid-or-180deg-pair",
+        "achieved": 12,
+        "area_only_capacity_upper": 19,
+        "occupied_cell_mm": [
+          129.1604,
+          231.005
+        ],
+        "array_pitch_mm": [
+          131.6604,
+          233.505
+        ],
+        "pcbs_per_cell": 2,
+        "mm2_per_unit_repeated_cell": 15371.68,
+        "material_util_pct": 57.141,
+        "panels_for_qty": {
+          "5": 1,
+          "25": 3,
+          "100": 9
+        },
+        "poses_deg_lower_left_mm": [
+          [
+            0,
+            5.0,
+            98.0
+          ],
+          [
+            180,
+            5.01039,
+            5.0
+          ],
+          [
+            0,
+            5.0,
+            331.505
+          ],
+          [
+            180,
+            5.01039,
+            238.505
+          ],
+          [
+            0,
+            136.66039,
+            98.0
+          ],
+          [
+            180,
+            136.67078,
+            5.0
+          ],
+          [
+            0,
+            136.66039,
+            331.505
+          ],
+          [
+            180,
+            136.67078,
+            238.505
+          ],
+          [
+            0,
+            268.32078,
+            98.0
+          ],
+          [
+            180,
+            268.33117,
+            5.0
+          ],
+          [
+            0,
+            268.32078,
+            331.505
+          ],
+          [
+            180,
+            268.33117,
+            238.505
+          ]
+        ]
+      }
+    ]
+  }
+]

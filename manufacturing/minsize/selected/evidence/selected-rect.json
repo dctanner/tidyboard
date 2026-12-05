@@ -1,0 +1,52 @@
+{
+  "input_sha256": "f7e5855939df4aedd79abd93174880435c6d44f9cabac69585f8cc3e039786b6",
+  "output_sha256": "03a8a25ca3154f3deeb800f04031229ff4eb263576355a6882060c7b6178246f",
+  "input": {
+    "area_mm2": 12861.99,
+    "bounds_mm": [
+      116.5,
+      68.325,
+      236.5,
+      205.7
+    ],
+    "width_mm": 120.0,
+    "height_mm": 137.375,
+    "perimeter_mm": 515.75
+  },
+  "output": {
+    "area_mm2": 12839.3119,
+    "bounds_mm": [
+      116.5,
+      68.325,
+      236.5,
+      205.7
+    ],
+    "width_mm": 120.0,
+    "height_mm": 137.375,
+    "perimeter_mm": 510.8992
+  },
+  "branch_method": "rect",
+  "obligations": {
+    "conductor / via": 4066,
+    "mounted envelope": 275,
+    "pad / hole": 1117,
+    "printed legend": 997,
+    "mount / driver": 8,
+    "thermal room": 9,
+    "keepout / power": 32
+  },
+  "protected_area_mm2": 11935.5747808617,
+  "obligation_bounds_mm": [
+    116.5,
+    68.325,
+    236.5,
+    205.7
+  ],
+  "fixed_obligation_width_lower_mm": 120.0,
+  "fixed_obligation_height_lower_mm": 137.375,
+  "removed_mm2": 23.112137409486188,
+  "added_concave_fillets_mm2": 0.43401616137172494,
+  "native_primitives": 21,
+  "nominal_fillet_radius_mm": 1.0,
+  "note": "Topology check is not a stiffness analysis; unchanged mounts, static load/thermal and enclosure require qualification."
+}

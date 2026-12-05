@@ -1,0 +1,3 @@
+[
+  "# PCB Statistics: /home/dctanner/.cache/tidyboard-minsize-A4nFwY/densify/hardware/tidyboard/tidyboard.kicad_pcb\n\n## Board Information\n**Dimensions:** 120.05 x 137.43 mm\n**Copper Layers:** 6\n**Board Thickness:** 1.600 mm\n\n## Elements\n**Footprints:** 275\n**Track Segments:** 3479\n**Vias:** 587\n**Copper Zones:** 50\n**Nets:** 323\n\n## Design Rules\n**Smallest Clearance:** 0.2000 mm\n**Default Track Width:** 0.2000 mm\n**Default Via Size/Drill:** 0.6000 / 0.3000 mm\n**Diff Pair Width/Gap:** 0.2000 / 0.2500 mm"
+]

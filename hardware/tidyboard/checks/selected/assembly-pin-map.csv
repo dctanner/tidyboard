@@ -81,10 +81,10 @@ J530,USB4105-GF-A,top,SH,GND,154.32,75.105
 J530,USB4105-GF-A,top,SH,GND,154.32,70.925
 J530,USB4105-GF-A,top,SH,GND,145.68,75.105
 J530,USB4105-GF-A,top,SH,GND,145.68,70.925
-J202,B4B-XH-A / cell taps,top,1,/battery/TAP0,231.0,130.0
-J202,B4B-XH-A / cell taps,top,2,/battery/TAP1,228.5,130.0
-J202,B4B-XH-A / cell taps,top,3,/battery/TAP2,226.0,130.0
-J202,B4B-XH-A / cell taps,top,4,/battery/TAP3,223.5,130.0
+J202,B4B-XH-A / cell taps,top,1,/battery/TAP0,229.8,130.0
+J202,B4B-XH-A / cell taps,top,2,/battery/TAP1,227.3,130.0
+J202,B4B-XH-A / cell taps,top,3,/battery/TAP2,224.8,130.0
+J202,B4B-XH-A / cell taps,top,4,/battery/TAP3,222.3,130.0
 J401,B2P-VH / 15 V DC,top,1,/battery/ADAPTER,209.0,138.0
 J401,B2P-VH / 15 V DC,top,2,GND,205.04,138.0
 J203,B4B-PH-K / dual 103AT,top,1,/battery/TS_CHG,229.6,138.0

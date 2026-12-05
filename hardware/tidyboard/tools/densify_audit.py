@@ -20,7 +20,7 @@ def audit_board(path):
   holes[r]=dict(xy_mm=xy,diam_mm=d,bore_to_profile_mm=round(pt.distance(polygon.boundary)-d/2,4),nearest_other_fp_bbox_mm=round(cd,4),nearest_ref=ref)
  cm=b.FindFootprintByReference('MODULE1');posts=sorted([tuple(p.GetPosition()) for p in cm.Pads()]);return tracks,posts,dict(native_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),bbox_mm=polygon.bounds,dimensions_mm=[round(polygon.bounds[i+2]-polygon.bounds[i],4) for i in (0,1)],area_mm2=round(polygon.area,4),battery_holes=holes)
 
-def run(base,rev,oldcam,newcam):
+def run(base,rev,oldcam,newcam,fillet=False):
  ot,op,old=audit_board(base);nt,np,new=audit_board(rev);assert ot==nt and op==np
  # Independently compare positive material in the old/new plotted RF conductors
  # and the GND artwork in their projected 0.6-mm near field on both reference planes.
@@ -28,6 +28,15 @@ def run(base,rev,oldcam,newcam):
  for ext in ['gtl','g1','g2','g3','g4','gbl']:
   a,_,_=layer(oldcam,ext);b,_,_=layer(newcam,ext);names=[n for n in set(a)|set(b) if critical(n)];d=sum(a[n].symmetric_difference(b[n]).area for n in names);assert d<.00001,(ext,d);delta[ext]=dict(named_HS_polygons=len(names),symmetric_difference_mm2=d);window.extend(b[n] for n in names)
   if ext in ('g1','g4'):planes[ext]=(a['GND'],b['GND'])
- region=union_all(window).buffer(.6);near={l:g.intersection(region).symmetric_difference(h.intersection(region)).area for l,(g,h) in planes.items()};assert max(near.values())<.0001,near
- return dict(base=old,revised=new,CM5_pad_positions_nm=op,unchanged_critical_native_tracks_arcs_vias=len(nt),actual_X2=delta,near_field_GND_artwork_symmetric_difference_mm2=near,limitations='Nominal CAM geometry; not roughness, impedance, SI signoff, a pass on thermal load, or enclosure/torque qualification.')
-if __name__=='__main__':print(json.dumps(run(*map(Path,sys.argv[1:])),indent=2))
+ region=union_all(window).buffer(.6);near={};added={};lost={}
+ for l,(g,h) in planes.items():
+  a=g.intersection(region);b=h.intersection(region);plus=b.difference(a);minus=a.difference(b);added[l]=plus.area;lost[l]=minus.area;near[l]=plus.area+minus.area
+  if fillet:
+   # Actual X2-only increase at the old upper carrier's concave corner.
+   # Never waive a missing return or a change elsewhere in the 0.6 mm corridor.
+   assert minus.area<.000001 and plus.area<.042 and plus.difference(box(135.50,-88.31,136.63,-88.24)).area<.000001,(l,plus.area,minus.area)
+  else:assert near[l]<.0001,(l,near[l])
+ return dict(base=old,revised=new,CM5_pad_positions_nm=op,unchanged_critical_native_tracks_arcs_vias=len(nt),actual_X2=delta,near_field_GND_artwork_symmetric_difference_mm2=near,near_field_GND_added_mm2=added,near_field_GND_removed_mm2=lost,limitations='Nominal CAM geometry; not roughness, impedance, SI signoff, a pass on thermal load, or enclosure/torque qualification.')
+if __name__=='__main__':
+ import argparse
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('paths',nargs=4,type=Path);p.add_argument('--allow-hdmi-fillet',action='store_true');a=p.parse_args();print(json.dumps(run(*a.paths,fillet=a.allow_hdmi_fillet),indent=2))

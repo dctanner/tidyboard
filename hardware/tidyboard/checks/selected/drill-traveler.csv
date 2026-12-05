@@ -627,8 +627,8 @@ PTH,/battery/RAW_POS,F201.1,1.78,1.78,,,OPEN solderable component hole,212.0,-19
 PTH,/battery/ADAPTER,Q101.2,1.2,1.2,,,OPEN solderable component hole,212.46,-144.0,212.46,-144.0,212.46,-144.0
 via,/battery/TS_BMS,ffabfc8f-9b01-4266-b8a5-198db60c7974,0.3,0.3,"R208,2",,resin fill + planar Cu cap BOTH faces,214.175,-153.0,214.175,-153.0,214.175,-153.0
 via,/battery/ADAPTER,57d3e712-5ca2-4ae9-b1eb-108c7acd5e43,0.3,0.3,"R301,1",,resin fill + planar Cu cap BOTH faces,214.3125,-163.0,214.312,-163.0,214.312,-163.0
+NPTH,,H3.,3.2,3.2,,,NO plating / NO fill,214.4,-128.1,214.4,-128.1,214.4,-128.1
 PTH,/battery/AC_GATE,Q101.1,1.2,1.2,,,OPEN solderable component hole,215.0,-144.0,215.0,-144.0,215.0,-144.0
-NPTH,,H3.,3.2,3.2,,,NO plating / NO fill,215.5,-128.1,215.5,-128.1,215.5,-128.1
 via,/battery/VTB,19be6ce9-736e-4c00-be59-f0c845c3c1d2,0.3,0.3,"R208,1",,resin fill + planar Cu cap BOTH faces,215.825,-153.0,215.825,-153.0,215.825,-153.0
 via,GND,a0b836d3-9791-4413-ba5e-0ec4db951790,0.3,0.3,"C101,2",,resin fill + planar Cu cap BOTH faces,216.025,-139.0,216.025,-139.0,216.025,-139.0
 via,GND,276bf265-eb09-44b8-af56-6ed1c93324de,0.3,0.3,"R206,2",,resin fill + planar Cu cap BOTH faces,216.175,-158.0,216.175,-158.0,216.175,-158.0
@@ -643,31 +643,31 @@ via,/battery/RC_DAMP,2f0ccce2-501a-44e3-a2fb-ad8f7bffb871,0.3,0.3,"R101,2",,resi
 via,/battery/CHG,fddb07a7-f556-418c-8e88-b0328632f95f,0.3,0.3,"U201,13,CHG_13",,resin fill + planar Cu cap BOTH faces,220.1906,-150.3719,220.191,-150.372,220.191,-150.372
 PTH,/battery/RAW_POS,J201.2,2.95,2.95,,,OPEN solderable component hole,220.8,-189.35,220.8,-189.35,220.8,-189.35
 via,/battery/VTB,2035a94c-2988-4061-9404-f2c5d83a0f6a,0.3,0.3,,,ordinary tented via; no paste,221.0305,-154.325,221.03,-154.325,221.03,-154.325
+PTH,/battery/TAP3,J202.4,0.95,0.95,,,OPEN solderable component hole,222.3,-130.0,222.3,-130.0,222.3,-130.0
 via,/battery/BMS_SRN,18cd79a1-a14c-4fcd-b319-dc0e6c55ef8c,0.3,0.3,"R216,2",,resin fill + planar Cu cap BOTH faces,223.475,-179.35,223.475,-179.35,223.475,-179.35
-PTH,/battery/TAP3,J202.4,0.95,0.95,,,OPEN solderable component hole,223.5,-130.0,223.5,-130.0,223.5,-130.0
 PTH,/battery/RAW_NEG,J203.4,0.75,0.75,,,OPEN solderable component hole,223.6,-138.0,223.6,-138.0,223.6,-138.0
 via,/battery/BMS_SRN,451accf2-d64d-4eef-a1f3-156ab15146aa,0.3,0.3,,,ordinary tented via; no paste,224.1217,-151.6855,224.122,-151.685,224.122,-151.685
 via,/battery/BMS_SRP,0ebae2a1-dd34-43bf-b92c-3323b3dcd962,0.3,0.3,"R215,2",,resin fill + planar Cu cap BOTH faces,224.675,-185.35,224.675,-185.35,224.675,-185.35
+PTH,/battery/TAP2,J202.3,0.95,0.95,,,OPEN solderable component hole,224.8,-130.0,224.8,-130.0,224.8,-130.0
 PTH,/battery/SHUNT_LOW,Q201.3,1.2,1.2,,,OPEN solderable component hole,225.0,-174.0,225.0,-174.0,225.0,-174.0
 PTH,GND,Q202.3,1.2,1.2,,,OPEN solderable component hole,225.0,-166.0,225.0,-166.0,225.0,-166.0
 PTH,/battery/TS_BMS,J203.3,0.75,0.75,,,OPEN solderable component hole,225.6,-138.0,225.6,-138.0,225.6,-138.0
-PTH,/battery/TAP2,J202.3,0.95,0.95,,,OPEN solderable component hole,226.0,-130.0,226.0,-130.0,226.0,-130.0
 via,/battery/DSG,a33b6559-1084-4e78-aa49-0b0d3e35455e,0.3,0.3,"U201,12,DSG_12",,resin fill + planar Cu cap BOTH faces,226.7481,-150.425,226.748,-150.425,226.748,-150.425
 via,/battery/BMS_SRP,bd99a292-f3f8-48dd-bcc6-a841034b6e02,0.3,0.3,,,ordinary tented via; no paste,226.7867,-151.725,226.787,-151.725,226.787,-151.725
 via,/battery/FUSED_POS,7d7f2c7e-1fd8-43be-b6ac-9608b0451fa2,0.3,0.3,"R210,1",,resin fill + planar Cu cap BOTH faces,227.0,-159.175,227.0,-159.175,227.0,-159.175
+PTH,/battery/TAP1,J202.2,0.95,0.95,,,OPEN solderable component hole,227.3,-130.0,227.3,-130.0,227.3,-130.0
 PTH,/battery/FET_D,Q201.2,1.2,1.2,,,OPEN solderable component hole,227.54,-174.0,227.54,-174.0,227.54,-174.0
 PTH,/battery/FET_D,Q202.2,1.2,1.2,,,OPEN solderable component hole,227.54,-166.0,227.54,-166.0,227.54,-166.0
 PTH,GND,J203.2,0.75,0.75,,,OPEN solderable component hole,227.6,-138.0,227.6,-138.0,227.6,-138.0
 PTH,/battery/RAW_NEG,J201.1,2.95,2.95,,,OPEN solderable component hole,228.0,-189.35,228.0,-189.35,228.0,-189.35
-PTH,/battery/TAP1,J202.2,0.95,0.95,,,OPEN solderable component hole,228.5,-130.0,228.5,-130.0,228.5,-130.0
 via,/battery/RAW_NEG,bff595f2-238a-4d98-b772-586c672b0cae,0.3,0.3,"C205,2",,resin fill + planar Cu cap BOTH faces,228.985,-150.0,228.985,-150.0,228.985,-150.0
 via,/battery/RAW_NEG,60f0ac1b-1b68-4400-895e-18fcfcf2c667,0.3,0.3,"C202,2",,resin fill + planar Cu cap BOTH faces,229.2,-157.775,229.2,-157.775,229.2,-157.775
 PTH,/battery/TS_CHG,J203.1,0.75,0.75,,,OPEN solderable component hole,229.6,-138.0,229.6,-138.0,229.6,-138.0
+PTH,/battery/TAP0,J202.1,0.95,0.95,,,OPEN solderable component hole,229.8,-130.0,229.8,-130.0,229.8,-130.0
 PTH,/battery/DSG_G,Q201.1,1.2,1.2,,,OPEN solderable component hole,230.08,-174.0,230.08,-174.0,230.08,-174.0
 PTH,/battery/CHG_G,Q202.1,1.2,1.2,,,OPEN solderable component hole,230.08,-166.0,230.08,-166.0,230.08,-166.0
 via,/battery/DSG,d8dfa154-b81e-4494-a6dc-99b865e86402,0.3,0.3,"R202,1",,resin fill + planar Cu cap BOTH faces,231.0,-162.175,231.0,-162.175,231.0,-162.175
 via,/battery/CHG,9ea4743b-09a3-4f6c-adbd-4db0e1d30e19,0.3,0.3,"R204,1",,resin fill + planar Cu cap BOTH faces,231.0,-158.175,231.0,-158.175,231.0,-158.175
-PTH,/battery/TAP0,J202.1,0.95,0.95,,,OPEN solderable component hole,231.0,-130.0,231.0,-130.0,231.0,-130.0
 PTH,,J201.,0.85,1.95,,,OPEN solderable component hole,231.15,-195.35,231.15,-195.9,231.15,-194.8
 via,GND,4e9b1872-12dc-403c-8d6b-81dc53bc2051,0.3,0.3,"R205,2",,resin fill + planar Cu cap BOTH faces,234.0,-165.825,234.0,-165.825,234.0,-165.825
 via,/battery/CHG_G,cfdd6351-170a-49de-8a35-8d40e2c2433f,0.3,0.3,"R205,1",,resin fill + planar Cu cap BOTH faces,234.0,-164.175,234.0,-164.175,234.0,-164.175

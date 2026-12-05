@@ -1,0 +1,172 @@
+{
+  "base": {
+    "native_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+    "bbox_mm": [
+      113.5,
+      68.325,
+      263.0,
+      213.5
+    ],
+    "dimensions_mm": [
+      149.5,
+      145.175
+    ],
+    "area_mm2": 15561.665,
+    "battery_holes": {
+      "H1": {
+        "xy_mm": [
+          259.0,
+          204.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 1.75,
+        "nearest_other_fp_bbox_mm": 11.325,
+        "nearest_ref": "J201"
+      },
+      "H2": {
+        "xy_mm": [
+          161.0,
+          204.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 7.9,
+        "nearest_other_fp_bbox_mm": 4.5805,
+        "nearest_ref": "C905"
+      },
+      "H3": {
+        "xy_mm": [
+          259.0,
+          134.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 2.4,
+        "nearest_other_fp_bbox_mm": 9.525,
+        "nearest_ref": "J202"
+      },
+      "H4": {
+        "xy_mm": [
+          161.0,
+          134.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 23.1891,
+        "nearest_other_fp_bbox_mm": 5.474,
+        "nearest_ref": "MODULE1"
+      }
+    }
+  },
+  "revised": {
+    "native_sha256": "a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76",
+    "bbox_mm": [
+      116.5,
+      68.325,
+      236.5,
+      205.7
+    ],
+    "dimensions_mm": [
+      120.0,
+      137.375
+    ],
+    "area_mm2": 12761.3937,
+    "battery_holes": {
+      "H1": {
+        "xy_mm": [
+          211.5,
+          202.35
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 1.75,
+        "nearest_other_fp_bbox_mm": 4.055,
+        "nearest_ref": "F201"
+      },
+      "H2": {
+        "xy_mm": [
+          164.0,
+          199.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 5.1,
+        "nearest_other_fp_bbox_mm": 4.5805,
+        "nearest_ref": "C905"
+      },
+      "H3": {
+        "xy_mm": [
+          214.4,
+          128.1
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 2.1,
+        "nearest_other_fp_bbox_mm": 4.925,
+        "nearest_ref": "J202"
+      },
+      "H4": {
+        "xy_mm": [
+          161.0,
+          134.0
+        ],
+        "diam_mm": 3.2,
+        "bore_to_profile_mm": 23.5997,
+        "nearest_other_fp_bbox_mm": 5.474,
+        "nearest_ref": "MODULE1"
+      }
+    }
+  },
+  "CM5_pad_positions_nm": [
+    [
+      125616000,
+      91966000
+    ],
+    [
+      125616000,
+      124966000
+    ],
+    [
+      173616000,
+      91966000
+    ],
+    [
+      173616000,
+      124966000
+    ]
+  ],
+  "unchanged_critical_native_tracks_arcs_vias": 885,
+  "actual_X2": {
+    "gtl": {
+      "named_HS_polygons": 24,
+      "symmetric_difference_mm2": 0.0
+    },
+    "g1": {
+      "named_HS_polygons": 24,
+      "symmetric_difference_mm2": 0.0
+    },
+    "g2": {
+      "named_HS_polygons": 24,
+      "symmetric_difference_mm2": 0.0
+    },
+    "g3": {
+      "named_HS_polygons": 24,
+      "symmetric_difference_mm2": 0.0
+    },
+    "g4": {
+      "named_HS_polygons": 24,
+      "symmetric_difference_mm2": 0.0
+    },
+    "gbl": {
+      "named_HS_polygons": 36,
+      "symmetric_difference_mm2": 0.0
+    }
+  },
+  "near_field_GND_artwork_symmetric_difference_mm2": {
+    "g1": 0.04140321373366773,
+    "g4": 0.04140321373366773
+  },
+  "near_field_GND_added_mm2": {
+    "g1": 0.04140321373366773,
+    "g4": 0.04140321373366773
+  },
+  "near_field_GND_removed_mm2": {
+    "g1": 0.0,
+    "g4": 0.0
+  },
+  "limitations": "Nominal CAM geometry; not roughness, impedance, SI signoff, a pass on thermal load, or enclosure/torque qualification."
+}
