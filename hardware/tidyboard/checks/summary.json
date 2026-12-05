@@ -1,0 +1,19 @@
+{
+  "drc": 780,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "erc": 41,
+  "process_blocks": [
+    "gtl plated hole without concentric land: inspect registration",
+    "gtl mask web candidates",
+    "gtl sub-limit feature pairs or edge/hole candidates",
+    "g1 sub-limit feature pairs or edge/hole candidates",
+    "g2 sub-limit feature pairs or edge/hole candidates",
+    "g3 sub-limit feature pairs or edge/hole candidates",
+    "g4 sub-limit feature pairs or edge/hole candidates",
+    "gbl plated hole without concentric land: inspect registration",
+    "gbl sub-limit feature pairs or edge/hole candidates"
+  ],
+  "copper_layers": 6,
+  "explicit_stackup": true
+}

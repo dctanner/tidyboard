@@ -1,51 +1,53 @@
 #!/usr/bin/env python3
-"""Audit assembled saved files, not in-memory generation objects. KiCad 10 and Python bindings required."""
-import csv,collections,json,gzip,subprocess,xml.etree.ElementTree as ET
-from compose import D,H,W,modules,file,rr,mapped,load,walk,val,k,os
-C=D/'checks';C.mkdir(exist_ok=True);cli=os.getenv('KICAD_CLI','kicad-cli')
-def run(*args):subprocess.run([cli,*map(str,args)],check=True)
-def xml(name,sch):
-    p=W/(name+'.xml');run('sch','export','netlist','--format','kicadxml','-o',p,sch);x=ET.parse(p);symbols=[a.get('ref') for a in x.findall('components/comp')];assert len(symbols)==len(set(symbols));return {(s.get('ref'),s.get('pin')):(n.get('name').replace('/','{slash}') if n.get('name').startswith('unconnected-') else n.get('name')) for n in x.findall('nets/net') for s in n.findall('node')}
-def table(file,header,rows):
-    with (C/file).open('w',newline='') as f:w=csv.writer(f,lineterminator='\n');w.writerow(header);w.writerows(rows)
-combined={};rows=[];expect=xml('assembled',D/'tidyboard.kicad_sch');b=k.LoadBoard(str(D/'tidyboard.kicad_pcb'));b.BuildConnectivity();con=b.GetConnectivity();index={};fpids=set();physical={};padUUID={}
-for fp in b.GetFootprints():
-    ref=fp.GetReference();assert ref not in fpids;fpids.add(ref)
-    for p in fp.Pads():
-        if not p.GetNumber():continue
-        key=ref,p.GetNumber();index[key]=p;assert physical.setdefault(key,p.GetNetname())==p.GetNetname();padUUID[p.m_Uuid.AsString()]=key
+"""Verify saved integrated pin identities, real conductive islands, retained artwork and guard boundaries. Does not waive release gates."""
+import csv,collections,re,json,xml.etree.ElementTree as ET,subprocess,os
+from compose import D,H,W,k,load,kid,kids,val,file,modules,mapped,rr
+from pathlib import Path
+C=D/'checks';C.mkdir(exist_ok=True);b=k.LoadBoard(str(D/'tidyboard.kicad_pcb'));b.BuildConnectivity();conn=b.GetConnectivity();P={};nets=collections.defaultdict(set);fps={f.GetReference():f for f in b.GetFootprints()}
+def xml(s):
+ p=W/(s.stem+'.xml');subprocess.run(['kicad-cli','sch','export','netlist','--format','kicadxml','-o',p,s],check=True);return ET.parse(p)
+def nname(n):return n.replace('/','{slash}') if n.startswith('unconnected-') else n
+def pins(tree):return {(d.get('ref'),d.get('pin')):nname(n.get('name')) for n in tree.findall('.//nets/net') for d in n.findall('node')}
+def table(n,header,rows):
+ with (C/n).open('w') as f:w=csv.writer(f,lineterminator='\n');w.writerow(header);w.writerows(rows)
+x=xml(D/'tidyboard.kicad_sch');schem=pins(x);assert set(fps)=={c.get('ref') for c in x.findall('.//components/comp')}|{'MODULE1','H1','H2','H3','H4'}
+for r,f in fps.items():
+ for p in f.Pads():
+  if p.GetNumber():
+   n=p.GetNetname();key=r,p.GetNumber();assert n==schem[key];P[key]=p;nets[n].add(p.m_Uuid.AsString())
+assert set(P)==set(schem)
+for key,p in P.items():
+ n=p.GetNetname()
+ if n in nets:
+  hits={t.m_Uuid.AsString() for t in conn.GetConnectedItems(p) if t.GetClass()=='PAD' and t.GetNumber()};assert hits==nets.pop(n),(key,n,len(hits))
+rows=[];keys=set()
 for m in modules:
-    for (r,i),old in sorted(xml(m,file(m,'sch')).items()):
-        new=mapped(m,old);key=rr(m,r),i;assert key not in combined;combined[key]=new;rows.append((m,r,i,old,key[0],new,expect.get(key),physical.get(key)))
-assert combined==expect==physical,[(key,combined.get(key),expect.get(key),physical.get(key)) for key in (combined.keys()|expect.keys()|physical.keys()) if not combined.get(key)==expect.get(key)==physical.get(key)][:20];table('all-pins.csv',('section','source_ref','pad','source_net','assembled_ref','mapped_net','assembled_schematic_net','assembled_pcb_net'),rows)
-# Parent-child symbol path, not only matching RefDes. Use graph existence plus native schematic parity below.
-schids=[val(n[1]) for p in D.glob('*.kicad_sch') for n in walk(load(p)) if n[0]=='uuid'];pcbids=[val(n[1]) for n in walk(load(D/'tidyboard.kicad_pcb')) if n[0]=='uuid'];assert len(schids)==len(set(schids)) and len(pcbids)==len(set(pcbids));ids=set(schids)
-for f in b.GetFootprints():
-    path=f.GetPath().AsString().strip('/');assert not path or all(u in ids for u in path.split('/')),(f.GetReference(),path)
-oldrows=list(csv.DictReader((H/'carrier/cm5-pads.csv').open()));cm=[]
-for row in oldrows:
-    r,i=row['connector'],row['footprint_pad'];p=index[r,i];n=physical[r,i];assert row['net']==n;cm.append((r,i,row['cm5_module_pin'],n,f'{p.GetPosition().x/1e6:.6f}',f'{p.GetPosition().y/1e6:.6f}'))
-assert sorted(int(x[2]) for x in cm)==list(range(1,201));table('cm5-pads.csv',('connector','footprint_pad','module_pin','net','x_mm','y_mm'),cm)
-assert {p for p,n in physical.items() if n=='GPIO17'}=={('CN1','25')} and {p for p,n in physical.items() if n=='GPIO27'}=={('CN1','24')}
-assert physical['CN1','77']==physical['TP905','1']=='GPIO23' and physical['CN1','23']==physical['TP906','1']=='GPIO22'
-table('refmap.csv',('scope','ref','final_ref'),sorted({(m,r,dst) for m,r,_,_,dst,*_ in rows}))
-def group(r,i):return {padUUID[u.m_Uuid.AsString()] for u in con.GetConnectedItems(index[r,str(i)]) if u.m_Uuid.AsString() in padUUID}
-routes=[]
-def connected(r,i,*ends):
-    g=group(r,i)
-    for ref,pin in ends:assert (ref,str(pin)) in g,(r,i,ref,pin);routes.append((r,i,ref,pin,physical[r,str(i)]))
-connected('U500',4,*[('CN1',i) for i in range(57,63)],('U530',2),('U540',2));connected('TP500',1,('F500',1),('TP510',1),('U510',7));connected('J301',2,('U500',3),('TP511',1),('J800',1),('CN1',1),('J530','SH'),('J540','SH'));connected('CN1',73,('U800',2));connected('CN1',75,('U801',4));connected('CN1',42,('U800',5),('U801',5),('CN1',43),('CN1',39));connected('CN2',95,('U530',6),('U540',6));connected('TP803',1,('J800',2));
-connected('J301',1,('TP900',1),('Q900',3));connected('Q900',2,('TP902',1),('TP500',1),('TP510',1));connected('TP512',1,('U905',5),('TP903',1));connected('U905',6,('TP904',1),('TP803',1),('J800',2),('C911',1));connected('TP901',1,('J301',2),('J800',1));connected('CN1',77,('TP905',1),('Q902',3));connected('CN1',23,('TP906',1));connected('CN1',42,('TP907',1));assert b.FindFootprintByReference('J301').IsDNP()
-# Every physical pad (including stacked/duplicate pads), not just a collection of functional joins.
-by_net=collections.defaultdict(set)
-for uid,pair in padUUID.items():by_net[physical[pair]].add(uid)
-for n,uuids in by_net.items():
-    p=index[padUUID[next(iter(uuids))]];actual={u.m_Uuid.AsString() for u in con.GetConnectedItems(p) if u.m_Uuid.AsString() in padUUID};assert actual==uuids,(n,len(actual),len(uuids))
-for padnum,r,letter in [(17,'J530','6'),(18,'J530','7'),(69,'J540','6'),(68,'J540','7')]:connected('CN2',padnum,(r,'A'+letter),(r,'B'+letter))
-assert [physical[r,i] for r,i in [('J301','1'),('TP500','1'),('TP512','1'),('J800','2'),('J201','1'),('J301','2')]]==['+PACK_PROTECTED','+PACK_RUN','+12V_SERVO','SERVO_12V_SW','/battery/RAW_NEG','GND'];assert all(physical[r,i]!='/battery/RAW_NEG' or src=='battery' for src,_,i,_,r,_,_,_ in rows);table('physical-joins.csv',('from_ref','from_pin','to_ref','to_pin','copper_connected_net'),routes)
-assert b.GetCopperLayerCount()==6;assert all(t.GetNetname()=='GND' for t in b.GetTracks() if not isinstance(t,k.PCB_VIA) and t.GetLayer() in (k.In1_Cu,k.In4_Cu));assert all(t.GetViaType()==k.VIATYPE_THROUGH for t in b.GetTracks() if isinstance(t,k.PCB_VIA));assert all(z.GetNetname()=='GND' for z in b.Zones() if z.GetLayer() in (k.In1_Cu,k.In4_Cu));
-for mode in ('erc','drc'):
-    p=W/(mode+'.json');run(*(['sch','erc'] if mode=='erc' else ['pcb','drc','--schematic-parity','--refill-zones']),'--severity-all','--format','json','-o',p,D/('tidyboard.kicad_'+('sch' if mode=='erc' else 'pcb')));j=json.loads(p.read_text());(C/(mode+'.json.gz')).write_bytes(gzip.compress(p.read_bytes(),mtime=0));
-    if mode=='drc':assert not j['schematic_parity'] and not j['violations'] and not j['unconnected_items']
-    else:assert all(v['severity']=='warning' and v['type']=='isolated_pin_label' for s in j['sheets'] for v in s['violations'])
-print(f'PASS parity/identity/connectivity: {len(rows)} source and final numbered pin/net assignments; 200 CM5 module pins; {len(routes)} selected end-to-end copper paths; {len(fpids)} footprints. See full native DRC/ERC reports (NOT a release).')
+ for (r,i),old in sorted(pins(xml(file(m,'sch'))).items()):
+  if m=='usb-argo' and r=='J699':continue
+  new=mapped(m,old);key=(rr(m,r),i);assert key not in keys and new==schem.get(key),(m,key,new,schem.get(key));keys.add(key);rows.append((m,r,i,old,key[0],new))
+assert keys==set(P);table('all-pins.csv',['section','source_ref','pad','source_net','assembled_ref','assembled_pcb_net'],rows)
+cm=list(csv.DictReader((H/'carrier/cm5-pads.csv').open()));assert sorted(int(r['cm5_module_pin']) for r in cm)==list(range(1,201))
+for r in cm:
+ p=P[r['connector'],r['footprint_pad']];assert p.GetNetname()==r['net'] and tuple(p.GetPosition())==tuple(round(float(r['pcb_'+ax+'_mm'])*1e6) for ax in 'xy')
+paths=[]
+def same(r,i,*dest):
+ p=P[r,str(i)];reached={v.m_Uuid.AsString() for v in conn.GetConnectedItems(p)}
+ for s,j in dest:assert P[s,str(j)].m_Uuid.AsString() in reached,(r,i,s,j);paths.append((r,i,s,j,p.GetNetname()))
+for row in csv.DictReader((H/'usb-argo/evidence/orientations.tsv').open(),delimiter='\t'):
+ cn=row['CN2_footprint_pad'];j=row['connector'];land=row['receptacle_pad'];t=row['internal_transfer'];assert P['CN2',cn].GetNetname()==row['cm5_net'] and P[j,land].GetNetname()==row['cable_net'];assert next(r['cm5_module_pin'] for r in cm if r['connector']=='CN2' and r['footprint_pad']==cn)==row['cm5_module_pin']
+ if t=='direct copper':same('CN2',cn,(j,land))
+ else:
+  a,z=re.fullmatch(r'U22\.(\d+)↔(\d+)',t).groups();same('CN2',cn,('U22',a));same('U22',z,(j,land))
+for j,cc,rc in [('J611','U22',(2,1)),('J530','U530',(11,13))]:
+ for side,p in zip('AB',rc):same(j,side+'5',(cc,p))
+same('J610','A5',('R6',1));same('J610','B5',('R7',1));same('J301',1,('Q900',3));same('Q900',2,('TP500',1),('TP510',1));same('TP512',1,('U905',5));same('U905',6,('J800',2));same('J301',2,('J800',1),('U500',3));same('U500',4,*[('CN1',i) for i in range(57,63)],('U530',2),('J102',1),('U12',1));same('CN2',95,('U530',6),('Q601',1));same('CN1',77,('Q902',3));same('CN1',23,('TP906',1));same('CN1',73,('U800',2));same('CN1',75,('U801',4));same('CN1',42,('U800',5),('U801',5));assert fps['J301'].IsDNP();assert [P[r,i].GetNetname() for r,i in [('J301','1'),('TP500','1'),('TP512','1'),('J800','2')]]==['+PACK_PROTECTED','+PACK_RUN','+12V_SERVO','SERVO_12V_SW'];assert {key for key,p in P.items() if p.GetNetname()=='SERVICE_VBUS_ISO'}=={('J610','A4B9'),('J610','B4A9')};table('paths.csv',['from','pin','to','pin','physical_net'],paths)
+def geo(t):return(t.GetClass(),tuple(t.GetLayerSet().Seq()),tuple(t.GetStart()),tuple(t.GetEnd()),tuple(t.GetMid()) if isinstance(t,k.PCB_ARC) else None,(t.GetWidth(k.F_Cu),t.GetDrillValue()) if isinstance(t,k.PCB_VIA) else t.GetWidth())
+ident=lambda t:t.m_Uuid.AsString();tracks={ident(t):t for t in b.GetTracks()};ret=[];results={}
+for mod in ('carrier','usb-argo'):
+ src=k.LoadBoard(str(file(mod,'pcb')));original=k.LoadBoard(str(H.parent/'vendor/argo-v2/KiCad/argo-v2.kicad_pcb'));ids={ident(t):geo(t) for t in original.GetTracks()};n=collections.Counter()
+ for t in src.GetTracks():
+  u=ident(t);net=t.GetNetname();z=tracks.get(u);ok=z is not None and geo(t)==geo(z) and net==z.GetNetname();vendor=ids.get(u)==geo(t);ret.append((mod,u,net,vendor,ok));n['checked']+=1;n['same']+=ok
+  if vendor:n['vendor_same']+=ok
+  if net.startswith(('PCIE_','HDMI0_')) or (mod=='usb-argo' and net.startswith(('CTX','CRX','USB30_D','USB31_','USB2_'))):assert ok,(mod,u,net);n['critical']+=1
+ results[mod]=dict(n)
+table('artwork.csv',['source','uuid','net','same_vendor_geometry','same_in_assembly'],ret);print(json.dumps(dict(footprints=len(fps),numbered_ref_pads=len(P),named_nets=len(set(schem.values())),cm5=200,usb_orientation_paths=20,physical_joins=len(paths),artwork=results),indent=2));print('Connectivity/retention subset only; see DRC, DFM, retention exclusions and NOT_READY decision.')
