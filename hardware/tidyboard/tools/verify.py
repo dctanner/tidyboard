@@ -43,11 +43,19 @@ for j,cc,rc in [('J611','U22',(2,1)),('J530','U530',(11,13))]:
 same('J610','A5',('R6',1));same('J610','B5',('R7',1));same('J301',1,('Q900',3));same('Q900',2,('TP500',1),('TP510',1));same('TP512',1,('U905',5));same('U905',6,('J800',2));same('J301',2,('J800',1),('U500',3));same('U500',4,*[('CN1',i) for i in range(57,63)],('U530',2),('J102',1),('U12',1));same('CN2',95,('U530',6),('Q601',1));same('CN1',77,('Q902',3));same('CN1',23,('TP906',1));same('CN1',73,('U800',2));same('CN1',75,('U801',4));same('CN1',42,('U800',5),('U801',5));assert fps['J301'].IsDNP();assert [P[r,i].GetNetname() for r,i in [('J301','1'),('TP500','1'),('TP512','1'),('J800','2')]]==['+PACK_PROTECTED','+PACK_RUN','+12V_SERVO','SERVO_12V_SW'];assert {key for key,p in P.items() if p.GetNetname()=='SERVICE_VBUS_ISO'}=={('J610','A4B9'),('J610','B4A9')};table('paths.csv',['from','pin','to','pin','physical_net'],paths)
 def geo(t):return(t.GetClass(),tuple(t.GetLayerSet().Seq()),tuple(t.GetStart()),tuple(t.GetEnd()),tuple(t.GetMid()) if isinstance(t,k.PCB_ARC) else None,(t.GetWidth(k.F_Cu),t.GetDrillValue()) if isinstance(t,k.PCB_VIA) else t.GetWidth())
 ident=lambda t:t.m_Uuid.AsString();tracks={ident(t):t for t in b.GetTracks()};ret=[];results={}
+from process_redundant import covered,spur
+reviewed=set(json.loads((D/'tools/process_scope.json').read_text())['redundant_candidates']) if any(g.GetName()=='Process-reviewed integrated escapes' for g in b.Groups()) else set()
 for mod in ('carrier','usb-argo'):
  src=k.LoadBoard(str(file(mod,'pcb')));original=k.LoadBoard(str(H.parent/'vendor/argo-v2/KiCad/argo-v2.kicad_pcb'));ids={ident(t):geo(t) for t in original.GetTracks()};n=collections.Counter()
  for t in src.GetTracks():
   u=ident(t);net=t.GetNetname();z=tracks.get(u);ok=z is not None and geo(t)==geo(z) and net==z.GetNetname();vendor=ids.get(u)==geo(t);ret.append((mod,u,net,vendor,ok));n['checked']+=1;n['same']+=ok
   if vendor:n['vendor_same']+=ok
-  if net.startswith(('PCIE_','HDMI0_')) or (mod=='usb-argo' and net.startswith(('CTX','CRX','USB30_D','USB31_','USB2_'))):assert ok,(mod,u,net);n['critical']+=1
+  if net.startswith(('PCIE_','HDMI0_')) or (mod=='usb-argo' and net.startswith(('CTX','CRX','USB30_D','USB31_','USB2_'))):
+   if not ok:
+    assert z is None and u in reviewed,(mod,u,net)
+    if covered(t,[*b.GetPads(),*tracks.values()]):n['critical_covered_by_same_net_copper']+=1
+    elif spur(t,list(tracks.values())):n['critical_dead_end_spur_removed']+=1
+    else:raise AssertionError((mod,u,net,'missing uncovered through geometry'))
+   else:n['critical']+=1
  results[mod]=dict(n)
 table('artwork.csv',['source','uuid','net','same_vendor_geometry','same_in_assembly'],ret);print(json.dumps(dict(footprints=len(fps),numbered_ref_pads=len(P),named_nets=len(set(schem.values())),cm5=200,usb_orientation_paths=20,physical_joins=len(paths),artwork=results),indent=2));print('Connectivity/retention subset only; see DRC, DFM, retention exclusions and NOT_READY decision.')
