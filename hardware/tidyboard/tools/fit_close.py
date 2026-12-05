@@ -22,7 +22,7 @@ def apply(b):
     fp=b.FindFootprintByReference; tracks=list(b.GetTracks()); byid={t.m_Uuid.AsString():t for t in tracks}
     f=fp('J101'); fr=Frame(f,0); shift=fr.delta(.70,0)
     # Entire CLK/RX/TX terminal launch moves rigidly, including clock transition vias.
-    # At x=163 source mm all six tracks are in horizontal, already-coupled straights.
+    # At x=163 (CLK) / 156 (RX/TX) source mm both polarities are already-coupled straights.
     # Extend each by the same 0.70 mm; never approximate an imported arc or change pair gaps.
     stretched=[]; moved=[]
     for t in tracks:
@@ -73,9 +73,40 @@ def apply(b):
                 if t.GetEnd()==p.GetPosition():t.SetEnd(t.GetEnd()+v)
         vias[0].Move(v)
     f.Move(v)
-    f=fp('C530');fr=Frame(f,180);f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T));f.Move(fr.delta(-5.2,2.4))
-    t=byid['322bde18-7f35-4fba-9f5b-ea1059e1a3d2'];corner=fr.o+fr.delta(-3.98,-.50);t.SetEnd(corner)
-    line('P0_BULK',k.F_Cu,t.GetWidth()/1e6,corner,f.FindPadByNumber('1').GetPosition(),'bulk')
+    attach_models(b)
+    # Move the low-speed I2C header itself, not the host bulk cap. A mere separation of the
+    # original courtyards still left D530/J530 straight in the path of the harness.
+    f=fp('J103');fr=Frame(f,180)
+    def jp(x,y):return fr.o+fr.delta(x-146.402,y-91.5165)
+    f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T));f.Move(fr.delta(-2.102,-10.8665))
+    # Only these two obsolete low-speed terminal branches, each back to its first existing via.
+    tails={'GPIO2':'223de0fc-8b5e-4e74-9bd1-52f025f87f36 a0285beb-3be1-4be1-bfc8-c285d8586a67 7d581abe-60d1-4d7a-b59c-8e5a04d62f09 2a71fbb5-a42c-43c1-a186-16aceeb5196a c2109a49-0b35-427f-9a2a-93f55426db76 6c63628b-bdfe-4afa-a338-c4053f7c20cc bea4d17a-6ec3-4cbb-b6b2-f2f684618bc1 74c09d6e-cd4b-4075-a438-458bf8c89748 06753a2a-a304-447d-96cc-8791a7c2294c ea7f8569-8af3-49b5-9daa-f6e93caeea24 4aff1c74-d4c6-47e8-822b-1e1bd15be758 7120ba07-6128-4945-b43a-d66b5ce0a838','GPIO3':'b85f6105-4b94-45a7-9a14-3dd1c1a11ed4 e80cf39c-bb85-4a41-ba12-0ed274d3586a b1cb1f7f-636d-4a0a-b67c-98ab2f56928e 6ba61142-3a25-46b1-92b4-37ea18149ed6 cf37e026-29e2-4052-a640-32126a4e8bb3 5a8e5b34-6426-4e5b-ba71-448bd14f010c de67bf50-7467-4020-9c0e-33092f4cb4c7 9a583ad4-bdff-4e3f-a083-a10eda22df22'}
+    for n,ids in tails.items():
+        for u in ids.split():
+            t=byid[u];assert t.GetNetname()==n and t.GetLayer()==k.F_Cu;b.Remove(t)
+    def via(n,where,tag):
+        t=k.PCB_VIA(b);t.SetPosition(where);t.SetViaType(k.VIATYPE_THROUGH);t.SetWidth(k.FromMM(.60));t.SetDrill(k.FromMM(.30));t.SetNetCode(b.FindNet(n).GetNetCode());t.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/fit-close/'+tag))));b.Add(t)
+    for num,path in {1:[(146.238,78.35)],5:[(141.712,83.34)],6:[(142.512,77.05)],2:[(147.5535,92.2195),(147.8035,90.4695),(145.438,80.35)],3:[(145.5665,106.1785),(147.8165,93.6785),(149.0665,92.4285),(148.5665,84.6785),(148.0665,83.9285),(147.0375,81.3505)],4:[(144.793,106.1355),(145.043,83.8855),(144.753,80.1055),(145.293,79.60),(146.043,79.8855),(146.8375,83.3505)]}.items():
+        p=f.FindPadByNumber(str(num));n=p.GetNetname();pts=[jp(*v) for v in path];tag='J103-'+str(num);via(n,pts[-1],tag+'-via');line(n,k.F_Cu,.20,p.GetPosition(),pts[-1],tag+'-escape')
+        for j,(v,w) in enumerate(zip(pts,pts[1:])):line(n,k.In3_Cu,.22,v,w,tag+'-'+str(j))
+    f=fp('C530');fr=Frame(f,180);f.Move(fr.delta(0,.60));byid['322bde18-7f35-4fba-9f5b-ea1059e1a3d2'].SetEnd(f.FindPadByNumber('1').GetPosition())
+    f=fp('R552');fr=Frame(f,180);p=f.FindPadByNumber('1');a=p.GetPosition();f.Move(fr.delta(-1.1,2.55));line('VBUS_EN',k.F_Cu,.20,a,p.GetPosition(),'enable-tap')
+
+
+def attach_models(b):
+    from importlib.util import module_from_spec, spec_from_file_location
+    d=Path(__file__).resolve().parents[1]/'mechanical';spec=spec_from_file_location('fit_envelopes',d/'make_envelopes.py');mod=module_from_spec(spec);spec.loader.exec_module(mod)
+    for f in b.GetFootprints():
+        ref=f.GetReference();name=f.GetFPIDAsString().split(':')[-1];lib='${KICAD10_3DMODEL_DIR}/'
+        if ref in mod.NAMES:
+            fn=mod.NAMES[ref]+'-envelope.step';assert (d/fn).is_file(); path='${KIPRJMOD}/mechanical/'+fn
+        elif ref in ('J102','J103') and f.GetValue()=='SM04B-SRSS-TB(LF)(SN)':
+            path=lib+'Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step'
+        elif name in ('R0201','R0402','R0603','C0402','C0805'):
+            t,size=name[0],name[1:];metric={'0201':'0603','0402':'1005','0603':'1608','0805':'2012'}[size]
+            path=lib+('Resistor' if t=='R' else 'Capacitor')+f'_SMD.3dshapes/{t}_{size}_{metric}Metric.step'
+        else:continue
+        f.Models().clear();model=k.FP_3DMODEL();model.m_Filename=path;f.Add3DModel(model)
 
 
 def main():
