@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Render assembled angles + detail views in a private disk-backed overlay workdir."""
+import argparse,csv,hashlib,json,os,subprocess
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+import pcbnew as K
+from overlay import require,sha,vec
+
+def render(work,label,width=1800):
+    work=work.resolve();m=json.loads((work/'coverage.json').read_text());require(sha(work/'assembled.kicad_pcb')==m['assembled_sha256'] and sha(work/'lifted.kicad_pcb')==m['lifted_sha256'],'overlay changed');require(sha(work/'per-ref.csv')==m['per_ref_sha256'],'poses changed');require(label and len(label)<80,'provide a scope label'); board=K.LoadBoard(str(work/'assembled.kicad_pcb'));center=vec(board.GetBoardEdgesBoundingBox().GetCenter());fps={f.GetReference():f for f in board.GetFootprints()};pre=[]
+    if os.environ.get('TB_KI'):
+        pre=['bwrap','--bind','/','/','--ro-bind',os.environ['TB_KI']+'/lib/x86_64-linux-gnu/kicad/plugins/3d','/usr/lib/x86_64-linux-gnu/kicad/plugins/3d']
+    def side(r):return 'bottom' if fps[r].IsFlipped() else 'top'
+    views=[('top-angle','assembled','top','32,0,22',1.02,[]),('bottom-angle','assembled','bottom','32,0,-22',1.02,[]),('module-installed','assembled',side('MODULE1'),'19,0,-10',2.05,['CN1','CN2']),('module-lifted','lifted',side('MODULE1'),'57,0,-21',1.24,['CN1','CN2']),('host-detail','assembled',side('J610'),'24,0,6',2.45,['J610','J611']),('power-detail','assembled',side('J201'),'31,0,-16',2.5,['J201','K301']),('j401-detail','assembled',side('J401'),'32,0,12',3.1,['J401']),('j800-detail','assembled',side('J800'),'32,0,-12',3.1,['J800'])];dest=work/'images';dest.mkdir(exist_ok=True);out=[];height=round(width*.77);env=os.environ.copy();env['KICAD_CONFIG_HOME']=str(work/'cfg');env['XDG_CACHE_HOME']=str(work/'cache');env['TMPDIR']=str(work/'tmp');Path(env['TMPDIR']).mkdir(exist_ok=True);cfg=Path(env['KICAD_CONFIG_HOME'])/'10.0/colors';cfg.mkdir(parents=True,exist_ok=True);(cfg/'user.json').write_text('{"meta":{"name":"user","version":6}}\n');
+    for name,which,face,ang,zoom,refs in views:
+        xy=[vec(fps[r].GetPosition()) for r in refs];cx,cy=([sum(c)/len(xy) for c in zip(*xy)] if xy else center);pivot=f' {(cx-center[0])/10:.4f},{(center[1]-cy)/10:.4f},0';file=dest/(name+'.png');cmd=pre+['kicad-cli','pcb','render','--width',str(width),'--height',str(height),'--quality','high','--background','opaque','--side',face,'--rotate',ang,'--zoom',str(zoom),'--pivot',pivot,'-o',str(file),str(work/(which+'.kicad_pcb'))];
+        with (work/(name+'.log')).open('w') as log:subprocess.run(cmd,stdout=log,stderr=subprocess.STDOUT,env=env,check=True)
+        msg=(work/(name+'.log')).read_text();require(not any(t in msg.lower() for t in ['failed to load','could not load','unable to load','model not found']),name+' model loading error');img=Image.open(file).convert('RGB');band=max(48,width//31);canvas=Image.new('RGB',(img.width,img.height+band),(21,31,40));canvas.paste(img,(0,band));d=ImageDraw.Draw(canvas);font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',max(14,band//3));d.text((band//3,band//7),label+'  |  '+name.replace('-',' ').upper(),fill='white',font=font);d.text((band//3,band//2),f'Board {m["board_sha256"][:16]}   /   CM5R5 '+('lifted +24 mm (diagnostic only)' if which=='lifted' else 'installed, 4 mm nominal mate')+'   /   illustrative assembly, not mechanical sign-off',fill=(171,198,207),font=font);canvas.save(file);out.append(dict(image=name+'.png',sha256=sha(file),refs=refs,side=face,rotate=ang,zoom=zoom,pivot_cm=pivot.strip()));print(name,flush=True)
+    (dest/'images.json').write_text(json.dumps(dict(label=label,board_sha256=m['board_sha256'],bom_sha256=m['bom_sha256'],views=out),indent=2)+'\n')
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--work',type=Path,required=True);p.add_argument('--label',required=True);p.add_argument('--width',type=int,default=1800);render(**vars(p.parse_args()))
