@@ -1,0 +1,9 @@
+{
+  "overlay_sha256": "1056a13ebb3649ab2071c20cdb066b1d749d42e601655e7213c43b069d518475",
+  "lock_sha256": "ff2acd64f61e1762702b0b364e9a888d54490a3987b2219ffb634f17bc9d3130",
+  "report_sha256": "4411a3e15fda710f7711db133ea685dd34ae189159a6c5ea900a7a74186d1020",
+  "samples_manifest_sha256": "cc918d9288e2b7e2fbc9b8fa1e4483b6364bcf2d1666c4aec90c838886fe408d",
+  "refs": 248,
+  "pad_witnesses": 1057,
+  "missing": []
+}

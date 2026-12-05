@@ -5,9 +5,10 @@ Report raw misses (never silently convert misses into exemptions).
 """
 import argparse,csv,gzip,json,math
 from pathlib import Path
-from overlay import HERE,K,registered,require,rotate,vec,world
+from overlay import HERE,K,registered,require,rotate,vec,world,sha
 
 def check(work):
+    manifest=json.loads((work/'surface-samples-manifest.json').read_text());coverage=json.loads((work/'coverage.json').read_text());require(sha(work/'assembled.kicad_pcb')==coverage['assembled_sha256'] and sha(HERE/'asset-lock.json')==manifest['lock_sha256']==coverage['lock_sha256'] and sha(work/'surface-samples.json.gz')==manifest['samples_sha256'] and coverage['trimmed_to220_display_sha256']==manifest['trim_sha256'],'stale samples or overlay');
     pts=json.loads(gzip.decompress((work/'surface-samples.json.gz').read_bytes()));lock=json.loads((HERE/'asset-lock.json').read_text());b=K.LoadBoard(str(work/'assembled.kicad_pcb'));result=[]
     for f in sorted(b.GetFootprints(),key=lambda q:q.GetReference()):
         ref=f.GetReference();rec=lock['placements'].get(ref)
@@ -33,6 +34,6 @@ def check(work):
         result.append(dict(ref=ref,pads=checked,hit=checked-len(missing),max_pad_center_error_mm=round(maxerr,4),missing=' '.join(missing),test='near-seat STEP samples vs actual pad polygons, 0.01 mm XY allowance'))
     with (work/'surface-check.csv').open('w',newline='') as dst:
         w=csv.DictWriter(dst,list(result[0]),lineterminator='\n');w.writeheader();w.writerows(result)
-    print('surface sampling:',sum(q['hit'] for q in result),'/',sum(q['pads'] for q in result),'pad instances;',[(q['ref'],q['missing']) for q in result if q['missing']]);require(all(not q['missing'] for q in result),'STEP seating sample missing numbered terminal(s); see surface-check.csv');return result
+    print('surface sampling:',sum(q['hit'] for q in result),'/',sum(q['pads'] for q in result),'pad instances;',[(q['ref'],q['missing']) for q in result if q['missing']]);require(all(not q['missing'] for q in result),'STEP seating sample missing numbered terminal(s); see surface-check.csv');(work/'surface-proof.json').write_text(json.dumps(dict(overlay_sha256=coverage['assembled_sha256'],lock_sha256=coverage['lock_sha256'],report_sha256=sha(work/'surface-check.csv'),samples_manifest_sha256=sha(work/'surface-samples-manifest.json'),refs=len(result),pad_witnesses=sum(q['hit'] for q in result),missing=[]),indent=2)+'\n');return result
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--work',type=Path,required=True);check(**vars(p.parse_args()))
