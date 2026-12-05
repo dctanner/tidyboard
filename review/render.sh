@@ -10,5 +10,5 @@ render(){ name=$1; shift; "${cli[@]}" pcb render --width 1800 --height 1600 --qu
 render top --side top
 render bottom --side bottom
 render angled --rotate '35,0,24'
-render sockets --side bottom --zoom 2.7 --pivot '3.6,5.4,0'
-render connectors --side top --zoom 3.0 --pivot '3.8,7.1,0'
+render sockets --side bottom --zoom 2.7 --pivot ' -3.8,3.3,0'
+render connectors --side top --zoom 3.0 --pivot ' -3.0,4.8,0'

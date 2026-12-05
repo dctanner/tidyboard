@@ -1,6 +1,6 @@
 {
-  "footprints": 274,
-  "numbered_ref_pads": 1054,
+  "footprints": 275,
+  "numbered_ref_pads": 1056,
   "named_nets": 322,
   "cm5": 200,
   "usb_orientation_paths": 20,
@@ -8,15 +8,20 @@
   "artwork": {
     "carrier": {
       "checked": 1576,
-      "same": 1568,
-      "vendor_same": 1519,
-      "critical": 510
+      "same": 1386,
+      "vendor_same": 1341,
+      "critical": 369,
+      "critical_covered_by_same_net_copper": 8,
+      "fit_audited_0.70mm_move": 130,
+      "fit_move_then_geometric_coverage": 3
     },
     "usb-argo": {
       "checked": 822,
-      "same": 734,
-      "vendor_same": 498,
-      "critical": 457
+      "same": 702,
+      "vendor_same": 473,
+      "critical": 447,
+      "critical_dead_end_spur_removed": 2,
+      "new_GCT_terminal_not_retained": 8
     }
   }
 }

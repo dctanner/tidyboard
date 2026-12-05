@@ -1,0 +1,536 @@
+14:37:23: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
+14:37:24: Debug: Adding duplicate image handler for 'PNG file'
+14:37:24: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:24: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:24: Debug: Adding duplicate image handler for 'GIF file'
+14:37:24: Debug: Adding duplicate image handler for 'PNM file'
+14:37:24: Debug: Adding duplicate image handler for 'PCX file'
+14:37:24: Debug: Adding duplicate image handler for 'IFF file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:24: Debug: Adding duplicate image handler for 'TGA file'
+14:37:24: Debug: Adding duplicate image handler for 'XPM file'
++PACK_PROTECTED 2 4.6 (176.0, 194.0) (171.2, 182.28)
++PACK_RUN 2 3.6 (154.0, 180.0) (151.0, 169.3)
++PACK_RUN 0 3.1 (154.0, 180.0) (136.5, 170.0)
++12V_SERVO 2 2.1 (139.5, 138.4) (138.0, 181.0)
+SERVO_12V_SW 2 2.1 (128.3, 181.0) (117.0, 167.0)
+GND 2 2.4 (160.0, 174.5) (117.0, 169.5)
+GND 0 2.4 (160.0, 174.5) (117.0, 169.5)
+SERVO_12V_SW 2 0.55 (128.3, 181.0) (185.5, 133.0)
++PACK_RUN 6 2.2 (151.0, 169.3) (154.0, 180.0)
+GND 0 2.2 (244.0, 166.0) (242.0, 167.0)
+GND 0 6.0 (242.0, 167.0) (181.08, 194.0)
+GND 0 3.6 (160.0, 174.5) (141.0, 156.0)
+GND 0 3.1 (160.0, 174.5) (138.0, 164.0)
+GND 0 4.6 (181.08, 194.0) (160.0, 174.5)
++5V 8 3.0 (151.0, 144.75) (140.7, 130.0)
++5V 8 1.05 (140.7, 130.0) (140.742, 127.881)
++5V 2 3.6 (151.0, 144.75) (140.7, 130.0)
++5V 2 1.5 (140.7, 130.0) (140.742, 127.881)
+/servo/SERVO_DATA 6 0.24 (117.0, 164.5) (189.975, 125.0)
+GPIO23 6 0.24 (147.7165, 127.8255) (123.0, 202.5)
+GPIO22 6 0.24 (147.7165, 124.9455) (123.0, 199.0)
+GPIO14 6 0.24 (146.1165, 130.4255) (194.5, 120.6)
+GPIO15 6 0.24 (146.9165, 129.6255) (205.5, 131.0)
++3V3 6 0.24 (140.672, 124.939) (123.0, 207.5)
++3V3 6 0.24 (123.0, 207.5) (205.5, 119.0)
++3V3 6 0.24 (151.016, 122.954) (157.0, 97.6)
++5V 0 0.2 (170.5, 85.938) (155.72, 93.95)
+FAN_PWM 0 0.2 (169.5, 85.938) (154.826, 94.5555)
+TACHO 0 0.2 (167.4995, 85.9375) (152.37, 94.2965)
++5V 8 0.9 (170.5, 85.938) (169, 91.3)
+H1_VBUS 6 0.64 (159.5, 110.1395) (158.9415, 105.3365)
+14:37:28: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:30: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+[
+  [
+    "remove redundant",
+    "07a52849-1a83-42e1-ae28-e3cba7b960fd",
+    "CTX2_P"
+  ],
+  [
+    "remove redundant",
+    "6c5360a5-b76b-4f5e-9704-96208e304c54",
+    "SS_CC_HOLD"
+  ],
+  [
+    "remove redundant",
+    "d115aae7-77ac-4b0b-8b6a-a0b9f244fabe",
+    "GND"
+  ],
+  [
+    "remove redundant",
+    "736ea41a-b4ea-4b2b-a268-e49b83e88b62",
+    "+3V3"
+  ],
+  [
+    "remove redundant",
+    "304440ed-1b98-48a5-8331-2051d169b709",
+    "VBUS_EN"
+  ],
+  [
+    "relocate via",
+    "76e58cff-0ec9-4c23-883c-980d59031783",
+    "GND",
+    [
+      155.72,
+      93.95
+    ],
+    [
+      154.245,
+      94.8
+    ]
+  ],
+  [
+    "relocate via",
+    "dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd",
+    "GND",
+    [
+      160.1,
+      103.3
+    ],
+    [
+      160.04999999999998,
+      103.325
+    ]
+  ],
+  [
+    "relocate via",
+    "8ed711cb-34fb-4880-9d3d-c2eafa57ed4f",
+    "+5V",
+    [
+      159.55,
+      102.49
+    ],
+    [
+      159.57500000000002,
+      102.49
+    ]
+  ],
+  [
+    "remove redundant",
+    "e0062525-461f-4bb3-ac27-11f37056c1cc",
+    "H1_VBUS"
+  ],
+  [
+    "remove redundant",
+    "8b074c21-d757-4b6d-9c72-154f623d8c1e",
+    "Net-(HDMI1-+5V)"
+  ],
+  [
+    "remove redundant",
+    "02c3ee2e-719a-408d-92f5-399813771c68",
+    "LED_NPWR"
+  ],
+  [
+    "remove redundant",
+    "0786d264-a6e8-4e77-92f0-7d2b6f33a82b",
+    "CRX1_N"
+  ],
+  [
+    "remove redundant",
+    "12be6d73-55b5-48fe-a22d-2cd594030325",
+    "PCIE_NCLKREQ"
+  ],
+  [
+    "remove redundant",
+    "13311d58-8346-41d7-bfd0-e839198d248e",
+    "PCIE_CLK_N"
+  ],
+  [
+    "remove redundant",
+    "17d235ec-3948-48ea-9c5b-cfbff54cc6b1",
+    "H1_VBUS"
+  ],
+  [
+    "remove redundant",
+    "33b01c47-661a-42b2-9a16-2c6720cbfb42",
+    "GPIO18"
+  ],
+  [
+    "remove redundant",
+    "3be0ee4d-e6b7-4db4-8c43-6e2500966d20",
+    "GPIO2"
+  ],
+  [
+    "remove redundant",
+    "441176d8-a436-4baf-9619-b921014064d5",
+    "HDMI0_CEC"
+  ],
+  [
+    "remove redundant",
+    "4d39418e-3152-435b-adbb-a0f7552c5576",
+    "SD_CMD"
+  ],
+  [
+    "remove redundant",
+    "529685e1-653c-4563-98a4-68eadf59aac6",
+    "Net-(U22-PORT)"
+  ],
+  [
+    "remove redundant",
+    "52fdc9bf-690a-4022-949d-d7ccb0cceae1",
+    "PCIE_PWR_EN"
+  ],
+  [
+    "remove redundant",
+    "564ac5fc-f853-42ec-b56b-39cb27273b43",
+    "GPIO27"
+  ],
+  [
+    "remove redundant",
+    "59ba4b8d-e9f5-4609-ba99-872634872465",
+    "PCIE_PWR_EN"
+  ],
+  [
+    "remove redundant",
+    "5fdaf20d-bfc2-4c53-8b40-13a0a9567972",
+    "HDMI0_CLK_N"
+  ],
+  [
+    "remove redundant",
+    "616d9cea-cd0f-4483-adc0-210414e99fc9",
+    "Net-(U22-VBUS_DET)"
+  ],
+  [
+    "remove redundant",
+    "6a7031be-bc95-471e-8b37-9971f07d51e7",
+    "HDMI0_CEC"
+  ],
+  [
+    "remove redundant",
+    "6bb94a4c-1093-4755-99b9-40262389a5d8",
+    "H1_VBUS"
+  ],
+  [
+    "remove redundant",
+    "714eeb1e-3bde-4d65-8122-da93516b50ef",
+    "PCIE_PWR_EN"
+  ],
+  [
+    "remove redundant",
+    "80efa8d7-3e08-4768-a74a-9f53b3c1ed86",
+    "SERVICE_VBUS_ISO"
+  ],
+  [
+    "remove redundant",
+    "864e7a88-f496-423b-af5d-4bef814b675f",
+    "LED_NPWR"
+  ],
+  [
+    "remove redundant",
+    "90e2df22-c5d5-4e78-9b94-84bbfcdbf9af",
+    "SD_PWR"
+  ],
+  [
+    "remove redundant",
+    "999db2a3-3d03-47cf-80c5-f5a9c9cf39f0",
+    "USB31_D_N"
+  ],
+  [
+    "remove redundant",
+    "9cc7eba5-df37-4d1d-a593-660a30320474",
+    "Net-(J610-CC1)"
+  ],
+  [
+    "remove redundant",
+    "a28c72cc-f17b-4f2d-a242-e2a92996cece",
+    "HDMI0_HOTPLUG"
+  ],
+  [
+    "remove redundant",
+    "b66aa278-5dd5-4739-b2ca-1ab2dffa26d1",
+    "PCIE_CLK_P"
+  ],
+  [
+    "remove redundant",
+    "cdc1a51f-d36f-4811-840f-c075c530d814",
+    "TACHO"
+  ],
+  [
+    "remove redundant",
+    "dc2ec9ad-1da9-4706-8724-01a5136e4a1a",
+    "GPIO2"
+  ],
+  [
+    "remove redundant",
+    "eef615d5-7b86-4228-b2c5-d3f7e78dea6f",
+    "GPIO3"
+  ],
+  [
+    "remove redundant",
+    "f5402a84-8138-40c7-9b77-98f655f15069",
+    "Net-(LED1--)"
+  ],
+  [
+    "remove redundant",
+    "faa2904b-8f4e-42be-92d0-bc0d944e57cb",
+    "HDMI0_CLK_P"
+  ],
+  [
+    "remove redundant",
+    "3bd3105b-311a-43e0-aef0-6b398884c556",
+    "VBUS_EN"
+  ],
+  [
+    "GND return",
+    "9174efab-b4fe-4fe5-b181-2203b2f59fb1",
+    "USB30_D_N",
+    [
+      148.75,
+      83.75
+    ],
+    [
+      149.5,
+      83.4
+    ],
+    4.3506,
+    0.8276
+  ],
+  [
+    "GND return",
+    "1239ed39-e2ac-4e34-ac73-45d8cdc271f5",
+    "USB30_D_N",
+    [
+      150.98,
+      74.43
+    ],
+    [
+      150.63,
+      73.63000000000001
+    ],
+    3.4075,
+    0.8732
+  ],
+  [
+    "GND return",
+    "49af952a-3518-4310-b735-562e7e0ee4d4",
+    "USB30_D_P",
+    [
+      151.25,
+      83.75
+    ],
+    [
+      150.5,
+      83.4
+    ],
+    1.7847,
+    0.8276
+  ],
+  [
+    "GND return",
+    "1e9b237e-b4d2-478e-8002-b77ada8fc41b",
+    "CTX1_N",
+    [
+      165.185,
+      98.62
+    ],
+    [
+      164.885,
+      97.92
+    ],
+    2.6512,
+    0.7616
+  ],
+  [
+    "GND return",
+    "445a23d6-8e85-4bb7-8b7e-59e500177703",
+    "CTX2_N",
+    [
+      166.675,
+      98.9
+    ],
+    [
+      165.82500000000002,
+      98.2
+    ],
+    1.5907,
+    1.1011
+  ]
+]
+14:37:37: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:37: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:39: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:41: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:42: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:44: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:45: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+14:37:47: Debug: Adding duplicate image handler for 'PNG file'
+14:37:47: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:47: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:47: Debug: Adding duplicate image handler for 'GIF file'
+14:37:47: Debug: Adding duplicate image handler for 'PNM file'
+14:37:47: Debug: Adding duplicate image handler for 'PCX file'
+14:37:47: Debug: Adding duplicate image handler for 'IFF file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'TGA file'
+14:37:47: Debug: Adding duplicate image handler for 'XPM file'
+14:37:47: Debug: Adding duplicate image handler for 'PNG file'
+14:37:47: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:47: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:47: Debug: Adding duplicate image handler for 'GIF file'
+14:37:47: Debug: Adding duplicate image handler for 'PNM file'
+14:37:47: Debug: Adding duplicate image handler for 'PCX file'
+14:37:47: Debug: Adding duplicate image handler for 'IFF file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'TGA file'
+14:37:47: Debug: Adding duplicate image handler for 'XPM file'
+14:37:47: Debug: Adding duplicate image handler for 'PNG file'
+14:37:47: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:47: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:47: Debug: Adding duplicate image handler for 'GIF file'
+14:37:47: Debug: Adding duplicate image handler for 'PNM file'
+14:37:47: Debug: Adding duplicate image handler for 'PCX file'
+14:37:47: Debug: Adding duplicate image handler for 'IFF file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'TGA file'
+14:37:47: Debug: Adding duplicate image handler for 'XPM file'
+14:37:47: Debug: Adding duplicate image handler for 'PNG file'
+14:37:47: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:47: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:47: Debug: Adding duplicate image handler for 'GIF file'
+14:37:47: Debug: Adding duplicate image handler for 'PNM file'
+14:37:47: Debug: Adding duplicate image handler for 'PCX file'
+14:37:47: Debug: Adding duplicate image handler for 'IFF file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:47: Debug: Adding duplicate image handler for 'TGA file'
+14:37:47: Debug: Adding duplicate image handler for 'XPM file'
+14:37:48: Debug: Adding duplicate image handler for 'PNG file'
+14:37:48: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:48: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:48: Debug: Adding duplicate image handler for 'GIF file'
+14:37:48: Debug: Adding duplicate image handler for 'PNM file'
+14:37:48: Debug: Adding duplicate image handler for 'PCX file'
+14:37:48: Debug: Adding duplicate image handler for 'IFF file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:48: Debug: Adding duplicate image handler for 'TGA file'
+14:37:48: Debug: Adding duplicate image handler for 'XPM file'
+14:37:48: Debug: Adding duplicate image handler for 'PNG file'
+14:37:48: Debug: Adding duplicate image handler for 'JPEG file'
+14:37:48: Debug: Adding duplicate image handler for 'TIFF file'
+14:37:48: Debug: Adding duplicate image handler for 'GIF file'
+14:37:48: Debug: Adding duplicate image handler for 'PNM file'
+14:37:48: Debug: Adding duplicate image handler for 'PCX file'
+14:37:48: Debug: Adding duplicate image handler for 'IFF file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows icon file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows cursor file'
+14:37:48: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+14:37:48: Debug: Adding duplicate image handler for 'TGA file'
+14:37:48: Debug: Adding duplicate image handler for 'XPM file'
+{
+  "footprints": 275,
+  "numbered_ref_pads": 1056,
+  "named_nets": 322,
+  "cm5": 200,
+  "usb_orientation_paths": 20,
+  "physical_joins": 58,
+  "artwork": {
+    "carrier": {
+      "checked": 1576,
+      "same": 1386,
+      "vendor_same": 1341,
+      "critical": 369,
+      "critical_covered_by_same_net_copper": 8,
+      "fit_audited_0.70mm_move": 130,
+      "fit_move_then_geometric_coverage": 3
+    },
+    "usb-argo": {
+      "checked": 822,
+      "same": 702,
+      "vendor_same": 473,
+      "critical": 447,
+      "critical_dead_end_spur_removed": 2,
+      "new_GCT_terminal_not_retained": 8
+    }
+  }
+}
+Connectivity/retention subset only; see DRC, DFM, retention exclusions and NOT_READY decision.
+02:37:48 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/tmp.pZEwRtWhi5/drc.rpt

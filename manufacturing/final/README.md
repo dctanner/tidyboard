@@ -1,5 +1,7 @@
 # Final CAD → materials review seam (NOT a fabrication/ordering release)
 
+**Current:** [joined CAD, qualified scope of local tests, remaining holds](JOINED.md). The tables in `data/` and `selections.csv` now correspond to final CAD `6c8139a`, not the original lane. The descriptive counts, specific part exceptions and connector comparison below are the historical starting point.
+
 Input baseline `34775f0`, isolated on `close/parts`. **No board/schematic edits, orders, CAD uploads, quote requests or global-rule changes.** [`data/summary.json`](data/summary.json) binds results to actual board and sheet content, not a branch label. If composition moves or changes anything, re-run on *that* revision; subsequent CAD/CAM and enclosure gates are independent. [Power/critical parts](POWER.md) · [assembly/cost/rights](SOURCING.md) · [non-placed material](system-materials.csv) · [primary references](sources.csv).
 
 * [`selections.csv`](selections.csv) is the controlled editable selection table, ref + exact CAD value + footprint bound. Every intended placement has a manufacturer, specific MPN and indexed C-code; **not every selection is compatible or in stock**. Examples of **rejected single/unapproved ECO proposals**: C107 input capacitance, C500/C905 spec changes, CN1 grouped-current limit. DNP J301 is never a purchase. A fit intent in the schematic means *requires an item*, not *approved to buy*. `basis` distinguishes proposed from native/section choices; generic native fields (notably `GREEN`, DF40 footprint aliases) are preserved only as provenance.

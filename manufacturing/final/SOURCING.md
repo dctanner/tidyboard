@@ -1,5 +1,7 @@
 # Procurement & assembly — conditional comparison, 2026-12-05 UTC
 
+**Joined board:** use [JOINED.md](JOINED.md) and `data/cost-screen.json` for the updated population (including GCT J611, second input capacitor and two rated 2220s); numerical examples below refer to the earlier parts-lane BOM unless stated. No corresponding final quotes were obtained.
+
 **Do not send the BOM/CPL to the assembler.** Copper, terminal fit, padstack/drill/process, EMI/thermal, actual cable/motor/pack choices, stock and mating/polarity/signoff are unresolved. Catalog rows describe candidates, including some rejected for this footprint. Keep CAD source revision, dimensional drawings, approved supplier substitutes and the real assembly review on the same revision. Footprint names and catalog cells are neither datasheets nor an AVL.
 
 ## Identifiers, stock & repeatability

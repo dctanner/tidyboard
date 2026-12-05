@@ -1,5 +1,7 @@
 # Fitting ECO — scope and reproduction
 
+**Original fitting lane, not the final connector selection.** The joined assembly retains the fitted PCIe and CM5/R5 analysis; [latest joined fit review and labeled model key](../../../review/README.md) uses a new GCT-specific J611 model/datum, corrected XT60 tooling and reruns these checks on the final saved board.
+
 `tools/fit_close.apply(b)` operates **after joining/routing and before final native refill**. No BOM deletion, stack substitution, rules change, courtyard edits, GUI files or composer edits. Takes the 34775f0 assembled interface. On a moved source tile, use the same relative placement of its carrier/USB members and stitched ports, then rerun the assembled checks. Distinct transforms of unrelated wings do not change the carrier geometry. The integration test translates and rotates the design 90° and checks the changed endpoints, arc midpoints, layers, IDs and footprints.
 
 | Refs | Actual ECO (untransformed source, PCB mm) |

@@ -134,7 +134,7 @@
       "model": "centerlines"
     }
   ],
-  "board_sha256": "c07cac0b5a7af37c4c072f757424fbfe9c8fc4b0b6cf5295829b073b8609ff54",
+  "board_sha256": "e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c",
   "stack_mm": {
     "F.Cu": 0.035,
     "In1.Cu": 0.0152,
