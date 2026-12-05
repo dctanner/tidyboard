@@ -1,33 +1,24 @@
-# Native validation — carrier-only integration stage
+# Native validation — preservation stage
 
-**Do not fabricate, fit a CM5, or connect a battery.** This is a valid editable KiCad project; it is not a DRC-clean, electrically finished board. All values below are from KiCad 10.0.8 (not system KiCad 9, which cannot load the unmodified upstream source). The upstream project warns that its KiCad conversion may not match the OSHWLab design.
+**Routing connectivity is complete for the carrier island. This is not a fabrication release.** USB, regulator/pack and servo circuits are external to this standalone project. One unresolved assembly interference remains.
 
-| Native check | Unchanged Argo v2 export | This carrier |
-|---|---:|---:|
-| XML netlist | loads; annotation warnings | loads, no annotation warning |
-| ERC | 743 findings | 55: 3 errors (power inputs not driven), 52 warnings (single-pin labels) |
-| DRC rule findings | 1130 | 798: 766 errors, 32 warnings |
-| DRC unconnected | 4 | 49 |
-| DRC schematic parity | 284 | **0** |
+| KiCad 10.0.8 check | Vendor export | Earlier carrier (`02f4280`) | Retained carrier (`5bae6c4`) |
+|---|---:|---:|---:|
+| DRC findings | 1130 | 798 | **24** |
+| Unconnected items | 4 | 49 | **0** |
+| Schematic parity differences | 284 | 0 | **0** |
+| ERC findings | 743 | 55 | **54** |
 
-The original counts were obtained without refilling the original cached zones. The derivative zones were refilled and saved before final checks. No ERC/DRC exclusions were added and no rule limits reduced. The 3 ERC errors are GND, +5V and +3V3 not driven in the stand-alone carrier (the passive sockets have no model of the powered CM5 and the power circuit is deliberately absent). Address the real power sources in the combined design, not blanket flags. Unused and pending interface labels account for the warnings. DRC counts can saturate at KiCad's per-class reporting limit; a count is not an exhaustive enumeration.
+Earlier counts are historical (vendor used its cached pours); current counts use freshly refilled pours. KiCad caps per-class reports: historical counts are not exhaustive. No exclusions/changed severities. The 24 findings are **1 error** (J101/CN2 KiCad courtyards overlap) and **23 warnings** (imported arc ends); there are no shorts, rule width/spacing, hole, mask or open-net findings. `check_retention.py` confirms both end centers of every warned arc contact other same-net copper on the same layer. Do not delete the arcs merely to silence the warning. One cannot infer assembly clearance from the absence of opens. The sole overlap is at the edge of the CM5 socket and the PCIe FPC anchor: the nominal CN2 housing edge and the J101 pad edge are only ~0.221 mm apart in X. Check connector tolerance, mated CM5/FPC body height, insertion, cable and assembly-tool clearance; relocate and re-qualify the FPC escape if necessary. Do not suppress this error.
 
-Remaining DRC classes: 499 clearance, 199 track width, 30 starved thermal, 21 dangling tracks, 18 courtyard overlaps, 14 edge clearance, 4 annular width, 4 padstack, 4 isolated copper, 2 plated holes inside courtyards, and one each of text thickness, text height and library footprint mismatch (retained U7 differs slightly from U11's same-named source land pattern). In particular, the upstream project prescribes a 0.20 mm min track width/0.20 mm netclass clearance while its existing dense routing uses smaller features. Do not lower limits to obtain a green report; reconcile copper, fab capabilities and the impedance-controlled stack. Upstream 3D models under `EASYEDA_MODELS/` were never supplied; the derived local 2D library is not a validated 3D assembly. Validate manufacturer land patterns, especially mirrored/rotated small packages and the Hirose interfaces.
+Standalone ERC has **2 errors** for absent external +5V and GND drive, and **52** single-pin labels for port pins with no standalone loads. The modeled CM5 CN1.42 sources the real 3V3 output rail; CN1.43 is the parallel contact, CN1.39 is its VREF load. There is no fake flag replacing the missing +5V source. Verify rail sources, boot modes, USB, GPIO, and source/load directions in the final root schematic. An upstream *annotation* warning when exporting the untouched vendor netlist is expected.
 
-The IO sheet now correctly connects LIS3MDL U24 pin 4 to a dedicated 100 nF C82 to GND (not +3V3) and pins 2/12 to GND, per [ST LIS3MDL datasheet, Table 1 and §4.1](https://www.st.com/resource/en/datasheet/lis3mdl.pdf). C81 remains local 100 nF Vdd bypass. Review/add local 1 µF low-frequency bulk and connect capacitor/IC grounds at integration. Independently check electrical behavior of retained EasyEDA circuits (including LSM6DSV16X strapping); inheritance and parity are not proofs of correctness.
-
-## Reproduce
-
-Run from this directory in a matching KiCad 10 CLI/`pcbnew` environment. For a read-only validation omit `--save-board`. `--exit-code-violations` returns 5 on this intermediate board for both rule checks, **as expected**. Full native JSON reports are archived in `validation/` (`gzip -dc` to read); the XML netlist can be regenerated.
+## Reproduce (read-only)
 
 ```sh
-kicad-cli version
-kicad-cli sch export netlist --format kicadxml -o /tmp/carrier.xml carrier.kicad_sch
-kicad-cli sch erc --format json --exit-code-violations -o /tmp/carrier.erc.json carrier.kicad_sch
-kicad-cli pcb drc --refill-zones --schematic-parity --format json --exit-code-violations -o /tmp/carrier.drc.json carrier.kicad_pcb
-python3 check_interfaces.py                 # uses the CLI in PATH, or set KICAD_CLI
-python3 check_interfaces.py --csv /tmp/cm5-pads.csv
-cmp cm5-pads.csv /tmp/cm5-pads.csv
+. "$HOME/.local/share/seeed-kicad-mcp/env.sh"
+cd hardware/carrier
+./validate_retention.sh /var/tmp/argo-carrier-check
 ```
 
-The interface audit checks 200 PCB pads against native schematic export, explicit port/rail pin maps, deletion of the named MIPI, USB and 1S parts and legacy nets, and unchanged PCIe/HDMI track/via geometry. Result: PASS, 510 upstream copper primitives preserved. Board inventory: 29 footprints (28 schematically linked plus board-only CM5 hole pattern), 6 copper layers, 482 track arcs, 429 straight segments, 158 vias, 6 zones. New connector blocks must still be netlisted, placed and routed as part of the complete board.
+This runs native ERC and refilled DRC including schematic parity with `--exit-code-violations`. Both return **5**, not zero. The wrapper normalizes only this expected code to run all checks; it fails for newly introduced violations or broken retention. [check_interfaces.py](check_interfaces.py) checks the complete native CM5 netlist/PCB pin map; the wrapper compares the CSV byte for byte. [check_retention.py](check_retention.py) compares vendor and derivative electrical parts, pad nets, original route geometry/UUIDs, source zone outlines, stack, module sockets and four NPTHs. A clean check is not SI, power-integrity or mechanical proof. Archived native JSON reports (`gzip -dc validation/carrier.{erc,drc}.json.gz`) and a real Seeed MCP board read live under `validation/`. See [RETENTION.md](RETENTION.md) for the fab model, placement changes and integration gates.
