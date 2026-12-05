@@ -31,7 +31,7 @@ def symbol(p,fullname):
         if tag=='F' and num=='2':typ='power_out' # fused downstream source
         sym+=f'(pin {typ} line (at {f(x)} {f(y)} {0 if left else 180}) (length 2.54) (name {q(nm)} {ef()}) (number {q(num)} {ef()}))'
     return sym+'))',pos,h
-notes={'rail5':['PROTECTED 3S → 5.12 V common rail','5 A compute + 2 × 1.5 A VBUS + VCONN. F500 is not pack protection. Positive-logic U500 runs with ON open.'], 'servo12':['PROTECTED 3S → regulated 12 V servo','2 A continuous target, 3 A brief. 400 kHz, 15 mΩ current sense. PG and CC status unused. Do not connect an actuator before regen testing.'], 'usbhosts':['Dual USB Type-C DFP | independent 1.5 A attach switches','USB 2.0 companions only. USB30_D = pins 134/136; USB31_D = 163/165. CM5_VBUS_EN = pin 111. No PD / SuperSpeed.']}
+notes={'rail5':['PROTECTED 3S → 5.07 V common rail','5 A compute + 2 × 1.5 A VBUS + VCONN. F500 is not pack protection. Positive-logic U500 runs with ON open.'], 'servo12':['PROTECTED 3S → regulated 12 V servo','2 A continuous target, 3 A brief. 400 kHz, 15 mΩ current sense. PG and CC status unused. Do not connect an actuator before regen testing.'], 'usbhosts':['Dual USB Type-C DFP | independent 1.5 A attach switches','USB 2.0 companions only. USB30_D = pins 134/136; USB31_D = 163/165. CM5_VBUS_EN = pin 111. No PD / SuperSpeed.']}
 def capture(name):
     d=root/name;d.mkdir(exist_ok=True); rid=uid(name); symbols=[]; libs=[]; inst=[];link=[]
     parts=list(blocks[name].values());big=[p for p in parts if len(p.pins)>2]; small=[p for p in parts if len(p.pins)<=2]; 

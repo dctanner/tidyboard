@@ -22,7 +22,7 @@ put('U500','OKR-T/10-W12-C','OutputParts:OKR-T10-W12',['ON','VIN','GND','VOUT','
 put('F500','10A fast 0451010.MRL','Fuse:Fuse_Littelfuse-NANO2-451_453',['1','2'],[PACK,'BUCK_VIN'],(6,5))
 cp(500,'22u 50V X7R','1210','BUCK_VIN',G,13.3,15.4,-90)
 cp(501,'22u 16V X7R','1210',V5,G,19.4,15.4,90)
-rp(500,'261R 0.1%','TRIM5',G,22.5,12.1,180,'0603_1608Metric')
+rp(500,'264R 0.1%','TRIM5',G,22.5,12.1,180,'0603_1608Metric')
 tp(500,PACK,2.7,8); tp(501,G,15.8,18); tp(502,V5,27,10)
 end('rail5')
 # TPS552892EVM-111 power train (not a buck-only shortcut). 15 mOhm = 3.33 A nominal CC.
@@ -46,7 +46,7 @@ end('servo12')
 for i,(x,off) in enumerate([(12,0),(36,10)]):
     n=530+off; pre='P'+str(i)+'_'; vb=pre+'VBUS'; dp='USB3'+str(i)+'_D_P';dm='USB3'+str(i)+'_D_N';c1=pre+'CC1';c2=pre+'CC2';ref=pre+'REF';ret=pre+'RTN'
     put('U'+str(n),'TPS25810RVCR','Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm',['nFAULT','IN1','IN1','IN2','AUX','EN','CHG','CHG_HI','REF_RTN','REF','CC1','GND','CC2','OUT','OUT','DEBUG','AUDIO','POL','UFP','LD_DET','EP'],[None,V5,V5,V5,V5,EN,V5,G,ret,ref,c1,G,c2,vb,vb,None,None,None,None,None,G],(x-6.3,10.8))
-    r=pre+'BULK';rp(n,'0.10R 0.25W',V5,r,x-6.5,5.3,0,'1206_3216Metric');cp(n,'220u 10V low ESR','E6.3x5.8',r,G,x+1.6,4.7)
+    r=pre+'BULK';rp(n,'0.10R 0.25W',V5,r,x-6.5,5.3,0,'1206_3216Metric');put('C'+str(n),'220u 10V 10TPB220ML','Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D',['+','−'],[r,G],(x+1.6,4.7))
     cp(n+1,'10u 16V X7R','12',V5,G,x-9.3,9.8,-90);cp(n+2,'100n','04',V5,G,x-8.6,12,-90);cp(n+3,'4.7u 16V','06',vb,G,x-6.9,16.4)
     rp(n+1,'100k 1%',ref,ret,x-6.05,14.1,180)
     nums='A1 A4 A5 A6 A7 A8 A9 A12 B1 B4 B5 B6 B7 B8 B9 B12 SH'.split();labs='GND VBUS CC1 D+ D- SBU1 VBUS GND GND VBUS CC2 D+ D- SBU2 VBUS GND SHIELD'.split()
@@ -64,3 +64,7 @@ for block,coords in {
 }.items():
     for r,xy in coords.items():blocks[block][r].xy=xy
 blocks['rail5']['C501'].rot=-90
+blocks['servo12']['C520'].rot=180
+blocks['servo12']['C517'].rot=-90
+for r,x in [('R511',28.3375),('R512',31.2625)]:
+    blocks['servo12'][r].xy=(x,24.1);blocks['servo12'][r].rot=-90

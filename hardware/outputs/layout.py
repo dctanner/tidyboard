@@ -53,6 +53,14 @@ def make(name,stage):
             # 0.25 mm switch lands widen immediately north into the inductor ends.
             for x,net,destx in [(17.46,'S_SW1',15.59),(18.54,'S_SW2',20.41)]:
                 wire(net,F,.25,(x,14),(x,11.85)); wire(net,F,.5,(x,11.85),(x,11.3));wire(net,F,.8,(x,11.3),(destx,9.4),(destx,8.4))
+            # Thermal / supply via banks. Filled, capped via-in-pad process required.
+            for n,r,p in [(PACK,'C511',1),(PACK,'C512',1),('S_PRE','C523',1),('S_PRE','C524',1),('S_PRE','R510',1),(V12,'R510',2),(G,'C511',2),(G,'C524',2),(G,'C518',2)]:
+                x,y=xy(r,p)
+                for dx in [-.34,.34]:via(n,(x+dx,y))
+            wire(G,F,.25,(18,14),(18,16.3));via(G,(18,16.3));wire(G,F,.42,(18,16.3),(18,17.05));via(G,(18,17.05))
+            for x,n,r in [(16.96,PACK,'C514'),(19.04,'S_PRE','C520')]:
+                wire(n,F,.25,(x,14),(x,16.18));wire(n,F,.38,(x,16.18),xy(r,1))
+            for n,r,i in [('S_PRE','R511',1),(V12,'R512',2)]:wire(n,F,.2,xy('R510',i),xy(r,1))
             for n,r in [(PACK,'TP510'),(G,'TP511'),(V12,'TP512')]:
                 x,y=xy(r,1)
                 for dx in [-.55,.55]:
@@ -75,9 +83,15 @@ def make(name,stage):
             for dx in [-.6,.6]:
                 for dy in [-.6,.6]:
                     xv,yv=xy('TP553',1);via(V5,(xv+dx,yv+dy))
-        k.SaveBoard(str(dest),b); assert k.ExportSpecctraDSN(b,str(wr/(name+'.dsn')))
+        k.SaveBoard(str(dest),b)
+        if name=='usbhosts':b.SetCopperLayerCount(2) # outer routing only; saved board stays four-layer
+        assert k.ExportSpecctraDSN(b,str(wr/(name+'.dsn')))
     else:
         b=k.LoadBoard(str(dest));assert k.ImportSpecctraSES(b,str(wr/(name+'.ses'))); g=k.ZONE_CONNECTION_FULL
+        # Some Specctra routes ignore a power-layer hint. Keep L2 continuously available
+        # to ground (ignore via antipads). Native redraw + DRC verifies each relocation.
+        from reference_plane import reserve
+        reserve(b)
         def zone(n,layer,x1,y1,x2,y2,priority=0):
             net=b.FindNet(n); assert net,n;z=k.ZONE(b);z.SetLayer(layer);z.SetNet(net);z.SetLocalClearance(m(.20));z.SetMinThickness(m(.18));z.SetPadConnection(g);z.SetAssignedPriority(priority);o=z.Outline();o.NewOutline();
             for x,y in [(x1,y1),(x2,y1),(x2,y2),(x1,y2)]:o.Append(m(x),m(y))
@@ -87,7 +101,7 @@ def make(name,stage):
             zone(V5,k.In2_Cu,16.7,.1,W-.1,H-.1);zone('BUCK_VIN',k.In2_Cu,.1,.1,15.15,H-.1);zone(V5,F,16.8,3.5,W-.2,11.1);zone('BUCK_VIN',F,8,2,15,14)
         if name=='usbhosts':zone(V5,k.In2_Cu,.1,.1,W-.1,H-.1);zone(G,F,.1,.1,W-.1,H-.1)
         if name=='servo12':
-            zone(PACK,k.In2_Cu,.1,.1,17.1,H-.1);zone(V12,k.In2_Cu,28,.1,W-.1,H-.1);zone('S_PRE',F,21.5,13.6,36,21.8);zone(PACK,F,1,13.4,16.95,23.8);zone(G,F,.1,.1,W-.1,H-.1); # priorities below
+            zone(PACK,k.In2_Cu,.1,.1,17.1,H-.1);zone(V12,k.In2_Cu,28,.1,W-.1,H-.1);zone('S_PRE',F,18.92,13.6,36,21.95);zone('S_PRE',k.In2_Cu,19,14,29.2,22.4,1);zone(V12,F,30.6,21.3,W-.1,H-.1);zone(PACK,F,1,13.4,17.1,23.8);zone(G,F,.1,.1,W-.1,H-.1); # priorities below
             for z in b.Zones():
                 if z.GetLayer()==F and z.GetNetname()!=G:z.SetAssignedPriority(1)
         k.ZONE_FILLER(b).Fill(b.Zones());k.SaveBoard(str(dest),b)
