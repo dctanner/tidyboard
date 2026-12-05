@@ -13651,7 +13651,7 @@
 		(path "/fc156f30-a4ba-5137-9b78-63724acbfc52/481dbb8b-168e-5b7d-afb2-89d8695816fc")
 		(sheetname "battery")
 		(sheetfile "battery.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 7.74 5.42)

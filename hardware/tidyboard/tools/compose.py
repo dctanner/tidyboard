@@ -57,6 +57,7 @@ def schematic():
             if a[0] in ('label','global_label') and val(a[1]) in net_equiv.get(m,{}):
                 a[1]=q(net_equiv[m][val(a[1])]);
                 if a[0]=='label':a[0]='global_label';a.insert(2,['shape','bidirectional'])
+            if a[0]=='symbol' and m=='battery' and val(prop(a,'Reference')[2])=='J301':kid(a,'dnp')[1]='yes'
             if a[0]=='symbol' and m=='servo' and val(kid(a,'lib_id')[1]) in ('Servo:HostTxLand','Servo:PowerLand'):
                 kid(a,'lib_id')[1]=q('Servo:Land') # actual upstream drivers in parent
         for a in walk(sch):
@@ -78,6 +79,7 @@ def board():
     parts=[];base=None;seen=set()
     for m,src in modules.items():
         b=k.LoadBoard(str(file(m,'pcb')));dx,dy,rot=placements[m];offset=k.VECTOR2I(k.FromMM(dx),k.FromMM(dy))
+        if m=='battery':b.FindFootprintByReference('J301').SetDNP(True) # replaced by internal pre-guard join, not a second DC outlet
         for i in [*b.GetFootprints(),*b.GetDrawings(),*b.GetTracks(),*b.Zones()]:
             if rot:i.Rotate(k.VECTOR2I(0,0),k.EDA_ANGLE(rot,k.DEGREES_T))
             i.Move(offset)
@@ -111,13 +113,14 @@ def board():
                     ctx=prop(a,'Reference')[2] if a[0]=='footprint' else str(len(parts));tag=uid(m+':pcb:'+ctx+':'+old);assert tag not in seen;v[1]=q(tag)
                 seen.add(tag)
             parts.append(a)
-    setup=kid(base,'setup');setup[:]=[v for v in setup if not isinstance(v,list) or v[0]!='stackup'];stack=copy.deepcopy(kid(kid(load(file('battery','pcb')),'setup'),'stackup'));s=kids(stack,'layer');stack.remove(s[7]);stack.remove(s[8]);stack.remove(s[9]);idx=stack.index(s[10]);stack[idx:idx]=[copy.deepcopy(t) for t in [s[7],s[8],s[7],s[6],s[7],s[8],s[9]]];die=0;cu=0
-    for v in kids(stack,'layer'):
-        if kid(v,'type')[1] in ('"core"','"prepreg"'):
-            die+=1;v[1]=q('dielectric '+str(die));kid(v,'type')[1]=q('prepreg' if die%2 else 'core');kid(v,'thickness')[1]=str([.105,.19,.73,.19,.105][die-1])
-        elif kid(v,'type')[1]==q('copper'):
-            v[1]=q(['F.Cu','In1.Cu','In2.Cu','In3.Cu','In4.Cu','B.Cu'][cu]);kid(v,'thickness')[1]='0.07' if cu in (0,5) else '0.035';cu+=1
-    assert (die,cu)==(5,6);setup.insert(1,stack)
+    setup=kid(base,'setup');setup[:]=[v for v in setup if not isinstance(v,list) or v[0]!='stackup']
+    stack=['stackup'];outer=kid(kid(load(file('battery','pcb')),'setup'),'stackup');stack+=kids(outer,'layer')[:3]
+    for i,layer in enumerate(('F.Cu','In1.Cu','In2.Cu','In3.Cu','In4.Cu','B.Cu')):
+        stack.append(parse(f'(layer "{layer}" (type "copper") (thickness {0.07 if i in (0,5) else 0.035}))'))
+        if i<5:
+            thickness=(.105,.19,.73,.19,.105)[i];kind='prepreg' if i%2==0 else 'core'
+            stack.append(parse(f'(layer "dielectric {i+1}" (type "{kind}") (thickness {thickness})(material "FR4")(epsilon_r 4.5)(loss_tangent 0.02))'))
+    stack+=kids(outer,'layer')[-3:]+kids(outer,'copper_finish')+kids(outer,'dielectric_constraints');setup.insert(1,stack)
     for i,(a,b) in enumerate(zip(outline,outline[1:]+outline[:1])):parts.append(parse(f'(gr_line(start {a[0]} {a[1]})(end {b[0]} {b[1]})(stroke(width 0.05)(type solid))(layer "Edge.Cuts")(uuid "{uid("edge:"+str(i))}"))'))
     # Wide L4 distribution neck joins existing local 5 V islands, without crossing battery input or the unsafe side of either guard.
     bridge=[(88.7,28),(98,28),(98,34),(91,41),(91,62),(64,62),(64,54),(85,54),(85,36),(88.7,32.3)]
