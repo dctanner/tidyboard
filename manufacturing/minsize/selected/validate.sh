@@ -7,7 +7,15 @@ source "$HOME/.local/share/seeed-kicad-mcp/env.sh"; H=hardware/tidyboard; B=$H/t
 python3 "$D/check.py"; bash "$D/rebuild.sh" "$W/replay"; export EVIDENCE="$W/evidence"; bash "$T/validate_densify.sh" "$W/electrical" "$CM5_BOUNDS"
 mkdir "$W/old-cam"; tar -xf manufacturing/final/inspection-only-cam.tar.gz -C "$W/old-cam"
 python3 "$T/densify_audit.py" --allow-hdmi-fillet "$W/replay/base/tidyboard.kicad_pcb" "$B" "$W/old-cam/cam" "$W/electrical/cam" > "$EVIDENCE/geometry.json"
-python3 "$D/panel.py" "$B" > "$EVIDENCE/panel.json"; python3 manufacturing/final/reconcile.py --out "$EVIDENCE/assembly"; cmp "$EVIDENCE/assembly/bom-per-ref.csv" manufacturing/final/data/bom-per-ref.csv
+python3 "$D/panel.py" "$B" > "$EVIDENCE/panel.json"
+python3 - "$D/evidence/selected-panel.json" "$EVIDENCE/panel.json" <<'PY'
+import json,sys
+expected,actual=(json.load(open(p))[0] for p in sys.argv[1:])
+for field in ('sha256','settings','actual_box_mm','assembled_bbox_mm','panels'):
+ if actual[field]!=expected[field]:raise SystemExit(f'Panel regression: {field} differs from selected witness')
+if abs(actual['actual_area_mm2']-expected['actual_area_mm2'])>.001:raise SystemExit('Polygon area regression')
+PY
+python3 manufacturing/final/reconcile.py --out "$EVIDENCE/assembly"; cmp "$EVIDENCE/assembly/bom-per-ref.csv" manufacturing/final/data/bom-per-ref.csv
 kicad-cli sch erc --severity-all --format json -o "$W/erc.json" "$H/tidyboard.kicad_sch"; python3 - "$W/erc.json" <<'PY'
 import sys,json,collections
 assert collections.Counter(v['severity'] for s in json.load(open(sys.argv[1]))['sheets'] for v in s['violations'])=={'warning':41}

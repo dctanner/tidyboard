@@ -1,6 +1,6 @@
 # TidyBoard
 
-**Selected engineering board: 120.000 × 137.375 mm, 12,761.394 mm².** [Open native KiCad project](hardware/tidyboard/tidyboard.kicad_pro) · [dimensions, comparison, costs, holds and clean-clone reproduction](manufacturing/minsize/selected/README.md) · [current native renders](review/selected/README.md) · [current inspection-only plots and checks](hardware/tidyboard/checks/selected/). **Do not order, manufacture or operate.** Earlier `manufacturing/final` plots, assembly coordinates and `review/` images outside `review/selected/` refer to previous revisions.
+**Selected engineering board: 120.000 × 137.375 mm, 12,761.394 mm².** [Open native KiCad project](hardware/tidyboard/tidyboard.kicad_pro) · [dimensions, comparison, costs, holds and clean-clone reproduction](manufacturing/minsize/selected/README.md) · [current native renders](review/selected/README.md) · [current inspection-only plots and checks](hardware/tidyboard/checks/selected/). [Independent Astra 6.2 extra-high review of the selected layout](review/selected/ASTRA-MINSIZE-XHIGH.md): accepted for geometry optimization, not for production. **Do not order, manufacture or operate.** Earlier `manufacturing/final` plots, assembly coordinates and `review/` images outside `review/selected/` refer to previous revisions.
 
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 
