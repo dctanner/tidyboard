@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Shorten the battery tongue by walking a seam between charger and protector.
+Consumes the frozen integrated ECO, not the obsolete compact compose recipe.
+Coordinates in KiCad native mm axes; never scale lands or traces.
+"""
+import argparse,hashlib
+from pathlib import Path
+import pcbnew as p
+SHA='e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675'
+def run(src,dst,delta):
+ assert hashlib.sha256(src.read_bytes()).hexdigest()==SHA
+ b=p.LoadBoard(str(src));mm=p.FromMM;vec=p.VECTOR2I
+ def shift(pt):
+  x,y=pt.x,pt.y
+  seam=223 if y<mm(175) else 211
+  return vec(x-(mm(delta) if x>mm(seam) else 0),y)
+ def outline(pt):
+  pt=shift(pt)
+  return vec(pt.x,mm(210.25) if pt.y==mm(213.5) else pt.y)
+ for f in b.GetFootprints():
+  a=f.GetPosition();f.Move(shift(a)-a)
+ for t in b.GetTracks():
+  a,e=t.GetStart(),t.GetEnd()
+  if isinstance(t,p.PCB_VIA): t.SetPosition(shift(a))
+  else: t.SetStart(shift(a));t.SetEnd(shift(e))
+ for d in b.GetDrawings():
+  if isinstance(d,p.PCB_TEXT):
+   a=d.GetPosition();d.Move(shift(a)-a)
+   if d.GetText().startswith('J401 CHG'): d.SetPosition(vec(mm(217.5),mm(132)))
+  elif isinstance(d,p.PCB_SHAPE) and d.GetShape()==p.SHAPE_T_SEGMENT:
+   a,e=d.GetStart(),d.GetEnd();d.SetStart(outline(a));d.SetEnd(outline(e))
+ for z in b.Zones():
+  poly=z.Outline()
+  for j in range(poly.OutlineCount()):
+   c=poly.Outline(j)
+   for i in range(c.PointCount()): c.SetPoint(i,outline(c.CPoint(i)))
+ b.BuildConnectivity();p.ZONE_FILLER(b).Fill(b.Zones());p.SaveBoard(str(dst),b)
+if __name__=='__main__':
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);ap.add_argument('--delta',type=float,default=5.0);a=ap.parse_args();run(a.src,a.dst,a.delta)
