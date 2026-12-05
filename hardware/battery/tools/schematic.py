@@ -12,20 +12,21 @@ def poly(points):return '(polyline (pts '+''.join(f'(xy {x} {y})' for x,y in poi
 def rect(x,y,xx,yy):return f'(rectangle (start {x} {y}) (end {xx} {yy}) {stroke} (fill (type background)))'
 spec={}; library=[]
 for k,pins in defs.items():
-    passive=k in ('R','L','C','Diode','LED','Fuse'); short=len(pins)<=5; h=1.27 if passive else 2.54*max(2,(len(pins)+1)//2)/2+1.27; w=2.54 if passive else 8.89; grid=2.54
+    passive=k in ('R','L','C','Diode','LED','Fuse','TVS'); short=len(pins)<=5; h=1.27 if passive else 2.54*max(2,(len(pins)+1)//2)/2+1.27; w=2.54 if passive else 8.89; grid=2.54
     pinloc=[]; g='';
     if passive:
         pinloc=[(-5.08,0,0),(5.08,0,180)]
         if k in ('R','Fuse'):g=rect(-2.54,1.0,2.54,-1.0)+(poly([(-2.54,0),(2.54,0)]) if k=='Fuse' else '')
         if k=='C':g=poly([(-2.54,0),(-0.55,0)])+poly([(2.54,0),(.55,0)])+poly([(-.55,1.5),(-.55,-1.5)])+poly([(.55,1.5),(.55,-1.5)])
         if k in ('Diode','LED'):g=poly([(-2.54,0),(-1.1,0)])+poly([(-1.1,1.2),(-1.1,-1.2)])+poly([(-1.1,0),(1.1,1.2),(1.1,-1.2),(-1.1,0)])+poly([(1.1,0),(2.54,0)])
+        if k=='TVS':g=poly([(-2.54,0),(-1.3,0)])+poly([(-1.3,1),(-1.3,-1),(0,0),(-1.3,1)])+poly([(0,.85),(0,-.85)])+poly([(1.3,1),(1.3,-1),(0,0),(1.3,1)])+poly([(1.3,0),(2.54,0)])
         if k=='L':g=''.join(f'(arc (start {(-2.54+i*1.27):.4f} 0) (mid {(-2.54+i*1.27+.635):.4f} .635) (end {(-2.54+(i+1)*1.27):.4f} 0) {stroke} {fill})' for i in range(4))
     else:
         # Two columns, pins on a 100-mil grid. Make every endpoint land on the 50-mil electrical grid.
         half=(len(pins)+1)//2; top=2.54*((half-1)//2); bottom=top-(half-1)*2.54; h=top+1.8;g=rect(-w,h,w,bottom-1.8)
         for i,p in enumerate(pins):pinloc.append((-(w+2.54) if i<half else w+2.54,top-(i%half)*2.54,0 if i<half else 180))
     sig=''.join(f'(pin {typ} line (at {x:.4f} {y:.4f} {a}) (length 2.54) (name {q(name)} (effects (font (size 1 1)))) (number {q(num)} (effects (font (size .9 .9)))))' for (num,name,typ),(x,y,a) in zip(pins,pinloc))
-    base=f'(symbol "{k}" (pin_names (offset .4){" (hide yes)" if passive else ""}) '+('(pin_numbers (hide yes)) ' if passive else '')+'(exclude_from_sim no) (in_bom yes) (on_board yes) '+prop('Reference',{'R':'R','C':'C','L':'L','NMOS':'Q','Diode':'D','LED':'D','Fuse':'F','Relay':'K'}.get(k,'U' if k.startswith(('BQ','LM')) else 'J'),0,h+3.8)+prop('Value',k,0,h+1.9)+f'(symbol "{k}_0_1" {g})(symbol "{k}_1_1" {sig}))'
+    base=f'(symbol "{k}" (pin_names (offset .4){" (hide yes)" if passive else ""}) '+('(pin_numbers (hide yes)) ' if passive else '')+'(exclude_from_sim no) (in_bom yes) (on_board yes) '+prop('Reference',{'R':'R','C':'C','L':'L','NMOS':'Q','Diode':'D','LED':'D','Fuse':'F','TVS':'D','Relay':'K'}.get(k,'U' if k.startswith(('BQ','LM')) else 'J'),0,h+3.8)+prop('Value',k,0,h+1.9)+f'(symbol "{k}_0_1" {g})(symbol "{k}_1_1" {sig}))'
     library.append(base);spec[k]=(pinloc,h)
 # Explicit power source assertions for passive feeds only (the charger and regulator output pins retain their real types).
 base='(symbol "POWER_FEED" (power) (pin_names (offset 0) (hide yes)) (pin_numbers (hide yes)) (exclude_from_sim no) (in_bom no) (on_board no) '+prop('Reference','#FLG',0,0,True)+prop('Value','POWER_FEED',0,2.54)+f'(symbol "POWER_FEED_0_1" {poly([(-.65,.65),(0,1.3),(.65,.65),(0,0),(-.65,.65)])})(symbol "POWER_FEED_1_1" (pin power_out line (at 0 0 90)(length 0)(name "~" (effects(font(size 1 1))))(number "1"(effects(font(size 1 1)))))))';library.append(base)
@@ -36,7 +37,7 @@ def netlabel(net,x,y,d,id):
     # Wire stub places label text outside the component, not over the symbol body.
     xx=x+d*3.81;out.append(f'(wire (pts(xy {x:.4f} {y:.4f})(xy {xx:.4f} {y:.4f}))(stroke(width 0)(type default))(uuid {uid(id+"w")}))');a=180 if d<0 else 0
     if net in ('GND','+PACK_PROTECTED'):
-        out.append(f'(global_label {q(net)} (shape bidirectional) (at {xx:.4f} {y:.4f} {0 if d<0 else 180})(effects(font(size .95 .95))(justify {"left" if d<0 else "right"}))(uuid {uid(id+"l")}))')
+        out.append(f'(global_label {q(net)} (shape bidirectional) (at {xx:.4f} {y:.4f} {180 if d<0 else 0})(effects(font(size .95 .95))(justify {"right" if d<0 else "left"}))(uuid {uid(id+"l")}))')
     else:out.append(f'(label {q(net)} (at {xx:.4f} {y:.4f} {a})(effects(font(size 1 1))(justify {"right" if d<0 else "left"} bottom))(uuid {uid(id+"l")}))')
 def inst(ref,k,val,fp,x,y,prh,virtual=False):
     out.append(f'(symbol (lib_id "Battery:{k}")(at {x:.4f} {y:.4f} 0)(unit 1)(exclude_from_sim no)(in_bom {"no" if virtual else "yes"})(on_board {"no" if virtual else "yes"})(dnp no)(uuid {uid(ref)})'+prop('Reference',ref,x,y-prh-4,virtual)+prop('Value',val,x,y-prh-2,virtual)+prop('Footprint',fp,x,y,True)+f'(instances(project "battery"(path "/{sheet}" (reference {q(ref)})(unit 1)))))')

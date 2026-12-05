@@ -1,0 +1,83 @@
+Reference,Value / part,KiCad footprint
+C101,2.2 µF / 50 V,Capacitor_SMD:C_1206_3216Metric
+C102,4.7 nF / 50 V,Capacitor_SMD:C_0603_1608Metric
+C103,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C104,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric
+C105,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric
+C106,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric
+C107,22 µF / 35 V,Capacitor_SMD:C_1210_3225Metric
+C108,100 nF / 50 V,Capacitor_SMD:C_0603_1608Metric
+C109,47 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C110,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C111,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C112,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C113,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C114,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C115,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric
+C116,10 µF / 50 V,Capacitor_SMD:C_1210_3225Metric
+C201,1 µF / 35 V,Capacitor_SMD:C_0805_2012Metric
+C202,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C203,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C204,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C205,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C206,1 µF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C207,100 nF / 16 V,Capacitor_SMD:C_0603_1608Metric
+C301,220 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C302,100 nF / 25 V,Capacitor_SMD:C_0603_1608Metric
+C303,220 nF / 50 V,Capacitor_SMD:C_0603_1608Metric
+D101,SS14,Diode_SMD:D_SMA
+D102,GREEN / charge,LED_SMD:LED_0805_2012Metric
+D301,SMAJ15CA bidirectional,Diode_SMD:D_SMA
+F201,15 A MINI 0297015,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J101,B2P-VH / 15 V DC,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical
+J201,AMASS XT60PW-M,Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal
+J202,B4B-XH-A / cell taps,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J203,B4B-PH-K / dual 103AT,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical
+J301,"MKDS 3/2-5,08 / LOAD",TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal
+K301,G2RL-1-E DC12,Relay_THT:Relay_SPDT_Omron_G2RL-1-E
+L101,IHLP2020CZER3R3M01,Inductor_SMD:L_Vishay_IHLP-2020
+Q101,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical
+Q102,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical
+Q201,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical
+Q202,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical
+Q301,CSD18535KCS,Package_TO_SOT_THT:TO-220-3_Vertical
+R101,2 Ω pulse,Resistor_SMD:R_2010_5025Metric
+R102,4.02 k,Resistor_SMD:R_0603_1608Metric
+R103,4.02 k,Resistor_SMD:R_0603_1608Metric
+R104,511 k,Resistor_SMD:R_0603_1608Metric
+R105,20 mΩ / 1%,Resistor_SMD:R_1206_3216Metric
+R106,10 Ω pulse,Resistor_SMD:R_1206_3216Metric
+R107,1.00 M,Resistor_SMD:R_0603_1608Metric
+R108,100 k,Resistor_SMD:R_0603_1608Metric
+R109,232 k,Resistor_SMD:R_0603_1608Metric
+R110,32.4 k,Resistor_SMD:R_0603_1608Metric
+R111,100 k,Resistor_SMD:R_0603_1608Metric
+R112,32.4 k,Resistor_SMD:R_0603_1608Metric
+R113,6.81 k,Resistor_SMD:R_0603_1608Metric
+R114,133 k,Resistor_SMD:R_0603_1608Metric
+R115,1.50 k,Resistor_SMD:R_0603_1608Metric
+R116,10 mΩ / 1%,Resistor_SMD:R_1206_3216Metric
+R117,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric
+R118,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric
+R119,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric
+R120,0 Ω Kelvin,Resistor_SMD:R_0603_1608Metric
+R201,2 mΩ / 1% / 2 W,Resistor_SMD:R_2512_6332Metric
+R202,4.53 k,Resistor_SMD:R_0603_1608Metric
+R203,1.00 M,Resistor_SMD:R_0603_1608Metric
+R204,1.00 k,Resistor_SMD:R_0603_1608Metric
+R205,1.00 M,Resistor_SMD:R_0603_1608Metric
+R206,470 k,Resistor_SMD:R_0603_1608Metric
+R207,100 k,Resistor_SMD:R_0603_1608Metric
+R208,10.0 k,Resistor_SMD:R_0603_1608Metric
+R209,10.0 k,Resistor_SMD:R_0603_1608Metric
+R210,1.00 k,Resistor_SMD:R_0603_1608Metric
+R211,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric
+R212,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric
+R213,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric
+R214,33 Ω / 0.25 W,Resistor_SMD:R_1206_3216Metric
+R215,100 Ω,Resistor_SMD:R_0603_1608Metric
+R216,100 Ω,Resistor_SMD:R_0603_1608Metric
+R301,82 Ω / 0.5 W,Resistor_SMD:R_2010_5025Metric
+U101,BQ24133RGYR,Package_DFN_QFN:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm_ThermalVias
+U201,BQ7791501PWR,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm
+U301,LM74700QDBVRQ1,Package_TO_SOT_SMD:SOT-23-6

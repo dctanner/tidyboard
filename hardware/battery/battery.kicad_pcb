@@ -37,19 +37,63 @@
 	)
 	(setup
 		(stackup
-			(layer "F.SilkS" (type "Top Silk Screen"))
-			(layer "F.Paste" (type "Top Solder Paste"))
-			(layer "F.Mask" (type "Top Solder Mask"))
-			(layer "F.Cu" (type "copper") (thickness 0.07))
-			(layer "dielectric 1" (type "prepreg") (thickness 0.16) (material "FR4") (epsilon_r 4.5) (loss_tangent 0.02))
-			(layer "In1.Cu" (type "copper") (thickness 0.035))
-			(layer "dielectric 2" (type "core") (thickness 1.07) (material "FR4") (epsilon_r 4.5) (loss_tangent 0.02))
-			(layer "In2.Cu" (type "copper") (thickness 0.035))
-			(layer "dielectric 3" (type "prepreg") (thickness 0.16) (material "FR4") (epsilon_r 4.5) (loss_tangent 0.02))
-			(layer "B.Cu" (type "copper") (thickness 0.07))
-			(layer "B.Mask" (type "Bottom Solder Mask"))
-			(layer "B.Paste" (type "Bottom Solder Paste"))
-			(layer "B.SilkS" (type "Bottom Silk Screen"))
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.07)
+			)
+			(layer "dielectric 1"
+				(type "prepreg")
+				(thickness 0.16)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In1.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 2"
+				(type "core")
+				(thickness 1.07)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In2.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 3"
+				(type "prepreg")
+				(thickness 0.16)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.07)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
 			(copper_finish "ENIG")
 			(dielectric_constraints no)
 		)
@@ -13272,7 +13316,7 @@
 				)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "SMAJ15CA bidirectional"
 			(at 0 2.6 0)
 			(layer "F.Fab")
 			(uuid "c0bfbaf0-98a3-46c9-b73f-5a935497ae09")
@@ -13500,7 +13544,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
 			(net "/COIL")
-			(pinfunction "K_1")
+			(pinfunction "~")
 			(pintype "passive")
 			(uuid "4e2ef91d-857d-4e08-9bbc-03ed1036c6cb")
 		)
@@ -13510,7 +13554,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1388888889)
 			(net "GND")
-			(pinfunction "A_2")
+			(pinfunction "~")
 			(pintype "passive")
 			(uuid "33ff6a66-08e4-498b-9833-f3fc9229bb40")
 		)

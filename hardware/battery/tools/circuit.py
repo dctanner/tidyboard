@@ -9,7 +9,7 @@ def row(k,names,types): define(k,[(i+1,name,types.get(i+1,'input')) for i,name i
 def add(ref,k,val,fp,nets,x,y,rot=0,g=None):
     ns=nets.split(); pp=defs[k]; assert len(ns)==len(pp),(ref,ns,pp)
     parts[ref]=Part(ref,k,val,fp,dict(zip([p[0] for p in pp],ns)),(x,y,rot),g or int(''.join(i for i in ref if i.isdigit())[0]))
-for k in ('R','C','L','Fuse'):
+for k in ('R','C','L','Fuse','TVS'):
     define(k,[(1,'~','passive'),(2,'~','passive')]);
 define('Diode',[(1,'K','passive'),(2,'A','passive')]);define('LED',defs['Diode']);define('NMOS',[(1,'G','input'),(2,'D','passive'),(3,'S','passive')]);define('Relay',[(n,k,'passive') for n,k in [('A1','COIL+'),('A2','COIL−'),('11','COM'),('12','NC: RUN'),('14','NO: CHARGE')]])
 for k,names in [('XT60','B− B+'),('Tap','B0 B1 B2 B3'),('NTCs','CHG_TS CHG_RTN BMS_TS BMS_RTN'),('Adapter','+15V RTN'),('Output','PROTECTED+ RTN')]:
@@ -60,7 +60,7 @@ C(201,'1 µF / 35 V','BMS_VDD RAW_NEG',19.2,48,90,m);C(202,'1 µF / 16 V','AVDD 
 for i in range(4):R(211+i,'33 Ω / 0.25 W',f'TAP{i} VC{i}',10,61-i*2.5,0,p12)
 C(203,'1 µF / 16 V','VC3 VC2',14,54);C(204,'1 µF / 16 V','VC2 VC1',14,56);C(205,'1 µF / 16 V','VC1 RAW_NEG',14,58);C(206,'1 µF / 16 V','RAW_NEG VC0',14,60)
 add('K301','Relay','G2RL-1-E DC12','Relay_THT:Relay_SPDT_Omron_G2RL-1-E','COIL GND FUSED_POS RUN CHARGE_BAT',67,44,180)
-R(301,'82 Ω / 0.5 W','ADAPTER COIL',51,45,0,'2010_5025');D(301,'COIL GND',51,50)
+R(301,'82 Ω / 0.5 W','ADAPTER COIL',51,45,0,'2010_5025');add('D301','TVS','SMAJ15CA bidirectional','Diode_SMD:D_SMA','COIL GND',51,50)
 Q(301,'ID_GATE +PACK_PROTECTED RUN',79,30,180)
 add('U301','LM74700','LM74700QDBVRQ1','Package_TO_SOT_SMD:SOT-23-6','VCAP GND RUN +PACK_PROTECTED ID_GATE RUN',75,24)
 C(301,'220 nF / 25 V','VCAP RUN',71.4,22.5);C(302,'100 nF / 25 V','RUN GND',77,20.5);C(303,'220 nF / 50 V','+PACK_PROTECTED GND',78.5,26.5)
