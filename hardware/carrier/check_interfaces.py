@@ -47,6 +47,10 @@ if args.csv:args.csv.write_text(buf.getvalue())
 assert len({(r['net']) for r in base})==143
 for ref,n,pins in [('CN1','GPIO14',[73]),('CN1','GPIO15',[75]),('CN1','GPIO17',[25]),('CN1','+5V',list(range(57,63))),('CN1','+3V3',[39,42,43]),('CN2','VBUS_EN',[95]),('CN2','USB30_D_P',[17]),('CN2','USB30_D_N',[18]),('CN2','USB31_D_P',[69]),('CN2','USB31_D_N',[68])]:
     assert sorted(i for (r,i),s in by_pin.items() if r==ref and s==n)==pins
+# Guard handoff: verify topological availability, not just a pin-name lookup.
+for name,padno in [('GPIO23',77),('GPIO22',23),('GPIO17',25),('GPIO27',24)]:
+    assert [k for k,v in by_pin.items() if v==name]==[('CN1',padno)]
+    assert not any(t.GetNetname()==name for t in b.GetTracks())
 assert collections.Counter(pd.GetNetname() for pd in b.GetTracks() if isinstance(pd,p.PCB_VIA))=={'GND':51,'+5V':6}
 assert {(z.GetLayer(),z.GetNetname()) for z in b.Zones()}=={(p.In1_Cu,'GND'),(p.In4_Cu,'GND'),(p.In3_Cu,'+5V')}
 assert all(pd.GetAttribute()==p.PAD_ATTRIB_NPTH and pd.GetDrillSize()==p.VECTOR2I(2700000,2700000) for pd in b.FindFootprintByReference('MODULE1').Pads())
