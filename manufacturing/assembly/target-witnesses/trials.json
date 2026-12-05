@@ -1,0 +1,303 @@
+{
+ "y-1,0": {
+  "violations": {
+   "solder_mask_bridge": 2,
+   "pth_inside_courtyard": 2,
+   "tracks_crossing": 4,
+   "clearance": 12,
+   "shorting_items": 13,
+   "silk_over_copper": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "PTH pad 11 [/battery/FUSED_POS] of K301",
+     "Pad 1 [/battery/TAP1] of R212 on Bottom Layer"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "PTH pad 12 [/battery/RUN] of K301",
+     "Pad 1 [/battery/TAP3] of R214 on Bottom Layer"
+    ]
+   },
+   {
+    "type": "pth_inside_courtyard",
+    "involved": [
+     "PTH pad 12 [/battery/RUN] of K301",
+     "Footprint R214"
+    ]
+   },
+   {
+    "type": "pth_inside_courtyard",
+    "involved": [
+     "PTH pad 11 [/battery/FUSED_POS] of K301",
+     "Footprint R212"
+    ]
+   },
+   {
+    "type": "tracks_crossing",
+    "involved": [
+     "Track [/battery/DSG] on Inner3, length 6.5430 mm",
+     "Track [GND] on Inner3, length 30.4795 mm"
+    ]
+   }
+  ]
+ },
+ "y-2.5,-2": {
+  "violations": {
+   "solder_mask_bridge": 21,
+   "pth_inside_courtyard": 7,
+   "shorting_items": 58,
+   "clearance": 13,
+   "tracks_crossing": 6,
+   "hole_clearance": 24,
+   "silk_over_copper": 8,
+   "hole_to_hole": 4
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Track [GND] on Top Layer, length 2.0000 mm",
+     "PTH pad 4 [/battery/TAP3] of J202"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Track [GND] on Top Layer, length 29.5169 mm",
+     "Pad 1 [/battery/VCAP] of C301 on Top Layer"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Via [/battery/ADAPTER] on Top Layer - Bottom Layer",
+     "PTH pad 2 [/battery/TAP1] of J202"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Via [/battery/ADAPTER] on Top Layer - Bottom Layer",
+     "PTH pad 2 [/battery/TAP1] of J202"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Via [/battery/TAP0] on Top Layer - Bottom Layer",
+     "PTH pad 14 [/battery/CHARGE_BAT] of K301"
+    ]
+   }
+  ]
+ },
+ "ss-1,0": {
+  "violations": {
+   "clearance": 1,
+   "tracks_crossing": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "clearance",
+    "involved": [
+     "Via [/battery/BMS_SRN] on Top Layer - Bottom Layer",
+     "Track [GND] on Top Layer, length 29.0000 mm"
+    ]
+   },
+   {
+    "type": "tracks_crossing",
+    "involved": [
+     "Track [GND] on Inner2, length 29.8329 mm",
+     "Track [/battery/SHUNT_LOW] on Inner2, length 1.6420 mm"
+    ]
+   }
+  ]
+ },
+ "ss-2,0": {
+  "violations": {
+   "shorting_items": 5,
+   "clearance": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "shorting_items",
+    "involved": [
+     "Track [/battery/DSG] on Inner3, length 1.4943 mm",
+     "Track [/battery/RAW_NEG] on Inner3, length 5.3309 mm"
+    ]
+   },
+   {
+    "type": "shorting_items",
+    "involved": [
+     "Track [/battery/DSG] on Inner3, length 6.4647 mm",
+     "Track [/battery/RAW_NEG] on Inner3, length 5.3309 mm"
+    ]
+   },
+   {
+    "type": "clearance",
+    "involved": [
+     "Via [/battery/BMS_SRN] on Top Layer - Bottom Layer",
+     "Track [GND] on Top Layer, length 28.3196 mm"
+    ]
+   },
+   {
+    "type": "shorting_items",
+    "involved": [
+     "Track [/battery/RAW_NEG] on Inner3, length 19.8351 mm",
+     "PTH pad A1 [/battery/COIL] of K301"
+    ]
+   },
+   {
+    "type": "shorting_items",
+    "involved": [
+     "Track [/battery/FUSED_POS] on Inner3, length 21.8467 mm",
+     "Via [/battery/TS_BMS] on Top Layer - Bottom Layer"
+    ]
+   }
+  ]
+ },
+ "ss-3,0": {
+  "violations": {
+   "solder_mask_bridge": 2,
+   "tracks_crossing": 3,
+   "shorting_items": 5,
+   "clearance": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Track [/battery/RUN] on Bottom Layer, length 24.2982 mm",
+     "Pad 2 [/battery/SHUNT_LOW] of R203 on Bottom Layer"
+    ]
+   },
+   {
+    "type": "solder_mask_bridge",
+    "involved": [
+     "Track [/battery/RUN] on Bottom Layer, length 24.2982 mm",
+     "Pad 1 [/battery/DSG_G] of R203 on Bottom Layer"
+    ]
+   },
+   {
+    "type": "tracks_crossing",
+    "involved": [
+     "Track [/battery/DSG] on Inner3, length 2.4322 mm",
+     "Track [/battery/RAW_NEG] on Inner3, length 6.0173 mm"
+    ]
+   },
+   {
+    "type": "tracks_crossing",
+    "involved": [
+     "Track [/battery/DSG] on Inner3, length 6.4647 mm",
+     "Track [/battery/RAW_NEG] on Inner3, length 6.0173 mm"
+    ]
+   },
+   {
+    "type": "shorting_items",
+    "involved": [
+     "Via [/battery/BMS_SRN] on Top Layer - Bottom Layer",
+     "Track [GND] on Top Layer, length 27.6586 mm"
+    ]
+   }
+  ]
+ },
+ "target116": {
+  "violations": {
+   "copper_edge_clearance": 81,
+   "silk_edge_clearance": 2,
+   "track_dangling": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 9.3642 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 3.6056 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 10.6301 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 3.3972 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 1.4318 mm"
+    ]
+   }
+  ]
+ },
+ "target110": {
+  "violations": {
+   "copper_edge_clearance": 78,
+   "silk_edge_clearance": 5,
+   "track_dangling": 1
+  },
+  "opens": 0,
+  "examples": [
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 4.3007 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 9.3642 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 14.1421 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Track [GND] on Top Layer, length 2.8284 mm"
+    ]
+   },
+   {
+    "type": "copper_edge_clearance",
+    "involved": [
+     "Segment on Multi-Layer",
+     "Via [GND] on Top Layer - Bottom Layer"
+    ]
+   }
+  ]
+ }
+}

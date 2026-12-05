@@ -1,0 +1,71 @@
+{
+  "assembled_sha256": "7a7fc800e07f3b8cd635dc8b6f31e32381f076c70e2ce45aea52ab57de530109",
+  "lifted_sha256": "63cdf06b222f55af117295be13bdf9b1a1f4437cee094b30135d58a9a9b691ec",
+  "board_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc",
+  "lock_sha256": "cc68f46fb76c32121b04561488d9149125a184c5802b1f930d05826d3ad03a33",
+  "model_stripped_pcb_sha256": "fc005d3c21ab59b40986cd8b47948a95d37826cb394e72800b5e0467041610c6",
+  "overlay_edit": "only model clauses differ (verified byte-for-byte after stripping)",
+  "fitted_bom": 247,
+  "board_only_fitted": [
+    "MODULE1"
+  ],
+  "excluded": {
+    "J301": "DNP",
+    "TP500": "copper only",
+    "TP501": "copper only",
+    "TP502": "copper only",
+    "TP510": "copper only",
+    "TP511": "copper only",
+    "TP512": "copper only",
+    "TP553": "copper only",
+    "TP554": "copper only",
+    "TP601": "copper only",
+    "TP800": "copper only",
+    "TP801": "copper only",
+    "TP802": "copper only",
+    "TP803": "copper only",
+    "TP804": "copper only",
+    "TP900": "copper only",
+    "TP901": "copper only",
+    "TP902": "copper only",
+    "TP903": "copper only",
+    "TP904": "copper only",
+    "TP905": "copper only",
+    "TP906": "copper only",
+    "TP907": "copper only",
+    "H1": "mount hole only",
+    "H2": "mount hole only",
+    "H3": "mount hole only",
+    "H4": "mount hole only"
+  },
+  "count": 248,
+  "classes": {
+    "library": 218,
+    "drawing": 8,
+    "catalog": 21,
+    "manufacturer": 1
+  },
+  "faces": {
+    "top": 130,
+    "bottom": 118
+  },
+  "CM5_stack_mm": 4,
+  "trimmed_to220_display_sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+  "tin_vh_display_sha256": "623e037fb90427ea3582ddd7ad4653aa09078902be95bd76bee3535c6486cc66",
+  "cm5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+  "cm5_display_change": "one substrate COLOUR_RGB; no geometry, placement or other materials changed",
+  "lifted_diagnostic_extra_mm": 24,
+  "socket_registration_center_pin1_error_mm": {
+    "CN1": [
+      0.0007,
+      0.0007
+    ],
+    "CN2": [
+      0.013,
+      0.013
+    ]
+  },
+  "unresolved": [],
+  "per_ref_sha256": "46deb061cf08d30274d8265cb8e510aa3ecccdf5bde35874c60cf8ca3fcb5978"
+}

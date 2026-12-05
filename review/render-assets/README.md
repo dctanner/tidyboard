@@ -1,4 +1,6 @@
-# Fitted render overlay — baseline asset preview, **not** the final layout
+# Fitted render overlay — renderer documentation and historical baseline
+
+**Current consolidated geometry:** [all-fitted CM5 views, hashes, actual native/BOM and local links](consolidated/README.md). The historical baseline examples below remain version-specific.
 
 For `d17e056`, all **247 fit BOM references plus MODULE1** have visible bodies: 172 top, 76 bottom. **Missing: none.** The 22 bare test lands, four mounting holes and DNP J301 intentionally have no fitted model. This population includes the Keystone 3568 holder, not its separately specified replaceable blade, harnesses, cooling or optional case hardware. The older public board/envelope images are not evidence of this coverage.
 

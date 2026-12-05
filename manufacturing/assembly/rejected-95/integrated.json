@@ -1,0 +1,555 @@
+{
+ "board_sha256": "7701097ce1c40d6f077ca5e5ed82eadacfe0202817332c0b1dc0abda03de8821",
+ "compiled_open_net_names": [
+  "GND",
+  "GPIO14",
+  "GPIO15",
+  "GPIO18",
+  "GPIO2",
+  "GPIO20",
+  "GPIO22",
+  "GPIO23",
+  "GPIO3",
+  "HDMI0_CEC",
+  "HDMI0_HOTPLUG",
+  "HDMI0_SCL",
+  "Net-(HDMI1-+5V)",
+  "SD_CLK",
+  "SD_DAT2",
+  "SD_DAT3",
+  "SD_PWR",
+  "S_ISP"
+ ],
+ "compiled_shorts": {
+  "350": [
+   "+3V3",
+   "+PACK_PROTECTED",
+   "/battery/ACDRV",
+   "/battery/ACP",
+   "/battery/ACSET",
+   "/battery/AC_GATE",
+   "/battery/AC_SOURCE",
+   "/battery/ADAPTER",
+   "/battery/AVCC",
+   "/battery/BMS_SRN",
+   "/battery/BMS_SRP",
+   "/battery/CHARGE_BAT",
+   "/battery/CHG",
+   "/battery/CMSRC",
+   "/battery/COIL",
+   "/battery/DSG",
+   "/battery/FUSED_POS",
+   "/battery/IAD_N",
+   "/battery/IAD_P",
+   "/battery/IBAT_N",
+   "/battery/IBAT_P",
+   "/battery/LED_A",
+   "/battery/OVPSET",
+   "/battery/PRES",
+   "/battery/PVCC",
+   "/battery/RAW_NEG",
+   "/battery/RC_DAMP",
+   "/battery/TAP0",
+   "/battery/TAP1",
+   "/battery/TAP3",
+   "/battery/TS_BMS",
+   "/battery/TS_CHG",
+   "/battery/TTC",
+   "/servo/SERVO_DATA",
+   "FAN_PWM",
+   "G9_CLEAR",
+   "G9_CORE_OFF",
+   "G9_CORE_ON",
+   "G9_DELAY",
+   "G9_EN12",
+   "G9_REF",
+   "G9_SHED",
+   "GND",
+   "GPIO21",
+   "GPIO25",
+   "HDMI0_SDA",
+   "LED_NPWR",
+   "PCIE_PWR_EN",
+   "PWR_BUTTON",
+   "SD_CMD",
+   "SD_PWR_ON",
+   "SERVO_12V_SW",
+   "TACHO",
+   "USB2_N",
+   "USB2_P",
+   "USB30_D_N",
+   "USB30_D_P",
+   "VBUS_EN"
+  ]
+ },
+ "drc_by_net": {
+  "(mechanical, silk, or unlabelled)": {
+   "silk_edge_clearance": 1,
+   "silk_over_copper": 1,
+   "silk_overlap": 5
+  },
+  "+12V_SERVO": {
+   "track_dangling": 1
+  },
+  "+3V3": {
+   "clearance": 5,
+   "hole_to_hole": 1,
+   "shorting_items": 14,
+   "solder_mask_bridge": 6,
+   "track_dangling": 14,
+   "tracks_crossing": 4,
+   "unconnected_items": 3,
+   "via_dangling": 1
+  },
+  "+5V": {
+   "via_dangling": 1
+  },
+  "+PACK_PROTECTED": {
+   "clearance": 1,
+   "track_dangling": 5,
+   "tracks_crossing": 1
+  },
+  "+PACK_RUN": {
+   "silk_over_copper": 1,
+   "track_dangling": 7,
+   "unconnected_items": 1
+  },
+  "/battery/ACDRV": {
+   "clearance": 2,
+   "shorting_items": 1,
+   "solder_mask_bridge": 1,
+   "tracks_crossing": 1
+  },
+  "/battery/ACP": {
+   "solder_mask_bridge": 1
+  },
+  "/battery/ACSET": {
+   "clearance": 3,
+   "shorting_items": 1
+  },
+  "/battery/AC_GATE": {
+   "clearance": 3,
+   "shorting_items": 2,
+   "solder_mask_bridge": 2
+  },
+  "/battery/AC_SOURCE": {
+   "clearance": 3,
+   "hole_to_hole": 1,
+   "shorting_items": 8,
+   "solder_mask_bridge": 2,
+   "tracks_crossing": 1
+  },
+  "/battery/ADAPTER": {
+   "tracks_crossing": 1
+  },
+  "/battery/AVCC": {
+   "shorting_items": 1,
+   "solder_mask_bridge": 1
+  },
+  "/battery/BMS_SRN": {
+   "clearance": 1,
+   "shorting_items": 3,
+   "tracks_crossing": 1
+  },
+  "/battery/CHARGE_BAT": {
+   "shorting_items": 1,
+   "tracks_crossing": 3
+  },
+  "/battery/CHG": {
+   "shorting_items": 1,
+   "tracks_crossing": 1
+  },
+  "/battery/CMSRC": {
+   "tracks_crossing": 2
+  },
+  "/battery/COIL": {
+   "clearance": 1,
+   "tracks_crossing": 2
+  },
+  "/battery/FUSED_POS": {
+   "clearance": 2,
+   "shorting_items": 1,
+   "tracks_crossing": 2
+  },
+  "/battery/IAD_N": {
+   "shorting_items": 1
+  },
+  "/battery/IBAT_N": {
+   "shorting_items": 1,
+   "solder_mask_bridge": 2,
+   "tracks_crossing": 1
+  },
+  "/battery/IBAT_P": {
+   "clearance": 3,
+   "shorting_items": 2,
+   "solder_mask_bridge": 2,
+   "tracks_crossing": 1
+  },
+  "/battery/LED_A": {
+   "solder_mask_bridge": 1,
+   "tracks_crossing": 3
+  },
+  "/battery/OCDP": {
+   "silk_over_copper": 1
+  },
+  "/battery/PRES": {
+   "clearance": 6,
+   "shorting_items": 1,
+   "tracks_crossing": 1
+  },
+  "/battery/PVCC": {
+   "shorting_items": 2,
+   "solder_mask_bridge": 1
+  },
+  "/battery/RAW_NEG": {
+   "clearance": 1,
+   "shorting_items": 3,
+   "silk_over_copper": 1,
+   "tracks_crossing": 6
+  },
+  "/battery/RC_DAMP": {
+   "shorting_items": 1
+  },
+  "/battery/STAT": {
+   "clearance": 1
+  },
+  "/battery/TAP0": {
+   "shorting_items": 1
+  },
+  "/battery/TAP1": {
+   "tracks_crossing": 2
+  },
+  "/battery/TAP3": {
+   "shorting_items": 1
+  },
+  "/battery/TS_BMS": {
+   "shorting_items": 1
+  },
+  "/battery/TS_CHG": {
+   "clearance": 1,
+   "shorting_items": 3,
+   "solder_mask_bridge": 1
+  },
+  "/battery/TTC": {
+   "hole_clearance": 1,
+   "shorting_items": 1,
+   "solder_mask_bridge": 2,
+   "tracks_crossing": 1
+  },
+  "/servo/BIAS_3V3": {
+   "track_dangling": 2
+  },
+  "/servo/SERVO_DATA": {
+   "shorting_items": 3,
+   "solder_mask_bridge": 5,
+   "track_dangling": 2,
+   "tracks_crossing": 2
+  },
+  "<no net>": {
+   "silk_over_copper": 1
+  },
+  "FAN_PWM": {
+   "clearance": 2,
+   "shorting_items": 5,
+   "track_dangling": 4,
+   "tracks_crossing": 5,
+   "unconnected_items": 2
+  },
+  "G9_CLEAR": {
+   "shorting_items": 1
+  },
+  "G9_CORE_OFF": {
+   "shorting_items": 1,
+   "track_dangling": 1
+  },
+  "G9_CORE_ON": {
+   "clearance": 8,
+   "shorting_items": 1,
+   "track_dangling": 3,
+   "tracks_crossing": 3
+  },
+  "G9_DELAY": {
+   "shorting_items": 3,
+   "track_dangling": 2,
+   "tracks_crossing": 3,
+   "unconnected_items": 1
+  },
+  "G9_EN12": {
+   "clearance": 4,
+   "shorting_items": 8,
+   "solder_mask_bridge": 6,
+   "track_dangling": 2,
+   "tracks_crossing": 4
+  },
+  "G9_REF": {
+   "clearance": 1,
+   "shorting_items": 3,
+   "track_dangling": 3,
+   "tracks_crossing": 1,
+   "unconnected_items": 1
+  },
+  "G9_SHED": {
+   "track_dangling": 1,
+   "tracks_crossing": 3
+  },
+  "GND": {
+   "clearance": 4,
+   "hole_to_hole": 2,
+   "shorting_items": 20,
+   "silk_over_copper": 3,
+   "solder_mask_bridge": 7,
+   "track_dangling": 23,
+   "tracks_crossing": 6,
+   "unconnected_items": 1
+  },
+  "GPIO14": {
+   "track_dangling": 1,
+   "unconnected_items": 2,
+   "via_dangling": 1
+  },
+  "GPIO15": {
+   "track_dangling": 3,
+   "unconnected_items": 3,
+   "via_dangling": 1
+  },
+  "GPIO18": {
+   "track_dangling": 4,
+   "unconnected_items": 2
+  },
+  "GPIO19": {
+   "track_dangling": 2
+  },
+  "GPIO2": {
+   "track_dangling": 6,
+   "unconnected_items": 5,
+   "via_dangling": 2
+  },
+  "GPIO20": {
+   "track_dangling": 1,
+   "unconnected_items": 1
+  },
+  "GPIO21": {
+   "clearance": 3,
+   "hole_to_hole": 2,
+   "shorting_items": 13,
+   "track_dangling": 2
+  },
+  "GPIO22": {
+   "track_dangling": 7,
+   "unconnected_items": 5
+  },
+  "GPIO23": {
+   "track_dangling": 4,
+   "unconnected_items": 3,
+   "via_dangling": 1
+  },
+  "GPIO25": {
+   "track_dangling": 2,
+   "tracks_crossing": 1
+  },
+  "GPIO27": {
+   "track_dangling": 3,
+   "unconnected_items": 1
+  },
+  "GPIO3": {
+   "track_dangling": 3,
+   "unconnected_items": 2,
+   "via_dangling": 1
+  },
+  "H1_VBUS": {
+   "silk_over_copper": 1
+  },
+  "HDMI0_CEC": {
+   "track_dangling": 4,
+   "unconnected_items": 3
+  },
+  "HDMI0_HOTPLUG": {
+   "track_dangling": 5,
+   "unconnected_items": 4
+  },
+  "HDMI0_SCL": {
+   "track_dangling": 3,
+   "unconnected_items": 2
+  },
+  "HDMI0_SDA": {
+   "clearance": 2,
+   "track_dangling": 2,
+   "unconnected_items": 1
+  },
+  "LED_NPWR": {
+   "clearance": 1,
+   "shorting_items": 1,
+   "track_dangling": 2,
+   "tracks_crossing": 1
+  },
+  "Net-(HDMI1-+5V)": {
+   "track_dangling": 3,
+   "unconnected_items": 2
+  },
+  "P0_CC2": {
+   "track_dangling": 2
+  },
+  "P0_VBUS": {
+   "track_dangling": 1
+  },
+  "PCIE_PWR_EN": {
+   "clearance": 3,
+   "hole_to_hole": 1,
+   "shorting_items": 8,
+   "tracks_crossing": 1
+  },
+  "PWR_BUTTON": {
+   "clearance": 5,
+   "shorting_items": 6,
+   "solder_mask_bridge": 4,
+   "track_dangling": 1,
+   "tracks_crossing": 13
+  },
+  "SD_CLK": {
+   "track_dangling": 2,
+   "unconnected_items": 1
+  },
+  "SD_CMD": {
+   "shorting_items": 4
+  },
+  "SD_DAT2": {
+   "track_dangling": 6,
+   "unconnected_items": 3
+  },
+  "SD_DAT3": {
+   "track_dangling": 2,
+   "unconnected_items": 1
+  },
+  "SD_PWR": {
+   "track_dangling": 1,
+   "unconnected_items": 1,
+   "via_dangling": 1
+  },
+  "SD_PWR_ON": {
+   "shorting_items": 1,
+   "track_dangling": 6,
+   "unconnected_items": 3
+  },
+  "SERVO_12V_SW": {
+   "track_dangling": 9,
+   "unconnected_items": 2
+  },
+  "S_ISP": {
+   "track_dangling": 1,
+   "unconnected_items": 1
+  },
+  "TACHO": {
+   "clearance": 2,
+   "hole_clearance": 1,
+   "shorting_items": 6,
+   "solder_mask_bridge": 2,
+   "track_dangling": 2,
+   "tracks_crossing": 7,
+   "unconnected_items": 1
+  },
+  "USB2_N": {
+   "track_dangling": 4,
+   "unconnected_items": 2
+  },
+  "USB2_P": {
+   "track_dangling": 4,
+   "unconnected_items": 2
+  },
+  "USB30_D_N": {
+   "clearance": 2,
+   "hole_to_hole": 1,
+   "shorting_items": 3
+  },
+  "USB30_D_P": {
+   "clearance": 2,
+   "shorting_items": 5,
+   "tracks_crossing": 2
+  },
+  "VBUS_EN": {
+   "shorting_items": 1,
+   "track_dangling": 2
+  }
+ },
+ "drc_by_type": {
+  "clearance": 36,
+  "hole_clearance": 1,
+  "hole_to_hole": 4,
+  "shorting_items": 72,
+  "silk_edge_clearance": 1,
+  "silk_over_copper": 9,
+  "silk_overlap": 5,
+  "solder_mask_bridge": 23,
+  "track_dangling": 170,
+  "tracks_crossing": 43,
+  "via_dangling": 9
+ },
+ "nonplated_drills": 12,
+ "plated_drills": 686,
+ "sample_terminal_count": 69,
+ "sample_terminal_failures": [
+  "F201.2 K301.11",
+  "Q301.2 J301.1",
+  "J201.1 R201.1",
+  "Q202.3 J301.2",
+  "J301.1 TP900.1",
+  "J301.2 TP901.1",
+  "TP900.1 Q900.3",
+  "TP901.1 TP501.1",
+  "TP501.1 U500.3",
+  "TP901.1 TP511.1",
+  "TP511.1 U510.9",
+  "U905.6 TP904.1",
+  "TP904.1 J800.2",
+  "TP901.1 J800.1",
+  "C911.1 J800.2",
+  "C911.2 J800.1",
+  "R921.1 J800.2",
+  "R921.2 J800.1",
+  "U500.3 J530.A1",
+  "U500.3 J530.A12",
+  "U500.3 J530.B1",
+  "U500.3 J530.B12",
+  "U500.3 J611.A1",
+  "U500.3 J611.A12",
+  "U500.3 J611.B1",
+  "U500.3 J611.B12",
+  "U500.3 J102.3",
+  "U500.3 J101.3",
+  "U500.3 U11.2"
+ ],
+ "schematic_parity": 0,
+ "unconnected_count_by_net": {
+  "+3V3": 3,
+  "+PACK_RUN": 1,
+  "FAN_PWM": 2,
+  "G9_DELAY": 1,
+  "G9_REF": 1,
+  "GND": 1,
+  "GPIO14": 2,
+  "GPIO15": 3,
+  "GPIO18": 2,
+  "GPIO2": 5,
+  "GPIO20": 1,
+  "GPIO22": 5,
+  "GPIO23": 3,
+  "GPIO27": 1,
+  "GPIO3": 2,
+  "HDMI0_CEC": 3,
+  "HDMI0_HOTPLUG": 4,
+  "HDMI0_SCL": 2,
+  "HDMI0_SDA": 1,
+  "Net-(HDMI1-+5V)": 2,
+  "SD_CLK": 1,
+  "SD_DAT2": 3,
+  "SD_DAT3": 1,
+  "SD_PWR": 1,
+  "SD_PWR_ON": 3,
+  "SERVO_12V_SW": 2,
+  "S_ISP": 1,
+  "TACHO": 1,
+  "USB2_N": 2,
+  "USB2_P": 2
+ },
+ "unconnected_items": 62,
+ "violations": 373
+}

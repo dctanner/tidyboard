@@ -1,0 +1,695 @@
+{
+ "basis": "Same populated projection, indexed 180-degree pair/grid search and manufacturing assumptions. Whole stock area includes unused panel area when production quantity is not a multiple of capacity. No currency or contract quote.",
+ "settings": {
+  "route_channel_mm": 2.5,
+  "rails_each_side_mm": 5,
+  "additional_top_coupon_band_mm": 12,
+  "search_step_mm": 3
+ },
+ "rows": {
+  "d17e056": {
+   "hash": "a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76",
+   "centerline_mm": [
+    120.0,
+    137.375
+   ],
+   "bbox_mm2": 16485.0,
+   "bbox_change_pct": 0.0,
+   "laminate_mm2": 12761.394,
+   "laminate_change_pct": 0.0,
+   "shape_density_pct": 77.4122,
+   "perimeter_mm": 499.123,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 15059.61
+    },
+    "350x450": {
+     "units": 8,
+     "panels": {
+      "5": 1,
+      "25": 4,
+      "100": 13
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 25200.0,
+      "100": 20475.0
+     },
+     "repeat_cell_mm2": 18325.08
+    },
+    "460x610": {
+     "units": 12,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 9
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 33672.0,
+      "100": 25254.0
+     },
+     "repeat_cell_mm2": 15174.89
+    }
+   }
+  },
+  "nest-stepped": {
+   "hash": "a48ac12ef80c8bafe6c6caaa40350683b1d926f414828810bab21735cdee8e6b",
+   "centerline_mm": [
+    119.65,
+    136.975
+   ],
+   "bbox_mm2": 16389.059,
+   "bbox_change_pct": -0.582,
+   "laminate_mm2": 12444.47,
+   "laminate_change_pct": -2.4835,
+   "shape_density_pct": 75.9316,
+   "perimeter_mm": 499.558,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14422.4
+    },
+    "350x450": {
+     "units": 8,
+     "panels": {
+      "5": 1,
+      "25": 4,
+      "100": 13
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 25200.0,
+      "100": 20475.0
+     },
+     "repeat_cell_mm2": 15876.48
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14422.4
+    }
+   }
+  },
+  "nest-rim": {
+   "hash": "0202e5a014986967e8b444b67560be8d11e6ab97473c8737ed964c0996e032aa",
+   "centerline_mm": [
+    116.65,
+    127.975
+   ],
+   "bbox_mm2": 14928.284,
+   "bbox_change_pct": -9.4432,
+   "laminate_mm2": 14920.545,
+   "laminate_change_pct": 16.9194,
+   "shape_density_pct": 99.9482,
+   "perimeter_mm": 484.105,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 15857.01
+    },
+    "350x450": {
+     "units": 6,
+     "panels": {
+      "5": 1,
+      "25": 5,
+      "100": 17
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 31500.0,
+      "100": 26775.0
+     },
+     "repeat_cell_mm2": 15857.01
+    },
+    "460x610": {
+     "units": 12,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 9
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 33672.0,
+      "100": 25254.0
+     },
+     "repeat_cell_mm2": 15857.01
+    }
+   }
+  },
+  "exchange": {
+   "hash": "1953ef04a4a8c192fdec4caad4566a60d9bc74b371d0addc3c2715345c1f0c7c",
+   "centerline_mm": [
+    112.0,
+    133.875
+   ],
+   "bbox_mm2": 14994.0,
+   "bbox_change_pct": -9.0446,
+   "laminate_mm2": 14990.557,
+   "laminate_change_pct": 17.468,
+   "shape_density_pct": 99.977,
+   "perimeter_mm": 488.322,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 15871.1
+    },
+    "350x450": {
+     "units": 6,
+     "panels": {
+      "5": 1,
+      "25": 5,
+      "100": 17
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 31500.0,
+      "100": 26775.0
+     },
+     "repeat_cell_mm2": 15841.23
+    },
+    "460x610": {
+     "units": 15,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 15871.1
+    }
+   }
+  },
+  "exchange-r11": {
+   "hash": "27ff7fdc86c1f9f019dae60534dc2d0b5839fcdef68e597d5d7d9f6ff718fbdc",
+   "centerline_mm": [
+    112.0,
+    133.875
+   ],
+   "bbox_mm2": 14994.0,
+   "bbox_change_pct": -9.0446,
+   "laminate_mm2": 13531.109,
+   "laminate_change_pct": 6.0316,
+   "shape_density_pct": 90.2435,
+   "perimeter_mm": 549.274,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 15476.41
+    },
+    "350x450": {
+     "units": 6,
+     "panels": {
+      "5": 1,
+      "25": 5,
+      "100": 17
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 31500.0,
+      "100": 26775.0
+     },
+     "repeat_cell_mm2": 15476.41
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 15476.41
+    }
+   }
+  },
+  "fold-kpost": {
+   "hash": "b44301d544d8d4d14134e1b395d47e82b024a46e52715f0662c5615a1f4fda01",
+   "centerline_mm": [
+    117.5,
+    133.875
+   ],
+   "bbox_mm2": 15730.312,
+   "bbox_change_pct": -4.578,
+   "laminate_mm2": 12589.517,
+   "laminate_change_pct": -1.3469,
+   "shape_density_pct": 80.0335,
+   "perimeter_mm": 543.078,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 16408.62
+    },
+    "350x450": {
+     "units": 8,
+     "panels": {
+      "5": 1,
+      "25": 4,
+      "100": 13
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 25200.0,
+      "100": 20475.0
+     },
+     "repeat_cell_mm2": 16527.71
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 16492.92
+    }
+   }
+  },
+  "first-rectangle": {
+   "hash": "6411f4dfc32471c1e4627de2eff0920656019045c0ad36febe0e78c335e492a2",
+   "centerline_mm": [
+    107.8,
+    133.875
+   ],
+   "bbox_mm2": 14431.725,
+   "bbox_change_pct": -12.4554,
+   "laminate_mm2": 14226.599,
+   "laminate_change_pct": 11.4815,
+   "shape_density_pct": 98.5786,
+   "perimeter_mm": 457.861,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 15293.9
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 15293.9
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 15265.11
+    }
+   }
+  },
+  "east-rectangle": {
+   "hash": "cb4f4043863f8b19ee1eb847c3b4d5e5bc176c0785bf76d442d04e87ae33a0d9",
+   "centerline_mm": [
+    106.85,
+    132.475
+   ],
+   "bbox_mm2": 14154.954,
+   "bbox_change_pct": -14.1343,
+   "laminate_mm2": 13951.08,
+   "laminate_change_pct": 9.3225,
+   "shape_density_pct": 98.5597,
+   "perimeter_mm": 455.736,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14987.03
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 15022.08
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14987.03
+    }
+   }
+  },
+  "east-profile": {
+   "hash": "e2366f0317a625fe93e99ef215138e4908eaf2611c05a7e49e849408ca82e276",
+   "centerline_mm": [
+    106.85,
+    132.76194
+   ],
+   "bbox_mm2": 14185.614,
+   "bbox_change_pct": -13.9484,
+   "laminate_mm2": 12661.877,
+   "laminate_change_pct": -0.7798,
+   "shape_density_pct": 89.2586,
+   "perimeter_mm": 499.153,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14553.31
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 15053.89
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14553.31
+    }
+   }
+  },
+  "four-tangent": {
+   "hash": "b9c2f31e0d702f28d38896af2d82d8c3157200ec1137d83994c6d5ae1b1c27ca",
+   "centerline_mm": [
+    104.85,
+    132.475
+   ],
+   "bbox_mm2": 13890.004,
+   "bbox_change_pct": -15.7416,
+   "laminate_mm2": 13677.122,
+   "laminate_change_pct": 7.1758,
+   "shape_density_pct": 98.4674,
+   "perimeter_mm": 450.62,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14716.02
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 14751.07
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14716.02
+    }
+   }
+  },
+  "consolidated": {
+   "hash": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+   "centerline_mm": [
+    104.85,
+    132.54887
+   ],
+   "bbox_mm2": 13897.749,
+   "bbox_change_pct": -15.6946,
+   "laminate_mm2": 12659.685,
+   "laminate_change_pct": -0.797,
+   "shape_density_pct": 91.0916,
+   "perimeter_mm": 468.022,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14630.3
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 14759.12
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14630.3
+    }
+   }
+  },
+  "retained": {
+   "hash": "f382c1782905cd6ce0ce8eb4a6917b054cbf7cebf17e3d420de90c9b90d86ba0",
+   "centerline_mm": [
+    104.85,
+    132.54887
+   ],
+   "bbox_mm2": 13897.749,
+   "bbox_change_pct": -15.6946,
+   "laminate_mm2": 12425.452,
+   "laminate_change_pct": -2.6325,
+   "shape_density_pct": 89.4062,
+   "perimeter_mm": 488.099,
+   "panel": {
+    "250x250": {
+     "units": 2,
+     "panels": {
+      "5": 3,
+      "25": 13,
+      "100": 50
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 37500.0,
+      "25": 32500.0,
+      "100": 31250.0
+     },
+     "repeat_cell_mm2": 14468.25
+    },
+    "350x450": {
+     "units": 9,
+     "panels": {
+      "5": 1,
+      "25": 3,
+      "100": 12
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 31500.0,
+      "25": 18900.0,
+      "100": 18900.0
+     },
+     "repeat_cell_mm2": 14759.12
+    },
+    "460x610": {
+     "units": 16,
+     "panels": {
+      "5": 1,
+      "25": 2,
+      "100": 7
+     },
+     "stock_mm2_per_delivered_unit": {
+      "5": 56120.0,
+      "25": 22448.0,
+      "100": 19642.0
+     },
+     "repeat_cell_mm2": 14468.25
+    }
+   }
+  }
+ }
+}

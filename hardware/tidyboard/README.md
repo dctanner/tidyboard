@@ -1,4 +1,8 @@
-# Selected compact PCB — not for fabrication or energization
+# Consolidated engineering PCB — not for fabrication or energization
+
+**Current:** open [`tidyboard.kicad_pro`](tidyboard.kicad_pro) in KiCad 10.0.8. PCB `4eaa86f5acf7`, 104.850 × 132.549 mm. Use only [consolidated checks, native BOM and inspection films](checks/consolidated/), [registered fitted views](../../review/render-assets/consolidated/README.md) and the [current decision and holds](../../manufacturing/assembly/README.md). Saved/refill/parity and physical connectivity pass, but loaded VCONN, bench power/protection, fit, heat, SI and process qualification do not. No production or power approval.
+
+## Historical `d60feaa` layout and earlier inputs (do not use with the active native)
 
 **Open `tidyboard.kicad_pro`** (KiCad 10.0.8). Current verified PCB: `b4ef9cf`, SHA-256 `a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76`. **120.000 × 137.375 mm; 12,761.394 mm².** [Decision and rebuild](../../manufacturing/minsize/selected/README.md), [current inspection checks and plotted fabrication images](checks/selected/), [current native 3D views](../../review/selected/README.md).
 

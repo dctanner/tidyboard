@@ -1,0 +1,6 @@
+665 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
+CAM PASS: six Gerber images, 665 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.
+  unlabelled area representative bounds (mm): (176.782, -77.745, 177.282, -77.045)
+  unlabelled area representative bounds (mm): (183.382, -77.745, 183.882, -77.045)
+  unlabelled area representative bounds (mm): (209.825, -193.275, 212.175, -192.025)
+  unlabelled area representative bounds (mm): (209.825, -179.775, 212.175, -178.525)

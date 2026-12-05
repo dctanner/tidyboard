@@ -1,0 +1,36 @@
+{
+  "native_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "conditional_not_qualified": true,
+  "common_Q900_plus_copper_mohm": 21.6315,
+  "U500_branch_trace_only_mohm": 18.89275,
+  "U510_branch_including_mesh_with_15pct_allowance_mohm": 52.43574753134444,
+  "additional_limits": {
+    "F500_hot_including_ends_mohm": 15,
+    "each_branch_residual_via_land_mohm": 6,
+    "shared_return_and_sense_offset_mV": 25,
+    "Q900_hot_mohm": 18
+  },
+  "cases": [
+    {
+      "case": "steady",
+      "common_mV": 183.23454654032747,
+      "U500_loop_alloc_mV": 424.1489150970285,
+      "U510_loop_alloc_mV": 385.783184544523
+    },
+    {
+      "case": "1s",
+      "common_mV": 215.3735247089145,
+      "U500_loop_alloc_mV": 456.28789326561554,
+      "U510_loop_alloc_mV": 504.7430125929123
+    },
+    {
+      "case": "11A fixture headroom",
+      "common_mV": 237.9465,
+      "U500_loop_alloc_mV": 478.860868556701,
+      "U510_loop_alloc_mV": 527.3159878839978
+    }
+  ],
+  "source_to_sense_single_copper_chain_mohm_80pct_thickness": 48.732749999999996,
+  "source_to_sense_loop_drop_excluding_devices_pack_harness_V_repeating_peak": 0.48520648758793206,
+  "source_to_sense_loop_copper_loss_W_repeating_rms": 3.6301536162006074
+}

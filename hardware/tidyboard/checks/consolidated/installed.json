@@ -1,0 +1,74 @@
+{
+  "native_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "model_overlay_sha256": "7a7fc800e07f3b8cd635dc8b6f31e32381f076c70e2ce45aea52ab57de530109",
+  "cad_mm_min": [
+    114.976,
+    71.178,
+    -20.103
+  ],
+  "cad_mm_max": [
+    221.35,
+    204.3739,
+    20.3284
+  ],
+  "installed_nominal_xyz_mm": [
+    106.374,
+    133.1959,
+    40.4314
+  ],
+  "insertion_grip_xy_bounds_mm": [
+    80.8155,
+    36.825,
+    266.35,
+    204.3739
+  ],
+  "installed_plus_planar_grips_xy_mm": [
+    185.5345,
+    167.5489
+  ],
+  "positive_z_harness_stroke_review": {
+    "J202": {
+      "axis": "-Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J203": {
+      "axis": "-Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J401": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "D101",
+        "Q101"
+      ]
+    },
+    "J800": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "D801",
+        "L510"
+      ]
+    }
+  },
+  "notes": "XY/Z of resolved fitted CAD + carrier, MODULE1 seated. Grip numbers describe temporary access envelope, not that all mated cables fit a box. Vertical connector stroke and housing-specific clearance only, no guaranteed cable bends/strain-relief/cooler/fasteners/lot tolerances.",
+  "vertical_stroke_from_nominal_body_tip_end_z_mm": {
+    "J202": -37.085,
+    "J203": -36.085,
+    "J401": 42.453,
+    "J800": 37.453,
+    "J105": 24.403
+  },
+  "conservative_simultaneous_service_xyz_mm": [
+    185.5345,
+    167.5489,
+    79.538
+  ]
+}

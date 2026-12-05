@@ -1,4 +1,6 @@
-# Selected board: 120.000 × 137.375 mm — inspection only
+# Historical selection: 120.000 × 137.375 mm — inspection only
+
+The active project has moved on. [Consolidated decision, current evidence and holds](../../assembly/README.md). The proof manifest and native links below describe the file at `d60feaa`; reproduce them from that revision only.
 
 **Keep the packed protection/relay interface, the densified converters and guard, and the angled routed rim.** On the checked fixture this combines the narrow battery wing with an eight-board 350 × 450 mm arrangement. It uses **12,761.394 mm²** of laminate (KiCad’s chorded approximation of the Edge.Cuts centreline), **17.99% less than the joined input** and 4.49% less than the densify fallback. The enclosing rectangle falls 24.05% vs input. **120 × 110 mm is not met:** the longer dimension is 27.375 mm over target. This is the best *tested* combination here, not a minimum-area proof.
 

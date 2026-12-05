@@ -1,4 +1,6 @@
-# Selected board — native 3D inspection views
+# Previous public board — historical native views
+
+The following text and images were frozen for `d60feaa`, not the current file at the project path. For the active board see the [consolidated fitted-view manifest](../render-assets/consolidated/README.md).
 
 Exact board: [`b4ef9cf`, PCB SHA-256 `a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76`](../../hardware/tidyboard/tidyboard.kicad_pcb). The [whole-board decision, numerical clearance and access evidence](../../manufacturing/minsize/selected/README.md) controls. These are KiCad 10 renders, not enclosure photos, vendor solids for every part, or proof of thermal or plug fit. Fitted model availability varies; light-gray abstract boxes include dimensional proxies. The CM5 envelope (bottom) is 4 mm above its mounting face. Do not confuse the two exposed white connector bodies in the module-removed view with an alternate board.
 

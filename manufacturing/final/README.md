@@ -1,6 +1,6 @@
 # Historical CAD → materials review seam (NOT a fabrication/ordering release)
 
-**The archive and XY data here are not the current PCB.** [Selected geometry, current inspection archive, BOM reconciliation, image links and holds](../minsize/selected/README.md). Do not order or operate.
+**The archive and XY data here are not the current PCB.** [Consolidated geometry, current inspection archive, BOM reconciliation, image links and holds](../assembly/README.md). Do not order or operate.
 
 **Current:** [four-lane CAD, qualified scope of local tests, acceptance owners](INTEGRATED-ECO.md). `data/`, `selections.csv` and `inspection-only-cam.tar.gz` correspond to native CAD `c39e2b2`. The descriptive counts, specific part exceptions and connector comparison below are the historical starting point.
 

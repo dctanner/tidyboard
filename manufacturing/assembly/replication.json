@@ -1,0 +1,46 @@
+{
+  "active_native_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "exchange_replay_consolidated_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "exchange_replay_rectangle_sha256": "b9c2f31e0d702f28d38896af2d82d8c3157200ec1137d83994c6d5ae1b1c27ca",
+  "exchange_replay_retained_sha256": "f382c1782905cd6ce0ce8eb4a6917b054cbf7cebf17e3d420de90c9b90d86ba0",
+  "second_complete_project_check": "fresh scratch restored from promoted project after branch switch",
+  "two_compiles_all_322_partitions_identical": true,
+  "second_compile_plot_digests": {
+    "tidyboard-Bottom Layer.gbl": "ef95615e1ea4bc9068777066641777af73b5195fa2174563b2a7b6f9c5dae9c6",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "e31d9ebc43adf515d33f938b1924b4f1e6b238635717cd5be2b6db0865be62f3",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "c78f2bfec966a03122bb4d6aa2b30c23ce1ea08880bf86efc1f390354e8196e7",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "a324491fe36fbe860c7de0f6422b7d3c1ac3578fce33d5f870f62c5a17257289",
+    "tidyboard-Inner1.g1": "122876c85da4b3a40a16d7787bd920aac265a56ac661efc07506335f4cf6fc27",
+    "tidyboard-Inner2.g2": "2c5dea7c4bd1f32819f849db8db3f051dc3016d9602c1515473291a4e5ab2424",
+    "tidyboard-Inner3.g3": "b8bfb14983db803b2e19dfb3709648c986dd7a82b5945bdf3187850b5be0a5f7",
+    "tidyboard-Inner4.g4": "460bfe1df0d7f1f059dd7ab155978942851633bf088b74f02fc5ea1b93fc5a0e",
+    "tidyboard-Multi-Layer.gm1": "93823d13fff25756a8c33779c0ab1c29d6592b56b7ad3019c6135977fde7a2a5",
+    "tidyboard-NPTH.drl": "4929c78b005e758788e9429f671901d9a1031567d2003c48d2120bd81ca451ad",
+    "tidyboard-PTH.drl": "f50a01cda48c0d4583e4deac349e64a1d636eef0141662b3bbbb3f5bf92bf7d9",
+    "tidyboard-Top Layer.gtl": "2679b28df62a86d7670419992b13266fbd4dcf5f2d8a4cc322cad2e6eb6f7925",
+    "tidyboard-Top Paste Mask Layer.gtp": "afa0d5d1842cc569a19e31d798471771b7026be2e6dd9f89e28466f17157988d",
+    "tidyboard-Top Silkscreen Layer.gto": "3a3528d5764c7db95597f0845954ae4cc6d9bc4e0b7ad24dc8ad5d806328cdb2",
+    "tidyboard-Top Solder Mask Layer.gts": "f3951ca80c1be5b96cfc8bc30b41fe03b95bdf3f04fc5f8542175dcfa0b35d4a",
+    "tidyboard-job.gbrjob": "c027ce550ef3f83b729f5e3aa58224af9515c2f493bfff25f11ff31213efe2f4"
+  },
+  "two_compiles_exact_feature_geometry": true,
+  "second_compile_erc_matches_all_41_historical_diagnostics": true,
+  "second_compile_zero_open_violation_parity": [
+    "saved",
+    "refill"
+  ],
+  "second_compile_results_identical": {
+    "paths.json": true,
+    "shop.json": true,
+    "compact-power.json": true,
+    "pack-mesh.json": true,
+    "pack-loops.json": true,
+    "fit.json": true,
+    "panel.json": true,
+    "reference.json": true,
+    "bom/summary.json": true
+  },
+  "release_test_exit": 1,
+  "expected_release_test_exit": 1,
+  "caveat": "Plot metadata includes generation time, hence raw hashes may differ between real compilations. Do not pair second digests with first archive."
+}

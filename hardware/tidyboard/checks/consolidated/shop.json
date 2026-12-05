@@ -1,0 +1,11 @@
+{
+  "board_sha256": "4eaa86f5acf7bbaae7441f4e3d3ff9c74b69a4cdc0847be98721392e21430aa6",
+  "registered_holes": 677,
+  "plated": 665,
+  "nonplated": 12,
+  "plot_overlap_records": 312,
+  "distinct_fill_cap_holes": 285,
+  "area_ratio_flags": 0,
+  "paste_openings": 999,
+  "pin_map_rows": 99
+}
