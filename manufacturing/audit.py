@@ -15,6 +15,9 @@ def write(path, rows, fields=None):
     with path.open('w',newline='') as f:
         w=csv.DictWriter(f,fields or list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
 
+def read_csv(path):
+    with path.open(newline='') as f:return list(csv.DictReader(f))
+
 def mm(n): return round(n/1e6,4)
 
 def bbox(t): return tuple(mm(i) for i in (t.GetLeft(),t.GetTop(),t.GetRight(),t.GetBottom()))
@@ -23,7 +26,7 @@ def native(scope, path, work):
     xml=work/(scope+'.xml'); subprocess.run([os.environ.get('KICAD_CLI','kicad-cli'),'sch','export','netlist','--format','kicadxml','-o',str(xml),str(path.with_suffix('.kicad_sch'))],check=True)
     pos=work/(scope+'-pos.csv'); subprocess.run([os.environ.get('KICAD_CLI','kicad-cli'),'pcb','export','pos','--format','csv','--units','mm','--side','both','--exclude-dnp','-o',str(pos),str(path.with_suffix('.kicad_pcb'))],check=True,stdout=subprocess.DEVNULL)
     placements={}
-    for row in csv.DictReader(pos.open()):
+    for row in read_csv(pos):
         ref=row['Ref'];assert ref not in placements,('duplicate native position',scope,ref);placements[ref]=row
     doc=ET.parse(xml); comps={}
     for c in doc.findall('.//components/comp'):
@@ -36,11 +39,11 @@ def native(scope, path, work):
     for f in sorted(b.GetFootprints(),key=lambda t:t.GetReference()):
         ref=f.GetReference();assert ref not in refs,(scope,'duplicate PCB ref',ref);refs[ref]=f
         c=comps.get(ref);fp=f.GetFPIDAsString(); x,y=f.GetPosition();l,t,r,bot=bbox(f.GetBoundingBox(False)); edge=max(0,ax-l,ay-t,r-bx,bot-by)
-        pth=sum(p.GetAttribute()==pcb.PAD_ATTRIB_PTH for p in f.Pads()); smd=sum(p.GetAttribute()==pcb.PAD_ATTRIB_SMD for p in f.Pads());
+        holes=[p for p in f.Pads() if p.GetAttribute()==pcb.PAD_ATTRIB_PTH];pth=len(holes);rings=[mm(min(p.GetSize(pcb.F_Cu).x-p.GetDrillSize().x,p.GetSize(pcb.F_Cu).y-p.GetDrillSize().y)/2) for p in holes]; smd=sum(p.GetAttribute()==pcb.PAD_ATTRIB_SMD for p in f.Pads());
         prop={p.get('name') for p in c.findall('property')} if c is not None else set()
         legit_board_only=c is None and bool(f.GetAttributes() & pcb.FP_BOARD_ONLY)
         purpose='board-only' if legit_board_only else 'do not fit' if f.IsDNP() or 'dnp' in prop else 'no purchase' if f.IsExcludedFromBOM() or 'exclude_from_bom' in prop else 'review for fit'
-        lines.append(dict(scope=scope,ref=ref,value=c.findtext('value') if c is not None else f.GetValue(),footprint=fp,parity='board-only' if legit_board_only else 'PCB ONLY' if c is None else 'match' if (c.findtext('footprint') or '')==fp else 'MISMATCH',purpose=purpose,side='bottom' if f.IsFlipped() else 'top',native_x_mm=mm(x),native_y_mm=mm(y),native_deg=round(f.GetOrientationDegrees(),3),exclude_pos=int(f.IsExcludedFromPosFiles()),pad_tech='mixed' if pth and smd else 'PTH' if pth else 'SMT' if smd else 'other',bbox_left=l,bbox_top=t,bbox_right=r,bbox_bottom=bot,bbox_beyond_outline_mm=round(edge,4)))
+        lines.append(dict(scope=scope,ref=ref,value=c.findtext('value') if c is not None else f.GetValue(),footprint=fp,parity='board-only' if legit_board_only else 'PCB ONLY' if c is None else 'match' if (c.findtext('footprint') or '')==fp else 'MISMATCH',purpose=purpose,side='bottom' if f.IsFlipped() else 'top',native_x_mm=mm(x),native_y_mm=mm(y),native_deg=round(f.GetOrientationDegrees(),3),exclude_pos=int(f.IsExcludedFromPosFiles()),min_nominal_pth_ring_mm=min(rings,default=''),pad_tech='mixed' if pth and smd else 'PTH' if pth else 'SMT' if smd else 'other',bbox_left=l,bbox_top=t,bbox_right=r,bbox_bottom=bot,bbox_beyond_outline_mm=round(edge,4)))
     for ref in sorted(comps.keys()-refs.keys()):
         c=comps[ref];lines.append(dict(scope=scope,ref=ref,value=c.findtext('value'),footprint=c.findtext('footprint') or '',parity='SCHEMATIC ONLY',purpose='review for fit'))
     fits=[q for q in lines if q['purpose']=='review for fit']; summary=dict(scope=scope,layers=b.GetCopperLayerCount(),nominal_thickness_mm=mm(b.GetDesignSettings().GetBoardThickness()),edge_width_mm=round(bx-ax,3),edge_height_mm=round(by-ay,3),top=sum(q.get('side')=='top' for q in fits),bottom=sum(q.get('side')=='bottom' for q in fits),min_outer_track_mm=min(outer,default=''),outer_tracks_below_0p15=sum(v<.15 for v in outer),min_via_drill_mm=min(drills,default=''),pcb_footprints=len(refs),xml_components=len(comps))
@@ -76,7 +79,7 @@ def reconcile(finalxml, assignment, bykey):
     for c in ET.parse(finalxml).findall('.//components/comp'):
         ref=c.get('ref');assert ref not in cfinal,('duplicate final ref',ref);cfinal[ref]=c
     maps={};used=set(); problems=[];rows=[]
-    for m in csv.DictReader(assignment.open()):
+    for m in read_csv(assignment):
         key=(m['scope'],m['ref']);dest=m['final_ref'].strip();assert key in bykey and key not in maps,('invalid source mapping',key);maps[key]=dest
         if dest:
             assert dest not in used,('duplicate final target',dest);used.add(dest)
@@ -101,12 +104,12 @@ def main():
     for s in args.scope:
         name,path=s.split('=',1);assert name not in scopes and name!='final' and name.isidentifier();scopes[name]=Path(path)
     work=HERE/'.work'; work.mkdir(exist_ok=True);args.out.mkdir(parents=True,exist_ok=True)
-    rows=[];stats=[];xmlfiles={};cat={r['lookup']:r for r in csv.DictReader((HERE/'catalog.csv').open())}
+    rows=[];stats=[];xmlfiles={};cat={r['lookup']:r for r in read_csv(HERE/'catalog.csv')}
     for scope,path in scopes.items():
         xmlfiles[scope],r,st=native(scope,path,work);rows+=r;stats.append(st)
     write(args.out/'placements-review.csv',rows)
     specs=choices(work/'carrier.xml');keys={(r['scope'],r['ref']) for r in rows};assert not specs.keys()-keys,('stale selection',specs.keys()-keys)
-    pcba_evidence={r['supplier_code']:r for r in csv.DictReader((HERE/'pcba-evidence.csv').open())}
+    pcba_evidence={r['supplier_code']:r for r in read_csv(HERE/'pcba-evidence.csv')}
     bom=[]
     for r in rows:
         key=(r['scope'], r['ref']);look,basis,gate=specs.get(key,('','','Engineer select to application rating; no validated order code'))
