@@ -48,6 +48,11 @@ def join(b):
         for t in list(b.GetTracks()):
             if isinstance(t,k.PCB_VIA) and t.GetNetname()=='+PACK_RUN' and math.dist(p,xy(t))<1.1:
                 assert ix.clear('+PACK_RUN',L3,.55,p,xy(t));line('+PACK_RUN',L3,.55,p,xy(t))
+    # Source block was designed for thicker copper. Add an independent 6-mm
+    # outer-layer return, AFTER the low-side disconnect only. Launch narrow at
+    # the protected Q202 source lead to clear the adjacent common-drain lead.
+    a=point('Q202',3);q=(a[0]-2,a[1]+1)
+    path('GND',F,2.2,a,q,.2);path('GND',F,6.0,q,point('J301',2),.75)
     # Positive feed alone is not a loop. Provide actual width-controlled return
     # branches in parallel with the full-board planes. Use the real plated J301.2.
     for ra,rb,width in [('TP901','TP501',3.6),('TP901','TP511',3.1)]:trunk('GND',ra,rb,width,(F,B,L3,L4))
@@ -60,6 +65,12 @@ def join(b):
     # beyond the dense CN1 escapes, within the native +5V distribution zone.
     path('+5V',L4,3.0,point('TP502'),(140.7,130.0),.25)
     path('+5V',L4,1.05,(140.7,130.0),(140.742,127.881),.15)
+    # Direct 1-oz feed from the bottom-side 5V regulator output to the existing
+    # three plated CN1 supply contacts. Independent of the 15.2-um inner pour.
+    path('+5V',B,3.6,point('TP502'),(140.7,130.0),.25)
+    path('+5V',B,1.5,(140.7,130.0),(140.742,127.881),.15)
+    # Existing B power zone connects the CN1 supply pins here; never force a
+    # lateral strap across the preserved, tightly pitched connector escape.
     # The broad L4 polygon runs directly across TP502's own plated array to the carrier +5V island.
     def logic(n,a,c):
         for l in (L3,L4,B,F):
