@@ -65,7 +65,7 @@ def assemble(d,area):
         if (net,i,tuple(xy)) in nd:term[pin]=nd[net,i,tuple(xy)]
     return sp.coo_matrix((vals,(rows,cols)),shape=(base,base)).tocsr(),term
 
-def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor):
+def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=False):
     # Measurements in the hot mated configuration: common plug and CM5 electrode nodes let current redistribute.
     other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-'];N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
     def R(a,b,r):
@@ -83,18 +83,25 @@ def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor):
     for pin,(net,_,_) in d['pins'].items():
         if pin.startswith(('CN1.','CN2.')) and net in ('+5V','GND'):R(pin,'CM+' if net=='+5V' else 'CM-',.09) # what-if, not approval of socket pairing/current
     I[idx['CM+']]=-5;I[idx['CM-']]=5;I[idx['J102.1']]=-.047;I[idx['J102.3']]=.047
+    if distributed:
+        # Entire 8.50 A rail under the joined budget, including 0.595 A unused capacity deliberately stress-loaded at the fan branch, not a fan rating. 90 mOhm per CM terminal is a sensitivity assumption only.
+        I[idx['CM+']]=-2.95;I[idx['CM-']]=2.95
+        def pair(pos,neg,amps): I[idx[pos]]-=amps;I[idx[neg]]+=amps
+        for pp in ('J101.1','J101.2'):pair(pp,'J101.3',.50)
+        pair('U11.4','U11.2',.055);pair('J102.1','J102.3',.945-.047);pair('U22.30','U22.31',.097)
+        assert abs(-I[I<0].sum()-8.50)<1e-9
     rho=.01724*(1+.00393*(temp-20));A=sp.block_diag((K*(1000*thickness_factor/rho),sp.csr_matrix((len(other),len(other)))),format='csr')+sp.coo_matrix((data,(rows,cols)),shape=(n,n)).tocsr()
     fixed=[idx['U500.3'],idx['U500.4']];_,lab=sp.csgraph.connected_components(A,directed=False);keep=np.isin(lab,lab[fixed]);assert np.all(keep[I!=0]),'orphan load';keep[fixed]=False;D=np.zeros(n);D[keep]=spsolve(A[keep][:,keep],I[keep]);assert np.all(np.isfinite(D));assert np.max(abs((A@D-I)[keep]))<2e-5
     def v(a):return D[idx[a]]
     return dict(area_nodes=n,orient=orientation,Cu_C=temp,U500_V=source,each_USB_contact_mohm=port_mohm,Cu_thickness_fraction=thickness_factor,J530_V=source+v('P0+')-v('P0-'),J611_V=source+v('P1+')-v('P1-'),VCONN0_V=source+v('CC0')-v('P0-'),VCONN1_V=source+v('CC1')-v('P1-'),CM5_V=source+v('CM+')-v('CM-'),U12_input_drop_mV=-1000*v('U12.2'),U530_input_drop_mV=-1000*(v('U530.2')+v('U530.3'))/2,J611_return_including_contacts_mV=v('P1-')*1000,J530_return_including_contacts_mV=v('P0-')*1000,U12_output_to_plug_mV=(v('U12.5')-v('P1+'))*1000,U530_output_to_plug_mV=((v('U530.14')+v('U530.15'))/2-v('P0+'))*1000)
 
-def run(path,out,area):
+def run(path,out,area,distributed=False):
     d=json.load(gzip.open(path));K,p=assemble(d,area);rs=[]
     for o in itertools.product(range(2),repeat=2):
         for t,src,r,factor in [(-40,5.19,50,.9),(20,5.06827,40,1),(80,4.96,50,.9)]:
-            row=solve(K,p,d,t,o,src,r,factor);rs.append(row)
+            row=solve(K,p,d,t,o,src,r,factor,distributed);rs.append(row)
             # Fixed current linear circuit. The 68 mOhm U12 envelope is retained even above 5 V.
             if t==80:
                 for u in (5.02827,5.15,5.19):rs.append({k:(v+u-src if k.endswith('_V') else v) for k,v in row.items()})
-    with open(out,'w') as f:json.dump(dict(board_sha256=d['sha256'],max_element_area_mm2=area,rows=rs),f,indent=2);f.write('\n')
-if __name__=='__main__':run(sys.argv[1],sys.argv[2],float(sys.argv[3]) if len(sys.argv)>3 else .45)
+    with open(out,'w') as f:json.dump(dict(board_sha256=d['sha256'],load_case='distributed' if distributed else '5A-CM5-stress-not-rating',max_element_area_mm2=area,rows=rs),f,indent=2);f.write('\n')
+if __name__=='__main__':run(sys.argv[1],sys.argv[2],float(sys.argv[3]) if len(sys.argv)>3 else .45,'--distributed' in sys.argv[4:])

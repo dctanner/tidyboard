@@ -34,7 +34,7 @@ def export(board,out):
         if p.GetAttribute()==k.PAD_ATTRIB_PTH:vias.append([n,xy(p.GetPosition()),min(p.GetDrillSize())/1e6]);
         for i,l in enumerate(LAY):
             if p.IsOnLayer(l) and p.FlashLayer(l):rings(n,i,p.GetEffectivePolygon(l))
-        if f.GetReference() in ('J611','J530','U500','U530','U22','U12','CN1','CN2','J102'):
+        if f.GetReference() in ('J611','J530','U500','U530','U22','U12','CN1','CN2','J102','J101','U11'):
             # Component-side land (U500 is B-side PTH).
             pins[f.GetReference()+'.'+p.GetNumber()]=[n,5 if f.IsFlipped() else 0,xy(p.GetPosition())]
  stack=kid(kid(load(board),'setup'),'stackup');th=[float(kid(v,'thickness')[1]) for v in kids(stack,'layer') if val(v[1]).endswith('.Cu')];assert th==[.035,.0152,.0152,.0152,.0152,.035]
