@@ -124,10 +124,13 @@ def board():
             if m in flipped:i.Flip(k.VECTOR2I(0,0),k.FLIP_DIRECTION_LEFT_RIGHT)
             if rot:i.Rotate(k.VECTOR2I(0,0),k.EDA_ANGLE(rot,k.DEGREES_T))
             i.Move(offset)
+        from power_reland import reland
+        cut=reland(m,b)
         tmp=W/(m+'.kicad_pcb');k.SaveBoard(str(tmp),b);doc=load(tmp)
         if m=='carrier':base=[v for v in doc if not isinstance(v,list) or v[0] in ('version','generator','generator_version','general','paper','layers','setup','embedded_fonts')]
         usbids={val(x) for g in kids(doc,'group') if val(g[1])!='DATUM-DO-NOT-COPY' for x in kid(g,'members')[1:]}
         for a in doc[1:]:
+            if a[0] in ('segment','via','arc') and symid(a) in cut:continue
             if a[0]=='group':
                 if m!='usb-argo' or val(a[1])!='DATUM-DO-NOT-COPY':parts.append(a)
                 continue

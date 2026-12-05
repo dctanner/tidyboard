@@ -28,14 +28,26 @@ def join(b):
             for dy in (-.65,.65):
                 q=(p[0]+dx,p[1]+dy)
                 if all(ix.clear(n,l,.70,q,q) for l in layers) and all((x-q[0])**2+(y-q[1])**2>(r+.45)**2 for x,y,r in ix.holes):vp(n,q,.70,.35)
-    for r,n in [('TP500','+PACK_RUN'),('TP803','SERVO_12V_SW'),('TP804','GND')]:field(r,n)
+    field('TP500','+PACK_RUN')
+    for r in ('TP803','TP804'):
+        n=pad(r).GetNetname();p=point(r)
+        assert all(ix.clear(n,l,.70,p,p) for l in layers),(r,p)
+        vp(n,p,.70,.35)
     def trunk(n,ra,rb,w,preference):
-        a=point(ra);c=point(rb)
+        a=point(*ra.split('.'));c=point(*rb.split('.'))
         for l in preference:
             try:path(n,l,w,a,c);return
             except ValueError:continue
         raise RuntimeError(('unroutable trunk',n,ra,rb))
-    trunk('+PACK_PROTECTED','J301','TP900',4.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP500',3.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP510',3.1,(F,B,L4,L3));trunk('+12V_SERVO','TP512','TP903',2.1,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','TP803',2.1,(B,F,L3,L4));trunk('GND','TP901','TP804',2.4,(B,F,L3,L4))
+    trunk('+PACK_PROTECTED','J301','TP900',4.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP500',3.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP510',3.1,(F,B,L4,L3));trunk('+12V_SERVO','TP512','TP903',2.1,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','J800.2',2.1,(B,F,L3,L4));trunk('GND','TP901','J800.1',2.4,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','TP803',.55,(B,F,L3,L4))
+    # Deliberate independent L3 branch, with copper fan-in to *every* field
+    # barrel at TP500. Do not assume equal current in the parallel routes.
+    path('+PACK_RUN',L3,2.2,point('TP500'),point('TP902'))
+    for ref in ('TP500','TP902'):
+        p=point(ref)
+        for t in list(b.GetTracks()):
+            if isinstance(t,k.PCB_VIA) and t.GetNetname()=='+PACK_RUN' and math.dist(p,xy(t))<1.1:
+                assert ix.clear('+PACK_RUN',L3,.55,p,xy(t));line('+PACK_RUN',L3,.55,p,xy(t))
     # Positive feed alone is not a loop. Provide actual width-controlled return
     # branches in parallel with the full-board planes. Use the real plated J301.2.
     for ra,rb,width in [('TP901','TP501',3.6),('TP901','TP511',3.1)]:trunk('GND',ra,rb,width,(F,B,L3,L4))
@@ -54,6 +66,7 @@ def join(b):
             try:path(n,l,.24,a,c);return
             except ValueError:continue
         raise RuntimeError(('unroutable logic',n,a,c))
+    logic('/servo/SERVO_DATA',point('J800',3),escape('R802',2))
     for i,tp in ((77,'TP905'),(23,'TP906'),(73,'TP801'),(75,'TP802')):logic(pad('CN1',i).GetNetname(),escape('CN1',i),escape(tp))
     a=escape('TP907');logic('+3V3',(140.672,124.939),a);logic('+3V3',a,escape('TP800'));logic('+3V3',(151.016,122.954),escape('TP601'))
     # Relocate the retained fan header to the USB extension to release a
