@@ -34,6 +34,23 @@ def registered(f,recipe):
         dx,dy=rotate((sx*x,sy*y),-rz);p=world(f,(ox+dx,oy+dy));e=nearest(f,number,p);require(e<=tol+1e-5,f'{f.GetReference()}.{number}: model to land {e:.3f} > {tol:.3f} mm');errors.append(round(e,4))
     return errors
 
+def cm5_display(source,work):
+    # Private, COLOR ONLY. The official CM5R5 STEP draws bare dielectric cream,
+    # not the production green solder mask. Exactly one presentation entity
+    # styles the DIELECTRIC body. Nothing in its BREP or transforms is changed.
+    data=source.read_bytes();require(hashlib.sha256(data).hexdigest()=='6adc64e5f69b2799b65d56c94b3543bad136fa4191cadaba0aa0e49fa345598f','unexpected CM5 source');old=b"#213176=COLOUR_RGB('',0.988235294818878,1.0,0.839215695858002);";new=b"#213176=COLOUR_RGB('',0.055,0.31,0.16);";require(data.count(old)==1 and b"#10992=STYLED_ITEM('',(#30945),#23456);" in data and b"#179607=FILL_AREA_STYLE_COLOUR('',#213176);" in data,'CM5 presentation witness');display=work/'CM5R5-display-soldermask.step';display.write_bytes(data.replace(old,new));return display
+
+def display_to220(p,work):
+    # Nominal fitted display state: shorten free tips, retaining their chamfers.
+    # The distribution SHA is pinned in the lock. Only two distal Z coordinate
+    # stations move together. Both bodies independently validated by OpenCascade.
+    src=p.read_bytes();pat=rb"(CARTESIAN_POINT\('\s*',\([^,)]+,[^,)]+,)([^,)]+)(\)\))";changed=[]
+    def cut(m):
+        z=float(m[2]);
+        if z>=-8:return m[0]
+        changed.append(round(z,2));return m[1]+('%.6f'%(z+7.25)).encode()+m[3]
+    data=re.sub(pat,cut,src);require(Counter(changed)=={-9.01:36,-9.75:18},'TO-220 free-tip stations changed');out=work/'TO-220-render-trim.step';out.write_bytes(data);return out
+
 def fetch_model(url,p,want,fetch):
     if not p.exists() and fetch:
         tmp=p.with_suffix('.partial');subprocess.run(['curl','-fLsS','--retry','2','--max-time','90','-o',str(tmp),url],check=True)
@@ -58,7 +75,7 @@ def run(board,bom,cm5,work,cache,lib,fetch=False):
     for ref,rec in lock['placements'].items():
         f=fps[ref];require(pad_signature(f)==rec['pad_sha256'],ref+' canonical pad layout changed');asset=lock['assets'][rec['asset']];kind=asset['kind'];key=rec['asset'];
         if key not in files:
-            p=(lib/asset['file'] if kind=='library' else HERE/'drawings'/asset['file'] if kind=='drawing' else cm5 if kind=='manufacturer' else fetch_model(asset['url'],cache/asset['file'],asset['sha256'],fetch));require(p.is_file() and sha(p)==asset['sha256'],f'{ref}: missing/changed {p}');files[key]=p.resolve()
+            p=(lib/asset['file'] if kind=='library' else HERE/'drawings'/asset['file'] if kind=='drawing' else cm5 if kind=='manufacturer' else fetch_model(asset['url'],cache/asset['file'],asset['sha256'],fetch));require(p.is_file() and sha(p)==asset['sha256'],f'{ref}: missing/changed {p}');files[key]=(cm5_display(p,work) if kind=='manufacturer' else display_to220(p,work) if key=='library:TO-220-3_Vertical' else p).resolve()
         require('envelope' not in files[key].name.lower(),'envelope not permitted');errs=registered(f,rec);pads=[p for p in f.Pads() if p.GetNumber()];wit=next((p for n in ['1','A1','A1B12','A1','11','K'] for p in pads if p.GetNumber()==n),pads[0] if pads else list(f.Pads())[0]);x,y=vec(f.GetPosition());wx,wy=vec(wit.GetPosition());side='bottom' if f.IsFlipped() else 'top'; poses[ref]=dict(side=side,xy=[x,y],degree=f.GetOrientationDegrees());rr=fitted.get(ref,{});summary.append(dict(ref=ref,mpn=rr.get('candidate_mpn','CM5R5 eMMC'),footprint=f.GetFPIDAsString(),side=side,x_mm=x,y_mm=y,angle_deg=f.GetOrientationDegrees(),pad=wit.GetNumber() or 'mount',pad_x_mm=wx,pad_y_mm=wy,asset=key,kind=kind,sha256=asset['sha256'],source=asset['source'],height_mm=rec['height_mm'],witness_max_mm=max(errs) if errs else '',limitations=rec['notes']));dests[ref]=(files[key],rec)
     for lifted in [False,True]:
         touched=set()
@@ -73,7 +90,7 @@ def run(board,bom,cm5,work,cache,lib,fetch=False):
     summary.sort(key=lambda r:r['ref']);
     with (work/'per-ref.csv').open('w',newline='') as out:
         w=csv.DictWriter(out,list(summary[0]),lineterminator='\n');w.writeheader();w.writerows(summary)
-    manifest.update(board_sha256=before,bom_sha256=sha(bom),lock_sha256=sha(HERE/'asset-lock.json'),model_stripped_pcb_sha256=hashlib.sha256(MODEL.sub('',txt).encode()).hexdigest(),overlay_edit='only model clauses differ (verified byte-for-byte after stripping)',fitted_bom=len(fitted),board_only_fitted=['MODULE1'],excluded={r['ref']:r['population'] for r in rows if r['population']!='fit'}|{r:'mount hole only' for r in ['H1','H2','H3','H4']},count=len(summary),classes=dict(Counter(r['kind'] for r in summary)),faces=dict(Counter(r['side'] for r in summary)),CM5_stack_mm=4,lifted_diagnostic_extra_mm=24,socket_registration_center_pin1_error_mm=relative,unresolved=[],per_ref_sha256=sha(work/'per-ref.csv'));require(before==sha(board),'input changed');(work/'coverage.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps({k:manifest[k] for k in ['count','faces','classes','unresolved']}));return poses,b
+    manifest.update(board_sha256=before,bom_sha256=sha(bom),lock_sha256=sha(HERE/'asset-lock.json'),model_stripped_pcb_sha256=hashlib.sha256(MODEL.sub('',txt).encode()).hexdigest(),overlay_edit='only model clauses differ (verified byte-for-byte after stripping)',fitted_bom=len(fitted),board_only_fitted=['MODULE1'],excluded={r['ref']:r['population'] for r in rows if r['population']!='fit'}|{r:'mount hole only' for r in ['H1','H2','H3','H4']},count=len(summary),classes=dict(Counter(r['kind'] for r in summary)),faces=dict(Counter(r['side'] for r in summary)),CM5_stack_mm=4,trimmed_to220_display_sha256=sha(work/'TO-220-render-trim.step'),cm5_display_sha256=sha(work/'CM5R5-display-soldermask.step'),cm5_display_change='one substrate COLOUR_RGB; no geometry, placement or other materials changed',lifted_diagnostic_extra_mm=24,socket_registration_center_pin1_error_mm=relative,unresolved=[],per_ref_sha256=sha(work/'per-ref.csv'));require(before==sha(board),'input changed');(work/'coverage.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps({k:manifest[k] for k in ['count','faces','classes','unresolved']}));return poses,b
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--board',type=Path,required=True);ap.add_argument('--bom',type=Path,required=True);ap.add_argument('--cm5',type=Path,required=True);ap.add_argument('--work',type=Path,required=True);ap.add_argument('--cache',type=Path,required=True);ap.add_argument('--lib',type=Path,default=Path(os.environ.get('KICAD10_3DMODEL_DIR','/usr/share/kicad/3dmodels')));ap.add_argument('--fetch',action='store_true');run(**vars(ap.parse_args()))

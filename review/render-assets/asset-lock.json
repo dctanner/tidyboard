@@ -3906,7 +3906,7 @@
      0.015
     ]
    ],
-   "notes": "Actual 1076-solid CM5R5 eMMC, 55x40, no cooler, fasteners, or choice of RAM SKU implied; imported without recoloring.",
+   "notes": "Actual 1076-solid CM5R5 eMMC, 55x40, no cooler, fasteners, or choice of RAM SKU implied; green solder-mask material substituted ONLY on the dielectric for display; official geometry unchanged.",
    "offset": [
     36.5,
     -3.5,
@@ -3927,8 +3927,27 @@
   "Q101": {
    "asset": "library:TO-220-3_Vertical",
    "height_mm": 18.775,
-   "landmarks": [],
-   "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+   "landmarks": [
+    [
+     "1",
+     0,
+     0,
+     0.02
+    ],
+    [
+     "2",
+     2.54,
+     0,
+     0.02
+    ],
+    [
+     "3",
+     5.08,
+     0,
+     0.02
+    ]
+   ],
+   "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
    "offset": [
     0.0,
     0.0,
@@ -3949,8 +3968,27 @@
   "Q102": {
    "asset": "library:TO-220-3_Vertical",
    "height_mm": 18.775,
-   "landmarks": [],
-   "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+   "landmarks": [
+    [
+     "1",
+     0,
+     0,
+     0.02
+    ],
+    [
+     "2",
+     2.54,
+     0,
+     0.02
+    ],
+    [
+     "3",
+     5.08,
+     0,
+     0.02
+    ]
+   ],
+   "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
    "offset": [
     0.0,
     0.0,
@@ -3971,8 +4009,27 @@
   "Q201": {
    "asset": "library:TO-220-3_Vertical",
    "height_mm": 18.775,
-   "landmarks": [],
-   "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+   "landmarks": [
+    [
+     "1",
+     0,
+     0,
+     0.02
+    ],
+    [
+     "2",
+     2.54,
+     0,
+     0.02
+    ],
+    [
+     "3",
+     5.08,
+     0,
+     0.02
+    ]
+   ],
+   "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
    "offset": [
     0.0,
     0.0,
@@ -3993,8 +4050,27 @@
   "Q202": {
    "asset": "library:TO-220-3_Vertical",
    "height_mm": 18.775,
-   "landmarks": [],
-   "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+   "landmarks": [
+    [
+     "1",
+     0,
+     0,
+     0.02
+    ],
+    [
+     "2",
+     2.54,
+     0,
+     0.02
+    ],
+    [
+     "3",
+     5.08,
+     0,
+     0.02
+    ]
+   ],
+   "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
    "offset": [
     0.0,
     0.0,
@@ -4015,8 +4091,27 @@
   "Q301": {
    "asset": "library:TO-220-3_Vertical",
    "height_mm": 18.775,
-   "landmarks": [],
-   "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+   "landmarks": [
+    [
+     "1",
+     0,
+     0,
+     0.02
+    ],
+    [
+     "2",
+     2.54,
+     0,
+     0.02
+    ],
+    [
+     "3",
+     5.08,
+     0,
+     0.02
+    ]
+   ],
+   "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
    "offset": [
     0.0,
     0.0,
