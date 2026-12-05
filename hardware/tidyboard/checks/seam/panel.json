@@ -1,0 +1,29 @@
+{
+  "study": "Restricted two-up candidates, 2 mm nominal router gap, no rails, no fixture or tooling qualification.",
+  "baseline": {
+    "sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+    "two_up_width_mm": 149.5,
+    "two_up_height_mm": 245.175,
+    "per_board_blank_mm2": 18326.83125,
+    "rotation_deg": 180,
+    "offset_mm": [
+      0.0,
+      -100.0
+    ],
+    "nominal_board_clearance_mm": 1.9999999999999858,
+    "grid_candidates": 12233
+  },
+  "packed": {
+    "sha256": "09377850a92975ce88c9984c65c653c8288bc625ca8de2f8a652eb10bf9de452",
+    "two_up_width_mm": 130.5,
+    "two_up_height_mm": 238.675,
+    "per_board_blank_mm2": 15573.54375,
+    "rotation_deg": 180,
+    "offset_mm": [
+      7.0,
+      -96.75
+    ],
+    "nominal_board_clearance_mm": 1.9999999999999858,
+    "grid_candidates": 12737
+  }
+}

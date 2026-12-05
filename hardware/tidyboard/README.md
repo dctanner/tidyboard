@@ -1,4 +1,8 @@
-# Integrated ECO — ready for engineering review, not for fabrication or energization
+# Packed engineering board — not for fabrication or energization
+
+**Start here: [PACK-SEAM.md](PACK-SEAM.md).** The actual project in this checkout is native `d8066b3`, 123.5 × 141.925 mm. Its plots, travelers and numerical validations are under `manufacturing/seam` and `checks/seam`. Everything below describes the **prior** `d2847e3` input; its geometry, plots and assembly coordinates are not current.
+
+## Inherited integrated ECO
 
 Open `tidyboard.kicad_pro` in KiCad 10.0.8. **Reviewed native CAD `c39e2b27b324a7e382dde0ffd0bbf395f20f8f54`, PCB SHA-256 `e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675`.** [Requirement decisions, evidence, acceptance limits and owners](../../manufacturing/final/INTEGRATED-ECO.md) · [native render review and labelled locator](../../review/README.md) · [material and inspection-only CAM package](../../manufacturing/final/).
 

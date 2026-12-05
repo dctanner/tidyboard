@@ -1,0 +1,30 @@
+# PCB Statistics: hardware/tidyboard/tidyboard.kicad_pcb
+
+## Board Information
+**Dimensions:** 123.55 x 141.97 mm
+**Copper Layers:** 6
+**Board Thickness:** 1.600 mm
+
+## Elements
+**Footprints:** 275
+**Track Segments:** 3463
+**Vias:** 587
+**Copper Zones:** 50
+**Nets:** 323
+
+## Design Rules
+**Smallest Clearance:** 0.2000 mm
+**Default Track Width:** 0.2000 mm
+**Default Via Size/Drill:** 0.6000 / 0.3000 mm
+**Diff Pair Width/Gap:** 0.2000 / 0.2500 mm
+| J202 | B4B-XH-A / cell taps | JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical | Top Layer | (231.00, 130.00) | 180.0° | 4 |
+| H3 | M3 NPTH | MountingHole_3.2mm_M3 | Top Layer | (215.50, 128.10) | 180.0° | 1 |
+| H2 | M3 NPTH | MountingHole_3.2mm_M3 | Top Layer | (161.00, 204.00) | 180.0° | 1 |
+| H1 | M3 NPTH | MountingHole_3.2mm_M3 | Top Layer | (211.50, 204.00) | 180.0° | 1 |
+| J201 | AMASS XT60PW-M | AMASS_XT60PW-M_1x02_P7.20mm_Horizontal | Top Layer | (228.00, 191.00) | 180.0° | 4 |
+| H4 | M3 NPTH | MountingHole_3.2mm_M3 | Top Layer | (161.00, 134.00) | 180.0° | 1 |
+| J203 | B4B-PH-K / dual 103AT | JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical | Top Layer | (229.60, 138.00) | 180.0° | 4 |
+| CN1 | 10164227-1004A1RLF | Amphenol_10164227-1004A1RLF | Bottom Layer | (147.12, 125.49) | 0.0° | 100 |
+| MODULE1 |  | CM5IO{colon}Raspberry-Pi-5-Compute-Module | Bottom Layer | (125.62, 124.97) | 90.0° | 4 |
+| SW900 | ARM / B3F-1000 | SW_TH_Tactile_Omron_B3F-100x | Bottom Layer | (139.00, 204.00) | 180.0° | 4 |
+| CN2 | 10164227-1004A1RLF | Amphenol_10164227-1004A1RLF | Bottom Layer | (147.13, 91.49) | 0.0° | 100 |

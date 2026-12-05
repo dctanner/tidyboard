@@ -61,4 +61,4 @@ def run(src,dst,delta,taps):
   route(b,delta,taps)
  b.BuildConnectivity();p.ZONE_FILLER(b).Fill(b.Zones());p.SaveBoard(str(dst),b)
 if __name__=='__main__':
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);ap.add_argument('--delta',type=float,default=5.0);ap.add_argument('--taps',action='store_true');a=ap.parse_args();run(a.src,a.dst,a.delta,a.taps)
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);ap.add_argument('--delta',type=float,default=19.0);ap.add_argument('--taps',action=argparse.BooleanOptionalAction,default=True);a=ap.parse_args();run(a.src,a.dst,a.delta,a.taps)

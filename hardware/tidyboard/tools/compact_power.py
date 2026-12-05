@@ -18,7 +18,13 @@ def run(board):
  peak=contract['pack_1s_A'];assert math.isclose(peak,I5+Ip+BIAS)
  for a,c,n,w,ic,ip in [('Q202.3','@242,167','GND',2.2,I,peak),('@242,167','J301.2','GND',6,I,peak),('J301','TP900','+PACK_PROTECTED',4.6,I,peak),('J301.2','TP901','GND',4.6,I,peak),('TP902','TP500','+PACK_RUN',3.6,I5,I5),('TP901','TP501','GND',3.6,I5,I5),('TP902','TP510','+PACK_RUN',3.1,Is,Ip),('TP901','TP511','GND',3.1,Is,Ip),('TP512','TP903','+12V_SERVO',2.1,IMOTOR+BLEED,IPULSE+BLEED),('TP904','J800.2','SERVO_12V_SW',2.1,IMOTOR,IPULSE),('TP901','J800.1','GND',2.4,IMOTOR,IPULSE),('TP904','TP803','SERVO_12V_SW',.55,BLEED,BLEED),('TP500','TP902','+PACK_RUN',2.2,I5,I5),('TP502','@140.7,130','+5V',3,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.05,OUTPUT_I5,OUTPUT_I5),('TP502','@140.7,130','+5V',3.6,OUTPUT_I5,OUTPUT_I5),('@140.7,130','@140.742,127.881','+5V',1.5,OUTPUT_I5,OUTPUT_I5)]:
     def pos(r):return tuple(round(float(v)*1e6) for v in r[1:].split(',')) if r.startswith('@') else tuple(pad(r).GetPosition())
-    start,end=pos(a),pos(c);chains=[]
+    # Use the actual end of the power FET's 2.2-mm fanout, not the inherited
+    # absolute XY of that junction: a rigid protector move preserves its geometry.
+    def terminal(key):
+        if key!='@242,167':return pos(key)
+        q=pos('Q202.3');legs=[t for t in b.GetTracks() if not isinstance(t,k.PCB_VIA) and t.GetNetname()=='GND' and t.GetLayer()==k.F_Cu and t.GetWidth()==2200000 and q in (tuple(t.GetStart()),tuple(t.GetEnd()))];assert len(legs)==1
+        t=legs[0];return tuple(t.GetEnd() if tuple(t.GetStart())==q else t.GetStart())
+    start,end=terminal(a),terminal(c);chains=[]
     for l,thick in zip([k.F_Cu,k.In1_Cu,k.In2_Cu,k.In3_Cu,k.In4_Cu,k.B_Cu],cu.values()):
         adj=collections.defaultdict(list)
         for t in b.GetTracks():
@@ -32,7 +38,8 @@ def run(board):
             seen.add(p)
             for m,q in adj[p]:heapq.heappush(todo,(d+m,q))
     assert len(chains)==1,(a,c,chains);d,l,t=chains[0];r=rho*d/(w*t) # mOhm: rho in ohm mm2/m, d in mm
-    out.append(dict(start=a,end=c,net=n,layer=k.LayerName(l),length_mm=round(d,3),width_mm=w,thickness_mm=t,R80_mohm=round(r,3),I_A=round(ic,3),drop80_mV=round(ic*r,1),loss80_W=round(ic*ic*r/1000,3),pulse_drop80_mV=round(ip*r,1)))
+    display=lambda name,xy:('@'+','.join(f'{v/1e6:g}' for v in xy) if name.startswith('@') else name)
+    out.append(dict(start=display(a,start),end=display(c,end),start_xy_mm=[v/1e6 for v in start],end_xy_mm=[v/1e6 for v in end],net=n,layer=k.LayerName(l),length_mm=round(d,3),width_mm=w,thickness_mm=t,R80_mohm=round(r,3),I_A=round(ic,3),drop80_mV=round(ic*r,1),loss80_W=round(ic*ic*r/1000,3),pulse_drop80_mV=round(ip*r,1)))
  fields=[]
  for r in ['TP900','TP901','TP902','TP903','TP904','TP500','TP501','TP502','TP510','TP511','TP512','TP803','TP804']:
     p=pad(r);group=[v for v in vias if v.GetNetname()==p.GetNetname() and (v.GetPosition()-p.GetPosition()).EuclideanNorm()<=1.45e6];drills=[v.GetDrillValue()/1e6 for v in group];assert drills,r
