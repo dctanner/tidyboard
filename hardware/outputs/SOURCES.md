@@ -8,3 +8,14 @@ Original TidyBoard block capture, netlists, module lands and placement. No vendo
 - [TI TPS25810](https://www.ti.com/lit/ds/symlink/tps25810.pdf), SLVSCR1C Tables 1–2 and §8.2.1/§10.1. Integrated CC and VBUS/VCONN switches; no external Rp in parallel.
 - [GCT USB4105](https://gct.co/connector/usb4105), USB 2.0 Type-C receptacle. MPN USB4105-GF-A. [ST USBLC6-2SC6](https://www.st.com/resource/en/datasheet/usblc6-2.pdf), Fig. 1, two-line USB data TVS.
 - Standard board footprints from installed KiCad 10 libraries, KiCad Community, [CC BY-SA 4.0 with electronic design exception](https://www.kicad.org/libraries/license/). Only the placed instances are embedded; no stand-alone upstream library redistribution. No CAD models, PDFs or fetched autorouter binary committed. Rebuild with system-installed libraries.
+- Port bulk capacitor: [Panasonic 10TPB220ML](https://industrial.panasonic.com/ww/products/pt/poscap/models/10TPB220ML), polarized 7.3 × 4.3 mm polymer tantalum, 220 µF/10 V; 40 mΩ ESR. Match the selected 7343 land against vendor solder pattern before production.
+
+SHA-256 of consulted PDFs (for identifying revisions, not redistribution):
+
+| Document | SHA-256 |
+|---|---|
+| Murata OKR | `5971f2898bf7744b50b399fd4ebfcd2957bb50ff53a2821e467f94ca50bc2f8b` |
+| SLVUCM1 | `fcb1bb84a760d34aca9fb2cf8513c602a507126723bdcfaa59fa1eecc6ae7095` |
+| TPS552892 data sheet | `e6c43e81cf061644829df94d5a31c01b3ed27999af6bbe71f8ea0837e32e2d92` |
+| TPS25810 data sheet | `ccc31e3ad8b7970005e23ba8b6a165694f712e86fd337b9ba2fe117a98a2e13e` |
+| Raspberry Pi CM5 data sheet | `47f4eada50a7e0cf4807ecb60a02774b9c151739e2d2b4df1c5315ac7ff21f92` |
