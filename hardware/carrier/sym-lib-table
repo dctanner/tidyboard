@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "argo-v2-easyedapro")(type "KiCad")(uri "${KIPRJMOD}/argo-v2-easyedapro.kicad_sym")(options "")(descr "Project-local footprints or symbols derived from embedded Argo KiCad export")))
