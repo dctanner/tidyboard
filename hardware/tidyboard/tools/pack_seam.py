@@ -16,12 +16,12 @@ def run(src,dst,delta,taps):
   dx=delta if x>mm(seam) else 0
   dy=0
   # Keep the probe plug clear of the charger; work the fuse down past the relay.
-  if dx and mm(223)<x<mm(242) and mm(131)<y<=mm(142.2): dx=min(dx,5)
+  if dx and mm(223)<x<mm(242) and mm(131)<y<=mm(142.2): dx=min(dx,4.4 if delta>=17 else 5)
   if dx and mm(210)<x<mm(231) and mm(183)<=y<mm(197): dy=min(7,max(0,delta-6))
   if delta>=17 and y>=mm(180) and dx:dx=15
   return vec(x-mm(dx),y+mm(dy))
  def outline(pt):
-  if taps and pt.x in (mm(208.5),mm(263)) and pt.y==mm(130):pt=vec(pt.x,mm(125.4))
+  if taps and pt.x in (mm(208.5),mm(263)) and pt.y==mm(130):pt=vec(pt.x,mm(124.4 if delta>=17 else 125.4))
   if taps and pt.x==mm(263):return vec(mm(256-delta),pt.y)
   pt=shift(pt)
   return vec(pt.x,mm(210.25) if pt.y==mm(213.5) else pt.y)
@@ -31,7 +31,7 @@ def run(src,dst,delta,taps):
    ref=f.GetReference()
    if ref=='J202':f.Rotate(f.GetPosition(),p.EDA_ANGLE(90,p.DEGREES_T));f.SetPosition(vec(mm(250-delta),mm(130)))
    if ref in ('H1','H3'):
-    x,y=((211.5,204) if ref=='H1' else (217,129)) if delta>=17 else (252-delta,204 if ref=='H1' else 139)
+    x,y=((211.5,204) if ref=='H1' else (215.5,128.1)) if delta>=17 else (252-delta,204 if ref=='H1' else 139)
     f.SetPosition(vec(mm(x),mm(y)))
  for t in b.GetTracks():
   a,e=t.GetStart(),t.GetEnd()
