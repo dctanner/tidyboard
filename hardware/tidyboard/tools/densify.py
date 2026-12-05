@@ -23,6 +23,14 @@ def delta(p):
     if x>222:return vec(DX,DY)
     return vec(0,0)
 
+LIFT=float(os.getenv('LIFT','5'))
+def lift(p,n=''):
+    x,y=(a/1e6 for a in p)
+    if n=='/battery/CHARGE_BAT' and (x,y)==(169.737501,175.2375):return vec(1.5,-3.8)
+    if n.startswith('/battery/'):return vec(0,0)
+    if 136.15<y<174.9 and x<=160.9:return vec(0,-LIFT)
+    if y>=174.9 and x<174:return vec(0,-LIFT)
+    return vec(0,0)
 def find_path(b,a,c,layer,code,width):
     # Two/three straight trace legs in the probe fanout; reject foreign
     # drill/land envelopes and solid track artwork, then run native DRC.
@@ -53,7 +61,7 @@ def run(src,dst):
     b=k.LoadBoard(str(src));codes={p.GetNetname():p.GetNetCode() for p in b.GetPads()}
     for f in b.GetFootprints():
         if f.GetReference()=='J201':f.Rotate(f.GetPosition(),k.EDA_ANGLE(90,k.DEGREES_T))
-        f.Move(delta(f.GetPosition()))
+        p=f.GetPosition();f.Move(delta(p)+lift(p))
     tracks=list(b.GetTracks())
     for t in tracks:
         a,c=t.GetStart(),t.GetEnd();n=t.GetNetname()
@@ -61,7 +69,7 @@ def run(src,dst):
             b.Remove(t);t.thisown=False;continue
         if t.GetLayer()==k.In2_Cu and a.x>222e6 and max(a.y,c.y)<161e6 and (n in ('GND','/battery/TS_BMS') or n=='/battery/RAW_NEG' and max(a.x,c.x)<236e6):
             b.Remove(t);t.thisown=False;continue
-        a,c=t.GetStart(),t.GetEnd();d,e=delta(a),delta(c)
+        a,c=t.GetStart(),t.GetEnd();d,e=delta(a)+lift(a,n),delta(c)+lift(c,n)
         if d==e:t.Move(d)
         else:
             assert t.GetClass()=='PCB_TRACK';t.SetStart(a+d);t.SetEnd(c+e)
@@ -73,18 +81,30 @@ def run(src,dst):
         pts=[a,c] if layer==k.F_Cu else find_path(b,a,c,layer,codes[net],width)
         for i,(p,q) in enumerate(zip(pts,pts[1:])):
             t=k.PCB_TRACK(b);t.SetLayer(layer);t.SetNetCode(codes[net]);t.SetWidth(width);t.SetStart(p);t.SetEnd(q);t.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,f'densify:{layer}:{net}:{i}'))));b.Add(t)
+    reprobe={'55d77a6b-2c42-57ab-ae74-99653874cb63','d11aa470-42c0-50a8-9b85-136332629f02','23cb9818-10e0-5230-b507-4d073e7e60d7','20773f32-58f0-53c7-a46d-0f884a97110c','4531df2d-13ea-52e6-b6bd-c0f1357329a6'}
+    for t in tracks:
+        key=t.m_Uuid.AsString()
+        if key not in reprobe:continue
+        a,c=(k.VECTOR2I(*p) for p in (t.GetStart(),t.GetEnd()))
+        bends={'4531':[(171,150.8)],'55d7':[(170,147)],'d11a':[(123,145),(114.672,156)],'23cb':[(145.4,129.262),(139,130.4),(136,132.0)],'2077':[(145.4,130.142),(140,131.1)]}
+        pts=[a,*[vec(*p) for p in bends[key[:4]]],c];t.SetEnd(pts[1]);
+        for i,(p,q) in enumerate(zip(pts[1:],pts[2:])):
+            u=t.Duplicate();u.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,f'densify:{key}:{i}'))));u.SetStart(p);u.SetEnd(q);b.Add(u)
     for s in b.GetDrawings():
         if s.GetLayer()==k.Edge_Cuts:
             a,c=s.GetStart(),s.GetEnd()
             def edge(p):
                 x,y=(v/1e6 for v in p)
-                return vec(263+DX if x==263 else x,130+min(0,DY) if x>=208.5 and y==130 else y)
+                return vec(263+DX if x==263 else x,213.5-LIFT if y==213.5 else 206.35 if y==207.35 else 130+min(0,DY) if x>=208.5 and y==130 else y)
             s.SetStart(edge(a));s.SetEnd(edge(c))
         else:
-            s.Move(delta(s.GetPosition()))
+            p=s.GetPosition();s.Move(delta(p)+lift(p))
             if s.GetClass()=='PCB_TEXT' and s.GetText().startswith('J401 CHG'):s.Move(vec(-1,-.8))
     for z in b.Zones():
         poly=z.Outline();assert poly.OutlineCount()==1
+        bb=z.GetBoundingBox()
+        if bb.GetLeft()<174e6 and bb.GetTop()>135.1e6 and bb.GetRight()<175e6:
+            z.Move(vec(0,-LIFT));continue
         for i,p in enumerate(list(poly.COutline(0).CPoints())):
             if p.x>=260e6:poly.SetVertex(i,p+vec(DX,min(0,DY) if p.y<=130e6 else 0))
     b.BuildConnectivity();k.ZONE_FILLER(b).Fill(b.Zones());assert k.SaveBoard(str(dst),b)

@@ -1,0 +1,677 @@
+kind,net,id,width,length,top_land,bottom_land,shop_class,x_mm,y_mm_y_up,tool_x1,tool_y1,tool_x2,tool_y2
+via,GND,89081bb9-bad5-4eb8-83e1-99dceb45d3ed,0.3,0.3,,"D902,2,A_2",resin fill + planar Cu cap BOTH faces,116.6,-185.0,116.6,-185.0,116.6,-185.0
+PTH,GND,J800.1,0.85,0.85,,,OPEN solderable component hole,117.0,-164.5,117.0,-164.5,117.0,-164.5
+PTH,SERVO_12V_SW,J800.2,0.85,0.85,,,OPEN solderable component hole,117.0,-162.0,117.0,-162.0,117.0,-162.0
+PTH,/servo/SERVO_DATA,J800.3,0.85,0.85,,,OPEN solderable component hole,117.0,-159.5,117.0,-159.5,117.0,-159.5
+PTH,GND,C911.2,1.0,1.0,,,OPEN solderable component hole,118.0,-176.0,118.0,-176.0,118.0,-176.0
+via,GND,f7ab5efd-4bec-4939-927a-6795225f4724,0.3,0.3,,,ordinary tented via; no paste,121.1,-160.3,121.1,-160.3,121.1,-160.3
+via,+3V3,49e945fc-96a8-5bc5-b182-8ae870920abd,0.3,0.3,,"TP907,1,JOIN_1",resin fill + planar Cu cap BOTH faces,123.0,-202.5,123.0,-202.5,123.0,-202.5
+via,GPIO23,a2577cf8-d5bd-5211-9716-996827c98530,0.3,0.3,,"TP905,1,JOIN_1",resin fill + planar Cu cap BOTH faces,123.0,-197.5,123.0,-197.5,123.0,-197.5
+via,GPIO22,ac36e263-05c7-54fe-ade9-c4550875c976,0.3,0.3,,"TP906,1,JOIN_1",resin fill + planar Cu cap BOTH faces,123.0,-194.0,123.0,-194.0,123.0,-194.0
+PTH,SERVO_12V_SW,C911.1,1.0,1.0,,,OPEN solderable component hole,123.0,-176.0,123.0,-176.0,123.0,-176.0
+via,GND,3826624e-4e08-43f7-82a3-180432b2c30a,0.22,0.22,,"R7,2,2_2",resin fill + planar Cu cap BOTH faces,123.3385,-118.509,123.338,-118.509,123.338,-118.509
+via,GND,20902791-a0c2-4e13-8e2a-56997be0b4fc,0.22,0.22,,"R6,2,2_2",resin fill + planar Cu cap BOTH faces,123.3385,-115.588,123.338,-115.588,123.338,-115.588
+via,GND,483d9bba-1b66-4dc9-b46f-db4d413b2308,0.305,0.305,,,ordinary tented via; no paste,123.396,-100.654,123.396,-100.654,123.396,-100.654
+via,SERVO_12V_SW,e44e5a39-2f26-4626-9ebd-78e8e3990f0f,0.3,0.3,,"D902,1,K_1",resin fill + planar Cu cap BOTH faces,123.4,-185.0,123.4,-185.0,123.4,-185.0
+PTH,GND,J610.16,0.6,1.5,,,OPEN solderable component hole,123.5155,-121.31,123.965,-121.31,123.066,-121.31
+PTH,GND,J610.15,0.6,1.5,,,OPEN solderable component hole,123.5155,-112.66,123.965,-112.66,123.066,-112.66
+PTH,GND,SW3.4,0.4,0.9,,,OPEN solderable component hole,123.786,-110.118,123.536,-110.118,124.036,-110.118
+PTH,GND,SW3.4,0.4,0.9,,,OPEN solderable component hole,123.786,-105.818,123.536,-105.818,124.036,-105.818
+via,HDMI0_TX1_P,91fe6516-c318-47ec-a925-58f132b88a4d,0.305,0.305,,,ordinary tented via; no paste,124.4655,-100.497,124.465,-100.497,124.465,-100.497
+via,HDMI0_TX1_N,bfb0b4d2-bce8-40a9-b946-727baea6c7bc,0.305,0.305,,,ordinary tented via; no paste,124.4655,-99.589,124.465,-99.589,124.465,-99.589
+via,GND,b2bcc13d-06da-4aa3-937d-0f1a51a92e17,0.305,0.305,,,ordinary tented via; no paste,124.5055,-98.4605,124.505,-98.46,124.505,-98.46
+via,HDMI0_CLK_P,5572eb26-bfa2-4d9b-a4e5-5405477be542,0.305,0.305,,,ordinary tented via; no paste,125.13,-98.932,125.13,-98.932,125.13,-98.932
+via,HDMI0_CLK_N,c0839e09-c84c-44a3-91b6-a497f6dab538,0.305,0.305,,,ordinary tented via; no paste,125.13,-98.024,125.13,-98.024,125.13,-98.024
+via,HDMI0_SDA,8a1f92fb-e978-4da3-8f43-970b76a8bc97,0.305,0.305,,,ordinary tented via; no paste,125.362,-97.173,125.362,-97.173,125.362,-97.173
+via,S_COMP,b43b18d3-48ed-4c23-a814-bbac06933c02,0.3,0.3,"R516,1,1_1",,resin fill + planar Cu cap BOTH faces,125.5,-145.51,125.5,-145.51,125.5,-145.51
+via,GND,2e87b77d-4189-464c-a1d5-165f2611b05d,0.305,0.305,,,ordinary tented via; no paste,125.5575,-100.685,125.557,-100.685,125.557,-100.685
+via,GND,b57c269d-a302-414c-8f39-0406244ad886,0.305,0.305,,,ordinary tented via; no paste,125.574,-102.0175,125.574,-102.017,125.574,-102.017
+NPTH,,MODULE1.,2.7,2.7,,,NO plating / NO fill,125.616,-124.966,125.616,-124.966,125.616,-124.966
+NPTH,,MODULE1.,2.7,2.7,,,NO plating / NO fill,125.616,-91.966,125.616,-91.966,125.616,-91.966
+via,GND,e17e834c-ea93-40b6-98e1-f7670e8c760b,0.305,0.305,,,ordinary tented via; no paste,125.997,-96.2875,125.997,-96.287,125.997,-96.287
+via,GND,cb2636ef-3e31-4e7a-a459-66568a3a99f8,0.305,0.305,,,ordinary tented via; no paste,126.029,-99.161,126.029,-99.161,126.029,-99.161
+via,GND,be0719c4-b31f-4295-a9e6-1b891a1cd521,0.305,0.305,,,ordinary tented via; no paste,126.043,-97.8005,126.043,-97.8,126.043,-97.8
+via,G9_EN12,084233a8-6780-41a9-91f2-7edaafb4ddd4,0.3,0.3,,"Q904,3,D_3",resin fill + planar Cu cap BOTH faces,126.3125,-189.75,126.312,-189.75,126.312,-189.75
+via,Net-(J610-CC2),ea4231bb-93a5-42ad-9d08-d8b4616e427d,0.305,0.305,,,ordinary tented via; no paste,126.378,-118.128,126.378,-118.128,126.378,-118.128
+via,S_VCC,9ae9868f-abe9-4a6e-897a-4f4fc82f1242,0.3,0.3,"U510,18,VCC_18",,resin fill + planar Cu cap BOTH faces,126.6349,-149.8531,126.635,-149.853,126.635,-149.853
+via,GND,e91820e2-e484-428f-8cfe-956a9d94b352,0.305,0.305,,,ordinary tented via; no paste,127.013,-103.523,127.013,-103.523,127.013,-103.523
+via,GND,7e9ef22e-45f8-4be8-8bdd-f15e2fa1bce2,0.3,0.3,,"R921,2,2_2",resin fill + planar Cu cap BOTH faces,127.0375,-180.35,127.037,-180.35,127.037,-180.35
+NPTH,,J610.,0.65,0.65,,,NO plating / NO fill,127.2155,-119.875,127.215,-119.875,127.215,-119.875
+NPTH,,J610.,0.65,0.65,,,NO plating / NO fill,127.2155,-114.095,127.215,-114.095,127.215,-114.095
+via,Net-(J610-CC1),c83c9023-4470-454a-9c00-89a1f780b029,0.305,0.305,,,ordinary tented via; no paste,127.267,-115.619,127.267,-115.619,127.267,-115.619
+via,PWR_BUTTON,7d01de12-d510-4aee-aefe-a5d129e22bc4,0.305,0.305,,,ordinary tented via; no paste,127.297,-109.238,127.297,-109.238,127.297,-109.238
+via,SERVO_12V_SW,82136618-075d-4c63-b06a-a03322cfbc88,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,127.65,-176.65,127.65,-176.65,127.65,-176.65
+via,SERVO_12V_SW,f2b6ec16-930d-4e2c-b58e-77b27f6c4bd0,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,127.65,-176.0,127.65,-176.0,127.65,-176.0
+via,SERVO_12V_SW,c808bcbb-a9f7-4435-9b86-269142cad303,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,127.65,-175.35,127.65,-175.35,127.65,-175.35
+PTH,GND,J610.14,0.6,1.8,,,OPEN solderable component hole,127.7155,-121.31,128.315,-121.31,127.115,-121.31
+PTH,GND,J610.13,0.6,1.8,,,OPEN solderable component hole,127.7155,-112.66,128.315,-112.66,127.115,-112.66
+via,S_VCC,5ffe79db-3ecb-4e66-9fe3-c0f116163fff,0.3,0.3,,,ordinary tented via; no paste,127.75,-154.931,127.75,-154.931,127.75,-154.931
+via,G9_CORE_OFF,c7514f08-d9be-455f-b5cb-19d6571a2be2,0.3,0.3,,"Q904,1,G_1",resin fill + planar Cu cap BOTH faces,128.1875,-188.8,128.188,-188.8,128.188,-188.8
+via,S_VCC,c66bba7e-a5da-4cc9-8987-7c150258aa41,0.3,0.3,"C518,1,1_1",,resin fill + planar Cu cap BOTH faces,128.2,-146.425,128.2,-146.425,128.2,-146.425
+via,GND,6fc3522f-9b6b-4360-a8b2-2ce033afceb4,0.3,0.3,"C518,2,2_2",,resin fill + planar Cu cap BOTH faces,128.2,-145.215,128.2,-145.215,128.2,-145.215
+via,GND,bc4be2a9-2e5c-4bc0-8ce8-de61c94207a8,0.3,0.3,"C518,2,2_2",,resin fill + planar Cu cap BOTH faces,128.2,-144.535,128.2,-144.535,128.2,-144.535
+via,SERVO_12V_SW,69b7e898-6292-4759-833a-3f3c5f53187e,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.3,-176.65,128.3,-176.65,128.3,-176.65
+via,SERVO_12V_SW,f2c66cd1-d902-4971-b4ed-2e053cc83e93,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.3,-176.0,128.3,-176.0,128.3,-176.0
+via,SERVO_12V_SW,206213aa-c0d8-4041-8cb8-e90fd231c60c,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.3,-175.35,128.3,-175.35,128.3,-175.35
+via,S_COMP,d0db2b60-99bd-450f-b569-9a85dca5f886,0.3,0.3,,,ordinary tented via; no paste,128.7678,-148.3175,128.768,-148.317,128.768,-148.317
+via,SERVO_12V_SW,7ef907c7-7140-4419-a7ee-4150d8d14701,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.95,-176.65,128.95,-176.65,128.95,-176.65
+via,SERVO_12V_SW,ef63c83c-2261-49cf-9a83-f63c52a3437c,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.95,-176.0,128.95,-176.0,128.95,-176.0
+via,SERVO_12V_SW,08b495b1-7d33-49c9-8cbc-c434b5f629fd,0.3,0.3,,"TP904,1,JOIN_1",resin fill + planar Cu cap BOTH faces,128.95,-175.35,128.95,-175.35,128.95,-175.35
+via,S_FB,e532f26e-be02-4145-b916-49d8c78d4f22,0.3,0.3,"U510,14,FB_14",,resin fill + planar Cu cap BOTH faces,128.9666,-149.3834,128.967,-149.383,128.967,-149.383
+via,+PACK_RUN,41218ec9-2324-4678-ae24-ccfabbdaac7b,0.3,0.3,"C511,1,1_1",,resin fill + planar Cu cap BOTH faces,129.025,-159.84,129.025,-159.84,129.025,-159.84
+via,+PACK_RUN,73a55359-523b-473f-a4ad-d763f2f8c568,0.3,0.3,"C511,1,1_1",,resin fill + planar Cu cap BOTH faces,129.025,-159.16,129.025,-159.16,129.025,-159.16
+via,+PACK_RUN,9bb5b499-978a-471a-96bc-0a2efe366995,0.3,0.3,"C512,1,1_1",,resin fill + planar Cu cap BOTH faces,129.025,-157.29,129.025,-157.29,129.025,-157.29
+via,+PACK_RUN,3c4a4710-dd38-44f8-baf3-f6dfb21f06cc,0.3,0.3,"C512,1,1_1",,resin fill + planar Cu cap BOTH faces,129.025,-156.61,129.025,-156.61,129.025,-156.61
+via,S_ISN,b036a765-a139-4031-95c6-677c7323c097,0.3,0.3,,,ordinary tented via; no paste,129.6616,-149.6734,129.662,-149.673,129.662,-149.673
+via,LED_NPWR,485ba04e-5865-43d7-a6b5-c0e65248cdba,0.305,0.305,,,ordinary tented via; no paste,129.68,-102.38,129.68,-102.38,129.68,-102.38
+via,GND,af6429eb-991b-4c3a-914b-c7430e0ca10a,0.305,0.305,,,ordinary tented via; no paste,129.68,-99.636,129.68,-99.636,129.68,-99.636
+via,S_ISP,7967afc9-024a-4a2c-8075-f032212bc116,0.3,0.3,,,ordinary tented via; no paste,129.847,-148.3591,129.847,-148.359,129.847,-148.359
+via,G9_EN12,5bc36e7f-d8c6-4c57-9df1-84a09bc1b926,0.3,0.3,,"Q903,3,D_3",resin fill + planar Cu cap BOTH faces,130.0625,-186.0,130.062,-186.0,130.062,-186.0
+via,S_FSW,eb88ac74-1002-43b0-aa36-decbe8058e7e,0.3,0.3,,,ordinary tented via; no paste,130.2449,-153.7297,130.245,-153.73,130.245,-153.73
+via,GND,8788b35e-7a9b-4f6b-83c8-32bd3a0487fc,0.3,0.3,,,ordinary tented via; no paste,130.3,-152.0,130.3,-152.0,130.3,-152.0
+via,S_PRE,2450a1f6-ec50-4616-b226-ce2f1f8f28b1,0.3,0.3,"C524,1,1_1",,resin fill + planar Cu cap BOTH faces,130.525,-142.94,130.525,-142.94,130.525,-142.94
+via,S_PRE,972033ff-cfc8-4283-bc67-33893f1846c5,0.3,0.3,"C524,1,1_1",,resin fill + planar Cu cap BOTH faces,130.525,-142.26,130.525,-142.26,130.525,-142.26
+via,GND,2882ad6c-845d-4cbf-ae52-e2dcbcd9199e,0.305,0.305,,,ordinary tented via; no paste,130.532,-90.675,130.532,-90.675,130.532,-90.675
+via,GND,4fc16eba-94bf-4a95-9411-ac56c07a68aa,0.305,0.305,,,ordinary tented via; no paste,130.696,-116.985,130.696,-116.985,130.696,-116.985
+via,HDMI0_TX0_P,21e274ba-d8f8-48b6-b871-ed803a560aa8,0.305,0.305,,,ordinary tented via; no paste,130.696,-98.958,130.696,-98.958,130.696,-98.958
+via,HDMI0_TX0_N,ef560c7c-5e98-4623-8030-965fd7aecb3a,0.305,0.305,,,ordinary tented via; no paste,130.696,-98.189,130.696,-98.189,130.696,-98.189
+via,+PACK_RUN,072ae689-c0a2-4d93-ba9f-be7836fc8b28,0.3,0.3,"C513,1,1_1",,resin fill + planar Cu cap BOTH faces,130.875,-154.9,130.875,-154.9,130.875,-154.9
+via,GND,c50754ed-b94f-4d45-8665-c226dc4d0f28,0.305,0.305,,"J104,6,VSS_6",resin fill + planar Cu cap BOTH faces,131.0325,-109.11,131.032,-109.11,131.032,-109.11
+via,GND,3289b1b7-71a7-4526-930c-0a1f4de6138d,0.3,0.3,"C514,2,2_2",,resin fill + planar Cu cap BOTH faces,131.05,-152.0,131.05,-152.0,131.05,-152.0
+via,GND,44f6d936-2f45-4d01-bf7f-fef88d0e93b0,0.305,0.305,,,ordinary tented via; no paste,131.173,-99.636,131.173,-99.636,131.173,-99.636
+via,GND,3cad9655-d763-462d-92e2-d24678b425c6,0.305,0.305,,,ordinary tented via; no paste,131.173,-97.554,131.173,-97.554,131.173,-97.554
+via,S_PRE,19705059-93cb-45ac-b923-65349c3a40f5,0.3,0.3,"C523,1,1_1",,resin fill + planar Cu cap BOTH faces,131.275,-145.49,131.275,-145.49,131.275,-145.49
+via,S_PRE,d18c169b-f91b-48ab-a788-682efdf356cf,0.3,0.3,"C523,1,1_1",,resin fill + planar Cu cap BOTH faces,131.275,-144.81,131.275,-144.81,131.275,-144.81
+via,GND,2ae5489a-9431-4e5c-a024-d4d76f552592,0.305,0.305,,,ordinary tented via; no paste,131.601,-118.128,131.601,-118.128,131.601,-118.128
+via,GND,14d99393-d43a-4c5b-a8c6-26ce7bff8266,0.3,0.3,,,ordinary tented via; no paste,131.6925,-171.7812,131.692,-171.781,131.692,-171.781
+via,SD_PWR,4f2e96e0-8da4-47bf-840c-a488803bf307,0.305,0.305,,,ordinary tented via; no paste,131.839,-106.571,131.839,-106.571,131.839,-106.571
+via,SD_CMD,d8d86266-2ca0-42ef-9630-4a5d6e0c50f5,0.305,0.305,,,ordinary tented via; no paste,131.839,-105.809,131.839,-105.809,131.839,-105.809
+via,GND,dcfd53bb-5cc4-4e91-a18b-3b77de7c7e15,0.305,0.305,,,ordinary tented via; no paste,131.839,-104.158,131.839,-104.158,131.839,-104.158
+via,GND,8c2448d5-861b-487b-b257-dbd829ff94c4,0.305,0.305,,,ordinary tented via; no paste,131.855,-115.907,131.855,-115.907,131.855,-115.907
+via,GND,f4eb6e58-f982-4597-a57e-72a78dc6a816,0.305,0.305,,,ordinary tented via; no paste,131.9205,-107.46,131.921,-107.46,131.921,-107.46
+via,GND,3231a908-c056-47b3-85d6-0f53326a8db5,0.3,0.3,,"Q903,2,S_2",resin fill + planar Cu cap BOTH faces,131.9375,-186.95,131.938,-186.95,131.938,-186.95
+via,G9_SHED,be167c23-b4a2-4823-84f6-f58c22f3139d,0.3,0.3,,"Q903,1,G_1",resin fill + planar Cu cap BOTH faces,131.9375,-185.05,131.938,-185.05,131.938,-185.05
+via,GND,347d170e-bdb6-4260-b31b-512b34c28cc2,0.3,0.3,"C511,2,2_2",,resin fill + planar Cu cap BOTH faces,131.975,-159.84,131.975,-159.84,131.975,-159.84
+via,GND,25ae3e44-3f5c-421f-a7c3-c9af96ac958a,0.3,0.3,"C511,2,2_2",,resin fill + planar Cu cap BOTH faces,131.975,-159.16,131.975,-159.16,131.975,-159.16
+via,GND,be5ac7f7-a3c5-43ba-81f9-eeb9224a8079,0.25,0.25,,,ordinary tented via; no paste,131.98,-176.52,131.98,-176.52,131.98,-176.52
+via,G9_ILM,ba7c764c-3611-41dd-b960-d1c6d70acb15,0.3,0.3,,,ordinary tented via; no paste,132.25,-175.775,132.25,-175.775,132.25,-175.775
+via,GND,4247f337-51a8-4c86-9af4-0bf96c4e9824,0.305,0.305,,,ordinary tented via; no paste,132.347,-110.7605,132.347,-110.76,132.347,-110.76
+via,SERVO_12V_SW,ad0e1fdb-7150-416e-ad81-fc8ed30241ef,0.3,0.3,,,ordinary tented via; no paste,132.45,-178.0,132.45,-178.0,132.45,-178.0
+via,SERVO_12V_SW,b5ebf2ab-1900-44de-a73c-517be82f98fd,0.3,0.3,,,ordinary tented via; no paste,132.45,-174.0,132.45,-174.0,132.45,-174.0
+PTH,G9_ARM,SW900.2,1.0,1.0,,,OPEN solderable component hole,132.5,-203.5,132.5,-203.5,132.5,-203.5
+PTH,G9_AON5,SW900.1,1.0,1.0,,,OPEN solderable component hole,132.5,-199.0,132.5,-199.0,132.5,-199.0
+via,G9_SLEW,49507fd6-baaa-47e5-9d75-96f22ea83dcb,0.3,0.3,,,ordinary tented via; no paste,132.7928,-177.1234,132.793,-177.123,132.793,-177.123
+via,G9_OCT,23d91074-8529-4f04-acad-df9f69edf786,0.3,0.3,,"U905,10,ITIMER_10",resin fill + planar Cu cap BOTH faces,133.1321,-175.125,133.132,-175.125,133.132,-175.125
+via,SD_CMD,4372d9a6-4bb0-4bb2-a4be-a57e0a6cae5f,0.305,0.305,,,ordinary tented via; no paste,133.236,-105.809,133.236,-105.809,133.236,-105.809
+via,G9_OCT,4990cfb0-7c60-40d7-b593-6ff20572bf6a,0.3,0.3,,"C908,1,1_1",resin fill + planar Cu cap BOTH faces,133.475,-171.8,133.475,-171.8,133.475,-171.8
+via,GND,a47ad85e-b7db-49c6-bef6-d7ee3cef8ab4,0.3,0.3,"C524,2,2_2",,resin fill + planar Cu cap BOTH faces,133.475,-142.94,133.475,-142.94,133.475,-142.94
+via,GND,892f2ddb-7b51-4156-942a-7ed4087ef45f,0.3,0.3,"C524,2,2_2",,resin fill + planar Cu cap BOTH faces,133.475,-142.26,133.475,-142.26,133.475,-142.26
+via,+5V,ef78b501-dd55-44ca-ad1a-787eb013e149,0.305,0.305,,,ordinary tented via; no paste,133.933,-91.053,133.933,-91.053,133.933,-91.053
+via,S_FSW,1ef25e43-7dbb-4e35-8d5d-0171b54ed68a,0.3,0.3,"R517,1,1_1",,resin fill + planar Cu cap BOTH faces,133.95,-156.51,133.95,-156.51,133.95,-156.51
+via,GND,077a482a-b617-454a-bfa5-9eec660a887d,0.305,0.305,,,ordinary tented via; no paste,134.029,-93.263,134.029,-93.263,134.029,-93.263
+via,GND,fb19bdd1-ec5c-41b7-b032-7835d114aba5,0.305,0.305,,,ordinary tented via; no paste,134.388,-105.809,134.388,-105.809,134.388,-105.809
+via,GND,da16ac29-f90d-47a1-b8bc-491ea5485145,0.3,0.3,,"C907,2,2_2",resin fill + planar Cu cap BOTH faces,134.975,-179.5,134.975,-179.5,134.975,-179.5
+via,SD_PWR,5b973381-f567-409c-81ea-fcdc10b54e0e,0.305,0.305,,,ordinary tented via; no paste,135.014,-106.571,135.014,-106.571,135.014,-106.571
+via,S_ISN,764a4658-1721-43c1-92a6-839d26a97943,0.3,0.3,"C528,2,2_2",,resin fill + planar Cu cap BOTH faces,135.32,-147.3,135.32,-147.3,135.32,-147.3
+via,GND,3444b97e-2499-4cd3-a483-99eed416d1d7,0.3,0.3,,,ordinary tented via; no paste,135.3995,-197.8152,135.399,-197.815,135.399,-197.815
+via,GND,ed1d5178-98d1-4b80-8a6f-38aa595a3765,0.25,0.25,,,ordinary tented via; no paste,135.4,-176.8,135.4,-176.8,135.4,-176.8
+via,G9_ARM,9e54afd4-66fe-4ad4-b390-90cd2741cc09,0.3,0.3,,"U903,11,2CLK_11",resin fill + planar Cu cap BOTH faces,135.4088,-189.9988,135.409,-189.999,135.409,-189.999
+via,G9_WARN_OK,b088ca72-bd92-4c88-ab01-6294c994a441,0.3,0.3,,"U903,13,2CLR#_13",resin fill + planar Cu cap BOTH faces,135.4479,-188.7,135.448,-188.7,135.448,-188.7
+via,G9_EN12,243ac17e-cf99-4c1c-b24a-6be81962c124,0.3,0.3,,,ordinary tented via; no paste,135.4483,-175.2064,135.448,-175.206,135.448,-175.206
+via,+12V_SERVO,50638c44-14a5-4f4c-bb2e-c1223401ec29,0.3,0.3,,,ordinary tented via; no paste,135.55,-178.0,135.55,-178.0,135.55,-178.0
+via,+12V_SERVO,57d13ed7-4b3d-4253-80a8-4f6d070de3e3,0.3,0.3,,,ordinary tented via; no paste,135.55,-174.0,135.55,-174.0,135.55,-174.0
+via,+PACK_RUN,bf130e0e-6384-47eb-adfc-ba86b8c85b7d,0.3,0.3,"TP510,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,135.95,-165.55,135.95,-165.55,135.95,-165.55
+via,+PACK_RUN,9dcdb2e3-a062-4499-b68f-4d7998f58ce5,0.3,0.3,"TP510,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,135.95,-164.45,135.95,-164.45,135.95,-164.45
+via,G9_OV12,5c0a0db5-5618-4775-80ec-8e100ca9982d,0.3,0.3,,,ordinary tented via; no paste,135.9684,-175.775,135.968,-175.775,135.968,-175.775
+via,S_PRE,823867b6-a106-45c1-9d15-74615d659393,0.3,0.3,"R510,1,1_1",,resin fill + planar Cu cap BOTH faces,136.0,-142.0025,136.0,-142.002,136.0,-142.002
+via,S_PRE,4c25e4b6-25fd-4f32-b126-a368078ebdd3,0.3,0.3,"R510,1,1_1",,resin fill + planar Cu cap BOTH faces,136.0,-141.3225,136.0,-141.322,136.0,-141.322
+via,+12V_SERVO,2e7bc6c7-281f-4f77-a65a-5a74e256c823,0.3,0.3,"R510,2,2_2",,resin fill + planar Cu cap BOTH faces,136.0,-139.0775,136.0,-139.077,136.0,-139.077
+via,+12V_SERVO,91ed1b10-93f9-405a-a687-4760ea7c8ee4,0.3,0.3,"R510,2,2_2",,resin fill + planar Cu cap BOTH faces,136.0,-138.3975,136.0,-138.397,136.0,-138.397
+via,+3V3,a4c772c2-ed72-4901-aceb-e7945addceb7,0.305,0.305,,,ordinary tented via; no paste,136.03,-107.079,136.03,-107.079,136.03,-107.079
+via,G9_SHED,19e43f7e-7759-4005-9672-76218ef49e4d,0.3,0.3,,"U903,8,2Q#_8",resin fill + planar Cu cap BOTH faces,136.1088,-191.9787,136.109,-191.979,136.109,-191.979
+via,GND,369ff846-bfff-4ddb-a9f6-dc863b231de2,0.305,0.305,,,ordinary tented via; no paste,136.157,-113.645,136.157,-113.645,136.157,-113.645
+via,S_ISP,362f7880-4768-4dec-936d-e20da57b0f02,0.3,0.3,"C528,1,1_1",,resin fill + planar Cu cap BOTH faces,136.28,-147.3,136.28,-147.3,136.28,-147.3
+via,GND,5160669c-b804-4129-9121-0f56f467b70f,0.305,0.305,,,ordinary tented via; no paste,136.2825,-98.6955,136.282,-98.695,136.282,-98.695
+via,GND,84e7b5c1-2a32-433d-b24a-9aec0df7c271,0.305,0.305,,,ordinary tented via; no paste,136.461,-89.681,136.461,-89.681,136.461,-89.681
+via,G9_SLEW,088a01d8-80e5-43c9-83ef-9a1c5d4f9882,0.3,0.3,,"C907,1,1_1",resin fill + planar Cu cap BOTH faces,136.525,-179.5,136.525,-179.5,136.525,-179.5
+via,HDMI0_SCL,2e15ae5e-ca5f-4df3-9794-dc9cf7a76bc6,0.305,0.305,,,ordinary tented via; no paste,136.538,-90.823,136.538,-90.823,136.538,-90.823
+via,G9_ILM,3c607bcf-cffb-4233-82c9-dd2672a470ed,0.3,0.3,,"R918,1,1_1",resin fill + planar Cu cap BOTH faces,136.575,-181.35,136.575,-181.35,136.575,-181.35
+via,G9_AON5,4336475f-5375-48b4-ba99-b61727bb051d,0.3,0.3,,"U903,10,2PRE#_10",resin fill + planar Cu cap BOTH faces,136.839,-190.65,136.839,-190.65,136.839,-190.65
+via,GND,60c71f27-76f2-462c-b7cb-eb9b4b69d1c7,0.305,0.305,,"J104,12,12_12",resin fill + planar Cu cap BOTH faces,137.046,-103.031,137.046,-103.031,137.046,-103.031
+via,+PACK_RUN,ac7ee852-9d8a-4bd3-a66a-8f955add9080,0.3,0.3,"TP510,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,137.05,-165.55,137.05,-165.55,137.05,-165.55
+via,+PACK_RUN,7274257d-1aca-4961-9920-f5d6a22ae5e8,0.3,0.3,"TP510,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,137.05,-164.45,137.05,-164.45,137.05,-164.45
+via,HDMI0_SDA,9d921f12-3cd5-4707-900e-2d686b2b4621,0.305,0.305,,,ordinary tented via; no paste,137.173,-93.744,137.173,-93.744,137.173,-93.744
+via,+12V_SERVO,5d8bd953-9d18-4bf2-9923-0a9aa4ed924f,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,137.35,-176.65,137.35,-176.65,137.35,-176.65
+via,+12V_SERVO,6fa95f90-73e2-4817-9bc6-385586a39318,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,137.35,-176.0,137.35,-176.0,137.35,-176.0
+via,+12V_SERVO,ebba3d36-c67c-4715-815b-11d74d41d8aa,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,137.35,-175.35,137.35,-175.35,137.35,-175.35
+via,GND,d396a2a2-6b3e-4ae3-9521-8e8ba75bfd1d,0.3,0.3,"TP511,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,137.45,-159.55,137.45,-159.55,137.45,-159.55
+via,GND,f0d7354e-16b5-43f9-bf91-0781d56a590a,0.3,0.3,"TP511,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,137.45,-158.45,137.45,-158.45,137.45,-158.45
+via,GND,8c6fd088-9089-40a0-aca5-96a2ad389147,0.305,0.305,,,ordinary tented via; no paste,137.625,-94.3695,137.625,-94.37,137.625,-94.37
+via,+12V_SERVO,7fd8409f-ed92-45a3-bd16-a66cf3a0256e,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.0,-176.65,138.0,-176.65,138.0,-176.65
+via,+12V_SERVO,54276955-859b-4e13-b400-509c59e4f882,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.0,-176.0,138.0,-176.0,138.0,-176.0
+via,+12V_SERVO,40041376-b22c-4e4d-bd7a-de45159b27bf,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.0,-175.35,138.0,-175.35,138.0,-175.35
+via,S_FB,22e4ff50-7090-4662-bd3c-5e2b06458bb3,0.3,0.3,"R514,1,1_1",,resin fill + planar Cu cap BOTH faces,138.0,-149.81,138.0,-149.81,138.0,-149.81
+via,GND,ad270438-096b-4188-bc2b-e7dde179921c,0.3,0.3,"R514,2,2_2",,resin fill + planar Cu cap BOTH faces,138.0,-148.79,138.0,-148.79,138.0,-148.79
+via,GND,862fe37a-cdf7-4ab9-97d0-85a38ac071a6,0.22,0.22,"TP554,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.14,-78.0,138.14,-78.0,138.14,-78.0
+via,G9_OV12,cb1c59f2-55a5-4e98-a842-21e60dbd0902,0.3,0.3,,"R919,2,2_2",resin fill + planar Cu cap BOTH faces,138.175,-179.0,138.175,-179.0,138.175,-179.0
+via,GND,ff4ec18b-66e8-4a88-a5cb-46622aaa92ff,0.3,0.3,,"C904,2,2_2",resin fill + planar Cu cap BOTH faces,138.225,-186.25,138.225,-186.25,138.225,-186.25
+via,LED_NPWR,98f02742-ecea-4faf-97f0-809d51feeaf5,0.305,0.305,,,ordinary tented via; no paste,138.2545,-125.3055,138.255,-125.305,138.255,-125.305
+via,GND,97040320-d32a-4260-b0a0-528c7cb0368a,0.3,0.3,"TP511,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.55,-159.55,138.55,-159.55,138.55,-159.55
+via,GND,f800ab58-bf2b-439f-8955-3e516c6498c9,0.3,0.3,"TP511,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.55,-158.45,138.55,-158.45,138.55,-158.45
+via,+12V_SERVO,cfeb60d6-ef0b-4b44-ae9b-a6d3028dcffb,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.65,-176.65,138.65,-176.65,138.65,-176.65
+via,+12V_SERVO,708911c0-f2a1-4594-ae5c-ecc009394024,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.65,-176.0,138.65,-176.0,138.65,-176.0
+via,+12V_SERVO,7da51f9f-6285-4454-9448-4eb6aeb04aa7,0.3,0.3,,"TP903,1,JOIN_1",resin fill + planar Cu cap BOTH faces,138.65,-175.35,138.65,-175.35,138.65,-175.35
+via,+5V,1931ce1c-5441-4900-b0fe-291e43f65184,0.22,0.22,"TP553,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.84,-71.5,138.84,-71.5,138.84,-71.5
+via,S_ISP,adf04f9e-965b-451d-8846-be1e4ca2e72b,0.3,0.3,"R511,2,2_2",,resin fill + planar Cu cap BOTH faces,138.86,-141.6625,138.86,-141.662,138.86,-141.662
+via,S_ISN,29dda9c4-7bab-4ff1-a53d-f784dffb1dd4,0.3,0.3,"R512,2,2_2",,resin fill + planar Cu cap BOTH faces,138.86,-138.7375,138.86,-138.737,138.86,-138.737
+via,GND,65abbcf0-76d3-4bee-92d2-fdb145a4390d,0.22,0.22,"TP554,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.86,-78.0,138.86,-78.0,138.86,-78.0
+via,+12V_SERVO,428c55f6-f3c9-40d4-8bfb-6f45d45e689a,0.3,0.3,"TP512,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.95,-133.95,138.95,-133.95,138.95,-133.95
+via,+12V_SERVO,a22f761f-0f4a-48e8-a8dd-8baed8087329,0.3,0.3,"TP512,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,138.95,-132.85,138.95,-132.85,138.95,-132.85
+PTH,G9_ARM,SW900.2,1.0,1.0,,,OPEN solderable component hole,139.0,-203.5,139.0,-203.5,139.0,-203.5
+PTH,G9_AON5,SW900.1,1.0,1.0,,,OPEN solderable component hole,139.0,-199.0,139.0,-199.0,139.0,-199.0
+via,LED_NPWR,3efda973-b0ed-4d70-837a-4c9cb61a31fb,0.305,0.305,,,ordinary tented via; no paste,139.189,-116.081,139.189,-116.081,139.189,-116.081
+via,NRPIBOOT,def521e9-020d-4a75-a695-b87e79127d85,0.305,0.305,,,ordinary tented via; no paste,139.205,-127.8985,139.205,-127.898,139.205,-127.898
+via,GND,11ea1f3c-5930-4b83-a07b-96c87b3ae659,0.305,0.305,,,ordinary tented via; no paste,139.4975,-98.316,139.498,-98.316,139.498,-98.316
+via,+5V,f59a5ef0-123a-4ca3-b7fb-90b819e10d3f,0.22,0.22,"TP553,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,139.56,-71.5,139.56,-71.5,139.56,-71.5
+via,GND,67795705-9301-4285-bfbe-6c425582af07,0.305,0.305,,,ordinary tented via; no paste,139.689,-105.175,139.689,-105.175,139.689,-105.175
+via,GND,9851f26f-2e98-4985-a379-2804636dcd65,0.305,0.305,,,ordinary tented via; no paste,139.713,-108.095,139.713,-108.095,139.713,-108.095
+via,G9_ARM,6e2e4821-9839-4f8f-b246-44bb6e904f1b,0.3,0.3,,"R914,1,1_1",resin fill + planar Cu cap BOTH faces,139.825,-196.75,139.825,-196.75,139.825,-196.75
+via,GND,92871542-518b-4dcd-a6cb-c309765cea3e,0.305,0.305,,"U7,2,GND_2",resin fill + planar Cu cap BOTH faces,139.9405,-101.974,139.94,-101.974,139.94,-101.974
+via,+5V,a5c52c6e-0c89-469e-8a85-364b70f03108,0.305,0.305,,,ordinary tented via; no paste,139.983,-127.881,139.983,-127.881,139.983,-127.881
+via,+12V_SERVO,8efb5872-36ac-47a2-89dd-9468c04540f0,0.3,0.3,"TP512,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,140.05,-133.95,140.05,-133.95,140.05,-133.95
+via,+12V_SERVO,f5b027b7-e6b1-4321-ba69-a9bb017ff8b3,0.3,0.3,"TP512,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,140.05,-132.85,140.05,-132.85,140.05,-132.85
+via,GND,7698bbfa-faa4-4b10-ac91-319a9401cd1f,0.305,0.305,,,ordinary tented via; no paste,140.221,-91.204,140.221,-91.204,140.221,-91.204
+via,+3V3,2ba9ca3a-46c9-57a8-8900-beb87a961d3b,0.3,0.3,,"CN1,42,42_42;CN1,43,43_43",resin fill + planar Cu cap BOTH faces,140.3165,-123.9455,140.316,-123.945,140.316,-123.945
+via,GND,60a428c0-d37a-4a4b-a345-a70b13ff2586,0.3,0.3,,"TP501,1,JOIN_1",resin fill + planar Cu cap BOTH faces,140.4,-151.6,140.4,-151.6,140.4,-151.6
+via,GND,901efcab-1881-4ac4-91e7-ccb5845af0d8,0.3,0.3,,"TP501,1,JOIN_1",resin fill + planar Cu cap BOTH faces,140.4,-150.4,140.4,-150.4,140.4,-150.4
+via,+3V3,7d79fb1e-e99e-4ed1-af0a-9027e8968a8d,0.305,0.305,,,ordinary tented via; no paste,140.672,-124.939,140.672,-124.939,140.672,-124.939
+via,+5V,4c9d9c4b-4200-4f64-a34e-71979d127d38,0.305,0.305,,,ordinary tented via; no paste,140.742,-127.881,140.742,-127.881,140.742,-127.881
+via,VBUS_EN,2b7ea9a2-be31-4f85-b1ad-6d67c1f31131,0.3,0.3,,,ordinary tented via; no paste,140.7517,-82.0,140.752,-82.0,140.752,-82.0
+via,G9_CORE_OFF,51f4ff64-e035-40e0-b347-bba2b2fd111f,0.3,0.3,,"U903,6,1Q#_6",resin fill + planar Cu cap BOTH faces,141.1376,-191.3,141.138,-191.3,141.138,-191.3
+via,G9_ARM,5fc4dee4-7f91-4d2f-8a4b-ec7ecfc29c75,0.3,0.3,,"U903,3,1CLK_3",resin fill + planar Cu cap BOTH faces,141.1574,-189.35,141.157,-189.35,141.157,-189.35
+via,+3V3,fce0602a-e0c2-4017-9ffd-8d4461a19711,0.305,0.305,,,ordinary tented via; no paste,141.348,-124.812,141.348,-124.812,141.348,-124.812
+via,+5V,13946fda-32f1-446d-a880-aa6bb9b44751,0.305,0.305,,,ordinary tented via; no paste,141.5035,-127.881,141.504,-127.881,141.504,-127.881
+via,GND,a2f3557d-1cac-4926-8cd2-10550396068a,0.3,0.3,,"TP501,1,JOIN_1",resin fill + planar Cu cap BOTH faces,141.6,-151.6,141.6,-151.6,141.6,-151.6
+via,GND,8b06e35e-b3d7-4c03-8be2-01bf8953ae13,0.3,0.3,,"TP501,1,JOIN_1",resin fill + planar Cu cap BOTH faces,141.6,-150.4,141.6,-150.4,141.6,-150.4
+via,GND,a1fa5ab1-d3a8-5396-9fa3-334a63238808,0.3,0.3,,,ordinary tented via; no paste,141.712,-83.34,141.712,-83.34,141.712,-83.34
+via,GND,eaded241-927a-4cb9-b3e1-90707a896b08,0.305,0.305,,,ordinary tented via; no paste,141.745,-90.823,141.745,-90.823,141.745,-90.823
+via,GND,c774c6d2-096c-475d-96c2-e1602d4a0158,0.3,0.3,,"D901,2,A_2",resin fill + planar Cu cap BOTH faces,141.75,-175.0,141.75,-175.0,141.75,-175.0
+via,GND,1cffd457-2bf6-483c-a7bb-90eced12f773,0.305,0.305,,,ordinary tented via; no paste,141.872,-92.093,141.872,-92.093,141.872,-92.093
+via,G9_WARN_OK,ce91978b-8414-497d-837b-73aa512790a0,0.3,0.3,,"R911,2,2_2",resin fill + planar Cu cap BOTH faces,142.175,-185.0,142.175,-185.0,142.175,-185.0
+via,SD_DAT1,8e3ae61d-ecc5-4aa4-b572-222bc87a0a5e,0.305,0.305,,,ordinary tented via; no paste,142.342,-122.954,142.342,-122.954,142.342,-122.954
+via,G9_DELAY,77cc961e-5625-4c81-8942-28bf4e5eac18,0.3,0.3,,"D900,2,A_2",resin fill + planar Cu cap BOTH faces,142.35,-199.0,142.35,-199.0,142.35,-199.0
+via,G9_CORE_ON,aebe47e2-2a09-4e2a-acb3-34de8d8160aa,0.3,0.3,,"R913,2,2_2",resin fill + planar Cu cap BOTH faces,142.425,-195.0,142.425,-195.0,142.425,-195.0
+via,GND,a5ebe260-46fd-5316-a8be-32dc55eed3ec,0.3,0.3,,,ordinary tented via; no paste,142.512,-77.05,142.512,-77.05,142.512,-77.05
+via,GND,795a984c-e785-4485-b448-e55d333cc4ee,0.305,0.305,,,ordinary tented via; no paste,142.5165,-124.7075,142.517,-124.707,142.517,-124.707
+via,G9_CORE_ON,4591d655-219a-4895-8890-29b0dd4e1f3d,0.3,0.3,,"U903,5,1Q_5",resin fill + planar Cu cap BOTH faces,142.5689,-190.65,142.569,-190.65,142.569,-190.65
+via,HDMI0_TX2_N,d0d41ab7-95f5-4408-be81-a95520035d07,0.305,0.305,,,ordinary tented via; no paste,142.675,-91.4705,142.675,-91.471,142.675,-91.471
+via,+3V3,3dec4909-fa4c-4d15-985b-65dc471f6e48,0.305,0.305,,"R12,1,1_1",resin fill + planar Cu cap BOTH faces,142.844,-106.19,142.844,-106.19,142.844,-106.19
+via,GND,27c97f71-ea7c-4a00-848c-e4395d1db747,0.305,0.305,,,ordinary tented via; no paste,142.888,-89.1395,142.888,-89.139,142.888,-89.139
+via,GND,e5d410f7-ee0c-460c-8a56-b0fc5604ce11,0.305,0.305,,,ordinary tented via; no paste,142.9195,-127.881,142.919,-127.881,142.919,-127.881
+via,SD_DAT0,f9194f2d-b455-43bc-9c37-44271ba0ba8e,0.305,0.305,,,ordinary tented via; no paste,143.104,-122.954,143.104,-122.954,143.104,-122.954
+via,GND,a735b51b-5ede-48d5-855f-18918e6f150b,0.305,0.305,,,ordinary tented via; no paste,143.551,-108.086,143.551,-108.086,143.551,-108.086
+via,HDMI0_TX2_P,30afde28-946a-4aa2-a82b-07ed941a3746,0.305,0.305,,,ordinary tented via; no paste,143.583,-91.4705,143.583,-91.471,143.583,-91.471
+via,SD_DAT1,a134bdd4-1173-46eb-be1e-7dfd4f324aec,0.305,0.305,,,ordinary tented via; no paste,143.7165,-127.881,143.716,-127.881,143.716,-127.881
+via,G9_AON5,edd0a5e9-d0fb-443e-a057-3f396199d603,0.3,0.3,,"R911,1,1_1",resin fill + planar Cu cap BOTH faces,143.825,-185.0,143.825,-185.0,143.825,-185.0
+via,SD_CLK,8a46b123-c3fe-4e23-a44b-ee36dbfff5b2,0.305,0.305,,,ordinary tented via; no paste,143.8695,-122.954,143.869,-122.954,143.869,-122.954
+via,GND,41819e84-5585-4db8-a535-77ac1b2c0dc7,0.305,0.305,,,ordinary tented via; no paste,143.922,-126.092,143.922,-126.092,143.922,-126.092
+via,HDMI0_HOTPLUG,64964565-6620-4453-a6bd-1136e6e89b46,0.305,0.305,,,ordinary tented via; no paste,144.3435,-91.2695,144.344,-91.269,144.344,-91.269
+via,SD_DAT0,819b6118-ce57-4bc1-a20c-255ff9aae2a3,0.305,0.305,,,ordinary tented via; no paste,144.5165,-127.881,144.516,-127.881,144.516,-127.881
+via,SD_DAT3,f2e7195c-7140-4a06-b4e0-1b35e2f91135,0.305,0.305,,,ordinary tented via; no paste,144.6315,-122.954,144.631,-122.954,144.631,-122.954
+via,GPIO3,0cb8db19-d8d5-4920-bc2c-0109f0ceb590,0.305,0.305,,,ordinary tented via; no paste,144.793,-106.1355,144.793,-106.135,144.793,-106.135
+via,SD_DAT3,1bb639f6-61eb-46ca-9f3a-e9dc4639d4e0,0.305,0.305,,,ordinary tented via; no paste,144.92,-125.5125,144.92,-125.512,144.92,-125.512
+via,+3V3,ded0eaa4-e5f9-4d4d-97fd-7e6b06d055f6,0.305,0.305,,,ordinary tented via; no paste,145.1105,-112.2225,145.111,-112.222,145.111,-112.222
+via,GND,5b6385a6-4666-458b-b060-9c37611b4d4b,0.305,0.305,,,ordinary tented via; no paste,145.3165,-127.881,145.316,-127.881,145.316,-127.881
+via,G9_DELAY,f0c2282b-f85f-44a3-ae50-d9e776ce3988,0.3,0.3,,"U902,8,3\u2212_8",resin fill + planar Cu cap BOTH faces,145.4123,-187.95,145.412,-187.95,145.412,-187.95
+via,+3V3,3f271ec7-8030-5cd9-be3f-161b36599e43,0.3,0.3,"J103,2",,resin fill + planar Cu cap BOTH faces,145.55,-81.025,145.55,-81.025,145.55,-81.025
+via,GPIO2,871c873b-b812-44e1-afe2-79aeeea92bac,0.305,0.305,,,ordinary tented via; no paste,145.5665,-106.1785,145.566,-106.178,145.566,-106.178
+via,GND,30a26b0e-fa31-445e-9b78-067b55c26547,0.305,0.305,,,ordinary tented via; no paste,145.627,-110.379,145.627,-110.379,145.627,-110.379
+PTH,GND,J530.SH,0.6,1.7,,,OPEN solderable component hole,145.68,-75.105,145.68,-75.655,145.68,-74.555
+PTH,GND,J530.SH,0.6,1.4,,,OPEN solderable component hole,145.68,-70.925,145.68,-71.325,145.68,-70.525
+via,SD_DAT2,429751b0-47bc-411d-902a-e7b42e9574cb,0.305,0.305,,,ordinary tented via; no paste,145.682,-125.419,145.682,-125.419,145.682,-125.419
+via,GPIO2,7ac7a416-5ae4-4f20-ab2b-679962151e32,0.305,0.305,,,ordinary tented via; no paste,145.6905,-123.0705,145.69,-123.07,145.69,-123.07
+via,SD_CLK,40ce4c59-9fb2-4366-9cb5-747530b59020,0.305,0.305,,,ordinary tented via; no paste,145.7165,-126.181,145.716,-126.181,145.716,-126.181
+via,GPIO14,e3324897-077b-50c5-a059-0431cdea26fb,0.3,0.3,,,ordinary tented via; no paste,146.1165,-130.4255,146.117,-130.425,146.117,-130.425
+via,G9_CLEAR,aa550326-db4e-4539-b271-1a586c852a78,0.3,0.3,,"U902,14,OUT3_14",resin fill + planar Cu cap BOTH faces,146.1665,-184.021,146.166,-184.021,146.166,-184.021
+via,G9_WARN_OK,4f0f723c-47a9-47c2-b9b0-d371b414c413,0.3,0.3,,"R909,2,2_2",resin fill + planar Cu cap BOTH faces,146.175,-180.0,146.175,-180.0,146.175,-180.0
+via,GND,c0cd3c9b-3b35-55b7-8d6f-781f54a6ef77,0.3,0.3,,,ordinary tented via; no paste,146.238,-78.35,146.238,-78.35,146.238,-78.35
+via,GND,20c4cf4a-968c-4f52-880c-35bbe7a97d21,0.305,0.305,,,ordinary tented via; no paste,146.2805,-111.932,146.28,-111.932,146.28,-111.932
+via,SD_PWR_ON,8c18d909-712d-4022-846c-2efde9a29b90,0.305,0.305,,,ordinary tented via; no paste,146.4425,-125.3705,146.442,-125.37,146.442,-125.37
+via,GPIO3,99ecbe44-9eb0-461b-876d-c3d8f6d2e056,0.305,0.305,,,ordinary tented via; no paste,146.4515,-123.0275,146.451,-123.027,146.451,-123.027
+via,GND,5e86b886-9f00-4337-8b26-1b5300dfdd2f,0.305,0.305,,,ordinary tented via; no paste,146.5165,-126.181,146.516,-126.181,146.516,-126.181
+via,GND,9b29e323-dbaf-4ef1-87cf-c2ec5735bb82,0.305,0.305,,,ordinary tented via; no paste,146.662,-94.735,146.662,-94.735,146.662,-94.735
+via,G9_SHED,e20c877f-b384-4ecd-928f-92d2a055060b,0.3,0.3,,"R912,1,1_1",resin fill + planar Cu cap BOTH faces,146.825,-191.0,146.825,-191.0,146.825,-191.0
+via,GPIO3,2be82fa9-cb40-5ece-a095-53b2991510cd,0.3,0.3,"J103,4",,resin fill + planar Cu cap BOTH faces,146.8375,-83.3505,146.838,-83.35,146.838,-83.35
+via,GND,c9bd12ac-a52a-46ed-85d1-86fb7519fc28,0.305,0.305,,,ordinary tented via; no paste,146.9015,-124.752,146.901,-124.752,146.901,-124.752
+via,GPIO15,6fa42f19-ad0c-503d-b60d-ad256f6403f8,0.3,0.3,,,ordinary tented via; no paste,146.9165,-129.6255,146.916,-129.625,146.916,-129.625
+via,HDMI0_CEC,5caf1aa4-64aa-42c7-81da-8d915383a834,0.305,0.305,,,ordinary tented via; no paste,146.952,-91.745,146.952,-91.745,146.952,-91.745
+via,USB2_N,9f52f073-51ca-5b9e-909a-2f979ee195b8,0.25,0.25,,,ordinary tented via; no paste,146.98,-103.04,146.98,-103.04,146.98,-103.04
+via,SD_DAT2,f875e8f2-73e0-4ee0-b8b0-759bab90f323,0.305,0.305,,,ordinary tented via; no paste,147.0375,-122.518,147.037,-122.518,147.037,-122.518
+via,GND,0146a2e9-fd27-4c3f-b946-0bfaa5a1f258,0.305,0.305,,,ordinary tented via; no paste,147.0565,-118.7005,147.056,-118.7,147.056,-118.7
+via,Net-(U23-CS),1ae85f9f-6493-45b8-b889-03dae6243c75,0.3,0.3,,,ordinary tented via; no paste,147.079,-109.6065,147.079,-109.606,147.079,-109.606
+via,+3V3,3e569e42-a121-4163-9287-73f348e16654,0.305,0.305,,,ordinary tented via; no paste,147.079,-108.632,147.079,-108.632,147.079,-108.632
+NPTH,,J530.,0.65,0.65,,,NO plating / NO fill,147.11,-74.605,147.11,-74.605,147.11,-74.605
+via,GND,a22f68b3-755a-44c3-a668-9ed261c22fc5,0.305,0.305,,,ordinary tented via; no paste,147.1275,-90.78,147.127,-90.78,147.127,-90.78
+via,G9_REF,e023967f-49b2-4f98-beed-bd4a38bb4e97,0.3,0.3,,,ordinary tented via; no paste,147.2573,-187.0803,147.257,-187.08,147.257,-187.08
+via,GND,317a9de6-f04c-54f7-ab5c-c50abc4eb9e3,0.2,0.2,,,ordinary tented via; no paste,147.29,-102.39,147.29,-102.39,147.29,-102.39
+via,GPIO18,446d85cc-e156-430b-9ffa-a00682bb1985,0.305,0.305,,,ordinary tented via; no paste,147.3165,-126.181,147.316,-126.181,147.316,-126.181
+via,GND,290b20b8-4f42-55d8-b96f-e2cd61b2b9fb,0.2,0.2,,,ordinary tented via; no paste,147.35,-104.79,147.35,-104.79,147.35,-104.79
+via,P0_CC2,04b1e3f7-29e1-48f5-ada1-4dbefa99edfe,0.3,0.3,,,ordinary tented via; no paste,147.4369,-78.1018,147.437,-78.102,147.437,-78.102
+via,GND,42782f5a-6c8b-471e-90c4-c24bcdbfba51,0.305,0.305,,,ordinary tented via; no paste,147.492,-120.296,147.492,-120.296,147.492,-120.296
+via,GND,24eb9993-eb9e-48a5-87e3-0a49a1da9113,0.305,0.305,,,ordinary tented via; no paste,147.492,-119.4615,147.492,-119.462,147.492,-119.462
+via,GPIO2,46695740-4019-5c35-bf64-dc659f74f0b4,0.3,0.3,,,ordinary tented via; no paste,147.55,-82.05,147.55,-82.05,147.55,-82.05
+via,+3V3,95131b0d-987b-4ef3-9e8f-4cb0ccf51fb8,0.305,0.305,,,ordinary tented via; no paste,147.5535,-92.2195,147.553,-92.219,147.553,-92.219
+via,USB2_P,8c94175c-c6e3-520f-8c4f-46fe5db8e9f0,0.25,0.25,,,ordinary tented via; no paste,147.6,-103.04,147.6,-103.04,147.6,-103.04
+via,P0_VBUS,2d208db6-9435-4b76-b9a0-f905d49277e2,0.3,0.3,,,ordinary tented via; no paste,147.6,-77.13,147.6,-77.13,147.6,-77.13
+via,GPIO23,bf5850ba-5bf0-5abb-abf7-8a459c5df0c9,0.3,0.3,,,ordinary tented via; no paste,147.7165,-127.8255,147.716,-127.825,147.716,-127.825
+via,GPIO22,778c3764-ddf2-5614-9016-042d6f99978c,0.3,0.3,,,ordinary tented via; no paste,147.7165,-124.9455,147.716,-124.945,147.716,-124.945
+via,SD_PWR_ON,e01277be-71bd-4005-8fd5-ba6654f6f898,0.305,0.305,,,ordinary tented via; no paste,147.7995,-122.518,147.799,-122.518,147.799,-122.518
+via,G9_CLEAR,a6ca126b-8d5c-4ec8-bc89-b3c4a08d1e78,0.3,0.3,,"U904,2,RESET#_2",resin fill + planar Cu cap BOTH faces,147.9375,-196.7,147.938,-196.7,147.938,-196.7
+via,GND,0155880d-71fe-4dbf-8c74-2708cc2f46dc,0.3,0.3,,"U904,1,GND_1",resin fill + planar Cu cap BOTH faces,147.9375,-194.8,147.938,-194.8,147.938,-194.8
+via,G9_AON5,d836381e-8162-4d62-bf76-005bec34ea40,0.3,0.3,,,ordinary tented via; no paste,148.0409,-198.1797,148.041,-198.18,148.041,-198.18
+via,GPIO24,1cc8bbd8-8ab7-4c43-b334-a1a7bc68146b,0.305,0.305,,,ordinary tented via; no paste,148.1165,-126.181,148.117,-126.181,148.117,-126.181
+via,GND,5bec31d5-9590-4cfc-9cac-a69d11ece071,0.305,0.305,,,ordinary tented via; no paste,148.222,-95.649,148.222,-95.649,148.222,-95.649
+via,GND,818d48de-e4fa-4b91-8a5c-653f45d6f41d,0.3,0.3,,"C906,2,2_2",resin fill + planar Cu cap BOTH faces,148.225,-200.0,148.225,-200.0,148.225,-200.0
+via,GPIO27,ef9f3159-ae67-43ef-a615-6adde4899b6d,0.305,0.305,,,ordinary tented via; no paste,148.349,-121.811,148.349,-121.811,148.349,-121.811
+via,GND,dc384908-9a7d-4133-9356-5319e684962e,0.305,0.305,,,ordinary tented via; no paste,148.3675,-120.287,148.368,-120.287,148.368,-120.287
+via,GND,48d76fbf-f58f-4c4b-a3b7-d2c2e804dc1f,0.305,0.305,,,ordinary tented via; no paste,148.3675,-119.4525,148.368,-119.453,148.368,-119.453
+via,GND,29033fcb-391c-4e14-95b8-5e9f97ab8233,0.305,0.305,,,ordinary tented via; no paste,148.428,-92.144,148.428,-92.144,148.428,-92.144
+via,USB30_D_N,9174efab-b4fe-4fe5-b181-2203b2f59fb1,0.25,0.25,,,ordinary tented via; no paste,148.75,-83.75,148.75,-83.75,148.75,-83.75
+via,GPIO2,f70ae44e-95c3-479d-b20f-d46ed104dee2,0.305,0.305,,,ordinary tented via; no paste,148.817,-110.9575,148.817,-110.957,148.817,-110.957
+via,GPIO3,6520f8c1-3e8b-4207-8bde-cc039786616c,0.305,0.305,,,ordinary tented via; no paste,148.82,-110.1785,148.82,-110.178,148.82,-110.178
+via,GND,688a3abc-cfd3-4c28-ac34-45a1be268262,0.3,0.3,,,ordinary tented via; no paste,148.857,-107.46,148.857,-107.46,148.857,-107.46
+via,GPIO25,f2be279d-8163-45b5-ad0c-f8967ea157ef,0.305,0.305,,,ordinary tented via; no paste,148.9165,-126.181,148.916,-126.181,148.916,-126.181
+via,GND,d8d99d09-c7e1-4841-a60a-74521096ce26,0.305,0.305,,,ordinary tented via; no paste,149.2205,-120.296,149.22,-120.296,149.22,-120.296
+via,GND,bada618e-268b-454d-ae6a-6a155fb10228,0.305,0.305,,,ordinary tented via; no paste,149.2205,-119.4615,149.22,-119.462,149.22,-119.462
+via,GND,bb3d75e9-8579-543d-8e71-8ea691cadde4,0.3,0.3,,,ordinary tented via; no paste,149.5,-83.4,149.5,-83.4,149.5,-83.4
+via,USB30_D_N,24e3e46f-9d41-45eb-ab89-b103bdebfe21,0.3,0.3,,,ordinary tented via; no paste,149.52,-76.85,149.52,-76.85,149.52,-76.85
+via,GND,df8424f7-e5bc-4827-84fc-bbc121c71221,0.305,0.305,,,ordinary tented via; no paste,149.729,-92.144,149.729,-92.144,149.729,-92.144
+via,GND,95683e1c-9a30-41b2-9502-116084fa98e8,0.305,0.305,"U23,6,GND_6",,resin fill + planar Cu cap BOTH faces,149.894,-110.4925,149.894,-110.492,149.894,-110.492
+via,GPIO25,8df7bee2-b24b-4955-9a26-26d0495b5345,0.305,0.305,,,ordinary tented via; no paste,149.9925,-122.056,149.993,-122.056,149.993,-122.056
+via,P0_VBUS,88b1f3c6-8d12-447e-ad41-8ccfd3b96c5e,0.3,0.3,"D530,5,VBUS_5",,resin fill + planar Cu cap BOTH faces,150.0,-81.4375,150.0,-81.438,150.0,-81.438
+via,GND,17524046-5097-4034-8b1f-8d6d6c824ab1,0.3,0.3,"D530,2,GND_2",,resin fill + planar Cu cap BOTH faces,150.0,-79.1625,150.0,-79.162,150.0,-79.162
+via,GND,25422d4e-d9b0-4f9f-8f08-50e1e591b775,0.305,0.305,,,ordinary tented via; no paste,150.025,-123.1385,150.025,-123.138,150.025,-123.138
+via,GND,eafd6ad5-c004-4d67-9c87-8565d2ecb408,0.3,0.3,,,ordinary tented via; no paste,150.0946,-188.6522,150.095,-188.652,150.095,-188.652
+via,GND,f05f6ebe-def6-43c1-86f4-3761768bc3bd,0.305,0.305,,,ordinary tented via; no paste,150.114,-120.287,150.114,-120.287,150.114,-120.287
+via,GND,229aa189-cead-4554-925a-b951fe5b9ff2,0.305,0.305,,,ordinary tented via; no paste,150.114,-119.4525,150.114,-119.453,150.114,-119.453
+via,GND,14c2a93e-2790-4980-bac1-ff7fc6e06429,0.3,0.3,,"R908,2,2_2",resin fill + planar Cu cap BOTH faces,150.175,-179.0,150.175,-179.0,150.175,-179.0
+via,+PACK_RUN,ba1cf194-056a-5e0a-bb35-f3563fe221f9,0.35,0.35,,"TP500,1,JOIN_1",resin fill + planar Cu cap BOTH faces,150.35,-164.95,150.35,-164.95,150.35,-164.95
+via,+PACK_RUN,aa53e81d-bd3d-5de7-8be2-0a5123a839a1,0.35,0.35,,"TP500,1,JOIN_1",resin fill + planar Cu cap BOTH faces,150.35,-163.65,150.35,-163.65,150.35,-163.65
+via,+5V,422fe935-ff0e-4239-8bf6-12cc68e4c468,0.3,0.3,,"TP502,1,JOIN_1",resin fill + planar Cu cap BOTH faces,150.4,-140.35,150.4,-140.35,150.4,-140.35
+via,+5V,5583e3f1-8fea-4d55-848d-657be6976f05,0.3,0.3,,"TP502,1,JOIN_1",resin fill + planar Cu cap BOTH faces,150.4,-139.15,150.4,-139.15,150.4,-139.15
+via,GND,3e946f4b-eb84-5134-a93f-b9a71f28d67a,0.3,0.3,,,ordinary tented via; no paste,150.5,-83.4,150.5,-83.4,150.5,-83.4
+via,GND,c0f2f50a-26bb-5280-84d3-3d45f021f8b9,0.3,0.3,,,ordinary tented via; no paste,150.63,-73.63,150.63,-73.63,150.63,-73.63
+via,GND,4b74d3a8-6b05-49ee-9bf9-59193d8492cd,0.305,0.305,,,ordinary tented via; no paste,150.929,-92.144,150.929,-92.144,150.929,-92.144
+via,USB30_D_N,1239ed39-e2ac-4e34-ac73-45d8cdc271f5,0.3,0.3,,,ordinary tented via; no paste,150.98,-74.43,150.98,-74.43,150.98,-74.43
+via,GND,97dfbb86-0110-4493-9893-bcdfce5fb73c,0.305,0.305,,,ordinary tented via; no paste,150.992,-120.287,150.992,-120.287,150.992,-120.287
+via,GND,32bb3e78-bbc6-4b90-8191-e206da5b8d55,0.305,0.305,,,ordinary tented via; no paste,150.992,-119.4525,150.992,-119.453,150.992,-119.453
+PTH,unconnected-(U500-ON-Pad1),U500.1,0.95,0.95,,,OPEN solderable component hole,151.0,-154.4,151.0,-154.4,151.0,-154.4
+PTH,BUCK_VIN,U500.2,0.95,0.95,,,OPEN solderable component hole,151.0,-152.7,151.0,-152.7,151.0,-152.7
+PTH,GND,U500.3,0.95,0.95,,,OPEN solderable component hole,151.0,-151.0,151.0,-151.0,151.0,-151.0
+PTH,+5V,U500.4,0.95,0.95,,,OPEN solderable component hole,151.0,-149.3,151.0,-149.3,151.0,-149.3
+PTH,TRIM5,U500.5,0.95,0.95,,,OPEN solderable component hole,151.0,-147.6,151.0,-147.6,151.0,-147.6
+via,+3V3,a1941fda-9886-4c3b-81ca-1d496ddfb91d,0.305,0.305,,,ordinary tented via; no paste,151.016,-122.954,151.016,-122.954,151.016,-122.954
+via,G9_AON5,bc936533-0d5f-48e0-ad6b-f5943104e3d1,0.3,0.3,,"U902,3,V+_3",resin fill + planar Cu cap BOTH faces,151.1223,-185.35,151.122,-185.35,151.122,-185.35
+via,G9_REF,54e8d78b-5be9-4f4b-9dc8-923a1ac02457,0.3,0.3,,"U902,6,2\u2212_6",resin fill + planar Cu cap BOTH faces,151.1508,-187.3,151.151,-187.3,151.151,-187.3
+via,USB30_D_P,49af952a-3518-4310-b735-562e7e0ee4d4,0.25,0.25,,,ordinary tented via; no paste,151.25,-83.75,151.25,-83.75,151.25,-83.75
+via,GND,ff258d55-42de-421e-9f47-420cf6aa265b,0.3,0.3,,,ordinary tented via; no paste,151.5237,-80.3982,151.524,-80.398,151.524,-80.398
+via,+5V,df51a7fe-595a-4f92-9b38-aa4e44782276,0.3,0.3,,"TP502,1,JOIN_1",resin fill + planar Cu cap BOTH faces,151.6,-140.35,151.6,-140.35,151.6,-140.35
+via,+5V,993d2f31-8488-4d7c-98c4-9d9504b95973,0.3,0.3,,"TP502,1,JOIN_1",resin fill + planar Cu cap BOTH faces,151.6,-139.15,151.6,-139.15,151.6,-139.15
+via,+PACK_RUN,55033b62-8d51-54de-aa3d-9b244c4f07b1,0.35,0.35,,"TP500,1,JOIN_1",resin fill + planar Cu cap BOTH faces,151.65,-164.95,151.65,-164.95,151.65,-164.95
+via,+PACK_RUN,39d49256-8a7a-5245-9a14-065c5a7de5e4,0.35,0.35,,"TP500,1,JOIN_1",resin fill + planar Cu cap BOTH faces,151.65,-163.65,151.65,-163.65,151.65,-163.65
+via,GPIO21,17100939-b6fd-42e8-ad06-58d090a64a77,0.305,0.305,,,ordinary tented via; no paste,151.71,-124.815,151.71,-124.815,151.71,-124.815
+via,GPIO25,2fa8b9b0-9081-464a-ab64-731ef58b5116,0.305,0.305,,,ordinary tented via; no paste,151.72,-113.161,151.72,-113.161,151.72,-113.161
+via,GPIO20,b0a38c4e-1a3e-4e79-9133-ded71baa96b5,0.305,0.305,,,ordinary tented via; no paste,151.7275,-125.577,151.727,-125.577,151.727,-125.577
+via,G9_WARN_IN,abf1be90-4dec-41a4-b014-275d5cd8a984,0.3,0.3,,"R908,1,1_1",resin fill + planar Cu cap BOTH faces,151.825,-179.0,151.825,-179.0,151.825,-179.0
+via,G9_WARN_OK,44d77a39-da5b-4f00-af81-a8055afbc076,0.3,0.3,,"U902,1,OUT2_1",resin fill + planar Cu cap BOTH faces,151.8329,-184.0204,151.833,-184.02,151.833,-184.02
+via,GND,811ae165-fff7-4b98-9678-9b0eeca42864,0.305,0.305,,,ordinary tented via; no paste,151.8775,-120.287,151.877,-120.287,151.877,-120.287
+via,GND,26771b7f-5ef1-40db-8da5-b337ffb888a8,0.305,0.305,,,ordinary tented via; no paste,151.8775,-119.4525,151.877,-119.453,151.877,-119.453
+via,GND,ef9efae6-ec9f-489b-904f-56f478908503,0.305,0.305,,,ordinary tented via; no paste,152.032,-127.881,152.032,-127.881,152.032,-127.881
+via,GND,4a91e285-81dc-48cf-9555-9500b3cac24d,0.305,0.305,,,ordinary tented via; no paste,152.129,-92.144,152.129,-92.144,152.129,-92.144
+via,P0_VBUS,3caf52d8-496f-41ee-9af6-d479dc2c109b,0.3,0.3,,,ordinary tented via; no paste,152.4,-77.13,152.4,-77.13,152.4,-77.13
+via,G9_WARN_IN,91995440-be07-479a-855b-522b0fe176fe,0.3,0.3,,"U902,7,2+_7",resin fill + planar Cu cap BOTH faces,152.561,-187.95,152.561,-187.95,152.561,-187.95
+via,GPIO27,14060ec6-c571-494e-9f9f-24b7a81085dc,0.305,0.305,,,ordinary tented via; no paste,152.635,-112.9775,152.635,-112.977,152.635,-112.977
+via,GND,57d6af1c-971c-4b26-970e-57f3b24c6fd2,0.305,0.305,,,ordinary tented via; no paste,152.794,-120.287,152.794,-120.287,152.794,-120.287
+via,GND,cfedb441-02e5-4eae-b575-31c2f03b89db,0.305,0.305,,,ordinary tented via; no paste,152.794,-119.4525,152.794,-119.453,152.794,-119.453
+via,GPIO19,13603b5e-e923-45cb-a308-7bcbef37d18e,0.305,0.305,,,ordinary tented via; no paste,152.859,-122.518,152.859,-122.518,152.859,-122.518
+NPTH,,J530.,0.65,0.65,,,NO plating / NO fill,152.89,-74.605,152.89,-74.605,152.89,-74.605
+via,LED_NACT,03146658-08ca-471d-844f-7fc460369e5a,0.305,0.305,,,ordinary tented via; no paste,152.9165,-127.881,152.916,-127.881,152.916,-127.881
+via,P0_CC2,ce9db171-98ac-4184-b3c7-d259f90c0c87,0.3,0.3,,,ordinary tented via; no paste,153.1233,-80.95,153.123,-80.95,153.123,-80.95
+via,GND,147b5647-8291-444a-bec0-433b1e3c351b,0.305,0.305,,,ordinary tented via; no paste,153.157,-124.9335,153.157,-124.933,153.157,-124.933
+via,+PACK_RUN,2c16a559-3c19-40eb-b84c-c94cc47dddba,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,153.35,-175.65,153.35,-175.65,153.35,-175.65
+via,+PACK_RUN,0a5b8a25-f092-4736-b8b0-660249a42161,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,153.35,-175.0,153.35,-175.0,153.35,-175.0
+via,+PACK_RUN,cc1d4bd5-b2b8-4da7-801c-bca81207d55c,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,153.35,-174.35,153.35,-174.35,153.35,-174.35
+via,FAN_PWM,16d87a36-9c79-432a-986f-a05e0b82b93b,0.305,0.305,,,ordinary tented via; no paste,153.897,-124.7525,153.897,-124.752,153.897,-124.752
+via,+PACK_RUN,b9d116fa-321c-4fe0-94aa-dbf07a341352,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.0,-175.65,154.0,-175.65,154.0,-175.65
+via,+PACK_RUN,00684e1f-0931-45c3-8330-d889d1465a73,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.0,-175.0,154.0,-175.0,154.0,-175.0
+via,+PACK_RUN,83590507-8b49-418d-93d7-15669f2ef45f,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.0,-174.35,154.0,-174.35,154.0,-174.35
+via,P0_VBUS,c2e3f5d1-cae0-4b65-9cef-ed43aa3d613f,0.3,0.3,,,ordinary tented via; no paste,154.0,-81.95,154.0,-81.95,154.0,-81.95
+via,TACHO,0e4ee5a2-8863-41a9-b2b8-f96b3fe90f7f,0.305,0.305,,,ordinary tented via; no paste,154.118,-123.1265,154.118,-123.126,154.118,-123.126
+via,GND,76e58cff-0ec9-4c23-883c-980d59031783,0.3,0.3,,,ordinary tented via; no paste,154.245,-94.8,154.245,-94.8,154.245,-94.8
+PTH,GND,J530.SH,0.6,1.7,,,OPEN solderable component hole,154.32,-75.105,154.32,-75.655,154.32,-74.555
+PTH,GND,J530.SH,0.6,1.4,,,OPEN solderable component hole,154.32,-70.925,154.32,-71.325,154.32,-70.525
+via,GND,361f2f35-c0dd-54e7-89e2-274c364af089,0.25,0.25,,,ordinary tented via; no paste,154.383,-89.0855,154.383,-89.085,154.383,-89.085
+via,GND,7603f7a6-60b0-4889-b93c-03d85737910a,0.305,0.305,,,ordinary tented via; no paste,154.61,-95.667,154.61,-95.667,154.61,-95.667
+via,+PACK_RUN,73ca93dc-b74a-4300-9351-36d454e3ca06,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.65,-175.65,154.65,-175.65,154.65,-175.65
+via,+PACK_RUN,8ff15a56-c37b-4ee6-be11-e02c4e776c5a,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.65,-175.0,154.65,-175.0,154.65,-175.0
+via,+PACK_RUN,7c65f9d3-73b7-4b73-b79b-bde3f3eaaafb,0.3,0.3,,"TP902,1,JOIN_1",resin fill + planar Cu cap BOTH faces,154.65,-174.35,154.65,-174.35,154.65,-174.35
+via,PCIE_CLK_N,0196ef55-77ce-4b78-8a83-23f0882e2876,0.305,0.305,,,ordinary tented via; no paste,154.675,-90.8355,154.675,-90.835,154.675,-90.835
+via,VBUS_EN,870fe89e-91db-5839-868a-b4fcaba941c5,0.2,0.2,,,ordinary tented via; no paste,154.929,-93.7265,154.929,-93.727,154.929,-93.727
+via,GND,b2bbb393-8adf-4f9f-90c4-91fa9ebfc865,0.305,0.305,"J105,12,12_12",,resin fill + planar Cu cap BOTH faces,155.1105,-97.661,155.111,-97.661,155.111,-97.661
+via,G9_REF,ff04a3d8-2642-4f81-820d-2af4624b3566,0.3,0.3,,"R903,2,2_2",resin fill + planar Cu cap BOTH faces,155.175,-192.0,155.175,-192.0,155.175,-192.0
+via,GND,e96fcce8-23d9-4237-8ef4-e0ea2dceb64a,0.3,0.3,,"R905,2,2_2",resin fill + planar Cu cap BOTH faces,155.175,-186.25,155.175,-186.25,155.175,-186.25
+via,H1_VBUS,19cc7d88-467d-4885-b838-c0515a669b06,0.25,0.25,,,ordinary tented via; no paste,155.39,-103.2365,155.39,-103.236,155.39,-103.236
+via,GND,f8756ee2-cc9b-55ac-8759-0fe17ede5673,0.2,0.2,,,ordinary tented via; no paste,155.425,-102.44,155.425,-102.44,155.425,-102.44
+via,PCIE_CLK_P,e0de3614-d339-4a84-848e-8f1aa081da2a,0.305,0.305,,,ordinary tented via; no paste,155.583,-90.8355,155.583,-90.835,155.583,-90.835
+via,+5V,63aaa28e-2698-4188-89d4-2e5fa6bfaabd,0.22,0.22,"U12,2,VIN",,resin fill + planar Cu cap BOTH faces,155.8815,-105.3365,155.881,-105.337,155.881,-105.337
+via,GND,9a7e4d12-55e3-459a-8fcb-6a2109299c78,0.305,0.305,,,ordinary tented via; no paste,155.9535,-94.723,155.953,-94.723,155.953,-94.723
+via,USB2_P,3677be57-d60f-5105-a08d-1f5e9fef6529,0.2,0.2,,,ordinary tented via; no paste,156.0,-101.29,156.0,-101.29,156.0,-101.29
+via,SS_VBUS_GATE,9960c0c2-2c38-5ca8-ad5d-7e10d7a99941,0.3,0.3,,,ordinary tented via; no paste,156.2415,-107.2365,156.242,-107.236,156.242,-107.236
+via,GND,630b4926-fe51-471a-beb8-fb842a604ca0,0.22,0.22,"U12,3,GND",,resin fill + planar Cu cap BOTH faces,156.2415,-106.2865,156.242,-106.286,156.242,-106.286
+via,SS_VBUS_GATE,5510faf6-453e-51b4-a124-646bce95837f,0.3,0.3,"R605,1,1_1",,resin fill + planar Cu cap BOTH faces,156.49,-119.4,156.49,-119.4,156.49,-119.4
+via,VBUS_EN,678ce4fc-af1e-5b79-b415-0565450f5137,0.3,0.3,"R604,1,1_1",,resin fill + planar Cu cap BOTH faces,156.49,-118.0,156.49,-118.0,156.49,-118.0
+via,USB2_N,398cfb82-ba2a-55ba-96aa-8bfb2c90ac87,0.2,0.2,,,ordinary tented via; no paste,156.55,-101.29,156.55,-101.29,156.55,-101.29
+via,+5V,9285096c-1ac0-4583-bb44-7f1de75b5090,0.22,0.22,"U12,2,VIN",,resin fill + planar Cu cap BOTH faces,156.6015,-105.3365,156.601,-105.337,156.601,-105.337
+via,USB2_P,80c44c7b-1343-4cb2-adbd-bafdb479217a,0.305,0.305,,,ordinary tented via; no paste,156.622,-95.386,156.622,-95.386,156.622,-95.386
+via,USB31_D_N,bd89e2f8-7ec3-4557-95be-e8a7d1ac3fb2,0.305,0.305,,,ordinary tented via; no paste,156.731,-99.88,156.731,-99.88,156.731,-99.88
+via,USB31_D_P,a7311d87-1a62-4753-9296-a6173475d73d,0.305,0.305,,,ordinary tented via; no paste,156.731,-99.078,156.731,-99.078,156.731,-99.078
+via,G9_REF,303fc1ce-46b1-449d-ab4e-8615a6e6dbf6,0.3,0.3,,"U901,1,K_1",resin fill + planar Cu cap BOTH faces,156.9375,-188.05,156.938,-188.05,156.938,-188.05
+via,+3V3,66c09f18-a448-55c1-a5ad-e9705678176e,0.3,0.3,"TP601,1,JOIN_1",,resin fill + planar Cu cap BOTH faces,157.0,-97.6,157.0,-97.6,157.0,-97.6
+via,+5V,1d087f5a-74ba-5f11-a8b7-ce02e387dadd,0.3,0.3,,,ordinary tented via; no paste,157.11,-105.1,157.11,-105.1,157.11,-105.1
+via,GND,4f5d5c0b-fff1-49c1-a8c5-c1d0913b636d,0.2,0.2,"R51,2,2_2",,resin fill + planar Cu cap BOTH faces,157.1705,-108.79,157.171,-108.79,157.171,-108.79
+via,+5V,8ca41048-7a38-5c30-a014-3d8f70fdecfc,0.25,0.25,,,ordinary tented via; no paste,157.2915,-105.8365,157.291,-105.837,157.291,-105.837
+via,USB2_N,2094b4a9-0ae9-445e-9a36-86947fe37a7e,0.305,0.305,,,ordinary tented via; no paste,157.384,-95.3845,157.384,-95.385,157.384,-95.385
+via,GND,7c8746f0-6cd5-5615-9b5a-5a4e4a5811df,0.3,0.3,"R605,2,2_2",,resin fill + planar Cu cap BOTH faces,157.51,-119.4,157.51,-119.4,157.51,-119.4
+via,SS_VBUS_GATE,58d73fd0-0e60-5c9a-a0af-51e4cb0cfdc0,0.3,0.3,"R604,2,2_2",,resin fill + planar Cu cap BOTH faces,157.51,-118.0,157.51,-118.0,157.51,-118.0
+via,VBUS_EN,81007fed-1aaf-48b7-8515-6cea66d72c13,0.3,0.3,"U530,6,EN_6",,resin fill + planar Cu cap BOTH faces,157.7,-79.8405,157.7,-79.84,157.7,-79.84
+via,PCIE_NWAKE,1ca8d53e-128d-4d99-9c4f-235e3ffbeb4f,0.305,0.305,,,ordinary tented via; no paste,157.747,-90.696,157.747,-90.696,157.747,-90.696
+via,PCIE_NCLKREQ,154e5402-ba82-433b-bb23-2283b544a35e,0.305,0.305,,,ordinary tented via; no paste,157.747,-89.934,157.747,-89.934,157.747,-89.934
+via,PCIE_PWR_EN,121f0645-6400-4576-b95f-48af558f4485,0.305,0.305,,,ordinary tented via; no paste,157.747,-89.172,157.747,-89.172,157.747,-89.172
+via,GND,f9e60696-82ef-5d0e-8604-b829fcf3d32a,0.2,0.2,,,ordinary tented via; no paste,157.8,-94.685,157.8,-94.685,157.8,-94.685
+via,+PACK_PROTECTED,c1956e76-74c6-4df5-8032-15ef51358efa,0.3,0.3,,"R904,1,1_1",resin fill + planar Cu cap BOTH faces,157.825,-184.0,157.825,-184.0,157.825,-184.0
+via,P0_VBUS,2ff1dbc6-92c3-44bd-93d6-0980e75c1898,0.3,0.3,"C533,1,1_1",,resin fill + planar Cu cap BOTH faces,157.925,-75.6,157.925,-75.6,157.925,-75.6
+via,+5V,1cab6e07-fcf0-4680-aabb-760bf231a2ec,0.3,0.3,"R530,1,1_1",,resin fill + planar Cu cap BOTH faces,157.9625,-86.7,157.963,-86.7,157.963,-86.7
+via,+5V,20026b7e-1242-5974-b208-5e25c5996908,0.25,0.25,,,ordinary tented via; no paste,158.15,-81.9,158.15,-81.9,158.15,-81.9
+via,+5V,82ea29ff-8f6c-5a9d-a7be-31e9f717e493,0.25,0.25,,,ordinary tented via; no paste,158.25,-80.95,158.25,-80.95,158.25,-80.95
+via,GND,908c0e23-3e67-4c26-8e82-1f4e55f6aa0d,0.305,0.305,,,ordinary tented via; no paste,158.255,-95.386,158.255,-95.386,158.255,-95.386
+via,H1_VBUS,432734d2-67d9-57b6-81c4-9d65d5b848b7,0.3,0.3,,,ordinary tented via; no paste,158.45,-110.9895,158.45,-110.989,158.45,-110.989
+via,GND,7a053aff-42ca-47ea-a534-688c761bb892,0.22,0.22,,,ordinary tented via; no paste,158.6075,-103.3495,158.607,-103.349,158.607,-103.349
+via,GND,acac0ba5-a7f8-4a19-b832-12f7f2117cc0,0.305,0.305,,,ordinary tented via; no paste,158.7905,-99.039,158.79,-99.039,158.79,-99.039
+via,H1_VBUS,05c9b371-e2d9-5540-ae56-6079b73469af,0.3,0.3,"U12,5,VOUT",,resin fill + planar Cu cap BOTH faces,158.9415,-105.3365,158.941,-105.337,158.941,-105.337
+via,GND,6aaa9978-8ac3-45bc-837a-ee55e3abe70b,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,159.35,-170.15,159.35,-170.15,159.35,-170.15
+via,GND,9fef59f9-33b5-49da-b3cb-586e7e1ca774,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,159.35,-169.5,159.35,-169.5,159.35,-169.5
+via,GND,2a8920aa-7e5b-4ad6-b4e8-e990f4b31639,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,159.35,-168.85,159.35,-168.85,159.35,-168.85
+via,GND,eb2f74a2-9a76-4f04-b0a1-6fcdd4d07102,0.305,0.305,,,ordinary tented via; no paste,159.525,-95.386,159.525,-95.386,159.525,-95.386
+via,+5V,8ed711cb-34fb-4880-9d3d-c2eafa57ed4f,0.2,0.2,,,ordinary tented via; no paste,159.575,-102.49,159.575,-102.49,159.575,-102.49
+via,+5V,cf5a424f-f636-5764-b449-786c4fc6ba5b,0.28,0.28,"C51,1,1_1",,resin fill + planar Cu cap BOTH faces,159.7,-108.1,159.7,-108.1,159.7,-108.1
+via,+5V,a173155a-e3fb-4c08-a02c-37753707a3ae,0.3,0.3,"C531,1,1_1",,resin fill + planar Cu cap BOTH faces,159.7,-84.575,159.7,-84.575,159.7,-84.575
+via,GND,6fd10646-6930-470c-805e-bd93d008700f,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.0,-170.15,160.0,-170.15,160.0,-170.15
+via,GND,734ab2ed-6235-420c-8971-f450a5be4cad,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.0,-169.5,160.0,-169.5,160.0,-169.5
+via,GND,824f5453-c21a-45e3-819b-5ff1ec8cb444,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.0,-168.85,160.0,-168.85,160.0,-168.85
+via,GND,dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd,0.305,0.305,,,ordinary tented via; no paste,160.05,-103.325,160.05,-103.325,160.05,-103.325
+via,GND,35682d9b-70bf-5249-a1ec-e8df5b7f25b9,0.3,0.3,,,ordinary tented via; no paste,160.0625,-121.15,160.062,-121.15,160.062,-121.15
+via,GND,16216ebb-c59d-4c0e-bc7b-ed2a7c6fa0c6,0.305,0.305,,,ordinary tented via; no paste,160.069,-123.1385,160.069,-123.138,160.069,-123.138
+via,SS_ATT_N,c4743e7d-3ccd-46a7-a298-6c1ef9df17a3,0.305,0.305,"Q602,1,G_1",,resin fill + planar Cu cap BOTH faces,160.121,-118.3645,160.121,-118.364,160.121,-118.364
+via,GND,f4aeff6d-2228-46b0-bd8e-cf45cc4b2a91,0.305,0.305,,,ordinary tented via; no paste,160.16,-96.42,160.16,-96.42,160.16,-96.42
+via,+3V3,a5e2a089-e64c-4fe2-941c-926a6a4a6363,0.25,0.25,,,ordinary tented via; no paste,160.3,-99.677,160.3,-99.677,160.3,-99.677
+via,OCC1,86f2898a-471e-483a-8919-51003d093194,0.305,0.305,,,ordinary tented via; no paste,160.541,-102.761,160.541,-102.761,160.541,-102.761
+via,GND,5f52d2f4-82a7-4918-8f94-d1ae1411de6e,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.65,-170.15,160.65,-170.15,160.65,-170.15
+via,GND,3824d321-86e6-4fa2-aa5f-971e6332e190,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.65,-169.5,160.65,-169.5,160.65,-169.5
+via,GND,241bd0a4-6d23-4fe4-b97a-5c2a3e78c02a,0.3,0.3,,"TP901,1,JOIN_1",resin fill + planar Cu cap BOTH faces,160.65,-168.85,160.65,-168.85,160.65,-168.85
+via,GND,572fa34a-13e5-40a4-ad76-4717e14ffcb6,0.2,0.2,,"C602,2,2_2",resin fill + planar Cu cap BOTH faces,160.92,-104.5,160.92,-104.5,160.92,-104.5
+via,G9_CORE_ON,04eafba1-414a-45ad-9fb2-b86b6e545258,0.3,0.3,,"Q901,1,G_1",resin fill + planar Cu cap BOTH faces,160.9375,-179.55,160.938,-179.55,160.938,-179.55
+NPTH,,H2.,3.2,3.2,,,NO plating / NO fill,161.0,-199.0,161.0,-199.0,161.0,-199.0
+NPTH,,H4.,3.2,3.2,,,NO plating / NO fill,161.0,-134.0,161.0,-134.0,161.0,-134.0
+via,+5V,8287be10-3d1e-479f-9104-178af383f047,0.22,0.22,,,ordinary tented via; no paste,161.265,-114.0,161.265,-114.0,161.265,-114.0
+via,OCC2,375ca018-c7f3-4264-8ef9-4164213825c2,0.305,0.305,,,ordinary tented via; no paste,161.303,-103.015,161.303,-103.015,161.303,-103.015
+via,+3V3,bcc711ff-daa3-406c-8de9-40cf91b7832f,0.25,0.25,,"R46,2,2_2",resin fill + planar Cu cap BOTH faces,161.45,-97.527,161.45,-97.527,161.45,-97.527
+via,G9_CORE_ON,38341293-b320-40f6-b62f-ec4c4cdde629,0.3,0.3,,,ordinary tented via; no paste,161.5022,-183.2391,161.502,-183.239,161.502,-183.239
+via,GND,7f9a178f-b762-402d-9111-924bab52a508,0.305,0.305,,,ordinary tented via; no paste,161.569,-123.1385,161.569,-123.138,161.569,-123.138
+via,GND,d2649464-aeb8-5ed1-a149-aa8d0834204c,0.28,0.28,"C51,2,2_2",,resin fill + planar Cu cap BOTH faces,161.7,-108.46,161.7,-108.46,161.7,-108.46
+via,+5V,f052fdc8-5c87-4e06-8b0a-977a54ea5c6b,0.2,0.2,,"C602,1,1_1",resin fill + planar Cu cap BOTH faces,161.88,-104.5,161.88,-104.5,161.88,-104.5
+via,SS_VBUS_GATE,787cf0b8-b9bb-56d2-bd09-0a7e1e44221b,0.3,0.3,"Q602,3,D_3",,resin fill + planar Cu cap BOTH faces,161.9375,-119.4,161.938,-119.4,161.938,-119.4
+via,+5V,7684d22c-9b7b-415a-8bfe-f124f1a67ad6,0.22,0.22,,,ordinary tented via; no paste,161.985,-114.0,161.985,-114.0,161.985,-114.0
+via,GND,61c3cfdf-faad-4918-845d-0e1f9b2e00dc,0.35,0.35,,,ordinary tented via; no paste,162.0,-158.825,162.0,-158.825,162.0,-158.825
+via,PCIE_NCLKREQ,be9033f4-ea0e-4269-aef9-5c36c5bb4dbd,0.305,0.305,,,ordinary tented via; no paste,162.182,-96.0475,162.182,-96.047,162.182,-96.047
+via,+5V,df307de1-2d7b-427d-832a-cefbd4522fd6,0.2,0.2,,"R602,1,1_1",resin fill + planar Cu cap BOTH faces,162.26,-106.9,162.26,-106.9,162.26,-106.9
+via,GND,a6393fc4-57f3-59f9-b560-a87109874ba0,0.3,0.3,"C53,2",,resin fill + planar Cu cap BOTH faces,162.6,-110.85,162.6,-110.85,162.6,-110.85
+via,GND,7bf04817-cffe-4dc2-b95a-a924fbe16231,0.305,0.305,,,ordinary tented via; no paste,162.69,-97.427,162.69,-97.427,162.69,-97.427
+via,GND,81f7b644-c874-4af5-a9f2-15c8c08393e6,0.22,0.22,,"U22,31,EP_31",resin fill + planar Cu cap BOTH faces,162.7,-100.602,162.7,-100.602,162.7,-100.602
+via,PCIE_NWAKE,aacfa4de-3df9-45a4-99ab-07e293d2fb32,0.305,0.305,,,ordinary tented via; no paste,162.8085,-96.4805,162.808,-96.48,162.808,-96.48
+via,GND,db930cb0-8ffc-442e-9899-c34844ece4ee,0.305,0.305,,,ordinary tented via; no paste,163.069,-123.1385,163.069,-123.138,163.069,-123.138
+via,PCIE_PWR_EN,1149629b-f828-4c8c-a8ff-18d6ba00c9d1,0.305,0.305,,,ordinary tented via; no paste,163.436,-96.0475,163.436,-96.047,163.436,-96.047
+via,GND,e0e37f10-5fa8-42e2-9a99-37057393c563,0.3,0.3,"C114,2",,resin fill + planar Cu cap BOTH faces,163.5,-165.575,163.5,-165.575,163.5,-165.575
+via,SS_ATT_N,a39dda35-7c5b-5dff-a876-00a76a21b421,0.3,0.3,,,ordinary tented via; no paste,163.9,-103.602,163.9,-103.602,163.9,-103.602
+via,GND,fceb2827-838e-487e-af1e-a182b3da894c,0.22,0.22,"C52,1,1_1",,resin fill + planar Cu cap BOTH faces,163.9415,-107.2865,163.941,-107.286,163.941,-107.286
+via,GND,78201ca4-8132-4ee3-9fb2-5ffdd0948c14,0.305,0.305,,,ordinary tented via; no paste,164.2085,-118.3325,164.208,-118.332,164.208,-118.332
+via,GND,cee7b033-e304-59d6-a409-5a4d30b37900,0.3,0.3,"C603,2,2_2","C601,2,2_2",resin fill + planar Cu cap BOTH faces,164.52,-116.0,164.52,-116.0,164.52,-116.0
+via,GND,82f64211-525b-4a74-a0b3-291ae3850608,0.305,0.305,,,ordinary tented via; no paste,164.544,-96.0475,164.544,-96.047,164.544,-96.047
+via,CTX2_P,3c1d9717-3225-475f-86de-5790b9ce2d44,0.2,0.2,,,ordinary tented via; no paste,164.565,-100.36,164.565,-100.36,164.565,-100.36
+via,GND,84b46ecf-eecb-4a05-8ae3-5b0bcad341f3,0.305,0.305,,,ordinary tented via; no paste,164.569,-123.1385,164.569,-123.138,164.569,-123.138
+via,GND,f912481a-005e-497d-bede-8e8ef0529177,0.22,0.22,,,ordinary tented via; no paste,164.575,-114.0,164.575,-114.0,164.575,-114.0
+via,GND,98bd060d-d16c-54d7-9d06-c8631ff78ad4,0.3,0.3,,,ordinary tented via; no paste,164.885,-97.92,164.885,-97.92,164.885,-97.92
+via,CTX1_P,bd5b1510-d9ba-46f0-914b-31832ce351af,0.2,0.2,,,ordinary tented via; no paste,165.01,-99.185,165.01,-99.185,165.01,-99.185
+via,CTX2_N,e05725a2-b694-48d8-b405-36fccc36fd0e,0.2,0.2,,,ordinary tented via; no paste,165.145,-100.7,165.145,-100.7,165.145,-100.7
+via,CTX1_N,1e9b237e-b4d2-478e-8002-b77ada8fc41b,0.2,0.2,,,ordinary tented via; no paste,165.185,-98.62,165.185,-98.62,165.185,-98.62
+via,GND,aeda657e-960e-4e3e-9f88-f86c34cffccd,0.305,0.305,,,ordinary tented via; no paste,165.303,-93.491,165.303,-93.491,165.303,-93.491
+via,H1_VBUS,f2d41fd1-ad66-4c95-9353-6138b34ea719,0.305,0.305,,,ordinary tented via; no paste,165.367,-105.165,165.367,-105.165,165.367,-105.165
+via,+3V3,d7fcc394-66c9-5a00-8d95-a9941fe079e4,0.3,0.3,,"C601,1,1_1",resin fill + planar Cu cap BOTH faces,165.48,-116.0,165.48,-116.0,165.48,-116.0
+via,GND,950ce26e-e847-453d-b037-e312e3f59d98,0.22,0.22,"Q601,2,S_2",,resin fill + planar Cu cap BOTH faces,165.6625,-111.35,165.662,-111.35,165.662,-111.35
+via,VBUS_EN,57ed4434-414d-5e17-a7de-b1a7b08d3fc5,0.3,0.3,"Q601,1,G_1",,resin fill + planar Cu cap BOTH faces,165.6625,-109.45,165.662,-109.45,165.662,-109.45
+via,SS_ATT_N,451257d1-b65d-5d86-9629-7b0b3ee43dbb,0.3,0.3,,,ordinary tented via; no paste,165.69,-107.6,165.69,-107.6,165.69,-107.6
+via,CTX1_P,50d1c179-b5c5-4459-a45a-ef4b1fd75a17,0.2,0.2,,,ordinary tented via; no paste,165.74,-100.7,165.74,-100.7,165.74,-100.7
+via,GND,8c7270f9-9d86-5155-9caa-a78d21a176b7,0.3,0.3,,,ordinary tented via; no paste,165.825,-98.2,165.825,-98.2,165.825,-98.2
+via,GND,7f68f195-8044-4eed-8b64-b2a8dfee67c3,0.35,0.35,,,ordinary tented via; no paste,166.0,-158.825,166.0,-158.825,166.0,-158.825
+via,GND,0d4f4fe0-2cc8-4ab5-992d-89e9e486fd1d,0.305,0.305,,,ordinary tented via; no paste,166.069,-123.1385,166.069,-123.138,166.069,-123.138
+via,H1_VBUS,c12ee260-c13a-4a46-8eb3-5c8f94d581a7,0.3,0.3,,,ordinary tented via; no paste,166.1295,-105.165,166.129,-105.165,166.129,-105.165
+via,GND,76af7f71-7df9-59ab-9262-c417aa554f93,0.3,0.3,"J102,5,5_5",,resin fill + planar Cu cap BOTH faces,166.2,-82.212,166.2,-82.212,166.2,-82.212
+via,+5V,ccbb2a81-9a2d-423c-9355-f2ac4b532572,0.2,0.2,,"R603,1,1_1",resin fill + planar Cu cap BOTH faces,166.31,-108.2,166.31,-108.2,166.31,-108.2
+via,CTX1_N,8d23d479-d8a0-46b2-9205-390ad0eeb49f,0.2,0.2,,,ordinary tented via; no paste,166.32,-100.335,166.32,-100.335,166.32,-100.335
+via,CTX2_P,bfd8c313-3ea8-47d7-a266-927fb2f4b2ba,0.2,0.2,,,ordinary tented via; no paste,166.61,-98.3,166.61,-98.3,166.61,-98.3
+via,CTX2_N,445a23d6-8e85-4bb7-8b7e-59e500177703,0.2,0.2,,,ordinary tented via; no paste,166.675,-98.9,166.675,-98.9,166.675,-98.9
+via,/battery/IBAT_P,30917672-890d-4082-a468-e7e839cf8c63,0.3,0.3,"C113,1",,resin fill + planar Cu cap BOTH faces,166.775,-167.0,166.775,-167.0,166.775,-167.0
+via,GND,676e11c0-f3cb-4237-baf8-5c648d04fe2c,0.305,0.305,,,ordinary tented via; no paste,166.803,-95.92,166.803,-95.92,166.803,-95.92
+via,/battery/IBAT_N,c0585fc6-b975-44f6-9081-b438af9583bc,0.3,0.3,"R120,2",,resin fill + planar Cu cap BOTH faces,167.0,-164.475,167.0,-164.475,167.0,-164.475
+via,/battery/OVPSET,db1303e0-8235-4703-ad1e-5eb3a155aa59,0.3,0.3,"R108,1",,resin fill + planar Cu cap BOTH faces,167.0,-151.175,167.0,-151.175,167.0,-151.175
+via,/battery/ADAPTER,7cfd1047-47ec-4d61-b0f8-ed0e7d50f2ce,0.3,0.3,"R107,1",,resin fill + planar Cu cap BOTH faces,167.0,-148.175,167.0,-148.175,167.0,-148.175
+via,PCIE_CLK_N,f4e8149c-f335-4b49-9eb4-9838f19f015c,0.305,0.305,,,ordinary tented via; no paste,167.055,-93.262,167.055,-93.262,167.055,-93.262
+via,G9_GATE,46247317-2fae-4825-bddf-ee2514ae4f93,0.3,0.3,,"Q900,1,G_1",resin fill + planar Cu cap BOTH faces,167.34,-172.72,167.34,-172.72,167.34,-172.72
+via,GND,bbf00ab9-8ce3-41ee-831e-bc6d463a287f,0.3,0.3,,,ordinary tented via; no paste,167.5025,-191.9949,167.502,-191.995,167.502,-191.995
+via,GND,78a36621-b61f-4c82-bc12-467d076ad79b,0.305,0.305,,,ordinary tented via; no paste,167.5035,-103.448,167.504,-103.448,167.504,-103.448
+via,CRX2_N,da8c0a43-8835-4c6a-88b5-7837eaa38cb8,0.305,0.305,,,ordinary tented via; no paste,167.526,-100.203,167.526,-100.203,167.526,-100.203
+via,CRX2_P,0b2dd867-7de0-4588-a86a-903e74a912ad,0.305,0.305,,,ordinary tented via; no paste,167.526,-99.401,167.526,-99.401,167.526,-99.401
+via,SS_CC_HOLD,3015c11a-abc8-4679-8bc2-de569340519f,0.25,0.25,"Q601,3,D_3",,resin fill + planar Cu cap BOTH faces,167.54,-110.4,167.54,-110.4,167.54,-110.4
+via,GND,a43aad36-7196-4e27-af80-9d584911016d,0.305,0.305,,,ordinary tented via; no paste,167.569,-123.1385,167.569,-123.138,167.569,-123.138
+via,GND,70c0745d-bf0c-4153-823c-d82598faed26,0.305,0.305,,,ordinary tented via; no paste,167.933,-97.9265,167.933,-97.926,167.933,-97.926
+via,PCIE_CLK_P,6003369e-344c-4eee-beb4-51dfefc2c923,0.305,0.305,,,ordinary tented via; no paste,168.063,-93.262,168.063,-93.262,168.063,-93.262
+via,CTX1_P,401832ae-de46-420d-93e2-580e8840100b,0.305,0.305,,,ordinary tented via; no paste,168.161,-103.003,168.161,-103.003,168.161,-103.003
+via,CTX1_N,2ab07171-34a0-4f1b-8810-25408353608f,0.305,0.305,,,ordinary tented via; no paste,168.161,-102.201,168.161,-102.201,168.161,-102.201
+via,G9_GATE,46de588c-2e53-457a-a87a-a3cba14ff385,0.3,0.3,,"R900,2,2_2",resin fill + planar Cu cap BOTH faces,168.175,-181.0,168.175,-181.0,168.175,-181.0
+via,GND,7f3d6abb-aa3d-4e1e-94a4-a1a46e1bf8a3,0.305,0.305,,,ordinary tented via; no paste,168.303,-95.92,168.303,-95.92,168.303,-95.92
+via,GND,9359098d-3423-50bf-a015-86df7952a9e8,0.3,0.3,"J102,3,3_3",,resin fill + planar Cu cap BOTH faces,168.4995,-85.9375,168.499,-85.938,168.499,-85.938
+via,+5V,85e506d4-18c2-4a5e-8bc8-fcabdfafe789,0.305,0.305,,,ordinary tented via; no paste,169.031,-93.4175,169.031,-93.417,169.031,-93.417
+via,+5V,44899f4c-0ef4-4b70-b188-e1076c43c2d4,0.305,0.305,,,ordinary tented via; no paste,169.031,-92.694,169.031,-92.694,169.031,-92.694
+via,+5V,ca58db8f-d79e-4aee-9b1e-d6236ca1d91a,0.305,0.305,,,ordinary tented via; no paste,169.031,-91.9695,169.031,-91.969,169.031,-91.969
+via,GND,e9a85c95-8db7-4878-93b2-3e7527a14205,0.305,0.305,,,ordinary tented via; no paste,169.431,-116.096,169.431,-116.096,169.431,-116.096
+via,GND,e4b4dfa6-7938-40bb-a18d-b83dcf3971d7,0.305,0.305,,,ordinary tented via; no paste,169.431,-114.572,169.431,-114.572,169.431,-114.572
+via,GND,7935224f-f21c-40e0-ad5f-40f31a7558ce,0.305,0.305,,,ordinary tented via; no paste,169.431,-113.0315,169.431,-113.031,169.431,-113.031
+via,GND,2e3a6afb-d7b9-4d23-822d-2ddfe43e7449,0.305,0.305,,,ordinary tented via; no paste,169.431,-111.6035,169.431,-111.603,169.431,-111.603
+via,GND,e16c0918-90ca-4632-8753-b7e141ef2275,0.305,0.305,,,ordinary tented via; no paste,169.431,-110.0,169.431,-110.0,169.431,-110.0
+via,GND,c4a8446b-f743-4659-b20c-5882f44260e8,0.305,0.305,,,ordinary tented via; no paste,169.431,-108.613,169.431,-108.613,169.431,-108.613
+via,+5V,f320a6d0-0dff-5c3d-b18d-b11d6d3a25cd,0.3,0.3,"J102,1,1_1",,resin fill + planar Cu cap BOTH faces,170.5,-85.938,170.5,-85.938,170.5,-85.938
+via,+PACK_PROTECTED,7c95c5fe-1032-4a3d-8733-cb1c00560aaf,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,170.55,-177.93,170.55,-177.93,170.55,-177.93
+via,+PACK_PROTECTED,fafb2e9e-9c35-4dc6-9ff6-6e56149dcf28,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,170.55,-177.28,170.55,-177.28,170.55,-177.28
+via,+PACK_PROTECTED,aea4e5b1-3f8c-4293-8871-c113608921d8,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,170.55,-176.63,170.55,-176.63,170.55,-176.63
+via,+PACK_PROTECTED,84f1c1b3-616e-48c6-b574-b45914a7aec4,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.2,-177.93,171.2,-177.93,171.2,-177.93
+via,+PACK_PROTECTED,7f2942fc-1ebd-4750-98c6-a9f909dd6b11,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.2,-177.28,171.2,-177.28,171.2,-177.28
+via,+PACK_PROTECTED,63057c80-6999-487f-b1c9-70ea1b731e17,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.2,-176.63,171.2,-176.63,171.2,-176.63
+via,USB31_D_P,47c7ac59-ed3d-565a-958c-c6249a0c7891,0.2,0.2,"J611,A6",,resin fill + planar Cu cap BOTH faces,171.33,-101.332,171.33,-101.332,171.33,-101.332
+PTH,GND,J611.1,0.6,1.6,,,OPEN solderable component hole,171.6,-105.152,171.1,-105.152,172.1,-105.152
+PTH,GND,J611.4,0.6,1.6,,,OPEN solderable component hole,171.6,-96.512,171.1,-96.512,172.1,-96.512
+via,+PACK_PROTECTED,682958f8-271a-4c29-891e-f76faf1a6b76,0.3,0.3,,"C901,1,1_1",resin fill + planar Cu cap BOTH faces,171.65,-191.25,171.65,-191.25,171.65,-191.25
+via,GND,30603608-8935-4b33-bd46-4ca0838cd40a,0.305,0.305,,,ordinary tented via; no paste,171.736,-117.56,171.736,-117.56,171.736,-117.56
+via,GND,d20762df-555b-5242-9b94-3a73403ce062,0.2,0.2,,,ordinary tented via; no paste,171.775,-100.19,171.775,-100.19,171.775,-100.19
+via,GND,abefe677-e8a4-5366-a99b-cb3b0690d481,0.3,0.3,"J102,6,6_6",,resin fill + planar Cu cap BOTH faces,171.8,-82.212,171.8,-82.212,171.8,-82.212
+via,+PACK_PROTECTED,52d8fce4-ca7a-4e64-9a43-30d8e86d31c0,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.85,-177.93,171.85,-177.93,171.85,-177.93
+via,+PACK_PROTECTED,e8366b92-0066-40ba-bb33-732e2b9ee355,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.85,-177.28,171.85,-177.28,171.85,-177.28
+via,+PACK_PROTECTED,b1294213-af2e-4967-88e4-6796745c43a2,0.3,0.3,,"TP900,1,JOIN_1",resin fill + planar Cu cap BOTH faces,171.85,-176.63,171.85,-176.63,171.85,-176.63
+via,USB31_D_N,b09ae721-c5c1-5502-856f-7e40f6ae818b,0.2,0.2,,,ordinary tented via; no paste,171.86,-101.28,171.86,-101.28,171.86,-101.28
+via,/battery/ACSET,4ce8f717-f3bc-4c8f-8e66-fece8a7d87eb,0.3,0.3,"R112,1",,resin fill + planar Cu cap BOTH faces,172.0,-148.175,172.0,-148.175,172.0,-148.175
+via,CRX1_N,c7d5c539-8a46-561b-90ec-8087b459974a,0.2,0.2,"J611,B10",,resin fill + planar Cu cap BOTH faces,172.3735,-102.582,172.373,-102.582,172.373,-102.582
+via,CRX1_P,b782b0c7-5708-5cb1-ba90-3ef56ba4695b,0.2,0.2,"J611,B11",,resin fill + planar Cu cap BOTH faces,172.49,-103.082,172.49,-103.082,172.49,-103.082
+via,H1_VBUS,2ceb6aff-be54-5f16-bb05-f09b15a40a68,0.2,0.2,"J611,B9",,resin fill + planar Cu cap BOTH faces,172.49,-102.082,172.49,-102.082,172.49,-102.082
+via,USB31_D_N,537c0ab2-b73a-5b1a-ba25-0b31e5811a78,0.2,0.2,"J611,B7",,resin fill + planar Cu cap BOTH faces,172.49,-101.082,172.49,-101.082,172.49,-101.082
+via,USB31_D_P,033875bf-f35c-53f7-8c91-1df699943177,0.2,0.2,"J611,B6",,resin fill + planar Cu cap BOTH faces,172.49,-100.582,172.49,-100.582,172.49,-100.582
+via,OCC2,afe897bc-0e3b-56b8-919a-fd502626a713,0.2,0.2,"J611,B5",,resin fill + planar Cu cap BOTH faces,172.49,-100.082,172.49,-100.082,172.49,-100.082
+via,H1_VBUS,c0bbda1b-8bd2-5ad6-85a5-067f49f4da23,0.2,0.2,"J611,B4",,resin fill + planar Cu cap BOTH faces,172.49,-99.582,172.49,-99.582,172.49,-99.582
+via,CTX2_P,48999c82-16fc-53e9-a796-2ace7ed51bc7,0.2,0.2,"J611,B2",,resin fill + planar Cu cap BOTH faces,172.49,-98.582,172.49,-98.582,172.49,-98.582
+via,CTX2_N,3df0c97b-98ba-53e7-8c5e-5f6689aef17b,0.2,0.2,"J611,B3",,resin fill + planar Cu cap BOTH faces,172.61375,-99.082,172.614,-99.082,172.614,-99.082
+via,/battery/IBAT_P,198c6bb7-eb70-43ad-9511-9c5c25d798c9,0.3,0.3,"R119,2",,resin fill + planar Cu cap BOTH faces,173.1,-164.475,173.1,-164.475,173.1,-164.475
+via,GND,96cf5658-dd73-5374-92fb-37a2962ce956,0.25,0.25,,,ordinary tented via; no paste,173.34,-103.232,173.34,-103.232,173.34,-103.232
+NPTH,,MODULE1.,2.7,2.7,,,NO plating / NO fill,173.616,-124.966,173.616,-124.966,173.616,-124.966
+NPTH,,MODULE1.,2.7,2.7,,,NO plating / NO fill,173.616,-91.966,173.616,-91.966,173.616,-91.966
+via,GND,f8da6a7a-4c6b-5ef0-bc60-ba786d4e23ad,0.25,0.25,,,ordinary tented via; no paste,174.14,-98.582,174.14,-98.582,174.14,-98.582
+via,GND,4c7c2127-74bc-4b49-bd4d-bf5c5fdaf3b5,0.35,0.35,,,ordinary tented via; no paste,174.925,-153.5,174.925,-153.5,174.925,-153.5
+via,/battery/VREF,7b280c97-6535-4c96-a5a2-fc02eb491f8c,0.3,0.3,"R111,1",,resin fill + planar Cu cap BOTH faces,175.0,-148.175,175.0,-148.175,175.0,-148.175
+PTH,GND,J611.2,0.6,1.6,,,OPEN solderable component hole,175.6,-105.152,175.1,-105.152,176.1,-105.152
+PTH,GND,J611.3,0.6,1.6,,,OPEN solderable component hole,175.6,-96.512,175.1,-96.512,176.1,-96.512
+PTH,+PACK_PROTECTED,J301.1,1.3,1.3,,,OPEN solderable component hole,176.0,-194.0,176.0,-194.0,176.0,-194.0
+via,/battery/ACSET,4d07225d-8d7d-4fb4-9565-da627f61819c,0.3,0.3,,,ordinary tented via; no paste,177.1,-152.55,177.1,-152.55,177.1,-152.55
+via,/battery/IBAT_P,d3b805f1-d750-41e4-b9f0-7fd687bf86ad,0.3,0.3,,,ordinary tented via; no paste,177.6,-151.55,177.6,-151.55,177.6,-151.55
+via,/battery/OVPSET,ba7baebc-a3d0-4a35-992e-2ce099becce6,0.3,0.3,,,ordinary tented via; no paste,178.5,-153.15,178.5,-153.15,178.5,-153.15
+via,/battery/IBAT_N,af6caeb1-40d8-470f-a11a-35f8277c7ecd,0.3,0.3,,,ordinary tented via; no paste,178.85,-150.75,178.85,-150.75,178.85,-150.75
+PTH,GND,J301.2,1.3,1.3,,,OPEN solderable component hole,181.08,-194.0,181.08,-194.0,181.08,-194.0
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,181.5,-154.0,181.5,-154.0,181.5,-154.0
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,181.5,-153.0,181.5,-153.0,181.5,-153.0
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,181.5,-152.0,181.5,-152.0,181.5,-152.0
+via,GND,ff5311f6-9bd0-552d-9d4d-511276fd3082,0.35,0.35,"TP804,1,~",,resin fill + planar Cu cap BOTH faces,181.7,-133.0,181.7,-133.0,181.7,-133.0
+via,/battery/VREF,e4f5dcad-933f-4e18-8733-a09982ec5976,0.3,0.3,"R109,1",,resin fill + planar Cu cap BOTH faces,181.825,-147.5,181.825,-147.5,181.825,-147.5
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,182.5,-154.0,182.5,-154.0,182.5,-154.0
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,182.5,-153.0,182.5,-153.0,182.5,-153.0
+PTH,GND,U101.25,0.3,0.3,"U101,25,AGND_25","U101,25,AGND_25",resin fill + planar Cu cap BOTH faces,182.5,-152.0,182.5,-152.0,182.5,-152.0
+via,GND,2216141e-20b3-40b9-b9c3-970dbdc1a8f5,0.35,0.35,,,ordinary tented via; no paste,183.5,-159.775,183.5,-159.775,183.5,-159.775
+via,GND,7286611e-3e2f-4dfd-9316-bfce2b8ce719,0.3,0.3,"C303,2",,resin fill + planar Cu cap BOTH faces,183.725,-181.5,183.725,-181.5,183.725,-181.5
+via,GND,122bede3-975e-46ef-8fd7-35d81878d036,0.3,0.3,"C111,2",,resin fill + planar Cu cap BOTH faces,183.9,-148.275,183.9,-148.275,183.9,-148.275
+PTH,/battery/ID_GATE,Q301.1,1.2,1.2,,,OPEN solderable component hole,184.0,-178.0,184.0,-178.0,184.0,-178.0
+via,/battery/ID_GATE,8e038678-f26a-462d-95d2-868247e3343c,0.3,0.3,,,ordinary tented via; no paste,184.5,-180.7626,184.5,-180.763,184.5,-180.763
+via,GND,c91e7bb6-0904-4a4b-9d36-cc5d405fadbe,0.3,0.3,"C302,2",,resin fill + planar Cu cap BOTH faces,185.225,-187.5,185.225,-187.5,185.225,-187.5
+via,GND,c59f5f1d-d5b1-4cd2-b8a3-69dc82867fbb,0.35,0.35,"C107,2","C117,2",resin fill + planar Cu cap BOTH faces,185.4,-159.275,185.4,-159.275,185.4,-159.275
+via,SERVO_12V_SW,f5739291-d872-549c-95aa-12c716620b49,0.35,0.35,"TP803,1,~",,resin fill + planar Cu cap BOTH faces,185.5,-133.0,185.5,-133.0,185.5,-133.0
+via,/battery/PVCC,d6f92c51-ea94-5d18-8fde-5914ee503cd0,0.3,0.3,"C107,1","C117,1",resin fill + planar Cu cap BOTH faces,185.95,-156.325,185.95,-156.325,185.95,-156.325
+via,GND,7e2887c1-99e6-50ab-9733-32e9aed833af,0.3,0.3,"C107,2","C117,2",resin fill + planar Cu cap BOTH faces,186.1,-159.275,186.1,-159.275,186.1,-159.275
+via,/battery/TS_CHG,28396656-70b8-4c5a-8f9f-102f59e7ce07,0.3,0.3,"R113,2",,resin fill + planar Cu cap BOTH faces,186.175,-144.5,186.175,-144.5,186.175,-144.5
+PTH,+PACK_PROTECTED,Q301.2,1.2,1.2,,,OPEN solderable component hole,186.54,-178.0,186.54,-178.0,186.54,-178.0
+via,GND,ce91179b-f0fd-5b07-9131-9074f28fccad,0.3,0.3,"C107,2","C117,2",resin fill + planar Cu cap BOTH faces,187.1,-159.275,187.1,-159.275,187.1,-159.275
+via,/battery/PVCC,74a53f23-e403-57ce-9262-9d4ee8191b59,0.3,0.3,"C107,1","C117,1",resin fill + planar Cu cap BOTH faces,187.25,-156.325,187.25,-156.325,187.25,-156.325
+via,/battery/AVCC,a72bb9cb-b533-4cd0-852b-dbbb3c414cd8,0.3,0.3,,,ordinary tented via; no paste,187.3,-154.25,187.3,-154.25,187.3,-154.25
+via,/battery/IAD_P,3b97c58f-ed88-4dad-95be-6384cf5f6442,0.3,0.3,,,ordinary tented via; no paste,187.3,-152.85,187.3,-152.85,187.3,-152.85
+via,/battery/ACDRV,d6027e86-02e8-4715-be85-bbe029149004,0.3,0.3,,,ordinary tented via; no paste,187.3,-151.45,187.3,-151.45,187.3,-151.45
+via,/battery/TS_CHG,def43572-4335-4fb6-b1ea-e2136828db18,0.3,0.3,,,ordinary tented via; no paste,187.3,-150.05,187.3,-150.05,187.3,-150.05
+via,GND,274a502b-6d9b-4010-bb29-8b7bd3e53ee4,0.35,0.35,"C107,2","C117,2",resin fill + planar Cu cap BOTH faces,187.8,-159.275,187.8,-159.275,187.8,-159.275
+via,/battery/VREF,9840c6de-7825-4ed9-9762-dfa2abe673bd,0.3,0.3,"R113,1",,resin fill + planar Cu cap BOTH faces,187.825,-144.5,187.825,-144.5,187.825,-144.5
+via,/servo/BIAS_3V3,d63ac09b-a0ce-45ca-a499-273f598be116,0.3,0.3,,,ordinary tented via; no paste,188.05,-130.6,188.05,-130.6,188.05,-130.6
+via,/battery/IAD_N,93363138-47c4-4cd2-ba5f-da73bcecc2c8,0.3,0.3,,,ordinary tented via; no paste,188.2,-153.55,188.2,-153.55,188.2,-153.55
+via,/battery/CMSRC,9b919e70-7948-4899-bf0f-8659733f2108,0.3,0.3,,,ordinary tented via; no paste,188.2,-152.15,188.2,-152.15,188.2,-152.15
+via,/battery/STAT,14ce27f5-0201-4835-b3f7-e6d0cc5b3fcb,0.3,0.3,,,ordinary tented via; no paste,188.2,-150.75,188.2,-150.75,188.2,-150.75
+PTH,/battery/RUN,Q301.3,1.2,1.2,,,OPEN solderable component hole,189.08,-178.0,189.08,-178.0,189.08,-178.0
+via,GND,9290dda9-117d-4228-9c9f-74be6e08c114,0.3,0.3,"U301,2,GND_2",,resin fill + planar Cu cap BOTH faces,189.1375,-184.0,189.137,-184.0,189.137,-184.0
+via,GND,85410f95-1efa-419c-8802-d1803b080f53,0.3,0.3,"C105,2",,resin fill + planar Cu cap BOTH faces,189.225,-167.6,189.225,-167.6,189.225,-167.6
+via,/battery/IAD_N,c9c0778c-e6ed-4baf-a712-335a6c0a6e4b,0.3,0.3,"C104,2",,resin fill + planar Cu cap BOTH faces,189.225,-165.5,189.225,-165.5,189.225,-165.5
+via,/servo/SERVO_DATA,e5971c73-9a3c-5519-89d5-d29833c69b9c,0.3,0.3,"R802,2,~",,resin fill + planar Cu cap BOTH faces,189.975,-125.0,189.975,-125.0,189.975,-125.0
+via,/battery/IAD_P,20491d06-25de-47a8-a268-06c1204fcaee,0.3,0.3,"C104,1",,resin fill + planar Cu cap BOTH faces,190.775,-165.5,190.775,-165.5,190.775,-165.5
+via,/battery/STAT,1a459155-ed70-4a43-9660-93d1125fc65d,0.3,0.3,"D102,1,K_1",,resin fill + planar Cu cap BOTH faces,190.9375,-140.0,190.938,-140.0,190.938,-140.0
+via,GND,15d9e0d3-7f7d-4990-96ed-96ecf5411156,0.3,0.3,,,ordinary tented via; no paste,191.2,-134.6,191.2,-134.6,191.2,-134.6
+via,/servo/BIAS_3V3,196912b7-cf27-4095-aace-6867777cbbfe,0.3,0.3,,,ordinary tented via; no paste,191.5,-133.5,191.5,-133.5,191.5,-133.5
+via,GND,224d0600-1553-4b0d-bd1c-00cfe130bb53,0.3,0.3,,,ordinary tented via; no paste,191.9,-131.0,191.9,-131.0,191.9,-131.0
+via,/battery/AVCC,ab1c4645-fb8a-4077-ba04-f7ea8944eb6d,0.3,0.3,"R106,2",,resin fill + planar Cu cap BOTH faces,192.5375,-143.0,192.537,-143.0,192.537,-143.0
+via,/battery/CMSRC,debf0244-1a7b-4e72-8fb8-2de8d95c0e39,0.3,0.3,,,ordinary tented via; no paste,192.5798,-151.8573,192.58,-151.857,192.58,-151.857
+via,/battery/AC_SOURCE,d79c405a-4ba0-4ac9-94fd-1c9c2189cd1b,0.3,0.3,"R103,2",,resin fill + planar Cu cap BOTH faces,193.175,-153.0,193.175,-153.0,193.175,-153.0
+via,GND,a3144be0-1e60-47f2-ae39-c8708865f0f1,0.3,0.3,,,ordinary tented via; no paste,194.5,-126.0,194.5,-126.0,194.5,-126.0
+via,GPIO14,c7733bb5-36f9-52ef-b961-90c94a2ad608,0.3,0.3,"TP801,1,~",,resin fill + planar Cu cap BOTH faces,194.5,-120.6,194.5,-120.6,194.5,-120.6
+via,GND,572905be-33ce-4dc6-8f07-bf580b695a85,0.3,0.3,,,ordinary tented via; no paste,194.55,-128.0,194.55,-128.0,194.55,-128.0
+via,GND,97dddde7-8c24-4a9d-8417-115df3e1356f,0.3,0.3,,,ordinary tented via; no paste,194.6,-132.9,194.6,-132.9,194.6,-132.9
+via,/battery/ACDRV,d137e8da-77eb-4d7f-95f1-d530f9a400cf,0.3,0.3,"R102,1",,resin fill + planar Cu cap BOTH faces,194.825,-151.0,194.825,-151.0,194.825,-151.0
+PTH,/battery/CHARGE_BAT,K301.14,1.3,1.3,,,OPEN solderable component hole,196.0,-189.0,196.0,-189.0,196.0,-189.0
+PTH,/battery/FUSED_POS,K301.11,1.3,1.3,,,OPEN solderable component hole,196.0,-184.0,196.0,-184.0,196.0,-184.0
+PTH,/battery/RUN,K301.12,1.3,1.3,,,OPEN solderable component hole,196.0,-179.0,196.0,-179.0,196.0,-179.0
+PTH,/battery/COIL,K301.A1,1.3,1.3,,,OPEN solderable component hole,196.0,-164.0,196.0,-164.0,196.0,-164.0
+via,/battery/ADAPTER,51f4c8ed-da53-4554-8679-7909b52ef9ab,0.3,0.3,"D101,2,A_2",,resin fill + planar Cu cap BOTH faces,196.0,-139.0,196.0,-139.0,196.0,-139.0
+via,GND,bc48cf38-c0b6-4237-b371-7999f0c14e51,0.3,0.3,,,ordinary tented via; no paste,196.8,-130.9,196.8,-130.9,196.8,-130.9
+via,GND,b9250114-29f1-4edf-a952-f0aa12f30a39,0.3,0.3,,,ordinary tented via; no paste,197.75,-124.85,197.75,-124.85,197.75,-124.85
+PTH,/battery/AC_GATE,Q102.1,1.2,1.2,,,OPEN solderable component hole,199.0,-151.0,199.0,-151.0,199.0,-151.0
+via,+3V3,99cbdbc7-80ef-4fcf-ab85-fad84c4e2eff,0.3,0.3,,,ordinary tented via; no paste,199.5,-118.85,199.5,-118.85,199.5,-118.85
+via,+3V3,27e8d29e-d470-44aa-a2db-14474dc247ed,0.3,0.3,,,ordinary tented via; no paste,200.95,-129.05,200.95,-129.05,200.95,-129.05
+PTH,/battery/ACP,Q102.2,1.2,1.2,,,OPEN solderable component hole,201.54,-151.0,201.54,-151.0,201.54,-151.0
+via,GND,d2f536e8-c3b8-4086-9b12-7b2b7fcacdb9,0.3,0.3,,,ordinary tented via; no paste,201.95,-119.8,201.95,-119.8,201.95,-119.8
+via,GND,6773688c-463e-47a9-8cb0-80e1ac7e080b,0.3,0.3,,,ordinary tented via; no paste,203.45,-128.0,203.45,-128.0,203.45,-128.0
+PTH,/battery/CHARGE_BAT,K301.14,1.3,1.3,,,OPEN solderable component hole,203.5,-189.0,203.5,-189.0,203.5,-189.0
+PTH,/battery/FUSED_POS,K301.11,1.3,1.3,,,OPEN solderable component hole,203.5,-184.0,203.5,-184.0,203.5,-184.0
+PTH,/battery/RUN,K301.12,1.3,1.3,,,OPEN solderable component hole,203.5,-179.0,203.5,-179.0,203.5,-179.0
+PTH,GND,K301.A2,1.3,1.3,,,OPEN solderable component hole,203.5,-164.0,203.5,-164.0,203.5,-164.0
+PTH,/battery/AC_SOURCE,Q102.3,1.2,1.2,,,OPEN solderable component hole,204.08,-151.0,204.08,-151.0,204.08,-151.0
+via,+3V3,60c54dba-a32f-4c8d-94a7-5872c50cca80,0.3,0.3,,,ordinary tented via; no paste,204.55,-119.0,204.55,-119.0,204.55,-119.0
+PTH,GND,J401.2,1.7,1.7,,,OPEN solderable component hole,205.04,-138.0,205.04,-138.0,205.04,-138.0
+via,GPIO15,ea65fca1-b8f2-590b-b0c5-88f4d93552a9,0.3,0.3,"TP802,1,~",,resin fill + planar Cu cap BOTH faces,205.5,-131.0,205.5,-131.0,205.5,-131.0
+via,+3V3,731c263e-6333-5810-80a6-66f3a30ed407,0.3,0.3,"TP800,1,~",,resin fill + planar Cu cap BOTH faces,205.5,-119.0,205.5,-119.0,205.5,-119.0
+PTH,/battery/ADAPTER,J401.1,1.7,1.7,,,OPEN solderable component hole,209.0,-138.0,209.0,-138.0,209.0,-138.0
+via,/battery/AC_GATE,d91c6c42-24ed-4b59-ab3f-ff7e1ce82a49,0.3,0.3,"C102,2",,resin fill + planar Cu cap BOTH faces,209.225,-153.0,209.225,-153.0,209.225,-153.0
+via,/battery/COIL,e2e25fef-fc22-4c4f-a4e8-081a65b28f2b,0.3,0.3,"R301,2",,resin fill + planar Cu cap BOTH faces,209.6875,-163.0,209.688,-163.0,209.688,-163.0
+PTH,/battery/AC_SOURCE,Q101.3,1.2,1.2,,,OPEN solderable component hole,209.92,-144.0,209.92,-144.0,209.92,-144.0
+via,GND,6ade4796-9193-44b4-9543-215066597d8e,0.3,0.3,"D301,2,~",,resin fill + planar Cu cap BOTH faces,210.0,-158.0,210.0,-158.0,210.0,-158.0
+via,/battery/ADAPTER,3a6c2254-c01c-4a66-b6f5-d238185f0049,0.3,0.3,"C102,1",,resin fill + planar Cu cap BOTH faces,210.775,-153.0,210.775,-153.0,210.775,-153.0
+PTH,/battery/FUSED_POS,F201.2,1.78,1.78,,,OPEN solderable component hole,211.08,-195.0,211.08,-195.0,211.08,-195.0
+PTH,/battery/FUSED_POS,F201.2,1.78,1.78,,,OPEN solderable component hole,211.08,-191.6,211.08,-191.6,211.08,-191.6
+PTH,/battery/ADAPTER,Q101.2,1.2,1.2,,,OPEN solderable component hole,212.46,-144.0,212.46,-144.0,212.46,-144.0
+via,/battery/ADAPTER,57d3e712-5ca2-4ae9-b1eb-108c7acd5e43,0.3,0.3,"R301,1",,resin fill + planar Cu cap BOTH faces,214.3125,-163.0,214.312,-163.0,214.312,-163.0
+PTH,/battery/AC_GATE,Q101.1,1.2,1.2,,,OPEN solderable component hole,215.0,-144.0,215.0,-144.0,215.0,-144.0
+via,/battery/TS_BMS,ffabfc8f-9b01-4266-b8a5-198db60c7974,0.3,0.3,"R208,2",,resin fill + planar Cu cap BOTH faces,215.175,-153.0,215.175,-153.0,215.175,-153.0
+via,GND,a0b836d3-9791-4413-ba5e-0ec4db951790,0.3,0.3,"C101,2",,resin fill + planar Cu cap BOTH faces,216.025,-139.0,216.025,-139.0,216.025,-139.0
+via,/battery/VTB,19be6ce9-736e-4c00-be59-f0c845c3c1d2,0.3,0.3,"R208,1",,resin fill + planar Cu cap BOTH faces,216.825,-153.0,216.825,-153.0,216.825,-153.0
+via,GND,276bf265-eb09-44b8-af56-6ed1c93324de,0.3,0.3,"R206,2",,resin fill + planar Cu cap BOTH faces,217.175,-158.0,217.175,-158.0,217.175,-158.0
+via,/battery/RAW_NEG,9bed5b67-b856-481e-9571-1a9823e0b7fa,0.3,0.3,"R207,2",,resin fill + planar Cu cap BOTH faces,217.175,-155.0,217.175,-155.0,217.175,-155.0
+via,/battery/PRES,091e43cf-92d0-45da-9b58-c8ac7b2fd9e7,0.3,0.3,"R209,2",,resin fill + planar Cu cap BOTH faces,217.175,-149.5,217.175,-149.5,217.175,-149.5
+via,/battery/FUSED_POS,f92d6e57-0d64-4fa4-8904-d1a6b1a24aa1,0.3,0.3,"R209,1",,resin fill + planar Cu cap BOTH faces,218.825,-149.5,218.825,-149.5,218.825,-149.5
+via,/battery/RC_DAMP,a7ec12ad-6b57-4754-9e5c-1dfd47adc6d8,0.3,0.3,"C101,1",,resin fill + planar Cu cap BOTH faces,218.975,-139.0,218.975,-139.0,218.975,-139.0
+via,/battery/TS_BMS,9919c02a-9302-4d62-8ceb-ccc1aee9d12e,0.3,0.3,,,ordinary tented via; no paste,219.0933,-155.9829,219.093,-155.983,219.093,-155.983
+via,/battery/RC_DAMP,2f0ccce2-501a-44e3-a2fb-ad8f7bffb871,0.3,0.3,"R101,2",,resin fill + planar Cu cap BOTH faces,220.0,-147.3125,220.0,-147.312,220.0,-147.312
+via,/battery/PRES,70ebee69-5733-4ceb-acfe-f40563024249,0.3,0.3,,,ordinary tented via; no paste,220.0251,-156.1268,220.025,-156.127,220.025,-156.127
+PTH,/battery/RAW_POS,F201.1,1.78,1.78,,,OPEN solderable component hole,221.0,-195.0,221.0,-195.0,221.0,-195.0
+PTH,/battery/RAW_POS,F201.1,1.78,1.78,,,OPEN solderable component hole,221.0,-191.6,221.0,-191.6,221.0,-191.6
+via,/battery/CHG,fddb07a7-f556-418c-8e88-b0328632f95f,0.3,0.3,"U201,13,CHG_13",,resin fill + planar Cu cap BOTH faces,221.1906,-150.3719,221.191,-150.372,221.191,-150.372
+via,/battery/BMS_SRP,0ebae2a1-dd34-43bf-b92c-3323b3dcd962,0.3,0.3,"R215,2",,resin fill + planar Cu cap BOTH faces,221.675,-187.0,221.675,-187.0,221.675,-187.0
+via,/battery/BMS_SRN,18cd79a1-a14c-4fcd-b319-dc0e6c55ef8c,0.3,0.3,"R216,2",,resin fill + planar Cu cap BOTH faces,221.675,-181.0,221.675,-181.0,221.675,-181.0
+via,/battery/VTB,2035a94c-2988-4061-9404-f2c5d83a0f6a,0.3,0.3,,,ordinary tented via; no paste,222.0305,-154.325,222.03,-154.325,222.03,-154.325
+PTH,/battery/RAW_NEG,J203.4,0.75,0.75,,,OPEN solderable component hole,224.0,-138.0,224.0,-138.0,224.0,-138.0
+via,/battery/BMS_SRN,451accf2-d64d-4eef-a1f3-156ab15146aa,0.3,0.3,,,ordinary tented via; no paste,225.1217,-151.6855,225.122,-151.685,225.122,-151.685
+PTH,/battery/SHUNT_LOW,Q201.3,1.2,1.2,,,OPEN solderable component hole,226.0,-174.0,226.0,-174.0,226.0,-174.0
+PTH,GND,Q202.3,1.2,1.2,,,OPEN solderable component hole,226.0,-166.0,226.0,-166.0,226.0,-166.0
+PTH,/battery/TS_BMS,J203.3,0.75,0.75,,,OPEN solderable component hole,226.0,-138.0,226.0,-138.0,226.0,-138.0
+via,/battery/DSG,a33b6559-1084-4e78-aa49-0b0d3e35455e,0.3,0.3,"U201,12,DSG_12",,resin fill + planar Cu cap BOTH faces,227.7481,-150.425,227.748,-150.425,227.748,-150.425
+via,/battery/BMS_SRP,bd99a292-f3f8-48dd-bcc6-a841034b6e02,0.3,0.3,,,ordinary tented via; no paste,227.7867,-151.725,227.787,-151.725,227.787,-151.725
+via,/battery/FUSED_POS,7d7f2c7e-1fd8-43be-b6ac-9608b0451fa2,0.3,0.3,"R210,1",,resin fill + planar Cu cap BOTH faces,228.0,-159.175,228.0,-159.175,228.0,-159.175
+PTH,GND,J203.2,0.75,0.75,,,OPEN solderable component hole,228.0,-138.0,228.0,-138.0,228.0,-138.0
+PTH,/battery/FET_D,Q201.2,1.2,1.2,,,OPEN solderable component hole,228.54,-174.0,228.54,-174.0,228.54,-174.0
+PTH,/battery/FET_D,Q202.2,1.2,1.2,,,OPEN solderable component hole,228.54,-166.0,228.54,-166.0,228.54,-166.0
+PTH,/battery/RAW_POS,J201.2,2.95,2.95,,,OPEN solderable component hole,228.65,-200.7,228.65,-200.7,228.65,-200.7
+PTH,/battery/RAW_NEG,J201.1,2.95,2.95,,,OPEN solderable component hole,228.65,-193.5,228.65,-193.5,228.65,-193.5
+PTH,/battery/TS_CHG,J203.1,0.75,0.75,,,OPEN solderable component hole,230.0,-138.0,230.0,-138.0,230.0,-138.0
+via,/battery/RAW_NEG,60f0ac1b-1b68-4400-895e-18fcfcf2c667,0.3,0.3,"C202,2",,resin fill + planar Cu cap BOTH faces,230.2,-157.775,230.2,-157.775,230.2,-157.775
+via,/battery/RAW_NEG,bff595f2-238a-4d98-b772-586c672b0cae,0.3,0.3,"C205,2",,resin fill + planar Cu cap BOTH faces,230.225,-150.0,230.225,-150.0,230.225,-150.0
+PTH,/battery/DSG_G,Q201.1,1.2,1.2,,,OPEN solderable component hole,231.08,-174.0,231.08,-174.0,231.08,-174.0
+PTH,/battery/CHG_G,Q202.1,1.2,1.2,,,OPEN solderable component hole,231.08,-166.0,231.08,-166.0,231.08,-166.0
+via,/battery/DSG,d8dfa154-b81e-4494-a6dc-99b865e86402,0.3,0.3,"R202,1",,resin fill + planar Cu cap BOTH faces,232.0,-162.175,232.0,-162.175,232.0,-162.175
+via,/battery/CHG,9ea4743b-09a3-4f6c-adbd-4db0e1d30e19,0.3,0.3,"R204,1",,resin fill + planar Cu cap BOTH faces,232.0,-158.175,232.0,-158.175,232.0,-158.175
+PTH,,J201.,0.85,1.95,,,OPEN solderable component hole,234.65,-203.85,235.2,-203.85,234.1,-203.85
+PTH,,J201.,0.85,1.95,,,OPEN solderable component hole,234.65,-190.35,235.2,-190.35,234.1,-190.35
+via,GND,4e9b1872-12dc-403c-8d6b-81dc53bc2051,0.3,0.3,"R205,2",,resin fill + planar Cu cap BOTH faces,235.0,-165.825,235.0,-165.825,235.0,-165.825
+via,/battery/CHG_G,cfdd6351-170a-49de-8a35-8d40e2c2433f,0.3,0.3,"R205,1",,resin fill + planar Cu cap BOTH faces,235.0,-164.175,235.0,-164.175,235.0,-164.175
+via,/battery/SHUNT_LOW,c7970c79-5cf1-4005-8dce-42037bd07acc,0.3,0.3,"R203,2",,resin fill + planar Cu cap BOTH faces,236.0,-173.825,236.0,-173.825,236.0,-173.825
+via,/battery/TAP3,2e4202cb-4773-4999-83ab-228a90faa351,0.3,0.3,"R214,1",,resin fill + planar Cu cap BOTH faces,236.4625,-154.5,236.462,-154.5,236.462,-154.5
+via,/battery/TAP2,7d2213c9-bdf1-4671-a6f2-d6ff046a14a3,0.3,0.3,"R213,1",,resin fill + planar Cu cap BOTH faces,236.4625,-152.0,236.462,-152.0,236.462,-152.0
+via,/battery/TAP0,cf5042e5-ae7b-44af-be8e-14fd635327b0,0.3,0.3,"R211,1",,resin fill + planar Cu cap BOTH faces,236.4625,-147.0,236.462,-147.0,236.462,-147.0
+NPTH,,H1.,3.2,3.2,,,NO plating / NO fill,241.0,-178.0,241.0,-178.0,241.0,-178.0
+PTH,/battery/TAP0,J202.1,0.95,0.95,,,OPEN solderable component hole,241.0,-154.0,241.0,-154.0,241.0,-154.0
+PTH,/battery/TAP1,J202.2,0.95,0.95,,,OPEN solderable component hole,241.0,-151.5,241.0,-151.5,241.0,-151.5
+PTH,/battery/TAP2,J202.3,0.95,0.95,,,OPEN solderable component hole,241.0,-149.0,241.0,-149.0,241.0,-149.0
+PTH,/battery/TAP3,J202.4,0.95,0.95,,,OPEN solderable component hole,241.0,-146.5,241.0,-146.5,241.0,-146.5
+NPTH,,H3.,3.2,3.2,,,NO plating / NO fill,241.0,-134.0,241.0,-134.0,241.0,-134.0
