@@ -44,3 +44,18 @@ def join(b):
         raise RuntimeError(('unroutable logic',n,a,c))
     for i,tp in ((77,'TP905'),(23,'TP906'),(73,'TP801'),(75,'TP802')):logic(pad('CN1',i).GetNetname(),escape('CN1',i),escape(tp))
     a=escape('TP907');logic('+3V3',(140.672,124.939),a);logic('+3V3',a,escape('TP800'));logic('+3V3',(151.016,122.954),escape('TP601'))
+    # Relocate the retained fan header 2.8 mm towards the USB extension to release a
+    # conventional through-via escape for CN2.95. Reconnect the same four fan pins.
+    a=point('CN2',95);q=(154.929,93.7265);line('VBUS_EN',B,.18,a,q);vp('VBUS_EN',q,.45,.20)
+    for i,n,end in [(1,'+5V',(155.72,93.95)),(2,'FAN_PWM',(154.826,94.5555)),(4,'TACHO',(152.37,94.2965))]:
+        a=point('J102',i)
+        try:path(n,F,.20,a,end,.12)
+        except ValueError:
+            s=escape('J102',i)
+            if n=='+5V':continue
+            pts=ix.viapos(n,end,F,(0,1),.55,.20,r=5);line(n,F,.20,*pts);vp(n,pts[-1],.55,.30);logic(n,s,pts[-1])
+    for i in (3,5,6):escape('J102',i)
+    path('+5V',L4,.9,(170.5,85.938),(169,91.3),.22)
+    a=point('R601',1);p=ix.viapos('+5V',a,B,(0,-1),.55,.20);line('+5V',B,.20,*p);vp('+5V',p[-1],.55,.30)
+    from overlay import repair
+    repair(b,ix,line,vp)

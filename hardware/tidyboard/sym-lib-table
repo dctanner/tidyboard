@@ -5,7 +5,7 @@
 (lib (name "rail5") (type "KiCad") (uri "${KIPRJMOD}/rail5.kicad_sym") (options "") (descr ""))
 (lib (name "servo12") (type "KiCad") (uri "${KIPRJMOD}/servo12.kicad_sym") (options "") (descr ""))
 (lib (name "usb-argo") (type "KiCad") (uri "${KIPRJMOD}/usb-argo.kicad_sym") (options "") (descr ""))
-(lib (name "usb-argo-lib") (type "KiCad") (uri "${KIPRJMOD}/../usb-argo/argo-v2-easyedapro.kicad_sym") (options "") (descr ""))
+(lib (name "usb-argo-lib") (type "KiCad") (uri "${KIPRJMOD}/usb-argo-lib.kicad_sym") (options "") (descr ""))
 (lib (name "Servo") (type "KiCad") (uri "${KIPRJMOD}/../servo/Servo.kicad_sym") (options "") (descr "Original UART servo symbols"))
 (lib (name "GuardSymbols") (type "KiCad") (uri "${KIPRJMOD}/GuardSymbols.kicad_sym") (options "") (descr ""))
 (lib (name "AssembledPower") (type "KiCad") (uri "${KIPRJMOD}/AssembledPower.kicad_sym") (options "") (descr "Physical board supply roles")))

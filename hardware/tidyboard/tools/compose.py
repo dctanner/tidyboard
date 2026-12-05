@@ -7,17 +7,8 @@ import pcbnew as k
 D=Path(__file__).resolve().parents[1]; H=D.parent; W=D/'.work'; W.mkdir(exist_ok=True)
 modules={'carrier':H/'carrier','battery':H/'battery','rail5':H/'outputs/rail5','servo12':H/'outputs/servo12','usb-argo':H/'usb-argo','servo':H/'servo','guard':H/'guard'}
 # Transform x,y by rotation about (0,0), then translate, in mm.
-placements={'carrier':(0,0,0),'usb-argo':(0,0,0),'rail5':(154,156,180),'servo12':(225,157,-90),'servo':(70,119,0),'battery':(294,191,180),'guard':(193,157,-90)}
-# USB approach north; XT60 to the south beyond the servo converter, without crossing C510.
-outline=[(122.116,88.466),(137.6,88.466),(137.6,68.325),(162.5,68.325),(162.5,73),(259,73),(259,156),(226,156),(226,220),(154,220),(154,157),(122.116,157),(122.116,88.466)][:-1]
-# The east-facing SS mouth opens into a perimeter notch. Battery material must not obstruct the approach.
-placements['battery']=(276,273,180) # x135..241 y160..238, XT60 mouths south
-placements['guard']=(193,157,-90);placements['servo12']=(225,157,-90)
-# Repack battery BELOW guard, leaving all three original carrier-side interfaces on the outside.
-placements['battery']=(174,255,180) # x33..139, y142..220
-placements['rail5']=(154,155,180);placements['guard']=(179,158,-90);placements['servo12']=(209,150,-90);placements['servo']=(79,110,0)
-outline=[(122.116,88.466),(137.6,88.466),(137.6,68.325),(162.5,68.325),(162.5,88.466),(177.116,88.466),(177.116,130),(210,130),(210,212),(180,212),(180,219),(139,219),(139,219.35),(33,219.35),(33,142),(120,142),(120,130),(122.116,130)]
-placements['rail5']=(176,155,180) # x144..176 y131..155
+placements={'carrier':(0,0,0),'usb-argo':(0,0,0),'battery':(-2,134,0),'rail5':(176,155,180),'guard':(179,158,-90),'servo12':(209,150,-90),'servo':(79,110,0)}
+outline=[(121.6,87.8),(136.4,87.8),(136.4,68.325),(178,68.325),(178,87.8),(177.5,87.8),(177.5,130),(210,130),(210,212),(180,212),(180,219),(139,219),(139,247),(33,247),(33,169.65),(120,169.65),(120,130),(121.6,130)]
 net_equiv={'guard':{'PACK_RUN':'+PACK_RUN','POWER_LOW_N':'GPIO23','SERVO_ENABLE':'GPIO22','HOST_3V3':'+3V3'},'rail5':{'+PACK_PROTECTED':'+PACK_RUN','+5V_CM5':'+5V'},'servo12':{'+PACK_PROTECTED':'+PACK_RUN'},'usbhosts':{'+5V_CM5':'+5V','CM5_VBUS_EN':'VBUS_EN'},'servo':{'HOST_3V3':'+3V3','UART_SERVO_TX':'GPIO14','UART_SERVO_RX':'GPIO15','SERVO_12V_SW':'SERVO_12V_SW','GND':'GND'}}
 def uid(s): return str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/integration/1/'+s))
 def symid(n):return val(kid(n,'uuid')[1])
@@ -71,6 +62,10 @@ def schematic():
                 if not isinstance(a,list) or a[0] not in ('global_label','wire'):continue
                 xy=kid(a,'at') if a[0]=='global_label' else kids(kid(a,'pts'),'xy')[0]
                 if 136<float(xy[1])<169 and 107<float(xy[2])<122:sch.remove(a)
+            usb_lib=load(src/'argo-v2-easyedapro.kicad_sym')
+            for v in walk(usb_lib):
+                if v[0]=='property' and v[1]==q('Footprint'):v[2]=v[2].replace('argo-v2-easyedapro:','usb-argo-lib:')
+            save(D/'usb-argo-lib.kicad_sym',usb_lib)
             for sh in kids(sch,'sheet'):
                 filename=val(prop(sh,'Sheetfile')[2]);sub=load(src/filename);adjust(sub)
                 for v in walk(sub):
@@ -112,7 +107,9 @@ def schematic():
                 name=kid(lib,'name');uri=kid(lib,'uri');name[1]=q(m) if name[1]==q('OutputSymbols') else name[1];uri[1]=uri[1].replace('${KIPRJMOD}/','${KIPRJMOD}/'+os.path.relpath(src,D)+'/');
                 if table=='sym-lib-table' and val(name[1])==m:uri[1]=q('${KIPRJMOD}/'+m+'.kicad_sym')
                 if table=='sym-lib-table' and name[1]==q('GuardSymbols'):uri[1]=q('${KIPRJMOD}/GuardSymbols.kicad_sym')
-                if m=='usb-argo' and name[1]==q('argo-v2-easyedapro'):name[1]=q('usb-argo-lib')
+                if m=='usb-argo' and name[1]==q('argo-v2-easyedapro'):
+                    name[1]=q('usb-argo-lib')
+                    if table=='sym-lib-table':uri[1]=q('${KIPRJMOD}/usb-argo-lib.kicad_sym')
                 libs.setdefault(name[1],lib)
         if table=='sym-lib-table':libs['AssembledPower']=parse('(lib(name "AssembledPower")(type "KiCad")(uri "${KIPRJMOD}/AssembledPower.kicad_sym")(options "")(descr "Physical board supply roles"))')
         save(D/table,[t[0],['version','7'],*libs.values()])
@@ -134,6 +131,15 @@ def board():
                 if m!='usb-argo' or val(a[1])!='DATUM-DO-NOT-COPY':parts.append(a)
                 continue
             if m=='usb-argo' and (not kids(a,'uuid') or symid(a) not in usbids):continue
+            if m=='usb-argo' and a[0] in ('segment','via','arc'):
+                net=val(kid(a,'net')[1]);pts=[kid(a,'at')] if a[0]=='via' else [kid(a,'start'),kid(a,'end')]
+                if net in ('SS_ATT_N','SS_VBUS_GATE') or (net=='VBUS_EN' and max(float(p[2]) for p in pts)>86.01) or (net=='+3V3' and min(float(p[2]) for p in pts)<96.6):continue
+            if m=='usb-argo' and a[0]=='via' and kid(a,'at')[1:] in (['159.52','96'],['154.0625','112.65'],['154.91','104.7'],['162.457','103.3425']):continue
+            if m=='carrier' and a[0]=='footprint' and prop(a,'Reference')[2]==q('J102'):kid(a,'at')[1:3]=['169','84']
+            if m=='carrier' and a[0] in ('segment','arc') and symid(a) in ('f25469e4-9a10-4257-9f12-3133b11e28fc','3cf52082-ec1b-4312-b0ad-912e90e1260e','c4fbd340-137a-455a-8a3d-3411a0bfc339'):continue
+            if m=='carrier' and a[0]=='via' and symid(a)=='dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd':kid(a,'at')[1:]=['160.10','103.3']
+            if m=='carrier' and a[0]=='via' and symid(a)=='76e58cff-0ec9-4c23-883c-980d59031783':kid(a,'at')[1:]=['155.72','93.95']
+            if m=='carrier' and a[0]=='segment' and symid(a)=='f25469e4-9a10-4257-9f12-3133b11e28fc':kid(a,'end')[1:]=['155.72','93.95']
             if a[0] not in ('footprint','segment','arc','via','zone','gr_line','gr_arc','gr_rect','gr_text','gr_poly','gr_circle'):continue
             if a[0].startswith('gr_'):
                 if kid(a,'layer')[1]!=q('Dwgs.User') or m!='carrier':continue # strip old standalone mask openings/logos, esp. across former edge
@@ -148,7 +154,9 @@ def board():
                     a.append(['priority','900'])
             if a[0]=='footprint' and m!='carrier':
                 r=prop(a,'Reference');r[2]=q(rr(m,val(r[2])));
-                if m=='usb-argo':a[1]=a[1].replace('argo-v2-easyedapro:','usb-argo-lib:')
+                if m=='usb-argo':
+                    a[1]=a[1].replace('argo-v2-easyedapro:','usb-argo-lib:');at=kid(a,'at');r=val(prop(a,'Reference')[2]);dest={'R604':(157,118),'R605':(157,119.4),'Q602':(161,119.4),'C601':(165,116)}
+                    if r in dest:at[1:3]=list(map(str,dest[r]))
                 for pth in kids(a,'path'):pth[1]=q('/'+uid('sheet:'+m)+(val(pth[1]) if m=='usb-argo' else '/'+uid(m+':sch:'+val(pth[1]).split('/')[-1])))
                 if kids(a,'path'):
                     a[:]=[v for v in a if not isinstance(v,list) or v[0] not in ('sheetname','sheetfile')];a.extend([['sheetname',q(m)],['sheetfile',q(m+'.kicad_sch')]])
@@ -165,6 +173,9 @@ def board():
                     ctx=prop(a,'Reference')[2] if a[0]=='footprint' else str(len(parts));tag=uid(m+':pcb:'+ctx+':'+old);assert tag not in seen;v[1]=q(tag)
                 seen.add(tag)
             parts.append(a)
+    kept={symid(p) for p in parts if kids(p,'uuid')};
+    for g in kids(parts,'group'):
+        members=kid(g,'members');members[1:]=[v for v in members[1:] if val(v) in kept]
     setup=kid(base,'setup');actual_stack=kid(setup,'stackup');setup.remove(actual_stack)
     stack=['stackup'];outer=kid(kid(load(file('battery','pcb')),'setup'),'stackup');stack+=kids(outer,'layer')[:3]
     for i,layer in enumerate(('F.Cu','In1.Cu','In2.Cu','In3.Cu','In4.Cu','B.Cu')):
