@@ -469,7 +469,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "argo-v2.kicad_pro",
+    "filename": "carrier.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -617,29 +617,29 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "empty.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "argo-v2.kicad_sch",
+        "filename": "carrier.kicad_sch",
         "name": "Mainboard",
         "uuid": "c0ff6298-3bc0-45c7-9f5b-319c9f0b6639"
       }
     ],
-    "used_designators": "USB\\-C3.1,SPI1,SD\\-CARD1,PWR1,PCIe1,R1-24,I2C1,FAN1,DPHY1-2,HDMI1,#PWR1-80,D1,U1-12,SW1-2,C1-25,CN1-3,LED1,L1,1-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "8beb2b6c-dda2-4711-9234-4aed6ee6d7ce",
-      "Display/Camera"
+      "PCIe"
     ],
     [
       "6ccf875e-555a-400e-bbac-5896b44f24c2",
-      "USB-C 3.0"
+      "USB integration"
     ],
     [
       "fb0e41d8-b560-43da-b67c-59d153557c2c",
@@ -647,11 +647,11 @@
     ],
     [
       "8170b26b-874b-4418-8a36-dcdb3e03031b",
-      "Power"
+      "Power integration"
     ],
     [
       "3d5fc253-2342-466e-898b-3c2706d3273b",
-      "CM4/5 Connector"
+      "CM5 Connector"
     ],
     [
       "c0ff6298-3bc0-45c7-9f5b-319c9f0b6639",
