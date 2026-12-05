@@ -1,0 +1,23 @@
+{
+  "board_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+  "inspection_archive_sha256": "c902b68ea68e0eb990a95e5edea231ca259a601517e7690d6b88e2fb44f0eacf",
+  "verified_CAM_files": 16,
+  "verified_views_or_overlays": 9,
+  "exact_semantic_erc_warnings": 41,
+  "coupon_solver_cases": 120,
+  "service_controlled_minmax_ohm": [
+    82.306,
+    97.779
+  ],
+  "uncontrolled_minmax_ohm": [
+    78.032,
+    103.17
+  ],
+  "channels_checked": 13,
+  "remaining_holds": [
+    "return/launch discontinuities and retained out-of-window impedance corners",
+    "J530/J610 fork skew, real data link validation",
+    "grouped contact current, all-loaded VCONN and thermal/pack window",
+    "fabricator/assembler, licensing, sourcing and mounted system qualification"
+  ]
+}

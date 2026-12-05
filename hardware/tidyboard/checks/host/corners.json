@@ -1,5 +1,5 @@
 {
-  "board_sha256": "d073a3b90393e433243a8141e16f0c9387726025f3c1924e06f7155ef8ca4708",
+  "board_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
   "simultaneous_VBUS_A": [
     1.5,
     1.5
@@ -9,20 +9,20 @@
     0.2
   ],
   "other_A": 5.05,
-  "mesh_pair_max_delta_V": 0.0024186862454262936,
+  "mesh_pair_max_delta_V": 0.0017945697933861027,
   "lowest_at_U500_4p96": {
-    "J530_V": 4.756069333823711,
-    "J611_V": 4.757968191187062,
-    "VCONN0_V": 4.69992754642941,
-    "VCONN1_V": 4.614682249492415,
-    "CM5_V": 4.8440453890307325
+    "J530_V": 4.7741685162110405,
+    "J611_V": 4.758478262155965,
+    "VCONN0_V": 4.719009897490268,
+    "VCONN1_V": 4.614643233892265,
+    "CM5_V": 4.844041315155366
   },
   "required_U500_trough_V": {
-    "J530_V": 4.95393066617629,
-    "J611_V": 4.952031808812939,
-    "VCONN0_V": 5.010072453570591,
-    "VCONN1_V": 5.0953177505075855,
-    "CM5_V": 4.865954610969268
+    "J530_V": 4.93583148378896,
+    "J611_V": 4.951521737844036,
+    "VCONN0_V": 4.990990102509733,
+    "VCONN1_V": 5.095356766107736,
+    "CM5_V": 4.865958684844635
   },
   "transients": {
     "C53_min_endurance_F": 0.00014080000000000003,
@@ -41,12 +41,12 @@
     "coincident_fault_A_example": 10.150561374745958,
     "both_host_step_A": 3.45,
     "C_only_F_for_40us_40mV": 0.0034500000000000004,
-    "CM5_if_300mV_negative_step_V": 4.652315389030733,
+    "CM5_if_300mV_negative_step_V": 4.652311315155366,
     "CM5_if_high_line_no_load_300mV_positive_step_V": 5.49
   },
   "release_holds": [
-    "VCONN0_V 4.6999 V at 4.960 V U500 trough <4.75 V",
-    "VCONN1_V 4.6147 V at 4.960 V U500 trough <4.75 V",
+    "VCONN0_V 4.7190 V at 4.960 V U500 trough <4.75 V",
+    "VCONN1_V 4.6146 V at 4.960 V U500 trough <4.75 V",
     "OKR step envelope cannot establish CM5 voltage limits; 300mV is a datasheet example, not a worst-case bound.",
     "CN1 current rating/grouped mating unresolved; 5 A load is a simulator condition only.",
     "No guaranteed hot C-suffix power-off leakage, hard maximum fault peak, as-installed R/ESR or converter transient qualification."

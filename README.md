@@ -1,6 +1,6 @@
 # TidyBoard
 
-**Current joined review:** [compact integrated board, native checks and release holds](hardware/tidyboard/README.md) · [3D review and proxy key](review/README.md) · [review-only manufacturing package](manufacturing/final/JOINED.md). The clean CAD is not an approval to order or energize.
+**Current joined review:** [compact integrated board, native checks and release holds](hardware/tidyboard/README.md) · [3D review and proxy key](review/README.md) · [review-only manufacturing package](manufacturing/final/INTEGRATED-ECO.md). The clean CAD is not an approval to order or energize.
 
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 

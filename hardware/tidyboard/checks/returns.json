@@ -4,36 +4,36 @@
       "USB2_P:g1": {
         "net": "USB2_P",
         "reference": "g1",
-        "mm": 6.6468,
-        "percent": 92.25,
-        "gaps_over_0p3mm": 1,
+        "mm": 36.6161,
+        "percent": 96.29,
+        "gaps_over_0p3mm": 3,
         "longest": {
-          "mm": 0.5151,
+          "mm": 0.5055,
           "start": [
-            132.347,
-            -115.207
+            156.7586,
+            -95.8727
           ],
           "end": [
-            131.847,
-            -115.12
+            156.622,
+            -95.386
           ]
         }
       },
       "USB2_N:g1": {
         "net": "USB2_N",
         "reference": "g1",
-        "mm": 7.2406,
-        "percent": 92.86,
-        "gaps_over_0p3mm": 0,
+        "mm": 34.955,
+        "percent": 96.12,
+        "gaps_over_0p3mm": 3,
         "longest": {
-          "mm": 0.285,
+          "mm": 0.5055,
           "start": [
-            131.8441,
-            -114.4344
+            157.2477,
+            -95.8713
           ],
           "end": [
-            132.115,
-            -114.358
+            157.384,
+            -95.3845
           ]
         }
       },
@@ -256,9 +256,9 @@
       "USB31_D_P:g1": {
         "net": "USB31_D_P",
         "reference": "g1",
-        "mm": 20.1884,
-        "percent": 97.43,
-        "gaps_over_0p3mm": 1,
+        "mm": 20.4284,
+        "percent": 95.5,
+        "gaps_over_0p3mm": 2,
         "longest": {
           "mm": 0.5182,
           "start": [
@@ -274,9 +274,9 @@
       "USB31_D_N:g1": {
         "net": "USB31_D_N",
         "reference": "g1",
-        "mm": 19.5273,
-        "percent": 97.35,
-        "gaps_over_0p3mm": 1,
+        "mm": 20.9475,
+        "percent": 95.6,
+        "gaps_over_0p3mm": 2,
         "longest": {
           "mm": 0.5182,
           "start": [
@@ -399,78 +399,6 @@
       }
     },
     "g2": {
-      "USB2_P:g1": {
-        "net": "USB2_P",
-        "reference": "g1",
-        "mm": 48.9697,
-        "percent": 97.93,
-        "gaps_over_0p3mm": 2,
-        "longest": {
-          "mm": 0.5067,
-          "start": [
-            156.622,
-            -95.386
-          ],
-          "end": [
-            156.6348,
-            -94.8805
-          ]
-        }
-      },
-      "USB2_P:g3": {
-        "net": "USB2_P",
-        "reference": "g3",
-        "mm": 48.9697,
-        "percent": 84.04,
-        "gaps_over_0p3mm": 7,
-        "longest": {
-          "mm": 2.8242,
-          "start": [
-            149.2003,
-            -89.68
-          ],
-          "end": [
-            146.444,
-            -89.934
-          ]
-        }
-      },
-      "USB2_N:g1": {
-        "net": "USB2_N",
-        "reference": "g1",
-        "mm": 48.3727,
-        "percent": 97.91,
-        "gaps_over_0p3mm": 2,
-        "longest": {
-          "mm": 0.5055,
-          "start": [
-            157.384,
-            -95.3845
-          ],
-          "end": [
-            157.384,
-            -94.879
-          ]
-        }
-      },
-      "USB2_N:g3": {
-        "net": "USB2_N",
-        "reference": "g3",
-        "mm": 48.3727,
-        "percent": 83.93,
-        "gaps_over_0p3mm": 7,
-        "longest": {
-          "mm": 3.1082,
-          "start": [
-            149.1749,
-            -89.286
-          ],
-          "end": [
-            146.1655,
-            -89.6555
-          ]
-        }
-      },
       "CTX1_P:g1": {
         "net": "CTX1_P",
         "reference": "g1",
@@ -542,105 +470,33 @@
             -98.9649
           ]
         }
-      },
-      "USB31_D_P:g1": {
-        "net": "USB31_D_P",
-        "reference": "g1",
-        "mm": 16.9775,
-        "percent": 94.65,
-        "gaps_over_0p3mm": 2,
-        "longest": {
-          "mm": 0.403,
-          "start": [
-            157.134,
-            -99.078
-          ],
-          "end": [
-            156.731,
-            -99.078
-          ]
-        }
-      },
-      "USB31_D_P:g3": {
-        "net": "USB31_D_P",
-        "reference": "g3",
-        "mm": 16.9775,
-        "percent": 89.08,
-        "gaps_over_0p3mm": 3,
-        "longest": {
-          "mm": 0.946,
-          "start": [
-            161.5215,
-            -101.1855
-          ],
-          "end": [
-            160.5767,
-            -101.162
-          ]
-        }
-      },
-      "USB31_D_N:g1": {
-        "net": "USB31_D_N",
-        "reference": "g1",
-        "mm": 16.8435,
-        "percent": 94.61,
-        "gaps_over_0p3mm": 2,
-        "longest": {
-          "mm": 0.403,
-          "start": [
-            157.134,
-            -99.88
-          ],
-          "end": [
-            156.731,
-            -99.88
-          ]
-        }
-      },
-      "USB31_D_N:g3": {
-        "net": "USB31_D_N",
-        "reference": "g3",
-        "mm": 16.8435,
-        "percent": 89.16,
-        "gaps_over_0p3mm": 3,
-        "longest": {
-          "mm": 0.9177,
-          "start": [
-            161.9761,
-            -101.5795
-          ],
-          "end": [
-            161.0585,
-            -101.5795
-          ]
-        }
       }
     },
     "gbl": {
       "USB2_P:g4": {
         "net": "USB2_P",
         "reference": "g4",
-        "mm": 2.6869,
-        "percent": 80.85,
-        "gaps_over_0p3mm": 1,
+        "mm": 11.7054,
+        "percent": 87.3,
+        "gaps_over_0p3mm": 3,
         "longest": {
-          "mm": 0.5145,
+          "mm": 0.5208,
           "start": [
-            156.622,
-            -95.386
+            155.7166,
+            -101.573
           ],
           "end": [
-            156.7133,
-            -94.8871
+            156.0,
+            -101.29
           ]
         }
       },
       "USB2_N:g4": {
         "net": "USB2_N",
         "reference": "g4",
-        "mm": 2.6883,
-        "percent": 80.74,
-        "gaps_over_0p3mm": 1,
+        "mm": 13.3915,
+        "percent": 89.36,
+        "gaps_over_0p3mm": 3,
         "longest": {
           "mm": 0.5179,
           "start": [
@@ -872,36 +728,36 @@
       "USB31_D_P:g4": {
         "net": "USB31_D_P",
         "reference": "g4",
-        "mm": 15.8084,
-        "percent": 96.72,
-        "gaps_over_0p3mm": 0,
+        "mm": 17.5281,
+        "percent": 91.72,
+        "gaps_over_0p3mm": 2,
         "longest": {
-          "mm": 0.2675,
+          "mm": 0.506,
           "start": [
-            156.4635,
-            -99.078
+            171.33,
+            -101.332
           ],
           "end": [
-            156.731,
-            -99.078
+            171.5589,
+            -100.9911
           ]
         }
       },
       "USB31_D_N:g4": {
         "net": "USB31_D_N",
         "reference": "g4",
-        "mm": 16.2701,
-        "percent": 96.81,
-        "gaps_over_0p3mm": 0,
+        "mm": 16.9877,
+        "percent": 92.73,
+        "gaps_over_0p3mm": 1,
         "longest": {
-          "mm": 0.2675,
+          "mm": 0.7176,
           "start": [
-            156.4635,
-            -99.88
+            171.86,
+            -101.28
           ],
           "end": [
-            156.731,
-            -99.88
+            172.49,
+            -101.082
           ]
         }
       },
@@ -1188,7 +1044,6 @@
         -99.88
       ],
       "layers": [
-        "g2",
         "gbl",
         "gtl"
       ],
@@ -1228,7 +1083,6 @@
         -99.078
       ],
       "layers": [
-        "g2",
         "gbl",
         "gtl"
       ],
@@ -1290,15 +1144,15 @@
     {
       "net": "USB2_N",
       "xy": [
-        132.347,
-        -114.358
+        156.55,
+        -101.29
       ],
       "layers": [
-        "g2",
+        "gbl",
         "gtl"
       ],
-      "nearest_gnd_barrel": "8c2448d5-861b-487b-b257-dbd829ff94c4",
-      "distance_mm": 1.6253
+      "nearest_gnd_barrel": "f8756ee2-cc9b-55ac-8759-0fe17ede5673",
+      "distance_mm": 1.6088
     },
     {
       "net": "CRX2_P",
@@ -1327,6 +1181,19 @@
       "distance_mm": 1.4097
     },
     {
+      "net": "USB2_P",
+      "xy": [
+        156.0,
+        -101.29
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "f8756ee2-cc9b-55ac-8759-0fe17ede5673",
+      "distance_mm": 1.2857
+    },
+    {
       "net": "CTX1_P",
       "xy": [
         165.01,
@@ -1338,6 +1205,19 @@
       ],
       "nearest_gnd_barrel": "98bd060d-d16c-54d7-9d06-c8631ff78ad4",
       "distance_mm": 1.2712
+    },
+    {
+      "net": "USB31_D_P",
+      "xy": [
+        171.33,
+        -101.332
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "d20762df-555b-5242-9b94-3a73403ce062",
+      "distance_mm": 1.2256
     },
     {
       "net": "HDMI0_TX1_N",
@@ -1364,6 +1244,19 @@
       ],
       "nearest_gnd_barrel": "8c7270f9-9d86-5155-9caa-a78d21a176b7",
       "distance_mm": 1.1011
+    },
+    {
+      "net": "USB31_D_N",
+      "xy": [
+        171.86,
+        -101.28
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "d20762df-555b-5242-9b94-3a73403ce062",
+      "distance_mm": 1.0933
     },
     {
       "net": "HDMI0_TX1_P",
@@ -1398,8 +1291,8 @@
         -95.386
       ],
       "layers": [
-        "g2",
-        "gbl"
+        "gbl",
+        "gtl"
       ],
       "nearest_gnd_barrel": "9a7e4d12-55e3-459a-8fcb-6a2109299c78",
       "distance_mm": 0.9415
@@ -1416,32 +1309,6 @@
       ],
       "nearest_gnd_barrel": "c0f2f50a-26bb-5280-84d3-3d45f021f8b9",
       "distance_mm": 0.8732
-    },
-    {
-      "net": "USB2_N",
-      "xy": [
-        157.384,
-        -95.3845
-      ],
-      "layers": [
-        "g2",
-        "gbl"
-      ],
-      "nearest_gnd_barrel": "908c0e23-3e67-4c26-8e82-1f4e55f6aa0d",
-      "distance_mm": 0.871
-    },
-    {
-      "net": "USB2_P",
-      "xy": [
-        132.347,
-        -115.207
-      ],
-      "layers": [
-        "g2",
-        "gtl"
-      ],
-      "nearest_gnd_barrel": "8c2448d5-861b-487b-b257-dbd829ff94c4",
-      "distance_mm": 0.8556
     },
     {
       "net": "HDMI0_TX0_P",
@@ -1481,6 +1348,19 @@
       ],
       "nearest_gnd_barrel": "3e946f4b-eb84-5134-a93f-b9a71f28d67a",
       "distance_mm": 0.8276
+    },
+    {
+      "net": "USB2_N",
+      "xy": [
+        157.384,
+        -95.3845
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "f9e60696-82ef-5d0e-8604-b829fcf3d32a",
+      "distance_mm": 0.8139
     },
     {
       "net": "HDMI0_TX0_N",
@@ -1559,6 +1439,32 @@
       ],
       "nearest_gnd_barrel": "98bd060d-d16c-54d7-9d06-c8631ff78ad4",
       "distance_mm": 0.7616
+    },
+    {
+      "net": "USB2_N",
+      "xy": [
+        146.98,
+        -103.04
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "317a9de6-f04c-54f7-ab5c-c50abc4eb9e3",
+      "distance_mm": 0.7201
+    },
+    {
+      "net": "USB2_P",
+      "xy": [
+        147.6,
+        -103.04
+      ],
+      "layers": [
+        "gbl",
+        "gtl"
+      ],
+      "nearest_gnd_barrel": "317a9de6-f04c-54f7-ab5c-c50abc4eb9e3",
+      "distance_mm": 0.7201
     }
   ]
 }

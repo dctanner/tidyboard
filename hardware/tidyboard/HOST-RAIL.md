@@ -1,4 +1,6 @@
-# USB / pack interface (engineering requirements; not an operating rating)
+# USB / pack interface (historical lane requirements; not an operating rating)
+
+**Final joined contract, including genuine CM5/peripheral allocation and updated protected feeds, is in [INTEGRATED-ECO.md](../../manufacturing/final/INTEGRATED-ECO.md).** The historical 5 A CM5 electrical simulation below is not an Amphenol or module specification.
 
 Measurement reference is the local Kelvin pair, not the converter setpoint or a remote ground. Keep the 8.5 A steady 5 V allocation and the 5.19 V maximum steady output used by pack. Within that current reserve 3.00 A for **both** 1.50 A VBUS loads, 0.20 A for U22 VCONN, 0.25 A for U530 VCONN; all switch/controller bias and carrier/accessories share the remaining 5.05 A (not 5 A plus unlimited auxiliaries). Short/attach excursions are separate, not another continuous entitlement. No change to 9 A / 11 A pack limits. No Rp change. This is a required delivery contract, not a claim that the OKR or DF40 contacts meet it.
 

@@ -1,20 +1,20 @@
-ref,pad,pcb_x_mm,pcb_y_mm,current_hole_short_mm,current_hole_long_mm,drawing_hole_short_mm,drawing_hole_long_mm,drawing_type,source,result
-Q101,1,215.00000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q101,2,212.46000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q101,3,209.92000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q102,1,199.00000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q102,2,201.54000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q102,3,204.08000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q201,1,249.08000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q201,2,246.54000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q201,3,244.00000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q202,1,249.08000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q202,2,246.54000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q202,3,244.00000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q301,1,184.00000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q301,2,186.54000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-Q301,3,189.08000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus
-J201,(mechanical),246.15000,197.00000,0.8,1.9,0.8,1.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,at/above drawing target; check tolerance and annulus
-J201,(mechanical),232.65000,197.00000,0.8,1.9,0.8,1.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,at/above drawing target; check tolerance and annulus
-J201,1,243.00000,191.00000,2.9,2.9,2.9,2.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,at/above drawing target; check tolerance and annulus
-J201,2,235.80000,191.00000,2.9,2.9,2.9,2.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,at/above drawing target; check tolerance and annulus
+ref,pad,pcb_x_mm,pcb_y_mm,current_hole_short_mm,current_hole_long_mm,drawing_hole_short_mm,drawing_hole_long_mm,drawing_type,source,result,finished_tool_tolerance_mm,drawing_max_short_mm,drawing_max_long_mm
+Q101,1,215.00000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q101,2,212.46000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q101,3,209.92000,144.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q102,1,199.00000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q102,2,201.54000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q102,3,204.08000,151.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q201,1,249.08000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q201,2,246.54000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q201,3,244.00000,174.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q202,1,249.08000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q202,2,246.54000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q202,3,244.00000,166.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q301,1,184.00000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q301,2,186.54000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+Q301,3,189.08000,178.00000,1.2,1.2,1.2,1.2,example nominal,TI KCS0003B example board layout,at/above drawing target; check tolerance and annulus,,,
+J201,(mechanical),246.15000,197.00000,0.85,1.95,0.8,1.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,inside bilateral finished-tool window; fab gauge/registration required,0.05,0.9,2.0
+J201,(mechanical),232.65000,197.00000,0.85,1.95,0.8,1.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,inside bilateral finished-tool window; fab gauge/registration required,0.05,0.9,2.0
+J201,1,243.00000,191.00000,2.95,2.95,2.9,2.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,inside bilateral finished-tool window; fab gauge/registration required,0.05,3.0,3.0
+J201,2,235.80000,191.00000,2.95,2.95,2.9,2.9,minimum (0/+0.10),AMASS XT60PW-M30.G.Y.T 2025V0,inside bilateral finished-tool window; fab gauge/registration required,0.05,3.0,3.0

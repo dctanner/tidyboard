@@ -1,4 +1,6 @@
-# Keyed carrier ECO — inspection traveler, NOT RELEASED
+# Keyed carrier ECO — historical lane method/traveler, NOT RELEASED
+
+**Use the [current four-lane assembly review](../README.md), [actual final drill map](../eco/drill-traveler.csv), [stencil](../eco/stencil-screen.csv), [pin map](../eco/assembly-pin-map.csv) and [release gates](../../manufacturing/final/INTEGRATED-ECO.md).** The old lane's 3 mm socket, Z margins, counts, archive and summary below do not apply to this 4 mm board.
 
 **Do not substitute the original joined CAM archive.** Use this lane's [current SHA and counts](summary.json); the old `manufacturing/final/inspection-only-cam.tar.gz` and old `hardware/tidyboard/checks` process snapshots remain historical. On integration regenerate from the combined native board. No upload, order, machine setup or power-on authorized. No change to external profile, USB advertisements, current requirements, battery, servo or module contact ratings.
 

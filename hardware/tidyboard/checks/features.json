@@ -1,5 +1,5 @@
 {
-  "registered_drills": 662,
+  "registered_drills": 676,
   "plated_in_land": [
     {
       "layer": "gtl",
@@ -11,6 +11,17 @@
       ],
       "net": "GND",
       "land": "R51,2,2_2"
+    },
+    {
+      "layer": "gtl",
+      "drill": "47c7ac59-ed3d-565a-958c-c6249a0c7891",
+      "kind": "via",
+      "xy": [
+        171.33,
+        -101.332
+      ],
+      "net": "USB31_D_P",
+      "land": "J611,A6"
     },
     {
       "layer": "gtl",
@@ -164,7 +175,7 @@
         -105.3365
       ],
       "net": "+5V",
-      "land": "U12,1,IN_1"
+      "land": "U12,2,VIN"
     },
     {
       "layer": "gtl",
@@ -175,18 +186,7 @@
         -106.2865
       ],
       "net": "GND",
-      "land": "U12,2,GND_2"
-    },
-    {
-      "layer": "gtl",
-      "drill": "d9c684e5-c6d7-415f-96f1-706ab5dbc798",
-      "kind": "via",
-      "xy": [
-        156.2475,
-        -103.3495
-      ],
-      "net": "+5V",
-      "land": "C51,1,1_1"
+      "land": "U12,3,GND"
     },
     {
       "layer": "gtl",
@@ -197,51 +197,7 @@
         -105.3365
       ],
       "net": "+5V",
-      "land": "U12,1,IN_1"
-    },
-    {
-      "layer": "gtl",
-      "drill": "0e38b9ca-5af9-4113-a80f-554a6bcbd772",
-      "kind": "via",
-      "xy": [
-        156.9675,
-        -103.3495
-      ],
-      "net": "+5V",
-      "land": "C51,1,1_1"
-    },
-    {
-      "layer": "gtl",
-      "drill": "7a053aff-42ca-47ea-a534-688c761bb892",
-      "kind": "via",
-      "xy": [
-        158.6075,
-        -103.3495
-      ],
-      "net": "GND",
-      "land": "C51,2,2_2"
-    },
-    {
-      "layer": "gtl",
-      "drill": "8287be10-3d1e-479f-9104-178af383f047",
-      "kind": "via",
-      "xy": [
-        161.265,
-        -114.0
-      ],
-      "net": "+5V",
-      "land": "C603,1,1_1"
-    },
-    {
-      "layer": "gtl",
-      "drill": "7684d22c-9b7b-415a-8bfe-f124f1a67ad6",
-      "kind": "via",
-      "xy": [
-        161.985,
-        -114.0
-      ],
-      "net": "+5V",
-      "land": "C603,1,1_1"
+      "land": "U12,2,VIN"
     },
     {
       "layer": "gtl",
@@ -253,17 +209,6 @@
       ],
       "net": "GND",
       "land": "C52,1,1_1"
-    },
-    {
-      "layer": "gtl",
-      "drill": "f912481a-005e-497d-bede-8e8ef0529177",
-      "kind": "via",
-      "xy": [
-        164.575,
-        -114.0
-      ],
-      "net": "GND",
-      "land": "C603,2,2_2"
     },
     {
       "layer": "gtl",
@@ -286,6 +231,28 @@
       ],
       "net": "SS_CC_HOLD",
       "land": "Q601,3,D_3"
+    },
+    {
+      "layer": "gtl",
+      "drill": "cf5a424f-f636-5764-b449-786c4fc6ba5b",
+      "kind": "via",
+      "xy": [
+        159.7,
+        -108.1
+      ],
+      "net": "+5V",
+      "land": "C51,1,1_1"
+    },
+    {
+      "layer": "gtl",
+      "drill": "d2649464-aeb8-5ed1-a149-aa8d0834204c",
+      "kind": "via",
+      "xy": [
+        161.7,
+        -108.46
+      ],
+      "net": "GND",
+      "land": "C51,2,2_2"
     },
     {
       "layer": "gtl",
@@ -762,36 +729,25 @@
     },
     {
       "layer": "gtl",
-      "drill": "a1fa5ab1-d3a8-5396-9fa3-334a63238808",
-      "kind": "via",
-      "xy": [
-        141.712,
-        -83.34
-      ],
-      "net": "GND",
-      "land": "J103,5,5_5"
-    },
-    {
-      "layer": "gtl",
       "drill": "3f271ec7-8030-5cd9-be3f-161b36599e43",
       "kind": "via",
       "xy": [
-        145.438,
-        -80.35
+        145.55,
+        -81.025
       ],
       "net": "+3V3",
-      "land": "J103,2,2_2"
+      "land": "J103,2"
     },
     {
       "layer": "gtl",
-      "drill": "46695740-4019-5c35-bf64-dc659f74f0b4",
+      "drill": "2be82fa9-cb40-5ece-a095-53b2991510cd",
       "kind": "via",
       "xy": [
-        147.0375,
-        -81.3505
+        146.8375,
+        -83.3505
       ],
-      "net": "GPIO2",
-      "land": "J103,3,3_3"
+      "net": "GPIO3",
+      "land": "J103,4"
     },
     {
       "layer": "gtl",
@@ -814,17 +770,6 @@
       ],
       "net": "P0_VBUS",
       "land": "D530,5,VBUS_5"
-    },
-    {
-      "layer": "gtl",
-      "drill": "9960c0c2-2c38-5ca8-ad5d-7e10d7a99941",
-      "kind": "via",
-      "xy": [
-        156.2415,
-        -107.2365
-      ],
-      "net": "SS_VBUS_GATE",
-      "land": "U12,3,EN/EN#_3"
     },
     {
       "layer": "gtl",
@@ -916,28 +861,6 @@
     },
     {
       "layer": "gtl",
-      "drill": "432734d2-67d9-57b6-81c4-9d65d5b848b7",
-      "kind": "via",
-      "xy": [
-        158.45,
-        -110.9895
-      ],
-      "net": "H1_VBUS",
-      "land": "C53,1,1_1"
-    },
-    {
-      "layer": "gtl",
-      "drill": "a6393fc4-57f3-59f9-b560-a87109874ba0",
-      "kind": "via",
-      "xy": [
-        158.45,
-        -114.7105
-      ],
-      "net": "GND",
-      "land": "C53,2,2_2"
-    },
-    {
-      "layer": "gtl",
       "drill": "05c9b371-e2d9-5540-ae56-6079b73469af",
       "kind": "via",
       "xy": [
@@ -945,7 +868,7 @@
         -105.3365
       ],
       "net": "H1_VBUS",
-      "land": "U12,6,OUT_6"
+      "land": "U12,5,VOUT"
     },
     {
       "layer": "gtl",
@@ -971,6 +894,17 @@
     },
     {
       "layer": "gtl",
+      "drill": "a6393fc4-57f3-59f9-b560-a87109874ba0",
+      "kind": "via",
+      "xy": [
+        162.6,
+        -110.85
+      ],
+      "net": "GND",
+      "land": "C53,2"
+    },
+    {
+      "layer": "gtl",
       "drill": "e0e37f10-5fa8-42e2-9a99-37057393c563",
       "kind": "via",
       "xy": [
@@ -979,6 +913,17 @@
       ],
       "net": "GND",
       "land": "C114,2"
+    },
+    {
+      "layer": "gtl",
+      "drill": "cee7b033-e304-59d6-a409-5a4d30b37900",
+      "kind": "via",
+      "xy": [
+        164.52,
+        -116.0
+      ],
+      "net": "GND",
+      "land": "C603,2,2_2"
     },
     {
       "layer": "gtl",
@@ -1815,17 +1760,6 @@
       ],
       "net": "GND",
       "land": "U101,25,AGND_25"
-    },
-    {
-      "layer": "gtl",
-      "drill": "27c97f71-ea7c-4a00-848c-e4395d1db747",
-      "kind": "via",
-      "xy": [
-        142.888,
-        -89.1395
-      ],
-      "net": "GND",
-      "land": "C530,2,\\u2212_2"
     },
     {
       "layer": "gtl",
@@ -3490,12 +3424,12 @@
     }
   ],
   "registered_metal": {
-    "gtl": 652,
-    "g1": 652,
-    "g2": 652,
-    "g3": 652,
-    "g4": 652,
-    "gbl": 652
+    "gtl": 664,
+    "g1": 664,
+    "g2": 664,
+    "g3": 664,
+    "g4": 664,
+    "gbl": 664
   },
   "min_observed_ring": {
     "gtl:via": 0.099661,
@@ -3564,8 +3498,8 @@
       "kind": "mask",
       "layer": "gtl",
       "objects": [
-        297,
-        298
+        299,
+        300
       ],
       "refs": [
         [
@@ -3588,8 +3522,8 @@
       "kind": "mask",
       "layer": "gtl",
       "objects": [
-        320,
-        335
+        322,
+        337
       ],
       "refs": [
         [
@@ -3613,8 +3547,8 @@
       "kind": "mask",
       "layer": "gtl",
       "objects": [
-        321,
-        334
+        323,
+        336
       ],
       "refs": [
         [
@@ -3638,8 +3572,8 @@
       "kind": "mask",
       "layer": "gtl",
       "objects": [
-        326,
-        329
+        328,
+        331
       ],
       "refs": [
         [
@@ -3663,8 +3597,8 @@
       "kind": "mask",
       "layer": "gtl",
       "objects": [
-        327,
-        328
+        329,
+        330
       ],
       "refs": [
         [
@@ -3688,8 +3622,8 @@
       "kind": "mask",
       "layer": "gbl",
       "objects": [
-        520,
-        521
+        522,
+        523
       ],
       "refs": [
         [
@@ -3712,8 +3646,8 @@
       "kind": "mask",
       "layer": "gbl",
       "objects": [
-        524,
-        525
+        526,
+        527
       ],
       "refs": [
         [
@@ -3736,8 +3670,8 @@
       "kind": "mask",
       "layer": "gbl",
       "objects": [
-        528,
-        529
+        530,
+        531
       ],
       "refs": [
         [
@@ -3760,8 +3694,8 @@
       "kind": "mask",
       "layer": "gbl",
       "objects": [
-        532,
-        533
+        534,
+        535
       ],
       "refs": [
         [

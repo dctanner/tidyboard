@@ -1,4 +1,6 @@
-# J611 switched VBUS ECO — engineering result, not a release
+# J611 switched VBUS ECO — host-lane design provenance, not a release
+
+**Numerical lane results below predate the new U530/U12 feeds.** [Integrated requirements and physically distributed-load retest](../../manufacturing/final/INTEGRATED-ECO.md) supersede the figures below. `checks/host/` now contains the final artificial-stress-case retest; `checks/eco/` includes the actual peripheral distribution at the same total load.
 
 **TPS22950CDDCR replaces AP22653W6-7. Both ports still advertise and supply a modeled 1.50 A together; neither Rp nor the pack limit has been reduced/raised.** This closes the original *switch* voltage-loss finding in the specified DC screen. It does **not** demonstrate the rail will stay there: the unchanged OKR cannot guarantee the trough, the modeled VCONN corner fails, and the 5 A CM5 contact test exceeds the connector rating. No operation, orders or CAM release. [Interface for pack](HOST-RAIL.md); [executable results](checks/host/corners.json).
 

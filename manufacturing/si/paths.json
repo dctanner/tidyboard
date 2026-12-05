@@ -1,0 +1,236 @@
+[
+  {
+    "channel": "USB2",
+    "P": [
+      "CN2.98",
+      "J610.A6",
+      46.29007,
+      4.5102
+    ],
+    "N": [
+      "CN2.99",
+      "J610.A7",
+      48.30235,
+      4.5102
+    ],
+    "planar_P_minus_N_mm": -2.01228,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -2.01228
+  },
+  {
+    "channel": "USB2",
+    "P": [
+      "CN2.98",
+      "J610.B6",
+      47.72388,
+      4.5102
+    ],
+    "N": [
+      "CN2.99",
+      "J610.B7",
+      45.70754,
+      4.5102
+    ],
+    "planar_P_minus_N_mm": 2.01634,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": 2.01634
+  },
+  {
+    "channel": "USB31_D",
+    "P": [
+      "CN2.69",
+      "J611.A6",
+      35.98656,
+      1.5034
+    ],
+    "N": [
+      "CN2.68",
+      "J611.A7",
+      35.98632,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": 0.00024,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": 0.00024
+  },
+  {
+    "channel": "USB31_D",
+    "P": [
+      "CN2.69",
+      "J611.B6",
+      37.85541,
+      4.5102
+    ],
+    "N": [
+      "CN2.68",
+      "J611.B7",
+      37.92522,
+      4.5102
+    ],
+    "planar_P_minus_N_mm": -0.06981,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -0.06981
+  },
+  {
+    "channel": "USB30_D",
+    "P": [
+      "CN2.17",
+      "J530.A6",
+      14.70485,
+      1.5034
+    ],
+    "N": [
+      "CN2.18",
+      "J530.A7",
+      15.01416,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": -0.30931,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -0.30931
+  },
+  {
+    "channel": "USB30_D",
+    "P": [
+      "CN2.17",
+      "J530.B6",
+      18.01338,
+      1.5034
+    ],
+    "N": [
+      "CN2.18",
+      "J530.B7",
+      18.28014,
+      4.5102
+    ],
+    "planar_P_minus_N_mm": -0.26676,
+    "vertical_P_minus_N_mm": -3.0068,
+    "length_proxy_skew_mm": -3.27356
+  },
+  {
+    "channel": "PCIE_TX",
+    "P": [
+      "CN2.11",
+      "J101.10",
+      16.1471,
+      0
+    ],
+    "N": [
+      "CN2.12",
+      "J101.11",
+      16.14566,
+      0
+    ],
+    "planar_P_minus_N_mm": 0.00144,
+    "vertical_P_minus_N_mm": 0,
+    "length_proxy_skew_mm": 0.00144
+  },
+  {
+    "channel": "PCIE_RX",
+    "P": [
+      "CN2.8",
+      "J101.7",
+      16.37757,
+      0
+    ],
+    "N": [
+      "CN2.9",
+      "J101.8",
+      16.37744,
+      0
+    ],
+    "planar_P_minus_N_mm": 0.00013,
+    "vertical_P_minus_N_mm": 0,
+    "length_proxy_skew_mm": 0.00013
+  },
+  {
+    "channel": "PCIE_CLK",
+    "P": [
+      "CN2.5",
+      "J101.4",
+      17.17962,
+      3.0068
+    ],
+    "N": [
+      "CN2.6",
+      "J101.5",
+      17.19257,
+      3.0068
+    ],
+    "planar_P_minus_N_mm": -0.01295,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -0.01295
+  },
+  {
+    "channel": "HDMI0_CLK",
+    "P": [
+      "CN2.44",
+      "HDMI1.12",
+      20.97296,
+      1.5034
+    ],
+    "N": [
+      "CN2.45",
+      "HDMI1.14",
+      20.9732,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": -0.00024,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -0.00024
+  },
+  {
+    "channel": "HDMI0_TX0",
+    "P": [
+      "CN2.41",
+      "HDMI1.9",
+      18.28742,
+      1.5034
+    ],
+    "N": [
+      "CN2.42",
+      "HDMI1.11",
+      18.29081,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": -0.00339,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": -0.00339
+  },
+  {
+    "channel": "HDMI0_TX1",
+    "P": [
+      "CN2.38",
+      "HDMI1.6",
+      30.17872,
+      1.5034
+    ],
+    "N": [
+      "CN2.39",
+      "HDMI1.8",
+      30.15469,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": 0.02403,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": 0.02403
+  },
+  {
+    "channel": "HDMI0_TX2",
+    "P": [
+      "CN2.35",
+      "HDMI1.3",
+      22.40496,
+      1.5034
+    ],
+    "N": [
+      "CN2.36",
+      "HDMI1.5",
+      22.40462,
+      1.5034
+    ],
+    "planar_P_minus_N_mm": 0.00034,
+    "vertical_P_minus_N_mm": 0.0,
+    "length_proxy_skew_mm": 0.00034
+  }
+]

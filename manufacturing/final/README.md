@@ -1,6 +1,6 @@
 # Final CAD → materials review seam (NOT a fabrication/ordering release)
 
-**Current:** [joined CAD, qualified scope of local tests, remaining holds](JOINED.md). The tables in `data/` and `selections.csv` now correspond to final CAD `6c8139a`, not the original lane. The descriptive counts, specific part exceptions and connector comparison below are the historical starting point.
+**Current:** [four-lane CAD, qualified scope of local tests, acceptance owners](INTEGRATED-ECO.md). `data/`, `selections.csv` and `inspection-only-cam.tar.gz` correspond to native CAD `c39e2b2`. The descriptive counts, specific part exceptions and connector comparison below are the historical starting point.
 
 Input baseline `34775f0`, isolated on `close/parts`. **No board/schematic edits, orders, CAD uploads, quote requests or global-rule changes.** [`data/summary.json`](data/summary.json) binds results to actual board and sheet content, not a branch label. If composition moves or changes anything, re-run on *that* revision; subsequent CAD/CAM and enclosure gates are independent. [Power/critical parts](POWER.md) · [assembly/cost/rights](SOURCING.md) · [non-placed material](system-materials.csv) · [primary references](sources.csv).
 

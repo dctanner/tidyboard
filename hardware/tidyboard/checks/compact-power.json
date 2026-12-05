@@ -1,4 +1,128 @@
 {
+  "contract": {
+    "allocation_not_measurement": true,
+    "5V_rail_loads_A": {
+      "module_SOC_RAM_eMMC_5V_design": 2.5,
+      "CM5_sourced_3V3_1V8_reflected_reserve": 0.45,
+      "J530_VBUS": 1.5,
+      "J611_VBUS": 1.5,
+      "J530_VCONN_budget": 0.25,
+      "J611_VCONN_budget": 0.25,
+      "J102_fan_start_and_run": 0.35,
+      "J101_PCIe_5V": 1.0,
+      "HDMI1_5V_through_U11": 0.055,
+      "local_5V_switch_CC_LED_bias": 0.1
+    },
+    "unassigned_within_8p5A": 0.5449999999999999,
+    "CM5_feed_A": 2.95,
+    "V5_max_V": 5.25,
+    "I5_max_A": 8.5,
+    "converter_terminal_floor_V": 9.7,
+    "minimum_efficiency_each": 0.85,
+    "V12_max_V": 12.25,
+    "motor_bias_A": 0.045,
+    "hard_V": {
+      "fall": [
+        10.368451674962595,
+        10.742622351729318
+      ],
+      "rise": [
+        10.802666637556111,
+        11.208888517142855
+      ],
+      "same_unit_min_hysteresis_V": 0.37312967581047385
+    },
+    "warning_V": {
+      "fall": [
+        11.367147368783167,
+        11.782074576948093
+      ],
+      "rise": [
+        11.856293139897549,
+        12.30732622111876
+      ],
+      "same_unit_min_hysteresis_V": 0.42033282756963025
+    },
+    "hard_fall_min_minus_path_sag_V": 9.718451674962594,
+    "hot_path_drop_max_V": 0.55,
+    "additional_cut_delay_sag_max_V": 0.1,
+    "time_s": [
+      4.981737640818014,
+      14.075371408009872
+    ],
+    "warning_to_hard_min_s_at_40mV_s": 15.613125426346208,
+    "must_halt_in_s": 4,
+    "pack_steady_A": 8.47072771376592,
+    "pack_1s_A": 9.956476652516677,
+    "pack_repeating_rms_A": 8.63081965597108,
+    "output_headroom_to_9A_W": 4.363849999999999,
+    "branch5_input_A": 5.412371134020619,
+    "branch12_input_A": [
+      3.0383565797453005,
+      4.524105518496058
+    ],
+    "line_corner_sweep": [
+      {
+        "Vin_both": 9.7,
+        "motor_A": 2.0,
+        "min_A": 6.659561855670104,
+        "max_A": 8.47072771376592
+      },
+      {
+        "Vin_both": 9.7,
+        "motor_A": 3.0,
+        "min_A": 7.870902061855671,
+        "max_A": 9.956476652516676
+      },
+      {
+        "Vin_both": 12.66,
+        "motor_A": 2.0,
+        "min_A": 5.107184044233807,
+        "max_A": 6.4948861629960035
+      },
+      {
+        "Vin_both": 12.66,
+        "motor_A": 3.0,
+        "min_A": 6.0353041074249605,
+        "max_A": 7.633256202955114
+      }
+    ],
+    "legacy_rejected_at_9V_5p19V_A": 9.061339869281046,
+    "loss_W": {
+      "U500_worst": 7.875000000000002,
+      "U510_stage_steady": 4.420808823529413,
+      "U510_stage_pulse": 6.582573529411765,
+      "U510_stage_max_average_10pct": 4.636985294117649,
+      "Q900_resistive_at_18mR_steady": 1.2915581040137158,
+      "Q900_resistive_at_18mR_repeating": 1.3408388628101418,
+      "shunt_hot_at_2p06mR_repeating": 0.15345155874382735,
+      "U905_at_hot_45mR_steady": 0.18819112499999996
+    },
+    "CM5_positive_contact_A": {
+      "6_equal_2p5A": 0.4166666666666667,
+      "6_equal_max_load": 0.4916666666666667,
+      "5_equal_one_open": 0.5900000000000001,
+      "illustrative_2_to_1_6_healthy": 0.8428571428571429,
+      "illustrative_2_to_1_5_healthy": 0.9833333333333334,
+      "no_qualified_min_leg_R_one_leg_bound": 2.95
+    },
+    "CM5_return_contact_A": {
+      "pure_module_equal_51": 0.05784313725490196,
+      "illustrative_2_to_1_51_healthy": 0.11346153846153847,
+      "illustrative_2_to_1_50_healthy": 0.11568627450980393,
+      "no_minimum_R_pure_module": 2.95
+    },
+    "CM5_IO_supply_contacts_A": {
+      "3V3_external_max_A": 0.4,
+      "3V3_two_equal_A": 0.2,
+      "3V3_one_open_A": 0.4,
+      "3V3_2_to_1_A": 0.26666666666666666,
+      "1V8_external_max_A": 0.1
+    },
+    "series_test_limit_A": 0.3,
+    "negative_incremental_input_R_ohm_full_load_pulse": 0.9762011565279747,
+    "startup_150uF_at_12p66V_J": 0.012020669999999999
+  },
   "subcell_paths": [
     {
       "start": "J201.2",
@@ -134,7 +258,7 @@
       "model": "centerlines"
     }
   ],
-  "board_sha256": "e9e5aed734ab2d54310e92815fd4321da17c82f890ffddbeb48d1a65723c949c",
+  "board_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
   "stack_mm": {
     "F.Cu": 0.035,
     "In1.Cu": 0.0152,
@@ -145,8 +269,8 @@
   },
   "Cu_temperature_C": 80,
   "rho_ohm_mm2_per_m": 0.021305191999999997,
-  "steady_pack_A": 8.928,
-  "pulse_pack_A": 10.5293,
+  "steady_pack_A": 8.4707,
+  "pulse_pack_A": 9.9565,
   "trunks": [
     {
       "start": "Q202.3",
@@ -157,10 +281,10 @@
       "width_mm": 2.2,
       "thickness_mm": 0.035,
       "R80_mohm": 0.619,
-      "I_A": 8.928,
-      "drop80_mV": 5.5,
-      "loss80_W": 0.049,
-      "pulse_drop80_mV": 6.5
+      "I_A": 8.471,
+      "drop80_mV": 5.2,
+      "loss80_W": 0.044,
+      "pulse_drop80_mV": 6.2
     },
     {
       "start": "@242,167",
@@ -171,10 +295,10 @@
       "width_mm": 6,
       "thickness_mm": 0.035,
       "R80_mohm": 7.846,
-      "I_A": 8.928,
-      "drop80_mV": 70.0,
-      "loss80_W": 0.625,
-      "pulse_drop80_mV": 82.6
+      "I_A": 8.471,
+      "drop80_mV": 66.5,
+      "loss80_W": 0.563,
+      "pulse_drop80_mV": 78.1
     },
     {
       "start": "J301",
@@ -185,10 +309,10 @@
       "width_mm": 4.6,
       "thickness_mm": 0.035,
       "R80_mohm": 1.676,
-      "I_A": 8.928,
-      "drop80_mV": 15.0,
-      "loss80_W": 0.134,
-      "pulse_drop80_mV": 17.6
+      "I_A": 8.471,
+      "drop80_mV": 14.2,
+      "loss80_W": 0.12,
+      "pulse_drop80_mV": 16.7
     },
     {
       "start": "J301.2",
@@ -199,10 +323,10 @@
       "width_mm": 4.6,
       "thickness_mm": 0.035,
       "R80_mohm": 4.293,
-      "I_A": 8.928,
-      "drop80_mV": 38.3,
-      "loss80_W": 0.342,
-      "pulse_drop80_mV": 45.2
+      "I_A": 8.471,
+      "drop80_mV": 36.4,
+      "loss80_W": 0.308,
+      "pulse_drop80_mV": 42.7
     },
     {
       "start": "TP902",
@@ -213,10 +337,10 @@
       "width_mm": 3.6,
       "thickness_mm": 0.035,
       "R80_mohm": 1.879,
-      "I_A": 5.633,
-      "drop80_mV": 10.6,
-      "loss80_W": 0.06,
-      "pulse_drop80_mV": 10.6
+      "I_A": 5.412,
+      "drop80_mV": 10.2,
+      "loss80_W": 0.055,
+      "pulse_drop80_mV": 10.2
     },
     {
       "start": "TP901",
@@ -227,10 +351,10 @@
       "width_mm": 3.6,
       "thickness_mm": 0.035,
       "R80_mohm": 4.494,
-      "I_A": 5.633,
-      "drop80_mV": 25.3,
-      "loss80_W": 0.143,
-      "pulse_drop80_mV": 25.3
+      "I_A": 5.412,
+      "drop80_mV": 24.3,
+      "loss80_W": 0.132,
+      "pulse_drop80_mV": 24.3
     },
     {
       "start": "TP902",
@@ -241,10 +365,10 @@
       "width_mm": 3.1,
       "thickness_mm": 0.035,
       "R80_mohm": 3.958,
-      "I_A": 3.275,
-      "drop80_mV": 13.0,
-      "loss80_W": 0.042,
-      "pulse_drop80_mV": 19.3
+      "I_A": 3.038,
+      "drop80_mV": 12.0,
+      "loss80_W": 0.037,
+      "pulse_drop80_mV": 17.9
     },
     {
       "start": "TP901",
@@ -255,10 +379,10 @@
       "width_mm": 3.1,
       "thickness_mm": 0.035,
       "R80_mohm": 4.886,
-      "I_A": 3.275,
-      "drop80_mV": 16.0,
-      "loss80_W": 0.052,
-      "pulse_drop80_mV": 23.8
+      "I_A": 3.038,
+      "drop80_mV": 14.8,
+      "loss80_W": 0.045,
+      "pulse_drop80_mV": 22.1
     },
     {
       "start": "TP512",
@@ -283,7 +407,7 @@
       "width_mm": 2.1,
       "thickness_mm": 0.035,
       "R80_mohm": 5.47,
-      "I_A": 2,
+      "I_A": 2.0,
       "drop80_mV": 10.9,
       "loss80_W": 0.022,
       "pulse_drop80_mV": 16.4
@@ -297,7 +421,7 @@
       "width_mm": 2.4,
       "thickness_mm": 0.035,
       "R80_mohm": 11.438,
-      "I_A": 2,
+      "I_A": 2.0,
       "drop80_mV": 22.9,
       "loss80_W": 0.046,
       "pulse_drop80_mV": 34.3
@@ -325,10 +449,10 @@
       "width_mm": 2.2,
       "thickness_mm": 0.0152,
       "R80_mohm": 7.08,
-      "I_A": 5.633,
-      "drop80_mV": 39.9,
-      "loss80_W": 0.225,
-      "pulse_drop80_mV": 39.9
+      "I_A": 5.412,
+      "drop80_mV": 38.3,
+      "loss80_W": 0.207,
+      "pulse_drop80_mV": 38.3
     },
     {
       "start": "TP502",

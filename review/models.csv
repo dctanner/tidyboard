@@ -53,7 +53,7 @@ C526,TidyJoined:CP_Elec_6.3x5.8,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3ds
 C527,Capacitor_SMD:C_0603_1608Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step
 C528,Capacitor_SMD:C_0402_1005Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
 C529,Capacitor_SMD:C_0402_1005Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
-C53,usb-argo-lib:CASE-B_3528,missing-file,${KIPRJMOD}/EASYEDA_MODELS/CASE-B_L3.5-W2.8-H1.9.step
+C53,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,library,${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step
 C530,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D,library,${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-31_Kemet-D.step
 C531,Capacitor_SMD:C_1206_3216Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step
 C532,Capacitor_SMD:C_0402_1005Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
@@ -83,8 +83,8 @@ C908,Capacitor_SMD:C_1206_3216Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SM
 C909,Capacitor_SMD:C_0805_2012Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
 C910,Capacitor_SMD:C_0805_2012Metric,library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
 C911,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,library,${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step
-CN1,argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,proxy,${KIPRJMOD}/mechanical/DF40HC3-100-envelope.step
-CN2,argo-v2-easyedapro:CONN-SMD_DF40HC-3.0-100DS-0.4V-51,proxy,${KIPRJMOD}/mechanical/DF40HC3-100-envelope.step
+CN1,TidyJoined:Amphenol_10164227-1004A1RLF,proxy,${KIPRJMOD}/mechanical/Amphenol-1004-envelope.step
+CN2,TidyJoined:Amphenol_10164227-1004A1RLF,proxy,${KIPRJMOD}/mechanical/Amphenol-1004-envelope.step
 D101,Diode_SMD:D_SMA,library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step
 D102,LED_SMD:LED_0805_2012Metric,library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step
 D301,Diode_SMD:D_SMA,library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step
@@ -103,7 +103,7 @@ H4,MountingHole:MountingHole_3.2mm_M3,no-model,
 HDMI1,TidyJoined:HDMI-SMD_HDMI-101W,proxy,${KIPRJMOD}/mechanical/HDMI-101W-envelope.step
 J101,argo-v2-easyedapro:FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG,proxy,${KIPRJMOD}/mechanical/HC-FPC-05-20-16RLTAG-envelope.step
 J102,argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,library,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step
-J103,argo-v2-easyedapro:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN,library,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step
+J103,TidyJoined:GH4-SIDE,library,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step
 J104,argo-v2-easyedapro:TF-SMD_TF-123-ARP9H15,proxy,${KIPRJMOD}/mechanical/TF-123-ARP9H15-envelope.step
 J105,argo-v2-easyedapro:CONN-SMD_10P-P0.80_HDGC0802WV-S-10P,proxy,${KIPRJMOD}/mechanical/HDGC0802WV-S-10P-envelope.step
 J201,TidyJoined:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,proxy,${KIPRJMOD}/mechanical/XT60PW-M-envelope.step
@@ -112,14 +112,14 @@ J203,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,library,${KICAD10_3DMOD
 J301,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,library,${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal.step
 J401,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,missing-file,${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_VH_B2P-VH_1x02_P3.96mm_Vertical.step
 J530,TidyProcess:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,library,${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step
-J610,usb-argo-lib:USB-C-SMD_TYPEC-304J-BCP16,proxy,${KIPRJMOD}/mechanical/TYPEC-304J-BCP16-envelope.step
+J610,TidyJoined:TYPEC-304J-NPTH,proxy,${KIPRJMOD}/mechanical/TYPEC-304J-BCP16-envelope.step
 J611,TidyJoined:USB4081-03-A,proxy,${KIPRJMOD}/mechanical/USB4081-envelope.step
 J800,Connector_Molex:Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical,missing-file,${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_SPOX_5267-03A_1x03_P2.50mm_Vertical.step
 K301,Relay_THT:Relay_SPDT_Omron_G2RL-1-E,proxy,${KIPRJMOD}/mechanical/G2RL-1-E-envelope.step
 L101,Inductor_SMD:L_Vishay_IHLP-2020,library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Vishay_IHLP-2020.step
 L510,Inductor_SMD:L_Coilcraft_XAL7070-XXX,library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL7070-XXX.step
 LED1,argo-v2-easyedapro:LED0603-FD,missing-file,${KIPRJMOD}/EASYEDA_MODELS/LED0603_Inf.step
-MODULE1,argo-v2-easyedapro:CM5IO{colon}Raspberry-Pi-5-Compute-Module,proxy,${KIPRJMOD}/mechanical/CM5-stack3-envelope.step
+MODULE1,argo-v2-easyedapro:CM5IO{colon}Raspberry-Pi-5-Compute-Module,proxy,${KIPRJMOD}/mechanical/CM5-stack4-envelope.step
 Q101,TidyJoined:TO-220-3_Vertical,library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step
 Q102,TidyJoined:TO-220-3_Vertical,library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step
 Q201,TidyJoined:TO-220-3_Vertical,library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step

@@ -1,4 +1,6 @@
-# USB HS cross-section ECO — independent `eco/si` from `dbadf3a`
+# USB HS cross-section methods — historical independent `eco/si` lane
+
+**Current combined CAD `c39e2b2`: see [INTEGRATED-ECO.md](../final/INTEGRATED-ECO.md).** `field.csv` reproduced identically for the matched cross-sections; `paths.json` and `artwork.json` are regenerated on the integrated board, and `scope.json` is the frozen SI primitive contract. The independent lane hashes/archives in the narrative below refer only to `eco/si`; the current inspection archive is `manufacturing/final/inspection-only-cam.tar.gz`.
 
 **Long-L3 design defect closed in CAD; fabrication, power, signal-compliance and operation remain HOLD.** Product board `hardware/tidyboard/tidyboard.kicad_pcb` SHA-256 `fe7cab3ae7261ce635480a8b5cb8e76d8d773ad2255b451c62139e645a5e5d5b` (`553d69e`). The previous combined-board handoff/archived CAM in `manufacturing/final` and `review` remain historical, **not** plots of this ECO. Use [traveler and qualification gates](TRAVELER.md), [strip geometries](coupons.csv), [machine results](result.json), [new inspection-only CAM](inspection-only-cam.tar.gz) and `hardware/tidyboard/checks/`. Nothing is released to order.
 

@@ -9,6 +9,8 @@ def f(s,bold=False):return ImageFont.truetype(fonts+('DejaVuSans-Bold.ttf' if bo
 def text(x,y,s,size,col='#173142',bold=False):draw.text((x,y),s,font=f(size,bold),fill=col)
 text(46,24,'Joined carrier  |  model identification plate',39,bold=True);text(46,87,'Native ray-traced views at left. Right: true board XY, viewed from above on both sides; labels identify dimensional proxies, not verified vendor solids.',19)
 bounds=b.GetBoardEdgesBoundingBox();x0=bounds.GetLeft()/1e6;y0=bounds.GetTop()/1e6;poly=k.SHAPE_POLY_SET();assert b.GetBoardPolygonOutlines(poly,False);p=poly.Outline(0);outer=[(p.CPoint(i).x/1e6,p.CPoint(i).y/1e6) for i in range(p.PointCount())];fr={p.GetReference():p for p in b.GetFootprints()}; rows=[]
+# Labels must be read from the frozen PCB, not the legacy generator's default 3 mm bodies.
+NAMES={r:Path(m.m_Filename).name.removesuffix('-envelope.step') for r,fp in fr.items() for m in fp.Models() if '/mechanical/' in m.m_Filename}
 for ref,fp in sorted(fr.items()):
  paths=[m.m_Filename for m in fp.Models()];st='proxy' if any('/mechanical/' in p for p in paths) else 'library' if any(Path(p.replace('${KICAD10_3DMODEL_DIR}','/usr/share/kicad/3dmodels').replace('${KIPRJMOD}',str(D))).is_file() for p in paths) else 'missing-file' if paths else 'no-model';rows.append((ref,fp.GetFPIDAsString(),st,';'.join(paths)))
 with (R/'models.csv').open('w')as out:w=csv.writer(out,lineterminator='\n');w.writerow(['ref','footprint','resolution','paths']);w.writerows(rows)

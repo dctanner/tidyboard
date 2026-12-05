@@ -1,10 +1,10 @@
-/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: hardware/tidyboard/.work/joined/exact/cam/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: hardware/tidyboard/.work/eco-joined/exact/cam/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
   warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
-/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: hardware/tidyboard/.work/joined/exact/cam/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: hardware/tidyboard/.work/eco-joined/exact/cam/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
   warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
-652 plated and 10 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
-CAM PASS: six Gerber images, 652 plated / 10 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.
+664 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
+CAM PASS: six Gerber images, 664 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.
   unlabelled area representative bounds (mm): (172.14, -104.382, 172.84, -103.882)
   unlabelled area representative bounds (mm): (172.14, -97.782, 172.84, -97.282)
-  unlabelled area representative bounds (mm): (232.05, -198.15, 233.25, -195.85)
-  unlabelled area representative bounds (mm): (245.55, -198.15, 246.75, -195.85)
+  unlabelled area representative bounds (mm): (232.025, -198.175, 233.275, -195.825)
+  unlabelled area representative bounds (mm): (245.525, -198.175, 246.775, -195.825)

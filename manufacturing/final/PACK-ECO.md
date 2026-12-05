@@ -1,5 +1,7 @@
 # Pack / CM5 ECO: current arithmetic passes. Contact and operating qualification held.
 
+**Source-lane methods and evidence below.** For actual final switch pinout, dual-port results, latest simultaneous-load FEM, grouped-current hold and 4 mm fit use [INTEGRATED-ECO.md](INTEGRATED-ECO.md). Its archive and hash supersede all pack-only CAD/plot hashes below.
+
 This is a *changed board*, not an interpretation of the old 9 V budget. Both 1.50 A USB hosts, Argo interfaces, protected/balanced 3S charge path, CM5 and 12 V servo remain. No procurement, power-up or CAM release. **Do not fit/run a CM5 on the strength of this calculation.** Nothing in the connector product specification authorizes the required grouped load. Archived combined CAM/render/test results are not evidence for this ECO or other lanes.
 
 ## What the vendor actually qualifies

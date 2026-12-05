@@ -1,6 +1,8 @@
 # Electrical disposition — do not approve the current population at full load
 
-**Joined host ECO:** [actual new switch/cap, full copper/contact calculation, remaining holds](../../hardware/tidyboard/HOST-ECO.md). AP22653 and 6.3 V C53 references below document the old population, not the new BOM.
+**Authoritative integrated results including physical load partition, matched 4 mm connector, raised pack guard floor and additional U530/U12 feeds: [INTEGRATED-ECO.md](INTEGRATED-ECO.md).** The historical notes below are not a current simultaneous-load entitlement.
+
+**Historical host ECO:** [actual new switch/cap, full copper/contact calculation, remaining holds](../../hardware/tidyboard/HOST-ECO.md). AP22653 and 6.3 V C53 references below document the old population, not the new BOM.
 
 `power.py` checks 155 named power/control pad endpoints against actual assembled lands and recomputes [`data/power-corners.json`](data/power-corners.json) using the per-ref values. This is a component and budget audit, **not** a measurement or a worst-case extracted PCB power network. See [primary-document identifiers](sources.csv), the [module-specific pin/schematic evidence](../../hardware/tidyboard/README.md), [guard fault protocol](../../hardware/guard/VERIFICATION.md) and open CAM/DFM gates. Requirements below are simultaneous unless stated otherwise. Keep protected GND separate from raw battery negative. No operation or procurement authorization.
 
