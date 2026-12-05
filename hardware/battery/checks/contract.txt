@@ -1,0 +1,3 @@
+KiCad 10.0.8: 82 fitted design references, 4 board-only M3 holes; 466 trace segments, 76 vias, 3 GND pours, 4 copper layers.
+Pin/net contract PASS: fused XT60, four individual RC tap inputs, isolated sensor returns, opposed FET topology, relay interlock, reverse-block output and dedicated charger port.
+Computed nominal CC=2.022 A, DPM=2.019 A, LC resonance=19.59 kHz, OCD1=17.5 A, SCD=60.0 A. No operational tests implied.
