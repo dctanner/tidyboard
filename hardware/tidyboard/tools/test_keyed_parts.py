@@ -21,6 +21,6 @@ else:raise AssertionError('failed to catch unbounded new underside body')
 f.SetReference('R53')
 # Mutation: exhaust installed R5 Z clearance, without deleting any obstacle.
 mock=[list(row) for row in cm5]
-for a in mock:a[2]-=1.;a[5]-=1.
+for a in mock:a[2]-=2.;a[5]-=2. # 4 mm actual stack; force a known-conflicting 2 mm stack
 u=screen(b,mock);assert 'J104 fitted body conflicts with CM5' in u['objections'] and 'J101 fitted body conflicts with CM5' in u['objections']
 print('Native mating, pitch, GH land drawing, role, SCH identity and two fail-closed Z mutations PASS')

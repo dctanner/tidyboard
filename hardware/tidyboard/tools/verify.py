@@ -61,6 +61,8 @@ if any(z.GetZoneName()=='Service HS same-face pour setback' for z in b.Zones()):
  import hashlib
  from sexpr import dump
  si=json.loads((H.parent/'manufacturing/si/scope.json').read_text());raw=load(D/'tidyboard.kicad_pcb');found={val(kid(obj,'uuid')[1]):hashlib.sha256(dump(obj).encode()).hexdigest() for kind in ('segment','arc','via') for obj in kids(raw,kind)}
+ # Exact J611.A6 terminal via is the one added SI primitive receiving native POFV. Verify both properties, then compare its full geometric record.
+ cap='47c7ac59-ed3d-565a-958c-c6249a0c7891';v=next(v for v in kids(raw,'via') if val(kid(v,'uuid')[1])==cap);assert kid(v,'capping')==['capping','yes'] and kid(v,'filling')==['filling','yes'];found[cap]=hashlib.sha256(dump([x for x in v if x not in (['capping','yes'],['filling','yes'])]).encode()).hexdigest()
  assert len(si['added'])==125 and all(found.get(u)==r['digest'] for u,r in si['added'].items());assert len(si['removed'])==90 and not(found.keys()&si['removed'].keys());si_retired=si['removed']
  assert not any(t.GetLayer()==k.In2_Cu and t.GetNetname() in {'USB2_P','USB2_N','USB31_D_P','USB31_D_N'} for t in tracks.values())
 terminal,skew=audit(k.LoadBoard(str(file('usb-argo','pcb'))),b);(C/'usb-lengths.json').write_text(json.dumps(skew,indent=2)+'\n')

@@ -1,0 +1,59 @@
+{
+  "board_sha256": "e656a7641136cfeb9025fd981d568a6fb7998ae7cdbdfac5dbbdd6bee0d2f675",
+  "simultaneous_A": {
+    "VBUS": [
+      1.5,
+      1.5
+    ],
+    "VCONN": [
+      0.25,
+      0.2
+    ],
+    "5V_total": 8.5
+  },
+  "cases": {
+    "stress": {
+      "minimum_V_at_4p96": {
+        "J530_V": 4.7741685162110405,
+        "J611_V": 4.758478262155965,
+        "VCONN0_V": 4.719009897490268,
+        "VCONN1_V": 4.614643233892265,
+        "CM5_V": 4.844041315155366
+      },
+      "required_minimum_U500_V": {
+        "J530_V": 4.93583148378896,
+        "J611_V": 4.951521737844036,
+        "VCONN0_V": 4.990990102509733,
+        "VCONN1_V": 5.095356766107736,
+        "CM5_V": 4.865958684844635
+      },
+      "mesh_pair_max_delta_V": 0.0017945697933861027
+    },
+    "distributed": {
+      "minimum_V_at_4p96": {
+        "J530_V": 4.768020611723291,
+        "J611_V": 4.755410762466964,
+        "VCONN0_V": 4.712918861679266,
+        "VCONN1_V": 4.610463965192182,
+        "CM5_V": 4.880481701569452
+      },
+      "required_minimum_U500_V": {
+        "J530_V": 4.94197938827671,
+        "J611_V": 4.954589237533037,
+        "VCONN0_V": 4.997081138320735,
+        "VCONN1_V": 5.0995360348078185,
+        "CM5_V": 4.829518298430549
+      },
+      "mesh_pair_max_delta_V": 0.0018673512434865813
+    }
+  },
+  "pack_A_steady_1s_rms": [
+    8.47072771376592,
+    9.956476652516677,
+    8.63081965597108
+  ],
+  "release_holds": [
+    "Loaded VCONN <4.75 V at 4.96 V delivered; trim and converter dynamics do not ensure window.",
+    "No manufacturer grouped current approval, hot contact data, dynamic electrical, thermal or mechanical qualification."
+  ]
+}
