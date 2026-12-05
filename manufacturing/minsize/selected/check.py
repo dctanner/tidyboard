@@ -6,6 +6,7 @@ def j(p):return json.loads(p.read_bytes())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def sums(path):return {name:h for h,name in (s.split('  ',1) for s in path.read_text().splitlines())}
 def run():
+ manifest=sums(D/'proof.sha256');assert len(manifest)==49 and all(sha(ROOT/n)==s for n,s in manifest.items()),'committed evidence hash mismatch'
  h=sha(H/'tidyboard.kicad_pcb');assert h=='a53401dc7193c1fb103e620e53b6b2040219e52ac3be5b12faed414d2c9b2e76'
  a=j(D/'evidence/selected-angled.json');g=j(C/'geometry.json');p=j(D/'evidence/selected-panel.json')[0];ins=j(C/'inspection.json');fit=j(C/'fit.json');assert {a['output_sha256'],g['revised']['native_sha256'],p['sha256'],ins['board_sha256'],j(C/'assembly/summary.json')['board_sha256'],j(C/'loads.json')['board_sha256'],j(C/'pack-loops.json')['native_sha256']}=={h}
  assert g['revised']['dimensions_mm']==[120.,137.375] and abs(p['actual_area_mm2']-12761.3937)<.001 and [x['achieved'] for x in p['panels'][1::2]]==[2,8,12]
