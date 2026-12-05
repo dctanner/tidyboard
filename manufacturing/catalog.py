@@ -24,7 +24,8 @@ def choices(carrier_xml):
         put(*row.values())
     for r in csv.DictReader((HW / 'servo/bom.csv').open()):
         if r['Manufacturer'] == 'PCB copper only': continue
-        put('servo', r['Reference'], r['MPN or selection'].split(' (')[0], 'design', r['Notes'])
+        mpn=r['MPN or selection'].split(' (')[0]
+        put('servo', r['Reference'], '0022035035' if mpn=='22-03-5035' else mpn, 'design', r['Notes'])
     for c in ET.parse(carrier_xml).findall('.//components/comp'):
         fields = {f.get('name'): f.text for f in c.findall('fields/field')}
         if fields.get('Supplier Part'):
@@ -43,6 +44,10 @@ def lookup(key):
     if not resp.ok: return dict(row, result=f'query unavailable HTTP {resp.status_code}')
     obj = resp.json(); assert obj['code'] == 200, obj.get('msg')
     hits = [x for x in (obj['data']['componentPageInfo']['list'] or []) if key.casefold() in (str(x['componentCode']).casefold(), str(x['componentModelEn']).casefold())]
+    # Device strings are not globally unique. Never let cheaper same-name clones
+    # outrank the actual design manufacturer. Approved packaging aliases are explicit.
+    maker = {'SN74LVC1G17DBVR':'Texas Instruments','SN74LVC1G07DBVR':'Texas Instruments','TLV76033DBZR':'Texas Instruments','TPD1E05U06DYAR':'Texas Instruments','USBLC6-2SC6':'STMicroelectronics','BAT54WS-7-F':'Diodes Incorporated','3568':'Keystone','1711725':'Phoenix Contact','0022035035':'MOLEX'}.get(key)
+    if maker: hits = [h for h in hits if h['componentBrandEn'] == maker]
     if not hits: return dict(row, result='no exact result in first 25 (not proof unavailable)')
     hits.sort(key=lambda x: (x['componentLibraryType']!='base', not x['preferredComponentFlag'], -(x['stockCount'] or 0), x['componentCode']))
     hit = hits[0]; code = hit['componentCode']; url = 'https://jlcpcb.com/partdetail/'+code
@@ -60,10 +65,12 @@ def lookup(key):
 
 if __name__ == '__main__':
     import argparse
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('carrier_xml'); args=p.parse_args()
-    keys=sorted({x[0] for x in choices(args.carrier_xml).values()}); fields='lookup checked_utc result mpn maker code package description library preferred pcba stock_snapshot source'.split()
-    with ThreadPoolExecutor(4) as pool:
-        rows=list(pool.map(lookup,keys))
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('carrier_xml');p.add_argument('--keep-existing',action='store_true',help='only check missing keys; keep per-key evidence timestamps'); args=p.parse_args()
+    keys=sorted({x[0] for x in choices(args.carrier_xml).values()} | {'0297015.WXNV'}); fields='lookup checked_utc result mpn maker code package description library preferred pcba stock_snapshot source'.split()
+    existing={r['lookup']:r for r in csv.DictReader((HERE/'catalog.csv').open())} if args.keep_existing else {}
+    with ThreadPoolExecutor(3) as pool:
+        existing.update((r['lookup'],r) for r in pool.map(lookup,[k for k in keys if k not in existing]))
+    rows=[existing[k] for k in keys]
     with (HERE/'catalog.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fields,lineterminator='\n');writer.writeheader();writer.writerows(rows)
     print(f'{len(rows)} keys checked; {sum(r["result"]=="exact ID" for r in rows)} exact catalog IDs')
