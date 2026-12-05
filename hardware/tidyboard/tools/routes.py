@@ -1,0 +1,46 @@
+"""Join the seven routed projects; never join pre- and post-disconnect rails."""
+import math,uuid
+import pcbnew as k
+from clearance import Index,pt,layers
+
+def join(b):
+    ix=Index(b);F,B,L3,L4=k.F_Cu,k.B_Cu,k.In2_Cu,k.In3_Cu
+    def pad(r,i=1):return b.FindFootprintByReference(r).FindPadByNumber(str(i))
+    def xy(p):return p.GetPosition().x/1e6,p.GetPosition().y/1e6
+    def point(r,i=1):return xy(pad(r,i))
+    def add(t,key,n):
+        t.SetUuid(k.KIID(str(uuid.uuid5(uuid.NAMESPACE_URL,'tidyboard/preserved/v1/'+str(key)))));t.SetNetCode(b.FindNet(n).GetNetCode());b.Add(t);ix.insert(t)
+    def line(n,l,w,*path):
+        for a,c in zip(path,path[1:]):
+            if pt(a)==pt(c):continue
+            t=k.PCB_TRACK(b);t.SetStart(pt(a));t.SetEnd(pt(c));t.SetLayer(l);t.SetWidth(k.FromMM(w));add(t,(n,l,a,c),n)
+    def vp(n,p,d=.60,h=.3):
+        t=k.PCB_VIA(b);t.SetPosition(pt(p));t.SetViaType(k.VIATYPE_THROUGH);t.SetWidth(k.FromMM(d));t.SetDrill(k.FromMM(h));add(t,(n,'via',p),n)
+    def path(n,l,w,a,c,step=.5):
+        print(n,l,w,a,c,flush=True);line(n,l,w,*ix.path(n,l,w,a,c,step,16))
+    def escape(r,i=1):
+        p=pad(r,i);n=p.GetNetname();s=xy(p);l=p.GetParentFootprint().GetLayer();dr=(0,-1 if r=='CN1' and int(i)<51 else 1)
+        points=ix.viapos(n,s,l,dr,.6,.20,r=5,minimum=.7 if r=='CN1' else 0);line(n,l,.20,*points);vp(n,points[-1]);return points[-1]
+    def field(r,n):
+        p=point(r);existing=[xy(t) for t in b.GetTracks() if isinstance(t,k.PCB_VIA) and t.GetNetname()==n and math.dist(p,xy(t))<1.45]
+        if len(existing)>=4:return
+        for dx in (-.65,.65):
+            for dy in (-.65,.65):
+                q=(p[0]+dx,p[1]+dy)
+                if all(ix.clear(n,l,.70,q,q) for l in layers) and all((x-q[0])**2+(y-q[1])**2>(r+.45)**2 for x,y,r in ix.holes):vp(n,q,.70,.35)
+    for r,n in [('TP500','+PACK_RUN'),('TP803','SERVO_12V_SW'),('TP804','GND')]:field(r,n)
+    def trunk(n,ra,rb,w,preference):
+        a=point(ra);c=point(rb)
+        for l in preference:
+            try:path(n,l,w,a,c);return
+            except ValueError:continue
+        raise RuntimeError(('unroutable trunk',n,ra,rb))
+    trunk('+PACK_PROTECTED','J301','TP900',4.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP500',3.6,(B,F,L3,L4));trunk('+PACK_RUN','TP902','TP510',3.1,(F,B,L4,L3));trunk('+12V_SERVO','TP512','TP903',2.1,(B,F,L3,L4));trunk('SERVO_12V_SW','TP904','TP803',2.1,(B,F,L3,L4));trunk('GND','TP901','TP804',2.1,(B,F,L3,L4))
+    # The broad L4 polygon runs directly across TP502's own plated array to the carrier +5V island.
+    def logic(n,a,c):
+        for l in (L3,L4,B,F):
+            try:path(n,l,.24,a,c);return
+            except ValueError:continue
+        raise RuntimeError(('unroutable logic',n,a,c))
+    for i,tp in ((77,'TP905'),(23,'TP906'),(73,'TP801'),(75,'TP802')):logic(pad('CN1',i).GetNetname(),escape('CN1',i),escape(tp))
+    a=escape('TP907');logic('+3V3',(140.672,124.939),a);logic('+3V3',a,escape('TP800'));logic('+3V3',(151.016,122.954),escape('TP601'))
