@@ -469,7 +469,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "carrier.kicad_pro",
+    "filename": "usb-argo.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -634,28 +634,16 @@
   },
   "sheets": [
     [
-      "8beb2b6c-dda2-4711-9234-4aed6ee6d7ce",
-      "PCIe"
+      "4403ebbd-09e8-512e-bfa2-c03e790ba195",
+      "Root"
     ],
     [
-      "6ccf875e-555a-400e-bbac-5896b44f24c2",
-      "USB integration"
+      "a7cb2200-9ed0-5578-9d28-f9c562529cf7",
+      "usb31"
     ],
     [
-      "fb0e41d8-b560-43da-b67c-59d153557c2c",
-      "IO"
-    ],
-    [
-      "8170b26b-874b-4418-8a36-dcdb3e03031b",
-      "Power integration"
-    ],
-    [
-      "3d5fc253-2342-466e-898b-3c2706d3273b",
-      "CM5 Connector"
-    ],
-    [
-      "c0ff6298-3bc0-45c7-9f5b-319c9f0b6639",
-      "Mainboard"
+      "7d8fb678-33f2-5789-ace9-6d2e486c088a",
+      "service"
     ]
   ],
   "text_variables": {},
