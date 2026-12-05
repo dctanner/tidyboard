@@ -1,0 +1,4 @@
+block,footprints,mapped pins,track segments,vias,zones,segments by layer,width mm,height mm
+rail5,8,16,36,8,6,"B.Cu:1,F.Cu:31,In1.Cu:2,In2.Cu:2",32.05,24.05
+servo12,37,90,222,49,9,"B.Cu:22,F.Cu:172,In1.Cu:11,In2.Cu:17",39.05,30.05
+usbhosts,26,121,229,35,4,"B.Cu:51,F.Cu:161,In1.Cu:17",51.05,24.05

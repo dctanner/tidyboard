@@ -1,0 +1,59 @@
+block,ref,value or manufacturer part,footprint
+rail5,C500,22u 50V X7R,Capacitor_SMD:C_1210_3225Metric
+rail5,C501,22u 16V X7R,Capacitor_SMD:C_1210_3225Metric
+rail5,F500,10A fast 0451010.MRL,Fuse:Fuse_Littelfuse-NANO2-451_453
+rail5,R500,264R 0.1%,Resistor_SMD:R_0603_1608Metric
+rail5,U500,OKR-T/10-W12-C,OutputParts:OKR-T10-W12
+servo12,C510,68u 50V EEHZA1H680P,Capacitor_SMD:CP_Elec_8x10
+servo12,C511,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric
+servo12,C512,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric
+servo12,C513,1u 50V,Capacitor_SMD:C_0603_1608Metric
+servo12,C514,100n 50V,Capacitor_SMD:C_0402_1005Metric
+servo12,C515,100n 50V,Capacitor_SMD:C_0402_1005Metric
+servo12,C516,100n 50V,Capacitor_SMD:C_0603_1608Metric
+servo12,C517,100n 50V,Capacitor_SMD:C_0603_1608Metric
+servo12,C518,4.7u 16V,Capacitor_SMD:C_0603_1608Metric
+servo12,C519,100n,Capacitor_SMD:C_0402_1005Metric
+servo12,C520,100n 50V,Capacitor_SMD:C_0402_1005Metric
+servo12,C521,100n 50V,Capacitor_SMD:C_0402_1005Metric
+servo12,C522,1u 50V,Capacitor_SMD:C_0603_1608Metric
+servo12,C523,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric
+servo12,C524,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric
+servo12,C525,10u 50V X7R,Capacitor_SMD:C_1206_3216Metric
+servo12,C526,100u 35V EEHZK1V101XP,Capacitor_SMD:CP_Elec_6.3x5.8
+servo12,C527,1u 50V,Capacitor_SMD:C_0603_1608Metric
+servo12,C528,100n,Capacitor_SMD:C_0402_1005Metric
+servo12,C529,4700p,Capacitor_SMD:C_0402_1005Metric
+servo12,C530,100p,Capacitor_SMD:C_0402_1005Metric
+servo12,C531,100n,Capacitor_SMD:C_0402_1005Metric
+servo12,L510,4.7uH XAL7070-472MEB,Inductor_SMD:L_Coilcraft_XAL7070-XXX
+servo12,R510,15m 1% 1W,Resistor_SMD:R_1206_3216Metric
+servo12,R511,10R,Resistor_SMD:R_0402_1005Metric
+servo12,R512,10R,Resistor_SMD:R_0402_1005Metric
+servo12,R513,102k,Resistor_SMD:R_0402_1005Metric
+servo12,R514,11.3k,Resistor_SMD:R_0402_1005Metric
+servo12,R515,49.9R,Resistor_SMD:R_0402_1005Metric
+servo12,R516,15k,Resistor_SMD:R_0402_1005Metric
+servo12,R517,49.9k,Resistor_SMD:R_0402_1005Metric
+servo12,R518,147k,Resistor_SMD:R_0402_1005Metric
+servo12,R519,115k,Resistor_SMD:R_0402_1005Metric
+servo12,U510,TPS552892RYQR,OutputParts:RYQ0021A
+usbhosts,C530,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D
+usbhosts,C531,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric
+usbhosts,C532,100n,Capacitor_SMD:C_0402_1005Metric
+usbhosts,C533,4.7u 16V,Capacitor_SMD:C_0603_1608Metric
+usbhosts,C540,220u 10V 10TPB220ML,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D
+usbhosts,C541,10u 16V X7R,Capacitor_SMD:C_1206_3216Metric
+usbhosts,C542,100n,Capacitor_SMD:C_0402_1005Metric
+usbhosts,C543,4.7u 16V,Capacitor_SMD:C_0603_1608Metric
+usbhosts,D530,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6
+usbhosts,D540,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6
+usbhosts,J530,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+usbhosts,J540,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+usbhosts,R530,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric
+usbhosts,R531,100k 1%,Resistor_SMD:R_0402_1005Metric
+usbhosts,R540,0.10R 0.25W,Resistor_SMD:R_1206_3216Metric
+usbhosts,R541,100k 1%,Resistor_SMD:R_0402_1005Metric
+usbhosts,R552,100k,Resistor_SMD:R_0402_1005Metric
+usbhosts,U530,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm
+usbhosts,U540,TPS25810RVCR,Package_DFN_QFN:Texas_RVC0020A_WQFN-20-1EP_3x4mm_P0.5mm_EP1.6x2.6mm

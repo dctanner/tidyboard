@@ -1,0 +1,4 @@
+.work
+*.kicad_prl
+*.lck
+__pycache__/
