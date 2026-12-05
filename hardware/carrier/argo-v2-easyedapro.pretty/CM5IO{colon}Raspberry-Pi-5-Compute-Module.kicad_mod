@@ -61,7 +61,7 @@
 			(type default)
 		)
 		(fill no)
-		(layer "F.CrtYd")
+		(layer "Dwgs.User")
 		(uuid "05888fd8-b12f-4616-94b5-bb55d2356347")
 	)
 	(fp_line
@@ -159,38 +159,38 @@
 			)
 		)
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 0 -48)
 		(size 2.7 2.7)
 		(drill 2.7)
-		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu")
+		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "b5ae87d1-f26a-4d2d-ab48-55084012dcad")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 0 0)
 		(size 2.7 2.7)
 		(drill 2.7)
-		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu")
+		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "daedf9e0-eda0-4325-a5c6-27c0ed301cda")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 33 -48)
 		(size 2.7 2.7)
 		(drill 2.7)
-		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu")
+		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "10b6ecf3-8d24-499d-9db8-163ec4de3dfa")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 33 0)
 		(size 2.7 2.7)
 		(drill 2.7)
-		(layers "*.Mask" "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu")
+		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
 		(uuid "81aa3ebf-e8d8-41e5-9b83-8a3494d1b271")
