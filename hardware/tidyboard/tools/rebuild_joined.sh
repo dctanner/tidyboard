@@ -11,6 +11,6 @@ python3 tools/compose.py
 python3 tools/fit_close.py tidyboard.kicad_pcb "$w/fit.kicad_pcb"; cp ../carrier/carrier.kicad_dru "$w/fit.kicad_dru"
 python3 tools/process_close.py "$w/fit.kicad_pcb" "$w/post.kicad_pcb"; cp "$w/post.kicad_pcb" tidyboard.kicad_pcb; cp "$w/post.kicad_dru" tidyboard.kicad_dru
 python3 tools/process_library.py tidyboard.kicad_pcb
-python3 tools/joined_parts.py; python3 tools/gct_port.py; python3 tools/joined_bank.py; python3 tools/rated_caps.py
+python3 tools/joined_parts.py; python3 tools/gct_port.py; python3 tools/joined_bank.py; python3 tools/rated_caps.py; python3 tools/final_returns.py
 python3 tools/verify.py
 kicad-cli pcb drc --refill-zones --schematic-parity --severity-all --exit-code-violations tidyboard.kicad_pcb -o "$w/drc.rpt"
