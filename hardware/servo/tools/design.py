@@ -16,7 +16,7 @@ parts={
 'U800':('OpenDrain','SN74LVC1G07DBVR',DBV,[None,TX,G,O,V],101,46),
 'U801':('Schmitt','SN74LVC1G17DBVR',DBV,[None,S,G,RX,V],220,46),
 'R800':('R','47k',R,[V,TX],100,26),
-'R801':('R','33R',R,[O,S],162,46),
+'R801':('R','10R',R,[O,S],162,46),
 'R802':('R','1k',R,[K,S],242,110),
 'R803':('R','2.7k',R,[A,G],157,136),
 'R804':('R','100k',R,[S,G],220,75),
@@ -26,6 +26,7 @@ parts={
 'C802':('C','1u 50V X7R',C8,[B,G],88,136),
 'C803':('C','1u 16V X7R',C,[A,G],122,155),
 'D800':('Schottky','BAT54WS-7-F',D,[K,A],174,110),
+'D801':('ESD','TPD1E05U06DYAR','Diode_SMD:D_SOD-523',[S,G],205,155),
 'J800':('ServoPort','5267-03A',J,[G,B,S],267,157),
 }
 # Original library pin diagrams. Tuples: pad/name/type/x/y/direction (local y up).
@@ -33,6 +34,7 @@ p2=[('1','~','passive',-6,0,0),('2','~','passive',6,0,180)]
 gates=[('1','NC','no_connect',-12,-4,0),('2','A','input',-12,0,0),('3','GND','power_in',12,-4,180),('4','Y','output',12,0,180),('5','VCC','power_in',12,4,180)]
 symbols={
 'R':p2, 'C':p2, 'Schottky':[('1','K','passive',6,0,180),('2','A','passive',-6,0,0)],
+'ESD':[('1','IO','passive',-6,0,0),('2','GND','passive',6,0,180)],
 'OpenDrain':[p if p[0]!='4' else ('4','Y','open_collector',12,0,180) for p in gates], 'Schmitt':gates,
 'LDO':[('1','OUT','power_out',12,1,180),('2','IN','power_in',-12,1,0),('3','GND','power_in',12,-4,180)],
 'ServoPort':[('1','GND','passive',-11,4,0),('2','V+','passive',-11,0,0),('3','DATA','bidirectional',-11,-4,0)],
