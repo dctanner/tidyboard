@@ -1,0 +1,558 @@
+{
+ "board_sha256": "fbd0edff29ff84df048e195896759bacdf104efb5496d109352a01a118b0d4b0",
+ "merged_seed_sha256": "23cbff6cd3ed971b86767b89b112daca2129d8f7fe8b2ad4a373c0e1d3a8d2c8",
+ "outer_bounding_mm": [
+  95.0,
+  100.0
+ ],
+ "routed_outline_polygon_mm2": 9494.622714305819,
+ "full_pin_multiset_equal": true,
+ "total_numbered_pin_identifiers": 1056,
+ "footprints": 275,
+ "moved_footprints_only": {
+  "TP803": {
+   "old": [
+    133.226,
+    131.675,
+    180.0,
+    "F.Cu"
+   ],
+   "new": [
+    180.04,
+    130.0,
+    180.0,
+    "F.Cu"
+   ]
+  },
+  "TP804": {
+   "old": [
+    137.026,
+    131.675,
+    180.0,
+    "F.Cu"
+   ],
+   "new": [
+    176.24,
+    130.0,
+    180.0,
+    "F.Cu"
+   ]
+  },
+  "R511": {
+   "old": [
+    165.45,
+    111.0625,
+    0.0,
+    "F.Cu"
+   ],
+   "new": [
+    165.45,
+    110.7625,
+    0.0,
+    "F.Cu"
+   ]
+  },
+  "R903": {
+   "old": [
+    146.299,
+    184.315,
+    180.0,
+    "B.Cu"
+   ],
+   "new": [
+    149.179,
+    181.795,
+    90.0,
+    "B.Cu"
+   ]
+  }
+ },
+ "CM5_and_port_poses_all_unchanged": true,
+ "scope_DRU_SHA256": "b63e7ede97df0c08315ffda3849de87a563e56be97902d3eec3f319b9f7de46b",
+ "plated_holes": 779,
+ "nonplated_holes": 12,
+ "process_screen": {
+  "excellon_one_to_one_matches": 791,
+  "actual_plot_issue_count": 0,
+  "plated_in_land_entries": 268,
+  "rings_mm": {
+   "gtl:via": 0.099661,
+   "gtl:PTH": 0.2,
+   "g1:via": 0.099493,
+   "g1:PTH": 0.2,
+   "g2:via": 0.099493,
+   "g2:PTH": 0.149989,
+   "g3:via": 0.099493,
+   "g3:PTH": 0.149989,
+   "g4:via": 0.099493,
+   "g4:PTH": 0.2,
+   "gbl:via": 0.099493,
+   "gbl:PTH": 0.149989
+  }
+ },
+ "erc": {
+  "totals_by_severity": {
+   "warning": 41
+  },
+  "types": {
+   "isolated_pin_label": 37,
+   "pin_to_pin": 4
+  }
+ },
+ "host_reference": [
+  {
+   "net": "USB30_D_P",
+   "group_length_mm": 181.52620945493038,
+   "unreferenced_length_mm": 7.288717664095566,
+   "beyond_own_pair_ordinary_0p225_antipad_envelope_mm": 0.0004549093490447789,
+   "percent_projected_GND": 95.98475741548208
+  },
+  {
+   "net": "USB30_D_N",
+   "group_length_mm": 185.18702750739033,
+   "unreferenced_length_mm": 7.2878543624431025,
+   "beyond_own_pair_ordinary_0p225_antipad_envelope_mm": 0.0001924495064410918,
+   "percent_projected_GND": 96.06459779578661
+  }
+ ],
+ "host_via_bank": [
+  {
+   "P": [
+    99.32193,
+    124.177473
+   ],
+   "N": [
+    98.42807,
+    124.072527
+   ],
+   "P_N_center_mm": 0.8999996458421435,
+   "actual_reference_barrel": [
+    98.061827,
+    123.311827
+   ],
+   "return_distances_mm": [
+    1.528791211357857,
+    0.8442739040435919
+   ]
+  },
+  {
+   "P": [
+    138.196277,
+    119.136736
+   ],
+   "N": [
+    139.053723,
+    118.863264
+   ],
+   "P_N_center_mm": 0.9000003209443692,
+   "actual_reference_barrel": [
+    139.705647,
+    119.393323
+   ],
+   "return_distances_mm": [
+    1.5310240643010702,
+    0.8402186889477076
+   ]
+  },
+  {
+   "P": [
+    140.967499,
+    129.9409
+   ],
+   "N": [
+    141.782501,
+    129.5591
+   ],
+   "P_N_center_mm": 0.8999997222243943,
+   "actual_reference_barrel": [
+    142.485815,
+    130.047642
+   ],
+   "return_distances_mm": [
+    1.5220635106394198,
+    0.8563433122060357
+   ]
+  },
+  {
+   "P": [
+    169.132474,
+    158.199938
+   ],
+   "N": [
+    169.117526,
+    157.300062
+   ],
+   "P_N_center_mm": 0.9000001433777726,
+   "actual_reference_barrel": [
+    168.385794,
+    158.630951
+   ],
+   "return_distances_mm": [
+    0.8621503514869102,
+    1.518781501778655
+   ]
+  },
+  {
+   "P": [
+    174.68005,
+    146.882502
+   ],
+   "N": [
+    173.81995,
+    146.617498
+   ],
+   "P_N_center_mm": 0.8999995166754078,
+   "actual_reference_barrel": [
+    174.909613,
+    147.692025
+   ],
+   "return_distances_mm": [
+    0.8414431998049701,
+    1.5303508510462496
+   ]
+  },
+  {
+   "P": [
+    171.708848,
+    132.851399
+   ],
+   "N": [
+    171.291152,
+    133.648601
+   ],
+   "P_N_center_mm": 0.9000005428998501,
+   "actual_reference_barrel": [
+    171.300305,
+    132.117471
+   ],
+   "return_distances_mm": [
+    0.8399748163087818,
+    1.5311573577882378
+   ]
+  },
+  {
+   "P": [
+    169.071053,
+    126.309471
+   ],
+   "N": [
+    168.178947,
+    126.190529
+   ],
+   "P_N_center_mm": 0.9000001747777737,
+   "actual_reference_barrel": [
+    167.629071,
+    126.825
+   ],
+   "return_distances_mm": [
+    1.5313661345886518,
+    0.8395933927902172
+   ]
+  }
+ ],
+ "full_net_track_length_inventory_mm": {
+  "HDMI0_TX0": {
+   "merged_seed": {
+    "P": 66.75224836136647,
+    "N": 66.75122994506381,
+    "P_minus_N": 0.001018416302656533
+   },
+   "final": {
+    "P": 66.7501452541328,
+    "N": 66.7491005337958,
+    "P_minus_N": 0.0010447203370063107
+   }
+  },
+  "HDMI0_TX1": {
+   "merged_seed": {
+    "P": 75.93537116249273,
+    "N": 75.92368003340665,
+    "P_minus_N": 0.01169112908607417
+   },
+   "final": {
+    "P": 75.93537116249273,
+    "N": 75.92368003340665,
+    "P_minus_N": 0.01169112908607417
+   }
+  },
+  "HDMI0_TX2": {
+   "merged_seed": {
+    "P": 69.66419762725533,
+    "N": 69.66431463680011,
+    "P_minus_N": -0.00011700954478044423
+   },
+   "final": {
+    "P": 69.66419762725533,
+    "N": 69.66431463680011,
+    "P_minus_N": -0.00011700954478044423
+   }
+  },
+  "HDMI0_CLK": {
+   "merged_seed": {
+    "P": 64.85286609727738,
+    "N": 64.85330997553764,
+    "P_minus_N": -0.00044387826025626964
+   },
+   "final": {
+    "P": 64.85286609727738,
+    "N": 64.85330997553764,
+    "P_minus_N": -0.00044387826025626964
+   }
+  },
+  "USB31_D": {
+   "merged_seed": {
+    "P": 37.9569055883623,
+    "N": 37.93591211137783,
+    "P_minus_N": 0.020993476984465076
+   },
+   "final": {
+    "P": 37.9569055883623,
+    "N": 37.93591211137783,
+    "P_minus_N": 0.020993476984465076
+   }
+  },
+  "USB31_RX": {
+   "merged_seed": {
+    "P": 19.399376354840427,
+    "N": 19.399457775461524,
+    "P_minus_N": -8.142062109683934e-05
+   },
+   "final": {
+    "P": 19.399376354840427,
+    "N": 19.399457775461524,
+    "P_minus_N": -8.142062109683934e-05
+   }
+  },
+  "USB31_TX": {
+   "merged_seed": {
+    "P": 22.871681907113814,
+    "N": 22.851024387260594,
+    "P_minus_N": 0.020657519853219952
+   },
+   "final": {
+    "P": 22.871681907113814,
+    "N": 22.851024387260594,
+    "P_minus_N": 0.020657519853219952
+   }
+  },
+  "USB30_D": {
+   "merged_seed": {
+    "P": 11.68785589763326,
+    "N": 11.677032100269672,
+    "P_minus_N": 0.010823797363586962
+   },
+   "final": {
+    "P": 193.21406535256364,
+    "N": 196.86405960766,
+    "P_minus_N": -3.6499942550963738
+   }
+  },
+  "USB2": {
+   "merged_seed": {
+    "P": 64.39854972905117,
+    "N": 63.23538684087404,
+    "P_minus_N": 1.1631628881771263
+   },
+   "final": {
+    "P": 61.83810621797766,
+    "N": 61.14845576172198,
+    "P_minus_N": 0.6896504562556771
+   }
+  },
+  "CTX1": {
+   "merged_seed": {
+    "P": 10.112923269768482,
+    "N": 10.137778033288706,
+    "P_minus_N": -0.02485476352022431
+   },
+   "final": {
+    "P": 10.112923269768482,
+    "N": 10.137778033288706,
+    "P_minus_N": -0.02485476352022431
+   }
+  },
+  "CTX2": {
+   "merged_seed": {
+    "P": 9.69586627042823,
+    "N": 9.675197231968765,
+    "P_minus_N": 0.020669038459464772
+   },
+   "final": {
+    "P": 9.69586627042823,
+    "N": 9.675197231968765,
+    "P_minus_N": 0.020669038459464772
+   }
+  },
+  "CRX1": {
+   "merged_seed": {
+    "P": 19.762670693574833,
+    "N": 19.762735568503466,
+    "P_minus_N": -6.487492863271882e-05
+   },
+   "final": {
+    "P": 19.762670693574833,
+    "N": 19.762735568503466,
+    "P_minus_N": -6.487492863271882e-05
+   }
+  },
+  "CRX2": {
+   "merged_seed": {
+    "P": 8.319226769857133,
+    "N": 8.320836390553762,
+    "P_minus_N": -0.001609620696628511
+   },
+   "final": {
+    "P": 8.319226769857133,
+    "N": 8.320836390553762,
+    "P_minus_N": -0.001609620696628511
+   }
+  },
+  "PCIE_TX": {
+   "merged_seed": {
+    "P": 16.102466645797506,
+    "N": 16.099246501192628,
+    "P_minus_N": 0.0032201446048780724
+   },
+   "final": {
+    "P": 16.102466645797506,
+    "N": 16.099246501192628,
+    "P_minus_N": 0.0032201446048780724
+   }
+  },
+  "PCIE_RX": {
+   "merged_seed": {
+    "P": 16.333053706361063,
+    "N": 16.33289767166517,
+    "P_minus_N": 0.0001560346958946468
+   },
+   "final": {
+    "P": 16.333053706361063,
+    "N": 16.33289767166517,
+    "P_minus_N": 0.0001560346958946468
+   }
+  },
+  "PCIE_CLK": {
+   "merged_seed": {
+    "P": 16.75731313447441,
+    "N": 16.755488951800476,
+    "P_minus_N": 0.0018241826739320288
+   },
+   "final": {
+    "P": 16.75731313447441,
+    "N": 16.755488951800476,
+    "P_minus_N": 0.0018241826739320288
+   }
+  }
+ },
+ "charge_contact_trace_bottleneck_mm_1oz_equivalent": {
+  "J401.1 Q101.2": {
+   "net": "/battery/ADAPTER",
+   "merged_seed": 1.1,
+   "final": 1.1,
+   "historical_donor": 1.1
+  },
+  "Q101.3 Q102.3": {
+   "net": "/battery/AC_SOURCE",
+   "merged_seed": 1.1,
+   "final": 1.1,
+   "historical_donor": 1.1
+  },
+  "Q102.2 R105.1": {
+   "net": "/battery/ACP",
+   "merged_seed": 1.1,
+   "final": 1.1,
+   "historical_donor": 1.1
+  },
+  "R105.2 C107.1": {
+   "net": "/battery/PVCC",
+   "merged_seed": 1.1,
+   "final": 1.1,
+   "historical_donor": 1.1
+  },
+  "R105.2 U101.2": {
+   "net": "/battery/PVCC",
+   "merged_seed": 0.48,
+   "final": 0.48,
+   "historical_donor": 0.48
+  },
+  "U101.24 L101.1": {
+   "net": "/battery/SW",
+   "merged_seed": 0.48,
+   "final": 0.48,
+   "historical_donor": 0.48
+  },
+  "L101.2 R116.1": {
+   "net": "/battery/L_SENSE",
+   "merged_seed": 1.05,
+   "final": 1.05,
+   "historical_donor": 1.0
+  },
+  "R116.2 C115.1": {
+   "net": "/battery/CHARGE_BAT",
+   "merged_seed": 1.2,
+   "final": 1.2,
+   "historical_donor": 1.05
+  },
+  "C115.1 C116.1": {
+   "net": "/battery/CHARGE_BAT",
+   "merged_seed": 1.2,
+   "final": 1.2,
+   "historical_donor": 1.05
+  },
+  "R116.2 K301.14": {
+   "net": "/battery/CHARGE_BAT",
+   "merged_seed": 1.2,
+   "final": 1.2,
+   "historical_donor": 1.05
+  },
+  "J201.1 R201.1": {
+   "net": "/battery/RAW_NEG",
+   "merged_seed": 5.0,
+   "final": 5.0,
+   "historical_donor": 2.6
+  },
+  "R201.2 Q201.3": {
+   "net": "/battery/SHUNT_LOW",
+   "merged_seed": 2.6,
+   "final": 2.6,
+   "historical_donor": 2.6
+  },
+  "Q201.2 Q202.2": {
+   "net": "/battery/FET_D",
+   "merged_seed": 2.1,
+   "final": 2.1,
+   "historical_donor": 2.1
+  },
+  "J201.2 F201.1": {
+   "net": "/battery/RAW_POS",
+   "merged_seed": 5.0,
+   "final": 5.0,
+   "historical_donor": 3.0
+  },
+  "F201.2 K301.11": {
+   "net": "/battery/FUSED_POS",
+   "merged_seed": 5.0,
+   "final": 5.0,
+   "historical_donor": 2.8
+  },
+  "K301.12 Q301.3": {
+   "net": "/battery/RUN",
+   "merged_seed": 2.25,
+   "final": 2.25,
+   "historical_donor": 2.8
+  },
+  "Q301.2 J301.1": {
+   "net": "+PACK_PROTECTED",
+   "merged_seed": 1.75,
+   "final": 1.75,
+   "historical_donor": 2.1
+  },
+  "J301.1 TP900.1": {
+   "net": "+PACK_PROTECTED",
+   "merged_seed": 3.0,
+   "final": 3.0,
+   "historical_donor": 4.6
+  }
+ },
+ "interpretation": "Net track sum, not end-to-end delay or impedance. Conservative geometry checks and crop meshes are not plated-current or assembled-thermal qualification. Antipad category excludes only calculated signal-PTH neighborhoods; it does not promise continuous return."
+}

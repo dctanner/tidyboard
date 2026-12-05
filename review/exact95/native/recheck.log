@@ -1,0 +1,49 @@
+11:49:17 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/tidy-exact95-02330efa-check/saved.json
+11:49:20 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/tidy-exact95-02330efa-check/refill.json
+Found 41 violations
+Saved ERC Report to /var/tmp/tidy-exact95-02330efa-check/erc.json
+11:49:26 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Top Layer.gtl'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Inner1.g1'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Inner2.g2'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Inner3.g3'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Inner4.g4'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Bottom Layer.gbl'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Top Paste Mask Layer.gtp'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Bottom Paste Mask Layer.gbp'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Top Silkscreen Layer.gto'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Bottom Silkscreen Layer.gbo'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Top Solder Mask Layer.gts'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Bottom Solder Mask Layer.gbs'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-Multi-Layer.gm1'.
+11:49:28 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Created file '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-PTH.drl'
+Created file '/var/tmp/tidy-exact95-02330efa-check/films/tidyboard-NPTH.drl'
+Done.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+779 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
+CAM PASS: six Gerber images, 779 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.
+  unlabelled area representative bounds (mm): (108.566, -105.92, 109.066, -105.22)
+  unlabelled area representative bounds (mm): (115.166, -105.92, 115.666, -105.22)
+  unlabelled area representative bounds (mm): (168.125, -190.825, 169.375, -188.475)
+  unlabelled area representative bounds (mm): (181.625, -190.825, 182.875, -188.475)
+23:49:36: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+23:49:46: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+23:49:46: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+23:49:47: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+hardware/exact95/tidyboard.kicad_pcb: OK

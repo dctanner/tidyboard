@@ -1,0 +1,127 @@
+{
+ "board_sha256": "f04e1af1687a67c47c6efad182dd99727ec5488ebfcad92c0b1055843377c6a8",
+ "rounded_outline_mm2": 10694.634954084937,
+ "public_mm2": 12659.7,
+ "saving_pct": 15.522208629865354,
+ "native_and_film": "PASS",
+ "mechanical_screen": "no nominal obstructions; prototype/tolerance qualification pending",
+ "hot_minima_V": {
+  "coupled/15/5A_CM5_pulse_stress_not_rating": {
+   "J530_V": 4.767010546509845,
+   "J611_V": 4.769186778672757,
+   "VCONN0_V": 4.7100342948563245,
+   "VCONN1_V": 4.61327842072267,
+   "CM5_V": 4.861184802026234
+  },
+  "coupled/15/normal": {
+   "J530_V": 4.7637221232333316,
+   "J611_V": 4.758373798976699,
+   "VCONN0_V": 4.706745839555107,
+   "VCONN1_V": 4.601604892715463,
+   "CM5_V": 4.897205926507396
+  },
+  "coupled/15/pulse": {
+   "J530_V": 4.763763170605659,
+   "J611_V": 4.758415644158069,
+   "VCONN0_V": 4.706786886927435,
+   "VCONN1_V": 4.601646737896834,
+   "CM5_V": 4.897259497341098
+  },
+  "host/15/distributed": {
+   "J530_V": 4.7597113375796205,
+   "J611_V": 4.755132082398405,
+   "VCONN0_V": 4.702735053901396,
+   "VCONN1_V": 4.59836317613717,
+   "CM5_V": 4.893964847074306
+  },
+  "coupled/075/5A_CM5_pulse_stress_not_rating": {
+   "J530_V": 4.766768180481063,
+   "J611_V": 4.768812858950198,
+   "VCONN0_V": 4.70983696259886,
+   "VCONN1_V": 4.613000035944513,
+   "CM5_V": 4.86107219011834
+  },
+  "coupled/075/normal": {
+   "J530_V": 4.763474572997302,
+   "J611_V": 4.757940723545221,
+   "VCONN0_V": 4.706543323902479,
+   "VCONN1_V": 4.601265492179366,
+   "CM5_V": 4.897102499080023
+  },
+  "coupled/075/pulse": {
+   "J530_V": 4.763516288655438,
+   "J611_V": 4.757982739700453,
+   "VCONN0_V": 4.706585039560616,
+   "VCONN1_V": 4.601307508334599,
+   "CM5_V": 4.897156287111943
+  },
+  "host/075/distributed": {
+   "J530_V": 4.7594355378420365,
+   "J611_V": 4.754676337481121,
+   "VCONN0_V": 4.702504288747214,
+   "VCONN1_V": 4.598001106115267,
+   "CM5_V": 4.893838305077969
+  }
+ },
+ "CM5_max_terminal_A_equal_90mohm_assumption": {
+  "15/5A_CM5_pulse_stress_not_rating": {
+   "+5V": 0.8335835463122898,
+   "GND": 0.11036019111781786
+  },
+  "15/normal": {
+   "+5V": 0.4918326713780312,
+   "GND": 0.06886248809759656
+  },
+  "15/pulse": {
+   "+5V": 0.4918326713780312,
+   "GND": 0.0687038594757439
+  },
+  "075/5A_CM5_pulse_stress_not_rating": {
+   "+5V": 0.8335858787937346,
+   "GND": 0.11041075990869277
+  },
+  "075/normal": {
+   "+5V": 0.4918352748136091,
+   "GND": 0.06890758557463315
+  },
+  "075/pulse": {
+   "+5V": 0.4918352748136091,
+   "GND": 0.06874884932983973
+  }
+ },
+ "copper_only_dc": {
+  "30/run_steady": {
+   "copper_only_W": 1.9186252509604231,
+   "U500_copper_only_loop_mV": 222.62959999999998,
+   "U510_copper_only_loop_mV": 206.2951
+  },
+  "30/run_1s": {
+   "copper_only_W": 2.695006076620558,
+   "U500_copper_only_loop_mV": 255.9754,
+   "U510_copper_only_loop_mV": 247.3201
+  },
+  "30/charge_only": {
+   "copper_only_W": 0.7404263164167985
+  },
+  "15/run_steady": {
+   "copper_only_W": 1.9396409372603844,
+   "U500_copper_only_loop_mV": 225.2194,
+   "U510_copper_only_loop_mV": 208.4232
+  },
+  "15/run_1s": {
+   "copper_only_W": 2.723525137440038,
+   "U500_copper_only_loop_mV": 258.9295,
+   "U510_copper_only_loop_mV": 249.8369
+  },
+  "15/charge_only": {
+   "copper_only_W": 0.7449693640674151
+  }
+ },
+ "release": "HOLD",
+ "holds": [
+  "worst loaded VCONN at each host is below 4.75 V at the unchanged 4.96 V converter trough",
+  "CM5 cross-family mating/current and wear unqualified; 5 A stress exceeds 0.5 A/positive terminal",
+  "no guaranteed OKR load-step/heat/droop, hot pack device/contact loss or installed regulator junction temperature",
+  "high-speed insertion loss/impedance/skew, cable/chassis tolerances, fab stack and assembly process are unqualified"
+ ]
+}

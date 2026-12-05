@@ -1,0 +1,22 @@
+{
+  "source_pcb_sha256": "fbd0edff29ff84df048e195896759bacdf104efb5496d109352a01a118b0d4b0",
+  "derived_pcb_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+  "timestamp_normalized_same_digests": {
+    "tidyboard-Bottom Layer.gbl": "3b2137371ec95524fe0e9b2a0fdadf3054fb207bcf418363944017cc212c2e1d",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "b33f1fba1b3aa4a87d3e2322fd5ca6888e04e642317f064b9ea018b47c869a2a",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "200fe344e79f3f1e655697edd7c3b5b1275b573f5598500e6be8deb49e24650e",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "5a2e3076318a30034cfc90e3527060613b3b8a2b218c9759f376e7f94e7431c4",
+    "tidyboard-Inner1.g1": "52971a0309c481744161881ea7c8e0c6fb4c3d5c996398c01f6828fa095c08b7",
+    "tidyboard-Inner2.g2": "69eee687baf823ced3eaa7f8acb48a1c96c649ad24c80e582fb659e6bed97140",
+    "tidyboard-Inner3.g3": "fde08d5f70b8bad3c19f53bd4ba65b94420b39580eb2e171b894db7fd2321ab4",
+    "tidyboard-Inner4.g4": "fc531fed10392913582162cd6bf1fb1dde0f67ecd75fd98157d5c1e9087cd0cc",
+    "tidyboard-Multi-Layer.gm1": "33ac3c26941330b1032b95a2887d44c5e0dc3e5810366d4aeea541fd7929d9f3",
+    "tidyboard-NPTH.drl": "acfce1206763fbe4c414a8e6231a74e2846353001a5e6d764a8ab7a3e394928d",
+    "tidyboard-PTH.drl": "987b265b06c94016a7b7beeec0b06ac31b99bc56c80a4c9bc31b74f592700191",
+    "tidyboard-Top Layer.gtl": "63d24f15be82d3fa8dce85c413123fc55458c7d71e7019d28c3ce0c7acae4394",
+    "tidyboard-Top Paste Mask Layer.gtp": "90207bb8b6dd76c9e15bbc65c5cfb3417c9c236319900e86e47601a3b03a1001",
+    "tidyboard-Top Silkscreen Layer.gto": "4bdef3d4b6253cd836ef1ea9cd566c3f24684a2d6ffcf2f0d321bf19046bd708",
+    "tidyboard-Top Solder Mask Layer.gts": "93bd98c499a2ef8a33fd40ee8bbbd6526654c1e4c96f9c5fee37fd7dcfbabfd1",
+    "tidyboard-job.gbrjob": "1df560f95a19a4546869cbb41047a61d73feb1bf579028439c525c944804d2f5"
+  }
+}

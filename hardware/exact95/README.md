@@ -1,0 +1,3 @@
+# Exact 95 × 100 mm — inspection only
+
+Open `tidyboard.kicad_pro` with KiCad 10.0.8. `tidyboard.kicad_pcb` is the process-corrected whole exact board, not the historical 33-open trial or a render overlay. Use [current check logs, assembly/BOM, panel, hot-load and release decision](../../review/exact95/README.md) and [verified local fitted faces/CM5/details](../../review/exact95/models/README.md). Shared carrier, guard, USB and output libraries remain under `../`; keep the repository layout. `mechanical/` contains native project display proxies and historical source notes, **not** the all-realistic assembly signoff. No buying, fabrication, assembly or power-on authorization.

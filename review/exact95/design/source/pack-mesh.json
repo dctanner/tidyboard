@@ -1,0 +1,92 @@
+{
+ "board_sha256": "fbd0edff29ff84df048e195896759bacdf104efb5496d109352a01a118b0d4b0",
+ "crop_mm": [
+  152.1,
+  118.4,
+  167.1,
+  136.4
+ ],
+ "model": "Eroded finite-volume saved copper at 80 C, 80% gauge, assumed 15um PTH wall; full 1.6mm barrel and one outer square per layer hop; point-terminal included. No release, thermal or loss rating.",
+ "rows": [
+  {
+   "net": "+PACK_RUN",
+   "terminals": [
+    "TP510.1",
+    "U510.7"
+   ],
+   "h_mm": 0.075,
+   "connected_cells": 59107,
+   "R80_mohm": 22.832656819042963
+  },
+  {
+   "net": "GND",
+   "terminals": [
+    "TP511.1",
+    "U510.9"
+   ],
+   "h_mm": 0.075,
+   "connected_cells": 129869,
+   "R80_mohm": 8.398605039730562
+  },
+  {
+   "net": "+PACK_RUN",
+   "terminals": [
+    "C512.1",
+    "U510.7"
+   ],
+   "h_mm": 0.075,
+   "connected_cells": 59107,
+   "R80_mohm": 27.28083510006274
+  },
+  {
+   "net": "GND",
+   "terminals": [
+    "C512.2",
+    "U510.9"
+   ],
+   "h_mm": 0.075,
+   "connected_cells": 129869,
+   "R80_mohm": 8.293201919218617
+  },
+  {
+   "net": "+PACK_RUN",
+   "terminals": [
+    "TP510.1",
+    "U510.7"
+   ],
+   "h_mm": 0.05,
+   "connected_cells": 137331,
+   "R80_mohm": 18.387374028003965
+  },
+  {
+   "net": "GND",
+   "terminals": [
+    "TP511.1",
+    "U510.9"
+   ],
+   "h_mm": 0.05,
+   "connected_cells": 298604,
+   "R80_mohm": 8.039425166172569
+  },
+  {
+   "net": "+PACK_RUN",
+   "terminals": [
+    "C512.1",
+    "U510.7"
+   ],
+   "h_mm": 0.05,
+   "connected_cells": 137331,
+   "R80_mohm": 19.62786186984142
+  },
+  {
+   "net": "GND",
+   "terminals": [
+    "C512.2",
+    "U510.9"
+   ],
+   "h_mm": 0.05,
+   "connected_cells": 298604,
+   "R80_mohm": 7.973689245980857
+  }
+ ]
+}

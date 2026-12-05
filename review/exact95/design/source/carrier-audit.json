@@ -1,0 +1,1501 @@
+{
+ "board_sha256": "fbd0edff29ff84df048e195896759bacdf104efb5496d109352a01a118b0d4b0",
+ "gate": "carrier populated pin islands and geometry only; independent SI, process, thermal and installed-fit holds remain",
+ "all_short_groups": {},
+ "all_open_names": [],
+ "native": [
+  {
+   "mode": "refill",
+   "violations": {},
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "named_native_unconnected": []
+  },
+  {
+   "mode": "saved",
+   "violations": {},
+   "unconnected": 0,
+   "schematic_parity": 0,
+   "named_native_unconnected": []
+  }
+ ],
+ "scoped_net_count": 93,
+ "scoped_pin_count": 610,
+ "scoped_physical_partitions": {
+  "+12V_SERVO": {
+   "film_island": 464,
+   "pins": [
+    "C527.1",
+    "C909.1",
+    "D901.1",
+    "R510.2",
+    "R512.1",
+    "R515.1",
+    "R919.1",
+    "TP512.1",
+    "TP903.1",
+    "U905.5"
+   ]
+  },
+  "+3V3": {
+   "film_island": 297,
+   "pins": [
+    "C601.1",
+    "C77.2",
+    "C78.2",
+    "C800.1",
+    "C801.1",
+    "C81.2",
+    "CN1.39",
+    "CN1.42",
+    "CN1.43",
+    "J103.2",
+    "J105.10",
+    "LED1.1",
+    "R12.1",
+    "R46.2",
+    "R53.2",
+    "R800.1",
+    "R915.1",
+    "TP601.1",
+    "TP800.1",
+    "TP907.1",
+    "U14.1",
+    "U16.5",
+    "U22.8",
+    "U23.5",
+    "U23.8",
+    "U24.10",
+    "U24.5",
+    "U24.6",
+    "U7.5",
+    "U800.5",
+    "U801.5"
+   ]
+  },
+  "+5V": {
+   "film_island": 370,
+   "pins": [
+    "C40.1",
+    "C501.1",
+    "C51.1",
+    "C531.1",
+    "C532.1",
+    "C602.1",
+    "C603.1",
+    "CN1.57",
+    "CN1.58",
+    "CN1.59",
+    "CN1.60",
+    "CN1.61",
+    "CN1.62",
+    "J101.1",
+    "J101.2",
+    "J102.1",
+    "R48.1",
+    "R530.1",
+    "R601.1",
+    "R602.1",
+    "R603.1",
+    "TP502.1",
+    "TP553.1",
+    "U11.4",
+    "U11.5",
+    "U12.2",
+    "U22.30",
+    "U500.4",
+    "U530.2",
+    "U530.3",
+    "U530.4",
+    "U530.5",
+    "U530.7"
+   ]
+  },
+  "+PACK_PROTECTED": {
+   "film_island": 434,
+   "pins": [
+    "C303.1",
+    "C900.2",
+    "C901.1",
+    "J301.1",
+    "Q301.2",
+    "Q900.3",
+    "R900.1",
+    "R904.1",
+    "R907.1",
+    "TP900.1",
+    "U301.4",
+    "U900.1"
+   ]
+  },
+  "+PACK_RUN": {
+   "film_island": 399,
+   "pins": [
+    "C510.1",
+    "C511.1",
+    "C512.1",
+    "C513.1",
+    "C514.1",
+    "C515.1",
+    "F500.1",
+    "Q900.2",
+    "R518.1",
+    "TP500.1",
+    "TP510.1",
+    "TP902.1",
+    "U510.7"
+   ]
+  },
+  "/servo/BIAS_3V3": {
+   "film_island": 215,
+   "pins": [
+    "C803.1",
+    "D800.2",
+    "R803.1",
+    "U802.1"
+   ]
+  },
+  "/servo/BIAS_K": {
+   "film_island": 214,
+   "pins": [
+    "D800.1",
+    "R802.1"
+   ]
+  },
+  "/servo/OD_SINK": {
+   "film_island": 135,
+   "pins": [
+    "R801.1",
+    "U800.4"
+   ]
+  },
+  "/servo/SERVO_DATA": {
+   "film_island": 482,
+   "pins": [
+    "D801.1",
+    "J800.3",
+    "R801.2",
+    "R802.2",
+    "R804.1",
+    "U801.2"
+   ]
+  },
+  "CRX1_N": {
+   "film_island": 117,
+   "pins": [
+    "J611.B10",
+    "U22.15"
+   ]
+  },
+  "CRX1_P": {
+   "film_island": 121,
+   "pins": [
+    "J611.B11",
+    "U22.14"
+   ]
+  },
+  "CRX2_N": {
+   "film_island": 85,
+   "pins": [
+    "J611.A10",
+    "U22.19"
+   ]
+  },
+  "CRX2_P": {
+   "film_island": 86,
+   "pins": [
+    "J611.A11",
+    "U22.18"
+   ]
+  },
+  "CTX1_N": {
+   "film_island": 114,
+   "pins": [
+    "J611.A3",
+    "U22.16"
+   ]
+  },
+  "CTX1_P": {
+   "film_island": 115,
+   "pins": [
+    "J611.A2",
+    "U22.17"
+   ]
+  },
+  "CTX2_N": {
+   "film_island": 93,
+   "pins": [
+    "J611.B3",
+    "U22.21"
+   ]
+  },
+  "CTX2_P": {
+   "film_island": 91,
+   "pins": [
+    "J611.B2",
+    "U22.20"
+   ]
+  },
+  "G9_AON5": {
+   "film_island": 220,
+   "pins": [
+    "C902.1",
+    "C903.1",
+    "C904.1",
+    "C906.1",
+    "R902.1",
+    "R903.1",
+    "R910.1",
+    "R911.1",
+    "SW900.1",
+    "U900.3",
+    "U902.3",
+    "U903.10",
+    "U903.12",
+    "U903.14",
+    "U903.4",
+    "U904.3"
+   ]
+  },
+  "G9_ARM": {
+   "film_island": 219,
+   "pins": [
+    "R914.1",
+    "SW900.2",
+    "U903.11",
+    "U903.3"
+   ]
+  },
+  "G9_CLEAR": {
+   "film_island": 275,
+   "pins": [
+    "R906.2",
+    "R910.2",
+    "U902.14",
+    "U902.2",
+    "U903.1",
+    "U904.2"
+   ]
+  },
+  "G9_CORE_OFF": {
+   "film_island": 208,
+   "pins": [
+    "Q904.1",
+    "U903.6"
+   ]
+  },
+  "G9_CORE_ON": {
+   "film_island": 422,
+   "pins": [
+    "Q901.1",
+    "R913.2",
+    "R922.1",
+    "U903.5"
+   ]
+  },
+  "G9_DELAY": {
+   "film_island": 158,
+   "pins": [
+    "C905.1",
+    "D900.2",
+    "R912.2",
+    "U902.8"
+   ]
+  },
+  "G9_DISCH": {
+   "film_island": 3007,
+   "pins": [
+    "D900.1",
+    "R913.1"
+   ]
+  },
+  "G9_EN12": {
+   "film_island": 508,
+   "pins": [
+    "Q903.3",
+    "Q904.3",
+    "R916.2",
+    "R917.1",
+    "U905.1"
+   ]
+  },
+  "G9_GATE": {
+   "film_island": 435,
+   "pins": [
+    "C900.1",
+    "Q900.1",
+    "R900.2",
+    "R901.1"
+   ]
+  },
+  "G9_HARD_IN": {
+   "film_island": 3131,
+   "pins": [
+    "R904.2",
+    "R905.1",
+    "R906.1",
+    "U902.5"
+   ]
+  },
+  "G9_ILM": {
+   "film_island": 488,
+   "pins": [
+    "R918.1",
+    "U905.9"
+   ]
+  },
+  "G9_OCT": {
+   "film_island": 459,
+   "pins": [
+    "C908.1",
+    "U905.10"
+   ]
+  },
+  "G9_OV12": {
+   "film_island": 480,
+   "pins": [
+    "R919.2",
+    "R920.1",
+    "U905.2"
+   ]
+  },
+  "G9_PULL": {
+   "film_island": 3185,
+   "pins": [
+    "Q901.3",
+    "R901.2"
+   ]
+  },
+  "G9_REF": {
+   "film_island": 384,
+   "pins": [
+    "R903.2",
+    "U901.1",
+    "U902.11",
+    "U902.4",
+    "U902.6",
+    "U902.9"
+   ]
+  },
+  "G9_SHED": {
+   "film_island": 262,
+   "pins": [
+    "Q902.1",
+    "Q903.1",
+    "R912.1",
+    "U903.8"
+   ]
+  },
+  "G9_SLEW": {
+   "film_island": 479,
+   "pins": [
+    "C907.1",
+    "U905.7"
+   ]
+  },
+  "G9_WARN_IN": {
+   "film_island": 342,
+   "pins": [
+    "R907.2",
+    "R908.1",
+    "R909.1",
+    "U902.7"
+   ]
+  },
+  "G9_WARN_OK": {
+   "film_island": 343,
+   "pins": [
+    "R909.2",
+    "R911.2",
+    "U902.1",
+    "U903.13",
+    "U903.2"
+   ]
+  },
+  "GND": {
+   "film_island": 267,
+   "pins": [
+    "C101.2",
+    "C105.2",
+    "C106.2",
+    "C107.2",
+    "C108.2",
+    "C110.2",
+    "C111.2",
+    "C112.2",
+    "C114.2",
+    "C115.2",
+    "C116.2",
+    "C117.2",
+    "C30.1",
+    "C302.2",
+    "C303.2",
+    "C40.2",
+    "C41.1",
+    "C500.2",
+    "C501.2",
+    "C51.2",
+    "C510.2",
+    "C511.2",
+    "C512.2",
+    "C513.2",
+    "C514.2",
+    "C515.2",
+    "C518.2",
+    "C519.2",
+    "C52.1",
+    "C520.2",
+    "C521.2",
+    "C522.2",
+    "C523.2",
+    "C524.2",
+    "C525.2",
+    "C526.2",
+    "C527.2",
+    "C529.2",
+    "C53.2",
+    "C530.2",
+    "C531.2",
+    "C532.2",
+    "C533.2",
+    "C601.2",
+    "C602.2",
+    "C603.2",
+    "C630.2",
+    "C631.2",
+    "C77.1",
+    "C78.1",
+    "C800.2",
+    "C801.2",
+    "C802.2",
+    "C803.2",
+    "C81.1",
+    "C82.1",
+    "C901.2",
+    "C902.2",
+    "C903.2",
+    "C904.2",
+    "C905.2",
+    "C906.2",
+    "C907.2",
+    "C908.2",
+    "C909.2",
+    "C910.2",
+    "C911.2",
+    "CN1.1",
+    "CN1.100",
+    "CN1.11",
+    "CN1.16",
+    "CN1.21",
+    "CN1.26",
+    "CN1.30",
+    "CN1.33",
+    "CN1.37",
+    "CN1.4",
+    "CN1.49",
+    "CN1.65",
+    "CN1.68",
+    "CN1.7",
+    "CN1.71",
+    "CN1.74",
+    "CN1.79",
+    "CN1.84",
+    "CN1.89",
+    "CN1.94",
+    "CN1.97",
+    "CN2.10",
+    "CN2.13",
+    "CN2.16",
+    "CN2.19",
+    "CN2.22",
+    "CN2.25",
+    "CN2.28",
+    "CN2.31",
+    "CN2.34",
+    "CN2.37",
+    "CN2.4",
+    "CN2.40",
+    "CN2.43",
+    "CN2.46",
+    "CN2.49",
+    "CN2.52",
+    "CN2.55",
+    "CN2.58",
+    "CN2.61",
+    "CN2.64",
+    "CN2.67",
+    "CN2.7",
+    "CN2.70",
+    "CN2.73",
+    "CN2.82",
+    "CN2.85",
+    "CN2.88",
+    "CN2.91",
+    "CN2.94",
+    "CN2.97",
+    "D301.2",
+    "D530.2",
+    "D801.2",
+    "D901.2",
+    "D902.2",
+    "HDMI1.10",
+    "HDMI1.13",
+    "HDMI1.16",
+    "HDMI1.20",
+    "HDMI1.4",
+    "HDMI1.7",
+    "J101.12",
+    "J101.17",
+    "J101.18",
+    "J101.3",
+    "J101.6",
+    "J101.9",
+    "J102.3",
+    "J102.5",
+    "J102.6",
+    "J103.1",
+    "J103.5",
+    "J103.6",
+    "J104.10",
+    "J104.11",
+    "J104.12",
+    "J104.13",
+    "J104.6",
+    "J105.11",
+    "J105.12",
+    "J105.5",
+    "J105.9",
+    "J203.2",
+    "J301.2",
+    "J401.2",
+    "J530.A1",
+    "J530.A12",
+    "J530.B1",
+    "J530.B12",
+    "J530.SH",
+    "J610.13",
+    "J610.14",
+    "J610.15",
+    "J610.16",
+    "J610.A1B12",
+    "J610.B1A12",
+    "J611.1",
+    "J611.2",
+    "J611.3",
+    "J611.4",
+    "J611.A1",
+    "J611.A12",
+    "J611.B1",
+    "J611.B12",
+    "J800.1",
+    "K301.A2",
+    "Q202.3",
+    "Q601.2",
+    "Q602.2",
+    "Q901.2",
+    "Q902.2",
+    "Q903.2",
+    "Q904.2",
+    "R108.2",
+    "R110.2",
+    "R112.2",
+    "R114.2",
+    "R205.2",
+    "R206.2",
+    "R500.2",
+    "R51.2",
+    "R514.2",
+    "R517.2",
+    "R519.2",
+    "R552.2",
+    "R6.2",
+    "R605.2",
+    "R7.2",
+    "R803.2",
+    "R804.2",
+    "R902.2",
+    "R905.2",
+    "R908.2",
+    "R914.2",
+    "R917.2",
+    "R918.2",
+    "R920.2",
+    "R921.2",
+    "R922.2",
+    "SW2.4",
+    "SW3.1",
+    "SW3.3",
+    "SW3.4",
+    "TP501.1",
+    "TP511.1",
+    "TP554.1",
+    "TP804.1",
+    "TP901.1",
+    "U101.22",
+    "U101.23",
+    "U101.25",
+    "U11.2",
+    "U12.3",
+    "U16.3",
+    "U22.12",
+    "U22.13",
+    "U22.28",
+    "U22.31",
+    "U23.1",
+    "U23.2",
+    "U23.3",
+    "U23.6",
+    "U23.7",
+    "U24.12",
+    "U24.2",
+    "U24.3",
+    "U24.9",
+    "U301.2",
+    "U500.3",
+    "U510.17",
+    "U510.5",
+    "U510.9",
+    "U530.12",
+    "U530.21",
+    "U530.8",
+    "U7.2",
+    "U800.3",
+    "U801.3",
+    "U802.3",
+    "U900.2",
+    "U901.2",
+    "U901.3",
+    "U902.10",
+    "U902.12",
+    "U903.7",
+    "U904.1",
+    "U905.4",
+    "U905.8"
+   ]
+  },
+  "H1_VBUS": {
+   "film_island": 181,
+   "pins": [
+    "C52.2",
+    "C53.1",
+    "J611.A4",
+    "J611.A9",
+    "J611.B4",
+    "J611.B9",
+    "R47.1",
+    "U12.5"
+   ]
+  },
+  "HDMI0_CLK_N": {
+   "film_island": 40,
+   "pins": [
+    "CN2.45",
+    "HDMI1.14"
+   ]
+  },
+  "HDMI0_CLK_P": {
+   "film_island": 41,
+   "pins": [
+    "CN2.44",
+    "HDMI1.12"
+   ]
+  },
+  "HDMI0_TX0_N": {
+   "film_island": 45,
+   "pins": [
+    "CN2.42",
+    "HDMI1.11"
+   ]
+  },
+  "HDMI0_TX0_P": {
+   "film_island": 44,
+   "pins": [
+    "CN2.41",
+    "HDMI1.9"
+   ]
+  },
+  "HDMI0_TX1_N": {
+   "film_island": 38,
+   "pins": [
+    "CN2.39",
+    "HDMI1.8"
+   ]
+  },
+  "HDMI0_TX1_P": {
+   "film_island": 39,
+   "pins": [
+    "CN2.38",
+    "HDMI1.6"
+   ]
+  },
+  "HDMI0_TX2_N": {
+   "film_island": 20,
+   "pins": [
+    "CN2.36",
+    "HDMI1.5"
+   ]
+  },
+  "HDMI0_TX2_P": {
+   "film_island": 21,
+   "pins": [
+    "CN2.35",
+    "HDMI1.3"
+   ]
+  },
+  "NRPIBOOT": {
+   "film_island": 294,
+   "pins": [
+    "CN1.54",
+    "SW2.1"
+   ]
+  },
+  "Net-(J610-CC1)": {
+   "film_island": 12,
+   "pins": [
+    "J610.A5",
+    "R6.1"
+   ]
+  },
+  "Net-(J610-CC2)": {
+   "film_island": 8,
+   "pins": [
+    "J610.B5",
+    "R7.1"
+   ]
+  },
+  "Net-(U12-ILIM)": {
+   "film_island": 148,
+   "pins": [
+    "R51.1",
+    "U12.4"
+   ]
+  },
+  "Net-(U22-DIR)": {
+   "film_island": 2844,
+   "pins": [
+    "R46.1",
+    "U22.11"
+   ]
+  },
+  "Net-(U22-PORT)": {
+   "film_island": 2863,
+   "pins": [
+    "R48.2",
+    "U22.4"
+   ]
+  },
+  "Net-(U22-VBUS_DET)": {
+   "film_island": 2861,
+   "pins": [
+    "R47.2",
+    "U22.5"
+   ]
+  },
+  "OCC1": {
+   "film_island": 109,
+   "pins": [
+    "J611.A5",
+    "U22.2"
+   ]
+  },
+  "OCC2": {
+   "film_island": 110,
+   "pins": [
+    "J611.B5",
+    "U22.1"
+   ]
+  },
+  "P0_BULK": {
+   "film_island": 454,
+   "pins": [
+    "C530.1",
+    "R530.2"
+   ]
+  },
+  "P0_CC1": {
+   "film_island": 484,
+   "pins": [
+    "J530.A5",
+    "U530.11"
+   ]
+  },
+  "P0_CC2": {
+   "film_island": 502,
+   "pins": [
+    "J530.B5",
+    "U530.13"
+   ]
+  },
+  "P0_REF": {
+   "film_island": 496,
+   "pins": [
+    "R531.1",
+    "U530.10"
+   ]
+  },
+  "P0_RTN": {
+   "film_island": 495,
+   "pins": [
+    "R531.2",
+    "U530.9"
+   ]
+  },
+  "P0_VBUS": {
+   "film_island": 509,
+   "pins": [
+    "C533.1",
+    "D530.5",
+    "J530.A4",
+    "J530.A9",
+    "J530.B4",
+    "J530.B9",
+    "U530.14",
+    "U530.15"
+   ]
+  },
+  "PCIE_CLK_N": {
+   "film_island": 29,
+   "pins": [
+    "CN2.6",
+    "J101.5"
+   ]
+  },
+  "PCIE_CLK_P": {
+   "film_island": 31,
+   "pins": [
+    "CN2.5",
+    "J101.4"
+   ]
+  },
+  "PCIE_NCLKREQ": {
+   "film_island": 61,
+   "pins": [
+    "CN2.1",
+    "J101.15"
+   ]
+  },
+  "PCIE_NRESET": {
+   "film_island": 2807,
+   "pins": [
+    "CN2.96",
+    "J101.16"
+   ]
+  },
+  "PCIE_NWAKE": {
+   "film_island": 62,
+   "pins": [
+    "CN2.2",
+    "J101.14"
+   ]
+  },
+  "PCIE_PWR_EN": {
+   "film_island": 63,
+   "pins": [
+    "CN2.3",
+    "J101.13"
+   ]
+  },
+  "PCIE_RX_N": {
+   "film_island": 2778,
+   "pins": [
+    "CN2.9",
+    "J101.8"
+   ]
+  },
+  "PCIE_RX_P": {
+   "film_island": 2779,
+   "pins": [
+    "CN2.8",
+    "J101.7"
+   ]
+  },
+  "PCIE_TX_N": {
+   "film_island": 2776,
+   "pins": [
+    "CN2.12",
+    "J101.11"
+   ]
+  },
+  "PCIE_TX_P": {
+   "film_island": 2777,
+   "pins": [
+    "CN2.11",
+    "J101.10"
+   ]
+  },
+  "SERVICE_VBUS_ISO": {
+   "film_island": 7,
+   "pins": [
+    "J610.A4B9",
+    "J610.B4A9"
+   ]
+  },
+  "SERVO_12V_SW": {
+   "film_island": 451,
+   "pins": [
+    "C802.1",
+    "C910.1",
+    "C911.1",
+    "D902.1",
+    "J800.2",
+    "R921.1",
+    "TP803.1",
+    "TP904.1",
+    "U802.2",
+    "U905.6"
+   ]
+  },
+  "SS_ATT_N": {
+   "film_island": 234,
+   "pins": [
+    "Q602.1",
+    "R603.2",
+    "U22.27"
+   ]
+  },
+  "SS_CC_HOLD": {
+   "film_island": 184,
+   "pins": [
+    "Q601.3",
+    "R602.2",
+    "U22.29"
+   ]
+  },
+  "SS_MODE": {
+   "film_island": 2901,
+   "pins": [
+    "R601.2",
+    "U22.3"
+   ]
+  },
+  "SS_VBUS_GATE": {
+   "film_island": 232,
+   "pins": [
+    "Q602.3",
+    "R604.2",
+    "R605.1",
+    "U12.1"
+   ]
+  },
+  "USB2_N": {
+   "film_island": 70,
+   "pins": [
+    "CN2.99",
+    "J610.A7",
+    "J610.B7"
+   ]
+  },
+  "USB2_P": {
+   "film_island": 69,
+   "pins": [
+    "CN2.98",
+    "J610.A6",
+    "J610.B6"
+   ]
+  },
+  "USB30_D_N": {
+   "film_island": 499,
+   "pins": [
+    "CN2.18",
+    "D530.3",
+    "D530.4",
+    "J530.A7",
+    "J530.B7"
+   ]
+  },
+  "USB30_D_P": {
+   "film_island": 447,
+   "pins": [
+    "CN2.17",
+    "D530.1",
+    "D530.6",
+    "J530.A6",
+    "J530.B6"
+   ]
+  },
+  "USB30_RX_N": {
+   "film_island": 2775,
+   "pins": [
+    "CN2.14"
+   ]
+  },
+  "USB30_RX_P": {
+   "film_island": 2774,
+   "pins": [
+    "CN2.15"
+   ]
+  },
+  "USB30_TX_N": {
+   "film_island": 2773,
+   "pins": [
+    "CN2.20"
+   ]
+  },
+  "USB30_TX_P": {
+   "film_island": 2771,
+   "pins": [
+    "CN2.21"
+   ]
+  },
+  "USB31_D_N": {
+   "film_island": 78,
+   "pins": [
+    "CN2.68",
+    "J611.A7",
+    "J611.B7"
+   ]
+  },
+  "USB31_D_P": {
+   "film_island": 77,
+   "pins": [
+    "CN2.69",
+    "J611.A6",
+    "J611.B6"
+   ]
+  },
+  "USB31_RX_N": {
+   "film_island": 2799,
+   "pins": [
+    "CN2.72",
+    "U22.10"
+   ]
+  },
+  "USB31_RX_P": {
+   "film_island": 2809,
+   "pins": [
+    "CN2.71",
+    "U22.9"
+   ]
+  },
+  "USB31_TX_N": {
+   "film_island": 2796,
+   "pins": [
+    "CN2.66",
+    "U22.7"
+   ]
+  },
+  "USB31_TX_P": {
+   "film_island": 2795,
+   "pins": [
+    "CN2.65",
+    "U22.6"
+   ]
+  },
+  "USB_OTG_ID": {
+   "film_island": 2825,
+   "pins": [
+    "CN2.100"
+   ]
+  },
+  "VBUS_EN": {
+   "film_island": 483,
+   "pins": [
+    "CN2.95",
+    "Q601.1",
+    "R552.1",
+    "R604.1",
+    "U530.6"
+   ]
+  }
+ },
+ "paired_conductors": [
+  {
+   "pair": "HDMI0_TX0",
+   "P": {
+    "film_island": 44,
+    "pins": [
+     "CN2.41",
+     "HDMI1.9"
+    ]
+   },
+   "N": {
+    "film_island": 45,
+    "pins": [
+     "CN2.42",
+     "HDMI1.11"
+    ]
+   }
+  },
+  {
+   "pair": "HDMI0_TX1",
+   "P": {
+    "film_island": 39,
+    "pins": [
+     "CN2.38",
+     "HDMI1.6"
+    ]
+   },
+   "N": {
+    "film_island": 38,
+    "pins": [
+     "CN2.39",
+     "HDMI1.8"
+    ]
+   }
+  },
+  {
+   "pair": "HDMI0_TX2",
+   "P": {
+    "film_island": 21,
+    "pins": [
+     "CN2.35",
+     "HDMI1.3"
+    ]
+   },
+   "N": {
+    "film_island": 20,
+    "pins": [
+     "CN2.36",
+     "HDMI1.5"
+    ]
+   }
+  },
+  {
+   "pair": "HDMI0_CLK",
+   "P": {
+    "film_island": 41,
+    "pins": [
+     "CN2.44",
+     "HDMI1.12"
+    ]
+   },
+   "N": {
+    "film_island": 40,
+    "pins": [
+     "CN2.45",
+     "HDMI1.14"
+    ]
+   }
+  },
+  {
+   "pair": "USB31_D",
+   "P": {
+    "film_island": 77,
+    "pins": [
+     "CN2.69",
+     "J611.A6",
+     "J611.B6"
+    ]
+   },
+   "N": {
+    "film_island": 78,
+    "pins": [
+     "CN2.68",
+     "J611.A7",
+     "J611.B7"
+    ]
+   }
+  },
+  {
+   "pair": "USB31_RX",
+   "P": {
+    "film_island": 2809,
+    "pins": [
+     "CN2.71",
+     "U22.9"
+    ]
+   },
+   "N": {
+    "film_island": 2799,
+    "pins": [
+     "CN2.72",
+     "U22.10"
+    ]
+   }
+  },
+  {
+   "pair": "USB31_TX",
+   "P": {
+    "film_island": 2795,
+    "pins": [
+     "CN2.65",
+     "U22.6"
+    ]
+   },
+   "N": {
+    "film_island": 2796,
+    "pins": [
+     "CN2.66",
+     "U22.7"
+    ]
+   }
+  },
+  {
+   "pair": "USB30_D",
+   "P": {
+    "film_island": 447,
+    "pins": [
+     "CN2.17",
+     "D530.1",
+     "D530.6",
+     "J530.A6",
+     "J530.B6"
+    ]
+   },
+   "N": {
+    "film_island": 499,
+    "pins": [
+     "CN2.18",
+     "D530.3",
+     "D530.4",
+     "J530.A7",
+     "J530.B7"
+    ]
+   }
+  },
+  {
+   "pair": "USB2",
+   "P": {
+    "film_island": 69,
+    "pins": [
+     "CN2.98",
+     "J610.A6",
+     "J610.B6"
+    ]
+   },
+   "N": {
+    "film_island": 70,
+    "pins": [
+     "CN2.99",
+     "J610.A7",
+     "J610.B7"
+    ]
+   }
+  },
+  {
+   "pair": "CTX1",
+   "P": {
+    "film_island": 115,
+    "pins": [
+     "J611.A2",
+     "U22.17"
+    ]
+   },
+   "N": {
+    "film_island": 114,
+    "pins": [
+     "J611.A3",
+     "U22.16"
+    ]
+   }
+  },
+  {
+   "pair": "CTX2",
+   "P": {
+    "film_island": 91,
+    "pins": [
+     "J611.B2",
+     "U22.20"
+    ]
+   },
+   "N": {
+    "film_island": 93,
+    "pins": [
+     "J611.B3",
+     "U22.21"
+    ]
+   }
+  },
+  {
+   "pair": "CRX1",
+   "P": {
+    "film_island": 121,
+    "pins": [
+     "J611.B11",
+     "U22.14"
+    ]
+   },
+   "N": {
+    "film_island": 117,
+    "pins": [
+     "J611.B10",
+     "U22.15"
+    ]
+   }
+  },
+  {
+   "pair": "CRX2",
+   "P": {
+    "film_island": 86,
+    "pins": [
+     "J611.A11",
+     "U22.18"
+    ]
+   },
+   "N": {
+    "film_island": 85,
+    "pins": [
+     "J611.A10",
+     "U22.19"
+    ]
+   }
+  },
+  {
+   "pair": "PCIE_TX",
+   "P": {
+    "film_island": 2777,
+    "pins": [
+     "CN2.11",
+     "J101.10"
+    ]
+   },
+   "N": {
+    "film_island": 2776,
+    "pins": [
+     "CN2.12",
+     "J101.11"
+    ]
+   }
+  },
+  {
+   "pair": "PCIE_RX",
+   "P": {
+    "film_island": 2779,
+    "pins": [
+     "CN2.8",
+     "J101.7"
+    ]
+   },
+   "N": {
+    "film_island": 2778,
+    "pins": [
+     "CN2.9",
+     "J101.8"
+    ]
+   }
+  },
+  {
+   "pair": "PCIE_CLK",
+   "P": {
+    "film_island": 31,
+    "pins": [
+     "CN2.5",
+     "J101.4"
+    ]
+   },
+   "N": {
+    "film_island": 29,
+    "pins": [
+     "CN2.6",
+     "J101.5"
+    ]
+   }
+  }
+ ],
+ "rule_groups": {
+  "Spine95 NEW TMDS outer microstrip": {
+   "group_UUID_count": 226,
+   "width_mm": 0.109,
+   "net_stats": {
+    "HDMI0_CLK_N": {
+     "stroke_count": 20,
+     "new_copper_length_mm": 44.070401502215745,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    },
+    "HDMI0_CLK_P": {
+     "stroke_count": 20,
+     "new_copper_length_mm": 44.070391717889976,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    },
+    "HDMI0_TX0_N": {
+     "stroke_count": 36,
+     "new_copper_length_mm": 50.25071865425425,
+     "reference_coverage_pct": 98.8882574813638,
+     "unreferenced_total_mm": 0.558658605199597,
+     "largest_unreferenced_stroke_fragment_mm": 0.4172946051996153
+    },
+    "HDMI0_TX0_P": {
+     "stroke_count": 38,
+     "new_copper_length_mm": 50.24806442515422,
+     "reference_coverage_pct": 98.93736631992527,
+     "unreferenced_total_mm": 0.533952856167334,
+     "largest_unreferenced_stroke_fragment_mm": 0.505092999999988
+    },
+    "HDMI0_TX1_N": {
+     "stroke_count": 27,
+     "new_copper_length_mm": 45.74704155487745,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    },
+    "HDMI0_TX1_P": {
+     "stroke_count": 27,
+     "new_copper_length_mm": 45.747028221620035,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    },
+    "HDMI0_TX2_N": {
+     "stroke_count": 29,
+     "new_copper_length_mm": 47.25002496274817,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    },
+    "HDMI0_TX2_P": {
+     "stroke_count": 29,
+     "new_copper_length_mm": 47.25011184877618,
+     "reference_coverage_pct": 100.0,
+     "unreferenced_total_mm": 0,
+     "largest_unreferenced_stroke_fragment_mm": 0
+    }
+   },
+   "tightest_edge_gaps_mm": {
+    "HDMI0_CLK": 0.15282249753318977,
+    "HDMI0_TX0": 0.15196282211856776,
+    "HDMI0_TX1": 0.15255612630086496,
+    "HDMI0_TX2": 0.1519999999999957
+   }
+  },
+  "Carrier95 host companion pair": {
+   "group_UUID_count": 608,
+   "width_mm": 0.16,
+   "net_stats": {
+    "USB30_D_N": {
+     "stroke_count": 304,
+     "new_copper_length_mm": 185.1870275073904,
+     "reference_coverage_pct": 96.06459779578661,
+     "unreferenced_total_mm": 7.2878543624431025,
+     "largest_unreferenced_stroke_fragment_mm": 0.5246758461605554
+    },
+    "USB30_D_P": {
+     "stroke_count": 304,
+     "new_copper_length_mm": 181.52620945493032,
+     "reference_coverage_pct": 95.98475741548206,
+     "unreferenced_total_mm": 7.288717664095566,
+     "largest_unreferenced_stroke_fragment_mm": 0.5249040466352287
+    }
+   },
+   "tightest_edge_gaps_mm": {
+    "USB30_D": 0.1644180284088679
+   }
+  },
+  "Carrier95 service pair": {
+   "group_UUID_count": 66,
+   "width_mm": 0.138,
+   "net_stats": {
+    "USB2_N": {
+     "stroke_count": 33,
+     "new_copper_length_mm": 31.410620614135198,
+     "reference_coverage_pct": 93.45204727511963,
+     "unreferenced_total_mm": 2.0567525884051046,
+     "largest_unreferenced_stroke_fragment_mm": 0.524052247624488
+    },
+    "USB2_P": {
+     "stroke_count": 33,
+     "new_copper_length_mm": 31.516557585756164,
+     "reference_coverage_pct": 93.47385373754945,
+     "unreferenced_total_mm": 2.0568166449359007,
+     "largest_unreferenced_stroke_fragment_mm": 0.5249448797814891
+    }
+   },
+   "tightest_edge_gaps_mm": {
+    "USB2": 0.15580308031060136
+   }
+  }
+ }
+}

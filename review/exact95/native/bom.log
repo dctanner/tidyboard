@@ -1,0 +1,42 @@
+Warning: schematic has annotation errors, please use the schematic editor to fix them
+{
+  "board_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+  "sheet_sha256": {
+    "battery.kicad_sch": "4e4fdce6344591a3513cb72abad24e4e8148d4acb9389d1ab793b6743d054997",
+    "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+    "guard.kicad_sch": "0aa06958e06ea4a8793d26514c0af2b192d32b3228cff46f878e41caff422f2e",
+    "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
+    "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
+    "rail5.kicad_sch": "2462150ad0d410e13cd616b7213171694c7315ea1ffec119c36e1d4eed5f8ecc",
+    "service.kicad_sch": "7395b86ce98d64448b98453eef6f0360da6116b993e009ebeb9342c51687d8a7",
+    "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
+    "servo12.kicad_sch": "97e90076402d6cab3bc9dc4b2d26e38e8bf8bad8f47b3115f518a7caa37efe9e",
+    "tidyboard.kicad_sch": "68559bd2ae6999b05c91222a68f2122272ace6ba4b7a7ea77f2aae8762698299",
+    "usb-argo.kicad_sch": "9b791c95cd8b77c6da3c3be13bedc616fd41728b8eab55e9da7ec54e64fe0a3d",
+    "usb31.kicad_sch": "48fe9e3de33ebcfe6770d7679c8978a324cadc7f32a37eeed7ab2603f90faa79"
+  },
+  "selections_sha256": "779555c2b7228e90376f3bb4f6f70d4b189e25dbaf793aeeaa614f000483b0d4",
+  "catalog_sha256": "fa2da5f6d4c02df888e1251bae5d136f9ada1502c03d2a238ba0588912fdce8f",
+  "schematic_refs": 270,
+  "board_only": 5,
+  "numbered_land_instances": 1085,
+  "distinct_ref_pads": 1056,
+  "named_nets": 322,
+  "population": {
+    "fit": 247,
+    "DNP": 1,
+    "copper only": 22
+  },
+  "assembly": {
+    "SMT": 228,
+    "secondary PTH": 15,
+    "NO PLACE": 28,
+    "SMT+shell PTH": 4
+  },
+  "side": {
+    "Top": 172,
+    "Bottom": 75
+  },
+  "lcsc_matched": 247,
+  "result": "engineering reconciliation only; NOT RELEASED"
+}

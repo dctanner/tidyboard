@@ -1,0 +1,46 @@
+11:51:16 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/tidy-exact95-02330efa-check/compare-relief/saved.json
+11:51:21 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/tidy-exact95-02330efa-check/compare-relief/refill.json
+11:51:32 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Top Layer.gtl'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Inner1.g1'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Inner2.g2'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Inner3.g3'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Inner4.g4'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Bottom Layer.gbl'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Top Paste Mask Layer.gtp'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Bottom Paste Mask Layer.gbp'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Top Silkscreen Layer.gto'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Bottom Silkscreen Layer.gbo'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Top Solder Mask Layer.gts'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Bottom Solder Mask Layer.gbs'.
+Plotted to '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-Multi-Layer.gm1'.
+11:51:36 PM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Created file '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-PTH.drl'
+Created file '/var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-NPTH.drl'
+Done.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+770 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
+CAM PASS: six Gerber images, 770 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 5.
+  unlabelled area representative bounds (mm): (108.566, -105.92, 109.066, -105.22)
+  unlabelled area representative bounds (mm): (115.166, -105.92, 115.666, -105.22)
+  unlabelled area representative bounds (mm): (168.125, -190.825, 169.375, -188.475)
+  unlabelled area representative bounds (mm): (181.625, -190.825, 182.875, -188.475)
+  unlabelled area representative bounds (mm): (144.14, -139.951, 144.662, -139.585)
+23:51:44: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/tidy-exact95-02330efa-check/compare-relief/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+23:51:58: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+248 native occurrences, 1057 geometric registration witnesses, 11 exact local PNG hashes: f04e1af1687a67c47c6efad182dd99727ec5488ebfcad92c0b1055843377c6a8

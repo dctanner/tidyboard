@@ -1,0 +1,138 @@
+{
+  "consolidated": {
+    "sample": [
+      {
+        "layer": "gtl",
+        "net": "USB30_D_P",
+        "width_mm": 0.16,
+        "tested_pitch_mm": 0.325,
+        "total_mm": 0.0,
+        "near_pitch_mm": 0.0,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 0.0
+      },
+      {
+        "layer": "gtl",
+        "net": "USB2_P",
+        "width_mm": 0.138,
+        "tested_pitch_mm": 0.294,
+        "total_mm": 29.9696,
+        "near_pitch_mm": 25.1886,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 25.1886
+      },
+      {
+        "layer": "gtl",
+        "net": "HDMI0_TX0_P",
+        "width_mm": 0.109,
+        "tested_pitch_mm": 0.261,
+        "total_mm": 2.4655,
+        "near_pitch_mm": 1.1961,
+        "near_pitch_close_side_mm": 1.1961,
+        "near_pitch_open_side_mm": 0.0
+      },
+      {
+        "layer": "gbl",
+        "net": "USB30_D_P",
+        "width_mm": 0.16,
+        "tested_pitch_mm": 0.325,
+        "total_mm": 6.3255,
+        "near_pitch_mm": 0.0,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 0.0
+      },
+      {
+        "layer": "gbl",
+        "net": "USB2_P",
+        "width_mm": 0.138,
+        "tested_pitch_mm": 0.294,
+        "total_mm": 9.0186,
+        "near_pitch_mm": 8.1506,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 8.1506
+      },
+      {
+        "layer": "gbl",
+        "net": "HDMI0_TX0_P",
+        "width_mm": 0.109,
+        "tested_pitch_mm": 0.261,
+        "total_mm": 15.8358,
+        "near_pitch_mm": 14.1101,
+        "near_pitch_close_side_mm": 13.8545,
+        "near_pitch_open_side_mm": 0.0
+      }
+    ],
+    "copper_film_sha256": {
+      "tidyboard-Top Layer.gtl": "ef06c64c9805d69339831a883c3259c94a15f01dda9d12eadc5c721ca9439b35",
+      "tidyboard-Bottom Layer.gbl": "6fa21a46eccf15e67c9aec6adb3306d61223cc8d89ef247f1de84cc237002008"
+    }
+  },
+  "exact95": {
+    "sample": [
+      {
+        "layer": "gtl",
+        "net": "USB30_D_P",
+        "width_mm": 0.16,
+        "tested_pitch_mm": 0.325,
+        "total_mm": 143.6309,
+        "near_pitch_mm": 130.895,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 30.236
+      },
+      {
+        "layer": "gtl",
+        "net": "USB2_P",
+        "width_mm": 0.138,
+        "tested_pitch_mm": 0.294,
+        "total_mm": 39.5184,
+        "near_pitch_mm": 13.0542,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 10.6231
+      },
+      {
+        "layer": "gtl",
+        "net": "HDMI0_TX0_P",
+        "width_mm": 0.109,
+        "tested_pitch_mm": 0.261,
+        "total_mm": 2.2733,
+        "near_pitch_mm": 1.1541,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 0.0
+      },
+      {
+        "layer": "gbl",
+        "net": "USB30_D_P",
+        "width_mm": 0.16,
+        "tested_pitch_mm": 0.325,
+        "total_mm": 37.8953,
+        "near_pitch_mm": 25.4694,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 10.3956
+      },
+      {
+        "layer": "gbl",
+        "net": "USB2_P",
+        "width_mm": 0.138,
+        "tested_pitch_mm": 0.294,
+        "total_mm": 16.1101,
+        "near_pitch_mm": 8.7706,
+        "near_pitch_close_side_mm": 0.0,
+        "near_pitch_open_side_mm": 8.1506
+      },
+      {
+        "layer": "gbl",
+        "net": "HDMI0_TX0_P",
+        "width_mm": 0.109,
+        "tested_pitch_mm": 0.261,
+        "total_mm": 64.4766,
+        "near_pitch_mm": 61.8421,
+        "near_pitch_close_side_mm": 1.9863,
+        "near_pitch_open_side_mm": 47.7352
+      }
+    ],
+    "copper_film_sha256": {
+      "tidyboard-Top Layer.gtl": "2701bab0084b73fec987b716698ac81f09bb0098e7255d02ef9807a8684e368f",
+      "tidyboard-Bottom Layer.gbl": "8c52e6e3f1e6bbefd453a15ded0b40540fd6be8f1788baa8694d43be4842a459"
+    }
+  }
+}

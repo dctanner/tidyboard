@@ -1,0 +1,30 @@
+{
+  "label": "Exact 95 final | inspection only | DO NOT BUILD",
+  "board_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+  "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc",
+  "overlay_sha256": "fad7971b77cef7b0202f9242bc8960ee8501a09d17a144f81c4594039430aea7",
+  "views": [
+    {
+      "image": "detail-J530.png",
+      "sha256": "332d74ff3692e4da41eede6819b77bb2cee39254646caa768f81d0c0349bce55",
+      "refs": [
+        "J530"
+      ],
+      "side": "top",
+      "rotate": "30,0,10",
+      "zoom": 2.75,
+      "pivot_cm": "4.3825,3.4675,0"
+    },
+    {
+      "image": "detail-HDMI1.png",
+      "sha256": "a365391900fcf7393394f87228cddd1aeb944a3af2a6c4c1251cde18f885b08c",
+      "refs": [
+        "HDMI1"
+      ],
+      "side": "top",
+      "rotate": "30,0,10",
+      "zoom": 2.75,
+      "pivot_cm": "-3.7000,-4.5086,0"
+    }
+  ]
+}

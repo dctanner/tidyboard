@@ -1,0 +1,71 @@
+{
+ "gtl": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "Q102": 0.161856,
+   "Q201": 20.01369,
+   "U802": 0.293427,
+   "Q301": 0.448491,
+   "U510": 5e-05,
+   "U201": 9.180511,
+   "L510": 1e-06,
+   "F201": 6.966608,
+   "Q900": 0.894099,
+   "U500": 1.988883
+  },
+  "existing_HS_same_face_direct_GND_delta_mm2": 0.4368477,
+  "existing_HS_plus_0p35mm_same_face_GND_delta_mm2": 4.26990824
+ },
+ "g1": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "U201": 0.695845,
+   "L510": 0.213109,
+   "Q900": 0.856015,
+   "U500": 2.053265
+  },
+  "existing_HS_projected_return_plane_direct_GND_delta_mm2": 3e-08,
+  "existing_HS_plus_0p35mm_projected_return_plane_GND_delta_mm2": 0.13131614
+ },
+ "g2": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "U201": 0.809668,
+   "U500": 0.565386
+  },
+  "existing_HS_same_face_direct_GND_delta_mm2": 0.0,
+  "existing_HS_plus_0p35mm_same_face_GND_delta_mm2": 0.03382515
+ },
+ "g3": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "L101": 0.018425,
+   "U500": 0.565386
+  },
+  "existing_HS_same_face_direct_GND_delta_mm2": 0.0,
+  "existing_HS_plus_0p35mm_same_face_GND_delta_mm2": 0.03382515
+ },
+ "g4": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "U201": 0.695845,
+   "L510": 0.213109,
+   "Q900": 0.856015,
+   "U500": 2.053265
+  },
+  "existing_HS_projected_return_plane_direct_GND_delta_mm2": 3e-08,
+  "existing_HS_plus_0p35mm_projected_return_plane_GND_delta_mm2": 0.47001837
+ },
+ "gbl": {
+  "hot_device_projected_envelope_delta_mm2": {
+   "Q101": 0.003533,
+   "Q102": 1e-06,
+   "L101": 1.231111,
+   "U101": 0.880434,
+   "U802": 2.523613,
+   "U201": 3.326268,
+   "L510": 3.355133,
+   "Q900": 0.819357,
+   "F500": 0.004799,
+   "U500": 0.9321,
+   "U900": 3.051657
+  },
+  "existing_HS_same_face_direct_GND_delta_mm2": 0.0,
+  "existing_HS_plus_0p35mm_same_face_GND_delta_mm2": 2.6028766
+ }
+}
