@@ -13,7 +13,12 @@ def run(src,dst,delta):
  def shift(pt):
   x,y=pt.x,pt.y
   seam=223 if y<mm(175) else 211
-  return vec(x-(mm(delta) if x>mm(seam) else 0),y)
+  dx=delta if x>mm(seam) else 0
+  dy=0
+  # Keep the probe plug clear of the charger; work the fuse down past the relay.
+  if dx and mm(223)<x<mm(242) and mm(131)<y<=mm(142.2): dx=min(dx,5)
+  if dx and mm(210)<x<mm(231) and mm(183)<=y<mm(197): dy=min(7,max(0,delta-6))
+  return vec(x-mm(dx),y+mm(dy))
  def outline(pt):
   pt=shift(pt)
   return vec(pt.x,mm(210.25) if pt.y==mm(213.5) else pt.y)
@@ -34,6 +39,9 @@ def run(src,dst,delta):
   for j in range(poly.OutlineCount()):
    c=poly.Outline(j)
    for i in range(c.PointCount()): c.SetPoint(i,outline(c.CPoint(i)))
+ if delta>6:
+  from pack_seam_route import route
+  route(b,delta)
  b.BuildConnectivity();p.ZONE_FILLER(b).Fill(b.Zones());p.SaveBoard(str(dst),b)
 if __name__=='__main__':
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('src',type=Path);ap.add_argument('dst',type=Path);ap.add_argument('--delta',type=float,default=5.0);a=ap.parse_args();run(a.src,a.dst,a.delta)
