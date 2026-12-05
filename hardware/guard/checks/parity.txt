@@ -1,0 +1,1 @@
+58 footprints; 155 numbered physical lands, 148 ref.pin assignments agree; 30 nets (including NC); 405 segments; 111 vias; 15 zones. Three mock warning paths passed.

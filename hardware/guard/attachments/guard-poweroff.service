@@ -1,0 +1,14 @@
+[Unit]
+Description=CM5 protected-power expedited shutdown (read-only image)
+After=local-fs.target
+Before=multi-user.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/guard-gpio.conf
+ExecStart=/usr/bin/python3 /usr/local/libexec/guard-poweroff.py
+Restart=on-failure
+RestartSec=250ms
+
+[Install]
+WantedBy=multi-user.target

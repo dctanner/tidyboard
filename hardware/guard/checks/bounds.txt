@@ -1,0 +1,9 @@
+hard fall: 9.465 .. 9.802 V at TP900
+hard rise: 9.849 .. 10.215 V at TP900
+warning fall: 10.559 .. 10.941 V at TP900
+warning rise: 11.003 .. 11.418 V at TP900
+warning to timer clear: 4.98 .. 14.08 s; minimum warning-to-hard at 40 mV/s = 18.91 s
+breaker timer qualification window: 1.08024 .. 5.295541666666667 s
+1 mJ motor-end peak bound 12.449 V
+worst allocated pack at 9.0 V, Iservo=2 A: 8.928 A
+worst allocated pack at 9.0 V, Iservo=3 A: 10.529 A

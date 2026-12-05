@@ -1,0 +1,51 @@
+Reference,Value,Footprint,Manufacturer,Order code or qualification family,Requirement
+C900,470n 50V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H474K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C901,1u 50V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C902,1u 25V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C903,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71E104K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C904,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71E104K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C905,47u 25V X7R,Capacitor_SMD:C_1210_3225Metric,Murata,GRM32E X7R 1210 (qualify exact suffix),47uF 25V: REQUIRE 35–52uF actual at 0–2.55V over temp/aging; aggregate timing-node leakage <=0.30uA
+C906,100n 25V,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71E104K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C907,3.3n C0G,Capacitor_SMD:C_0603_1608Metric,TDK,C1608C0G1H332J080AA,"C0G 3.3 nF 5%, dV/dt programming"
+C908,3.3u 25V X7R,Capacitor_SMD:C_1206_3216Metric,Murata,GRM31C X7R 1206 (qualify exact suffix),3.3uF 25V: REQUIRE 2.10–3.65uF effective at 0.6–2.75V over life
+C909,1u 50V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C910,1u 50V,Capacitor_SMD:C_0805_2012Metric,Murata,GRM21BR71H105K (family),"X7R ±10%, >=printed voltage. CIN>=0.33uF/COUT>=0.10uF effective at U900; verify bias/ESR and suffix"
+C911,1000u 25V LOW ESR,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,Panasonic,EEU-FR1E102,"25 V ±20%; D10 L20 P5; Ceff>=720uF, ESR<=80mΩ at pulse bandwidth and temperature incl life"
+D900,1N4148W-7-F,Diode_SMD:D_SOD-123,Diodes Inc.,1N4148W-7-F,Exact grade/pinout; substitutes not approved
+D901,SMAJ13A,Diode_SMD:D_SMA,Vishay,SMAJ13A-E3/61,"unidirectional SMA, 13V VRWM; check input inductive energy"
+D902,SS34,Diode_SMD:D_SMC,Vishay,SS34-E3/57T,"SMC 40V 3A; K at switched positive; negative transient catch, not brake"
+Q900,DMP3007LK3-13,Package_TO_SOT_SMD:TO-252-2,Diodes Inc.,DMP3007LK3-13,Exact grade/pinout; substitutes not approved
+Q901,2N7002-7-F,Package_TO_SOT_SMD:SOT-23,Diodes Inc.,2N7002-7-F,Exact grade/pinout; substitutes not approved
+Q902,2N7002-7-F,Package_TO_SOT_SMD:SOT-23,Diodes Inc.,2N7002-7-F,Exact grade/pinout; substitutes not approved
+Q903,2N7002-7-F,Package_TO_SOT_SMD:SOT-23,Diodes Inc.,2N7002-7-F,Exact grade/pinout; substitutes not approved
+Q904,2N7002-7-F,Package_TO_SOT_SMD:SOT-23,Diodes Inc.,2N7002-7-F,Exact grade/pinout; substitutes not approved
+R900,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF4701V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R901,1.00k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF1001V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R902,910R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF9100V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R903,4.99k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF4991V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R904,29.4k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0729K4L,"thin film 0.1%, <=25ppm/K"
+R905,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,"thin film 0.1%, <=25ppm/K"
+R906,332k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD07332KL,"thin film 0.1%, <=25ppm/K"
+R907,34.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0734KL,"thin film 0.1%, <=25ppm/K"
+R908,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,"thin film 0.1%, <=25ppm/K"
+R909,332k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD07332KL,"thin film 0.1%, <=25ppm/K"
+R910,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF4701V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R911,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF4701V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R912,330k 1%,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF3303V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R913,1.00k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF1001V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R914,10.0k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF1002V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R915,10.0k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF1002V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R916,4.70k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF4701V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R917,22.0k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF2202V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+R918,1.30k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD071K3L,"thin film 0.1%, <=25ppm/K"
+R919,100k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD07100KL,"thin film 0.1%, <=25ppm/K"
+R920,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,"thin film 0.1%, <=25ppm/K"
+R921,330R 1W,Resistor_SMD:R_2512_6332Metric,Vishay,CRCW2512330RFKEG,"1%, 1 W; derate for enclosure"
+R922,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ-3EKF1003V,"0603 1%, 0.1 W; R912 use <=100ppm/K"
+SW900,ARM / B3F-1000,Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x,Omron,B3F-1000,"momentary NO, grouped pad pairs 1/2"
+U900,UA78M05CDCYR,Package_TO_SOT_SMD:SOT-223-3_TabPin2,Texas Instruments,UA78M05CDCYR,Exact grade/pinout; substitutes not approved
+U901,LM4040AIM3-2.5/NOPB,Package_TO_SOT_SMD:SOT-23,Texas Instruments,LM4040AIM3-2.5/NOPB,Exact grade/pinout; substitutes not approved
+U902,TLV1704AIPWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments,TLV1704AIPWR,Exact grade/pinout; substitutes not approved
+U903,SN74HC74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,Texas Instruments,SN74HC74PWR,Exact grade/pinout; substitutes not approved
+U904,TLV803EA43DBZR,Package_TO_SOT_SMD:SOT-23,Texas Instruments,TLV803EA43DBZR,Exact grade/pinout; substitutes not approved
+U905,TPS259474LRPWR,GuardParts:RPW0010A,Texas Instruments,TPS259474LRPWR,Exact grade/pinout; substitutes not approved
