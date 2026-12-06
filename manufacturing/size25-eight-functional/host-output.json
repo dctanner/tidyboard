@@ -1,0 +1,51 @@
+{
+ "board_sha256": "07ad4aa12ce70759e0d27e7c42c25559fcd51da8114c8ae7731c75bac172e083",
+ "net": "P0_VBUS",
+ "new_conventional_barrels_mm": [
+  [
+   150.005,
+   115.415
+  ],
+  [
+   150.325,
+   116.375
+  ]
+ ],
+ "barrel_finished_bore": 0.3,
+ "land_mm": 0.65,
+ "top_branches_mm": [
+  [
+   [
+    151.765,
+    114.295
+   ],
+   [
+    150.005,
+    115.415
+   ]
+  ],
+  [
+   [
+    151.765,
+    114.295
+   ],
+   [
+    150.325,
+    116.375
+   ]
+  ]
+ ],
+ "branch_width_mm": 0.55,
+ "local_L6_sheet_mm2": 77.1930389222425,
+ "pads": [
+  "D530.5",
+  "J530.A4",
+  "J530.A9",
+  "J530.B4",
+  "J530.B9",
+  "U530.14",
+  "U530.15",
+  "C533.1"
+ ],
+ "limits": "Preliminary positive path only; thermal/DC/current sharing/contact/return/SI not qualified."
+}

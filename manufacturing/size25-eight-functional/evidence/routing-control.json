@@ -1,0 +1,57 @@
+{
+ "same_pose_before_docks": true,
+ "ordinary_links": [
+  {
+   "extra": false,
+   "joined": 9,
+   "remaining_split_slow_nets": 17,
+   "source_sha256": "31098e77b13a9bfa02fd7e9a8c2160b35208e01ddc1c8f7346321929833e8907",
+   "total_mm": 143.55984137995935
+  },
+  {
+   "extra": true,
+   "joined": 16,
+   "remaining_split_slow_nets": 12,
+   "source_sha256": "3fcc3c2b60df5d4bbc3668352f33d58e907f60f3fac02852c6e3204ece135c0f",
+   "total_mm": 327.4955805103605
+  }
+ ],
+ "true_six_serialized_sha256": "956c91800237241f870dd2cdae0bfd059473e5ef77f4772270639ccb127670fb",
+ "true_six_stack": {
+  "name": "JLC06161H-3313",
+  "layers": [
+   "F.Cu",
+   "In1.Cu",
+   "In2.Cu",
+   "In3.Cu",
+   "In4.Cu",
+   "B.Cu"
+  ],
+  "mm_center_depths_from_L1": [
+   0.0,
+   0.1245,
+   0.6897,
+   0.8137,
+   1.3789,
+   1.5034
+  ],
+  "copper_mm": [
+   0.035,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.035
+  ],
+  "dielectric_mm": [
+   0.0994,
+   0.55,
+   0.1088,
+   0.55,
+   0.0994
+  ]
+ },
+ "true_six_refilled_missing": 429,
+ "true_six_refilled_violations": 413,
+ "notes": "Six actual physical films registered. Both arms started with the same transformed source conductors; L3/L6 neither carried zones nor traces before the comparison. Nominal walls remain full thickness."
+}

@@ -27,7 +27,9 @@ class Index:
      if s.Collide(h,round(g*1e6)-20):return True
   return False
 
-def inside(x,y,m):return math.hypot(max(X+2.5-x,0,x-(X+W-2.5)),max(Y+2.5-y,0,y-(Y+H-2.5)))<=2.5-m
+def inside(x,y,m):
+ if m>=2.5:return X+m<=x<=X+W-m and Y+m<=y<=Y+H-m
+ return math.hypot(max(X+2.5-x,0,x-(X+W-2.5)),max(Y+2.5-y,0,y-(Y+H-2.5)))<=2.5-m
 
 def run(poses,dst):
  txt=S.read_text();assert hashlib.sha256(S.read_bytes()).hexdigest()==SHA and S.resolve()!=dst.resolve();assert W*H<=7125 and W*H-(4-math.pi)*2.5**2<=7120.967;dst.write_text(stack(txt));b=k.LoadBoard(str(dst));assert b.GetCopperLayerCount()==8;gs=get();offset=json.loads(poses.with_suffix('.offset').read_text());poses={n:(float(x)+X,float(y)+Y,int(q)) for n,x,y,q in (l.split() for l in poses.read_text().splitlines())};gn={r:g for g,e in gs.items() for r in e['refs']};
@@ -48,7 +50,7 @@ def run(poses,dst):
    dn,j=nt[n].query(pos)
    if dn<=max(2.3,min(7.,d+2)):return groups[nets[n][j]]
   return groups[i]
- kept=collections.Counter();denied=collections.Counter();jobs=[];orig={};idx=Index(list(b.GetEnabledLayers().CuStack()));
+ kept=collections.Counter();denied=collections.Counter();width=lambda t:t.GetWidth(k.F_Cu) if isinstance(t,k.PCB_VIA) else t.GetWidth();idx=Index(list(b.GetEnabledLayers().CuStack()));
  for f in b.GetFootprints():
   g=gn[f.GetReference()];trans(f,g)
   for p in f.Pads():idx.insert(p,g)
@@ -56,8 +58,8 @@ def run(poses,dst):
   g=t.GetParentGroup()
   if g:g.RemoveItem(t)
   b.Remove(t);t.thisown=False
- for t in sorted(list(b.GetTracks()),key=lambda t:(not isinstance(t,k.PCB_VIA),-t.GetWidth(),N(t))):
-  a=xy(t.GetStart());c=xy(t.GetEnd());n=t.GetNetname();g=own(n,a);h=own(n,c);cl=t.GetClass();orig[N(t)]=[n,cl,t.GetLayer(),a,c,g,h,t.GetWidth()/1e6]
+ for t in sorted(list(b.GetTracks()),key=lambda t:(not isinstance(t,k.PCB_VIA),-width(t),N(t))):
+  a=xy(t.GetStart());c=xy(t.GetEnd());n=t.GetNetname();g=own(n,a);h=own(n,c);cl=t.GetClass()
   if g!=h:denied['cut at cell boundary']+=1;remove(t);continue
   trans(t,g);bb=t.GetBoundingBox();
   if not all(inside(x/1e6,y/1e6,.25) for x in [bb.GetLeft(),bb.GetRight()] for y in [bb.GetTop(),bb.GetBottom()]):denied['outside edge setback']+=1;remove(t);continue
