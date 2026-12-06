@@ -1,0 +1,510 @@
+{
+  "source": "ae2cccfea74a97ad5f9c24810059d496fe4379dd5b7a3f9b173d98b144c86461",
+  "output": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "joints": [
+    {
+      "net": "HDMI0_TX2_N",
+      "layer": 0,
+      "original_xy": [
+        106.844844,
+        187.561417
+      ],
+      "updated_xy": [
+        106.822485,
+        187.512531
+      ],
+      "added_path_mm": 0.04165028921027253,
+      "pitch_integral_delta": 0.00512681948593719,
+      "uuids": [
+        "efe4fe70-874f-5303-8613-de032458fa97",
+        "f3ab853f-d565-56da-bb72-1b312513f97b"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.387104,
+        157.001917
+      ],
+      "updated_xy": [
+        105.975114,
+        157.12187
+      ],
+      "added_path_mm": 0.09758998623378501,
+      "pitch_integral_delta": -0.773776733524967,
+      "uuids": [
+        "05fee6e3-e48f-4399-adea-8b202d3abc06",
+        "eb4849e4-0c84-4484-961d-65b5da71166a"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.52521,
+        155.700083
+      ],
+      "updated_xy": [
+        106.27523,
+        155.696953
+      ],
+      "added_path_mm": -0.03565609146391324,
+      "pitch_integral_delta": -0.3473983853306719,
+      "uuids": [
+        "89690e61-e107-4b2a-b8c4-9478c1e50592",
+        "dc57654f-7c02-4952-939b-7de22ac4b78b"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.387368,
+        159.763507
+      ],
+      "updated_xy": [
+        105.717889,
+        159.761172
+      ],
+      "added_path_mm": 0.2662476795284421,
+      "pitch_integral_delta": -0.19395073717506395,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.625181,
+        159.992316
+      ],
+      "updated_xy": [
+        105.701923,
+        159.961403
+      ],
+      "added_path_mm": 0.10186696347444801,
+      "pitch_integral_delta": -0.014030994669677027,
+      "uuids": [
+        "16df2799-d1c4-57dd-8eb4-bfb8fcda697a",
+        "568ac43e-f1ae-5c06-8d0e-4348beb118f9"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.052383,
+        159.914433
+      ],
+      "updated_xy": [
+        106.066966,
+        159.8973
+      ],
+      "added_path_mm": -0.00900093059343815,
+      "pitch_integral_delta": 0.0011895319994408397,
+      "uuids": [
+        "23dbc076-d8bc-56a6-8aa8-6185336a3b19",
+        "7375d84c-9b9f-5807-ada1-ec2956f3ddf8"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.012427,
+        159.836325
+      ],
+      "updated_xy": [
+        106.029492,
+        159.835563
+      ],
+      "added_path_mm": -0.01012317588688938,
+      "pitch_integral_delta": 0.011894611016816402,
+      "uuids": [
+        "17e86659-dcfd-4dca-9348-f054fc4a50fd",
+        "7375d84c-9b9f-5807-ada1-ec2956f3ddf8"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.717889,
+        159.761172
+      ],
+      "updated_xy": [
+        105.733983,
+        159.760859
+      ],
+      "added_path_mm": 0.016953469034099555,
+      "pitch_integral_delta": -0.011007441421207464,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.029492,
+        159.835563
+      ],
+      "updated_xy": [
+        106.040926,
+        159.835053
+      ],
+      "added_path_mm": -0.004986069382090008,
+      "pitch_integral_delta": 0.008052749817946396,
+      "uuids": [
+        "17e86659-dcfd-4dca-9348-f054fc4a50fd",
+        "7375d84c-9b9f-5807-ada1-ec2956f3ddf8"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.733983,
+        159.760859
+      ],
+      "updated_xy": [
+        105.744745,
+        159.76056
+      ],
+      "added_path_mm": 0.01137351115005969,
+      "pitch_integral_delta": -0.007389814067584072,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.066966,
+        159.8973
+      ],
+      "updated_xy": [
+        106.078967,
+        159.885472
+      ],
+      "added_path_mm": -0.006064525869921539,
+      "pitch_integral_delta": 0.0004040273394533833,
+      "uuids": [
+        "23dbc076-d8bc-56a6-8aa8-6185336a3b19",
+        "7375d84c-9b9f-5807-ada1-ec2956f3ddf8"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.197158,
+        159.993563
+      ],
+      "updated_xy": [
+        106.208152,
+        159.975233
+      ],
+      "added_path_mm": -0.0051203829717044735,
+      "pitch_integral_delta": 0.0005753502174011826,
+      "uuids": [
+        "23dbc076-d8bc-56a6-8aa8-6185336a3b19",
+        "caa63c2e-0cff-5af4-bcc8-212fb48293e6"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.002688,
+        158.457578
+      ],
+      "updated_xy": [
+        106.05498,
+        158.462189
+      ],
+      "added_path_mm": -0.010033518622285076,
+      "pitch_integral_delta": 0.07110404106957607,
+      "uuids": [
+        "17e86659-dcfd-4dca-9348-f054fc4a50fd",
+        "ef948852-ff3c-4ea2-b003-776ccdcbfa29"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.386602,
+        159.81696
+      ],
+      "updated_xy": [
+        105.747058,
+        159.82065
+      ],
+      "added_path_mm": 0.0125795574405006,
+      "pitch_integral_delta": -0.01765230167046486,
+      "uuids": [
+        "7826fe10-9aa5-5a64-8e98-cf789670cd62",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.744745,
+        159.76056
+      ],
+      "updated_xy": [
+        105.662611,
+        159.768318
+      ],
+      "added_path_mm": 0.041470345638034534,
+      "pitch_integral_delta": 0.06119007428445114,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.662611,
+        159.768318
+      ],
+      "updated_xy": [
+        105.580477,
+        159.776076
+      ],
+      "added_path_mm": 0.08023980026215982,
+      "pitch_integral_delta": 0.06819843163001962,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.580477,
+        159.776076
+      ],
+      "updated_xy": [
+        105.498343,
+        159.783834
+      ],
+      "added_path_mm": 0.09094335569851442,
+      "pitch_integral_delta": 0.0764774280013627,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.05498,
+        158.462189
+      ],
+      "updated_xy": [
+        106.090016,
+        158.465278
+      ],
+      "added_path_mm": -0.004515889488805769,
+      "pitch_integral_delta": 0.04727339475922809,
+      "uuids": [
+        "17e86659-dcfd-4dca-9348-f054fc4a50fd",
+        "ef948852-ff3c-4ea2-b003-776ccdcbfa29"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.611236,
+        158.382712
+      ],
+      "updated_xy": [
+        105.530028,
+        158.368167
+      ],
+      "added_path_mm": 0.021448053714014925,
+      "pitch_integral_delta": 0.11573914974118871,
+      "uuids": [
+        "05fee6e3-e48f-4399-adea-8b202d3abc06",
+        "26e0016e-ac7f-4b72-88b2-599608031e61"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.530028,
+        158.368167
+      ],
+      "updated_xy": [
+        105.44882,
+        158.353622
+      ],
+      "added_path_mm": 0.03113564151634307,
+      "pitch_integral_delta": 0.119813794260056,
+      "uuids": [
+        "05fee6e3-e48f-4399-adea-8b202d3abc06",
+        "26e0016e-ac7f-4b72-88b2-599608031e61"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.975114,
+        157.12187
+      ],
+      "updated_xy": [
+        105.980952,
+        157.122687
+      ],
+      "added_path_mm": 0.004065977187327707,
+      "pitch_integral_delta": -0.007651118370067822,
+      "uuids": [
+        "05fee6e3-e48f-4399-adea-8b202d3abc06",
+        "eb4849e4-0c84-4484-961d-65b5da71166a"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.498343,
+        159.783834
+      ],
+      "updated_xy": [
+        105.417497,
+        159.80027
+      ],
+      "added_path_mm": 0.09468327767471285,
+      "pitch_integral_delta": 0.08590795857839806,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.44882,
+        158.353622
+      ],
+      "updated_xy": [
+        105.368088,
+        158.336633
+      ],
+      "added_path_mm": 0.0363297155756106,
+      "pitch_integral_delta": 0.1247990662195585,
+      "uuids": [
+        "05fee6e3-e48f-4399-adea-8b202d3abc06",
+        "26e0016e-ac7f-4b72-88b2-599608031e61"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.478733,
+        152.942589
+      ],
+      "updated_xy": [
+        106.559438,
+        152.959704
+      ],
+      "added_path_mm": -0.005974170573461279,
+      "pitch_integral_delta": 0.46419326707656783,
+      "uuids": [
+        "db033d93-af63-415a-a842-70c0b277b370",
+        "f2649cfc-f13b-5762-afe5-647ac2667ed3"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.318472,
+        154.321336
+      ],
+      "updated_xy": [
+        106.384484,
+        154.32819
+      ],
+      "added_path_mm": -0.006345278644949381,
+      "pitch_integral_delta": 0.08909487662279036,
+      "uuids": [
+        "db033d93-af63-415a-a842-70c0b277b370",
+        "dc57654f-7c02-4952-939b-7de22ac4b78b"
+      ]
+    },
+    {
+      "net": "USB2_P",
+      "layer": 0,
+      "original_xy": [
+        106.559438,
+        152.959704
+      ],
+      "updated_xy": [
+        106.628141,
+        152.973854
+      ],
+      "added_path_mm": -0.0040379536093233526,
+      "pitch_integral_delta": 0.39429842818689353,
+      "uuids": [
+        "db033d93-af63-415a-a842-70c0b277b370",
+        "f2649cfc-f13b-5762-afe5-647ac2667ed3"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.511972,
+        155.621122
+      ],
+      "updated_xy": [
+        105.430461,
+        155.608389
+      ],
+      "added_path_mm": 0.042935741283905315,
+      "pitch_integral_delta": 0.5998027401983888,
+      "uuids": [
+        "9d5e41e3-c1b2-5e1a-a66c-0b5defc77017",
+        "eb4849e4-0c84-4484-961d-65b5da71166a"
+      ]
+    },
+    {
+      "net": "USB2_N",
+      "layer": 0,
+      "original_xy": [
+        105.417497,
+        159.80027
+      ],
+      "updated_xy": [
+        105.358673,
+        159.815292
+      ],
+      "added_path_mm": 0.07244896716187244,
+      "pitch_integral_delta": 0.06942068105087762,
+      "uuids": [
+        "26e0016e-ac7f-4b72-88b2-599608031e61",
+        "d575d170-a430-5826-86f1-f83b49969a25"
+      ]
+    }
+  ]
+}

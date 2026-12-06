@@ -11,7 +11,7 @@ import numpy as np
 from scipy.spatial import cKDTree
 from shapely import Point, LineString, Polygon, STRtree, box, shortest_line
 
-P=argparse.ArgumentParser();P.add_argument('mm',type=float);P.add_argument('dest',type=Path);P.add_argument('--source',type=Path,default=Path('hardware/exact95'));P.add_argument('--edge',choices=['east','south','west'],default='east');P.add_argument('--core',type=float,default=150.);P.add_argument('--under-fuse',action='store_true');a=P.parse_args();D=a.mm; W=a.dest
+P=argparse.ArgumentParser();P.add_argument('mm',type=float);P.add_argument('dest',type=Path);P.add_argument('--source',type=Path,default=Path('hardware/exact95'));P.add_argument('--edge',choices=['east','south','west'],default='east');P.add_argument('--core',type=float,default=150.);P.add_argument('--under-fuse',action='store_true');P.add_argument('--paired',action='store_true');a=P.parse_args();D=a.mm; W=a.dest
 assert 0<D<15 and not W.exists();shutil.copytree(a.source,W);B=W/'tidyboard.kicad_pcb';b=k.LoadBoard(str(B)); assert b.GetCopperLayerCount()==6
 layers=set(b.GetEnabledLayers().CuStack()); lim=a.core; prec=1e6
 def rotateframe(undo=False):
@@ -45,7 +45,7 @@ def seed(i,v):start[i]=max(start.get(i,0),min(D,v))
 def pt(p):return node(tuple(p),xy(p))
 # Each shape = expansion of base point/line/convex hull by radius. Store an independent
 # displacement variable per line endpoint, otherwise one rigid variable.
-items=[]; objs=[];fns={};tns={};locations=[];segments={}
+items=[]; objs=[];fns={};tns={};locations=[];segments={};hdstations=[]
 def add(shape,vs,r,n,l,kind):
  if shape.is_empty or shape.bounds[2]<lim-8:return
  items.append((shape,vs,r,n,set(l),kind));objs.append(shape.buffer(r) if r>0 else shape)
@@ -80,8 +80,16 @@ for t in b.GetTracks():
  tns[uids(t)]=ids
  for u in ids:
   x,y=loc[u]
+  if a.paired and net.startswith(('HDMI0_TX','HDMI0_CLK')) and net.endswith(('_P','_N')):
+   # Constrain every pair's P/N to common movement along the bundle, including
+   # intermediate route stations, to avoid independent-length ballooning.
+   station=x+10 if a.edge=='south' else 300-y if a.edge=='west' else y
+   if station>144 and t.GetLayer()==k.B_Cu:hdstations.append((net[:-2],station,u))
   if x>190-D-r-.55:seed(u,x+r+.55-(190-D))
   if a.edge=='east' and net.startswith('USB30_D_') and x>181 and y<122:rigid.append(u)
+stations=sorted(set(hdstations));
+for (si,ai,i),(sj,aj,j) in zip(stations,stations[1:]):
+ if si==sj:edge(i,j,.16*(aj-ai));edge(j,i,.16*(aj-ai))
 for i in rigid:eq(i,fns['J530'])
 for r in ({'east':['J530'],'south':['J201','HDMI1','SW3'],'west':['J610']}[a.edge]):seed(fns[r],D)
 # Keep rigid aligned two-rail paths adjacent to mouth when possible. No layer change.
@@ -146,6 +154,7 @@ for i in sorted((i for i,(x,y) in enumerate(loc) if x<lim),key=lambda i:-delta[i
   print('bound witness',[(nodeName[j],round(delta[j],3)) for j in path],flush=True)
 assert cold<1e-6,'infeasible: motion crosses fixed left core'
 # Rounding to 1 um makes rigid transforms exactly common while retaining sub-um old coordinates.
+print('CM5 body & mates shifts', [(r,delta[fns[r]]) for r in ('MODULE1','CN1','CN2')],flush=True)
 assert max(delta[fns[r]] for r in ('MODULE1','CN1','CN2'))<.0000001, 'fixed CM5 mate pair would move'
 delta=np.round(delta,3); disp={r:float(delta[i]) for r,i in fns.items() if delta[i]};print('part motion',disp,flush=True)
 def shift(p,dx):return p-k.VECTOR2I(round(prec*dx),0)
