@@ -1,0 +1,9 @@
+.075 7 A min across 4 orientations/4 phases: [4.95631, 4.93548, 4.89927, 4.76928, 4.87271]
+.15 7 A min across 4 orientations/4 phases: [4.95669, 4.93597, 4.89962, 4.76953, 4.87286]
+Fresh physical cut/thermal-DC/transient/receipt/measurement tests pass OFFLINE. Mechanism is sensing, not a hard allocation. Fitted monitor-only article has no actuator or safe master.
+.075 7 A min across 4 orientations/4 phases: [4.95631, 4.93548, 4.89927, 4.76928, 4.87271]
+.15 7 A min across 4 orientations/4 phases: [4.95669, 4.93597, 4.89962, 4.76953, 4.87286]
+Fresh physical cut/thermal-DC/transient/receipt/measurement tests pass OFFLINE. Mechanism is sensing, not a hard allocation. Fitted monitor-only article has no actuator or safe master.
+REFUSED: no independent full-window board grant, demonstrated metrology drift/open-wire control, coordinated fault/ticket nor qualified thermal/mechanical/pack/harness evidence.
+Expected nonzero release refusal
+signed raw 20-bit paired transfer; endpoint, overload, cancellation, saturation, reset/stale/config negative controls passed

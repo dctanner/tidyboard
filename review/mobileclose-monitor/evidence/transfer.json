@@ -1,0 +1,1176 @@
+{
+ "board_sha256": "884bef472bbefbc3027f44e0183eb50e673f94bf82e18e64cd4fc59efdb9ee60",
+ "adc": "INA228AIDGSR, \u00b140.96 mV",
+ "reference_ohm": 0.005,
+ "gain_budget": {
+  "WSK residual TCR @55 K": 0.0019249999999999998,
+  "INA residual gain drift @55 K": 0.0011,
+  "landed reference/fit": 0.00045,
+  "inter-check aging/strain": 0.0008,
+  "calibration rounding/margin": 0.0002
+ },
+ "offset_budget_uV": {
+  "landed zero incl. initial offset": 1.8,
+  "offset temp drift": 0.55,
+  "PSRR allocated change": 0.7,
+  "CMRR change": 0.12,
+  "INL+noise hard acceptance (not typical ENOB)": 2.5,
+  "thermal EMF residual": 2.0,
+  "leakage/zero drift over service interval": 1.8,
+  "rounding+reserve": 0.53
+ },
+ "results": [
+  {
+   "mode": "mobile",
+   "case": "requested",
+   "actual_A": [
+    3.65,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.25,
+    4.25
+   ],
+   "register_hex": [
+    "38be50",
+    "0d30c0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6315781250000003,
+     0.8441875000000001
+    ],
+    "positive_A": 4.475765625,
+    "upper_A": 4.500015695630336,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6315781250000003,
+     0.8441875000000001
+    ],
+    "positive_A": 4.475765625,
+    "upper_A": 4.500015695630336,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "requested",
+   "actual_A": [
+    3.65,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.25,
+    4.25
+   ],
+   "register_hex": [
+    "38be50",
+    "0d5f40"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6315781250000003,
+     0.8558125000000001
+    ],
+    "positive_A": 4.487390625000001,
+    "upper_A": 4.5116932446007025,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6315781250000003,
+     0.8558125000000001
+    ],
+    "positive_A": 4.487390625000001,
+    "upper_A": 4.5116932446007025,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "requested",
+   "actual_A": [
+    3.65,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.25,
+    4.25
+   ],
+   "register_hex": [
+    "3951b0",
+    "0d30c0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6684218750000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.512609375,
+    "upper_A": 4.537025991963837,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6684218750000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.512609375,
+    "upper_A": 4.537025991963837,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "requested",
+   "actual_A": [
+    3.65,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.25,
+    4.25
+   ],
+   "register_hex": [
+    "3951b0",
+    "0d5f40"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6684218750000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.524234375000001,
+    "upper_A": 4.548703540934204,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6684218750000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.524234375000001,
+    "upper_A": 4.548703540934204,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "over4.56",
+   "actual_A": [
+    3.71,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.55,
+    4.25
+   ],
+   "register_hex": [
+    "39ad40",
+    "0d30c0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6913125000000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.535500000000001,
+    "upper_A": 4.560020090406831,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6913125000000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.535500000000001,
+    "upper_A": 4.560020090406831,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "over4.56",
+   "actual_A": [
+    3.71,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.55,
+    4.25
+   ],
+   "register_hex": [
+    "39ad40",
+    "0d5f40"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6913125000000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.547125,
+    "upper_A": 4.571697639377198,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6913125000000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.547125,
+    "upper_A": 4.571697639377198,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "over4.56",
+   "actual_A": [
+    3.71,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.55,
+    4.25
+   ],
+   "register_hex": [
+    "3a42c0",
+    "0d30c0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.7286875000000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.572875000000001,
+    "upper_A": 4.597564038171773,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.7286875000000004,
+     0.8441875000000001
+    ],
+    "positive_A": 4.572875000000001,
+    "upper_A": 4.597564038171773,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "over4.56",
+   "actual_A": [
+    3.71,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    18.55,
+    4.25
+   ],
+   "register_hex": [
+    "3a42c0",
+    "0d5f40"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.7286875000000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.5845,
+    "upper_A": 4.609241587142139,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.7286875000000004,
+     0.8558125000000001
+    ],
+    "positive_A": 4.5845,
+    "upper_A": 4.609241587142139,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "guarded",
+   "actual_A": [
+    3.59,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    17.95,
+    4.25
+   ],
+   "register_hex": [
+    "37cf70",
+    "0d30c0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.571859375,
+     0.8441875000000001
+    ],
+    "positive_A": 4.416046875,
+    "upper_A": 4.440026996484178,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.571859375,
+     0.8441875000000001
+    ],
+    "positive_A": 4.416046875,
+    "upper_A": 4.440026996484178,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "guarded",
+   "actual_A": [
+    3.59,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    17.95,
+    4.25
+   ],
+   "register_hex": [
+    "37cf70",
+    "0d5f40"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.571859375,
+     0.8558125000000001
+    ],
+    "positive_A": 4.427671875,
+    "upper_A": 4.451704545454545,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.571859375,
+     0.8558125000000001
+    ],
+    "positive_A": 4.427671875,
+    "upper_A": 4.451704545454545,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "guarded",
+   "actual_A": [
+    3.59,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    17.95,
+    4.25
+   ],
+   "register_hex": [
+    "386090",
+    "0d30c0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6081406250000003,
+     0.8441875000000001
+    ],
+    "positive_A": 4.452328125,
+    "upper_A": 4.476472250125565,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6081406250000003,
+     0.8441875000000001
+    ],
+    "positive_A": 4.452328125,
+    "upper_A": 4.476472250125565,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "mobile",
+   "case": "guarded",
+   "actual_A": [
+    3.59,
+    0.85
+   ],
+   "actual_shunt_mV": [
+    17.95,
+    4.25
+   ],
+   "register_hex": [
+    "386090",
+    "0d5f40"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.6081406250000003,
+     0.8558125000000001
+    ],
+    "positive_A": 4.463953125000001,
+    "upper_A": 4.488149799095932,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 4.5
+   },
+   "separated": {
+    "signed_A": [
+     3.6081406250000003,
+     0.8558125000000001
+    ],
+    "positive_A": 4.463953125000001,
+    "upper_A": 4.488149799095932,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 4.554495228528377
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "requested",
+   "actual_A": [
+    3.439,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.195,
+    17.805
+   ],
+   "register_hex": [
+    "357620",
+    "375bf0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.4215312500000006,
+     3.542984375
+    ],
+    "positive_A": 6.964515625000001,
+    "upper_A": 7.000015695630337,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.4215312500000006,
+     3.542984375
+    ],
+    "positive_A": 6.964515625000001,
+    "upper_A": 7.000015695630337,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "requested",
+   "actual_A": [
+    3.439,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.195,
+    17.805
+   ],
+   "register_hex": [
+    "357620",
+    "37ec10"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.4215312500000006,
+     3.5790156250000003
+    ],
+    "positive_A": 7.000546875000001,
+    "upper_A": 7.036209819186338,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.4215312500000006,
+     3.5790156250000003
+    ],
+    "positive_A": 7.000546875000001,
+    "upper_A": 7.036209819186338,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "requested",
+   "actual_A": [
+    3.439,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.195,
+    17.805
+   ],
+   "register_hex": [
+    "3601e0",
+    "375bf0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.4564687500000004,
+     3.542984375
+    ],
+    "positive_A": 6.9994531250000005,
+    "upper_A": 7.035111125062782,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.4564687500000004,
+     3.542984375
+    ],
+    "positive_A": 6.9994531250000005,
+    "upper_A": 7.035111125062782,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "requested",
+   "actual_A": [
+    3.439,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.195,
+    17.805
+   ],
+   "register_hex": [
+    "3601e0",
+    "37ec10"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.4564687500000004,
+     3.5790156250000003
+    ],
+    "positive_A": 7.035484375000001,
+    "upper_A": 7.071305248618785,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.4564687500000004,
+     3.5790156250000003
+    ],
+    "positive_A": 7.035484375000001,
+    "upper_A": 7.071305248618785,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "over7.08",
+   "actual_A": [
+    3.519,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.595,
+    17.805
+   ],
+   "register_hex": [
+    "36b4b0",
+    "375bf0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.5011718750000003,
+     3.542984375
+    ],
+    "positive_A": 7.04415625,
+    "upper_A": 7.080016323455549,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.5011718750000003,
+     3.542984375
+    ],
+    "positive_A": 7.04415625,
+    "upper_A": 7.080016323455549,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "over7.08",
+   "actual_A": [
+    3.519,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.595,
+    17.805
+   ],
+   "register_hex": [
+    "36b4b0",
+    "37ec10"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.5011718750000003,
+     3.5790156250000003
+    ],
+    "positive_A": 7.080187500000001,
+    "upper_A": 7.116210447011552,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.5011718750000003,
+     3.5790156250000003
+    ],
+    "positive_A": 7.080187500000001,
+    "upper_A": 7.116210447011552,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "over7.08",
+   "actual_A": [
+    3.519,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.595,
+    17.805
+   ],
+   "register_hex": [
+    "374350",
+    "375bf0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.536828125,
+     3.542984375
+    ],
+    "positive_A": 7.0798125,
+    "upper_A": 7.115833751883475,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.536828125,
+     3.542984375
+    ],
+    "positive_A": 7.0798125,
+    "upper_A": 7.115833751883475,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "over7.08",
+   "actual_A": [
+    3.519,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    17.595,
+    17.805
+   ],
+   "register_hex": [
+    "374350",
+    "37ec10"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.536828125,
+     3.5790156250000003
+    ],
+    "positive_A": 7.11584375,
+    "upper_A": 7.152027875439477,
+    "grant": false,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.536828125,
+     3.5790156250000003
+    ],
+    "positive_A": 7.11584375,
+    "upper_A": 7.152027875439477,
+    "grant": false,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "guarded",
+   "actual_A": [
+    3.359,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    16.795,
+    17.805
+   ],
+   "register_hex": [
+    "343790",
+    "375bf0"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.3418906250000004,
+     3.542984375
+    ],
+    "positive_A": 6.884875000000001,
+    "upper_A": 6.920015067805123,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.3418906250000004,
+     3.542984375
+    ],
+    "positive_A": 6.884875000000001,
+    "upper_A": 6.920015067805123,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "guarded",
+   "actual_A": [
+    3.359,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    16.795,
+    17.805
+   ],
+   "register_hex": [
+    "343790",
+    "37ec10"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.3418906250000004,
+     3.5790156250000003
+    ],
+    "positive_A": 6.920906250000001,
+    "upper_A": 6.956209191361125,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.3418906250000004,
+     3.5790156250000003
+    ],
+    "positive_A": 6.920906250000001,
+    "upper_A": 6.956209191361125,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "guarded",
+   "actual_A": [
+    3.359,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    16.795,
+    17.805
+   ],
+   "register_hex": [
+    "34c070",
+    "375bf0"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "signed_A": [
+     3.3761093750000004,
+     3.542984375
+    ],
+    "positive_A": 6.91909375,
+    "upper_A": 6.954388498242089,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.3761093750000004,
+     3.542984375
+    ],
+    "positive_A": 6.91909375,
+    "upper_A": 6.954388498242089,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "guarded",
+   "actual_A": [
+    3.359,
+    3.561
+   ],
+   "actual_shunt_mV": [
+    16.795,
+    17.805
+   ],
+   "register_hex": [
+    "34c070",
+    "37ec10"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "signed_A": [
+     3.3761093750000004,
+     3.5790156250000003
+    ],
+    "positive_A": 6.955125000000001,
+    "upper_A": 6.990582621798091,
+    "grant": true,
+    "policy": "strict",
+    "maximum_true_admitted_A": 7.0
+   },
+   "separated": {
+    "signed_A": [
+     3.3761093750000004,
+     3.5790156250000003
+    ],
+    "positive_A": 6.955125000000001,
+    "upper_A": 6.990582621798091,
+    "grant": true,
+    "policy": "separated",
+    "maximum_true_admitted_A": 7.075841285786036
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "cancel",
+   "actual_A": [
+    -1.0,
+    7.5
+   ],
+   "actual_shunt_mV": [
+    -5.0,
+    37.5
+   ],
+   "register_hex": [
+    "f04610",
+    "74a100"
+   ],
+   "corner": [
+    -1,
+    -1
+   ],
+   "strict": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -1.0064843749999999,
+     7.46425
+    ]
+   },
+   "separated": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -1.0064843749999999,
+     7.46425
+    ]
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "cancel",
+   "actual_A": [
+    -1.0,
+    7.5
+   ],
+   "actual_shunt_mV": [
+    -5.0,
+    37.5
+   ],
+   "register_hex": [
+    "f04610",
+    "75bf00"
+   ],
+   "corner": [
+    -1,
+    1
+   ],
+   "strict": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -1.0064843749999999,
+     7.535750000000001
+    ]
+   },
+   "separated": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -1.0064843749999999,
+     7.535750000000001
+    ]
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "cancel",
+   "actual_A": [
+    -1.0,
+    7.5
+   ],
+   "actual_shunt_mV": [
+    -5.0,
+    37.5
+   ],
+   "register_hex": [
+    "f07a00",
+    "74a100"
+   ],
+   "corner": [
+    1,
+    -1
+   ],
+   "strict": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -0.9935,
+     7.46425
+    ]
+   },
+   "separated": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -0.9935,
+     7.46425
+    ]
+   }
+  },
+  {
+   "mode": "usb",
+   "case": "cancel",
+   "actual_A": [
+    -1.0,
+    7.5
+   ],
+   "actual_shunt_mV": [
+    -5.0,
+    37.5
+   ],
+   "register_hex": [
+    "f07a00",
+    "75bf00"
+   ],
+   "corner": [
+    1,
+    1
+   ],
+   "strict": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -0.9935,
+     7.535750000000001
+    ]
+   },
+   "separated": {
+    "grant": false,
+    "why": "reverse: no netting",
+    "signed_A": [
+     -0.9935,
+     7.535750000000001
+    ]
+   }
+  }
+ ]
+}

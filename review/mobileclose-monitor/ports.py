@@ -1,7 +1,7 @@
 """Replay the joined carrier's full two-source/contact model on the actual split domains, NOT a voltage penalty overlay on historical results. Keep both live buck returns and AON in the physical post-shed state. Source file hash pinned for review."""
 from pathlib import Path
 import hashlib
-P=Path(__file__).resolve();src=P.parent.parent/'pragmatic-fit/ports.py';s=src.read_text()
+P=Path(__file__).resolve();src=P.parent.parent/'pragmatic-fit/ports.py';assert hashlib.sha256(src.read_bytes()).hexdigest()=='7afd043d595f62d63e7d9a24520dc3937191a453e185bac89b76403272685aa2';s=src.read_text()
 def rep(a,b):
  global s
  assert s.count(a)==1,a;s=s.replace(a,b)

@@ -13,4 +13,6 @@
 (lib (name "KeyedEco") (type "KiCad") (uri "${KIPRJMOD}/KeyedEco.kicad_sym") (options "") (descr "GH keyed harness"))
 (lib (name "CompactControl") (type "KiCad") (uri "${KIPRJMOD}/CompactControl.kicad_sym") (options "") (descr "Reduced analog control"))
 
-(lib (name "HostBuck") (type "KiCad") (uri "${KIPRJMOD}/HostBuck.kicad_sym") (options "") (descr ""))(lib(name "DualMonitor")(type "KiCad")(uri "${KIPRJMOD}/DualMonitor.kicad_sym")(options "")(descr "")))
+(lib (name "HostBuck") (type "KiCad") (uri "${KIPRJMOD}/HostBuck.kicad_sym") (options "") (descr ""))
+(lib (name "DualMonitor") (type "KiCad") (uri "${KIPRJMOD}/DualMonitor.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/../.."; D=$PWD/review/mobileclose-monitor; W=$(realpath -m "${1:?new disk scratch}"); test ! -e "$W"; mkdir -p "$W"; source "$HOME/.local/share/seeed-kicad-mcp/env.sh"; export TMPDIR="$W" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1; FEM=${FEM:-$HOME/.cache/tidyboard-finish95-fteLjc/relief/.git/closure/fem-venv/bin/python}; run(){ env -u PYTHONPATH -u LD_LIBRARY_PATH "$FEM" "$@"; }
+python3 "$D/ports.py" export "$W/host.gz"; pids=(); for a in .075 .15;do (run "$D/ports.py" solve "$W/host.gz" "$W/ports$a.json" "$a" > "$W/ports$a.log" && if [[ $a == .075 ]];then run "$D/../pragmatic-fit/dynamic.py" "$W/ports$a.json" "$W/dynamic.json" > "$W/dynamic.log";fi) & pids+=($!);done; failures=0;for pid in "${pids[@]}";do wait "$pid" || failures=1;done;exit "$failures"
