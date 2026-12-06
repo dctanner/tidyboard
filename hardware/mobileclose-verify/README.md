@@ -1,0 +1,5 @@
+# Joined carrier — engineering inspection only
+
+Open `tidyboard.kicad_pro`. This is the full two-regulator `59e93e50` pragmatic carrier with *both* monitor cuts and the quartz AVR governor, plus the two private signal joins and actual value changes. It is not `size25-six`, `mobile7-local`, an interchangeable controller coupon or an operating robot. No operational image or populated calibration table is supplied.
+
+[Operating window and review findings](../../review/mobileclose-verify/README.md) · [measurement protocol](../../review/mobileclose-verify/QUALIFICATION.md) · [CAM/model receipts](../../review/mobileclose-verify/evidence) · [registered views](../../review/mobileclose-verify/views) · [required external materials](../../review/mobileclose-verify/service-harness.csv). `population.csv` is the full placement/fit list; `grouped-fit.csv` groups fitted carrier parts only. `delta-bom.csv` includes both bucks, both sensors and all changed control sites relative to the selected carrier (probe lands distinguished in population). None is a shopping list or a release to fabricate, energize or move.

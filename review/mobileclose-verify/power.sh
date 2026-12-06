@@ -1,0 +1,5 @@
+#!/bin/bash
+# Offline, disk-only native copper and return extraction. Fresh directory required.
+set -euo pipefail
+cd "$(dirname "$0")/../.."; D=$PWD/review/mobileclose-verify; P=$PWD/review/pragmatic-fit; W=$(realpath -m "${1:?new disk scratch}"); test ! -e "$W"; mkdir -p "$W"; B=$PWD/hardware/mobileclose-verify/tidyboard.kicad_pcb; source "$HOME/.local/share/seeed-kicad-mcp/env.sh"; export TMPDIR="$W" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1; FEM=${FEM:-$HOME/.cache/tidyboard-finish95-fteLjc/relief/.git/closure/fem-venv/bin/python}; run(){ env -u PYTHONPATH -u LD_LIBRARY_PATH "$FEM" "$@"; }
+python3 "$D/ports.py" export "$W/host.gz"; python3 "$P/paths.py" export "$B" "$W/path.gz"; pids=(); for a in .075 .15;do (run "$D/ports.py" solve "$W/host.gz" "$W/ports$a.json" "$a" > "$W/ports$a.log" && if [[ $a == .075 ]];then run "$P/dynamic.py" "$W/ports$a.json" "$W/dynamic.json" > "$W/dynamic.log";fi) & pids+=($!);done;for a in .15 .30;do run "$P/paths.py" solve "$W/path.gz" "$W/path$a.json" "$a" > "$W/path$a.log" & pids+=($!);done; failures=0;for pid in "${pids[@]}";do wait "$pid" || failures=1;done;exit "$failures"

@@ -1,0 +1,1608 @@
+{
+ "board_sha256": "73195b45e8856e0b551175dae074cb8522f19ff64fa748c0b9e6efa789b25aef",
+ "overlay_sha256": "40068e0411c1f6fc2845af1e7e5f2bf416173806df309161d90a4a5b44d9053e",
+ "models": {
+  "R804": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C516": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R118": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R117": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J940": {
+   "asset": "JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical.step",
+   "sha256": "3542ff3606fe531a56b4051935716b0f13dd857908b5cb5237af98bdbe29716a",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "SW3": {
+   "asset": "462182912da14b2d8a3400f197936563.step",
+   "sha256": "48417cc67b87678aacedf1d62311181b7abb02d0767222607b972d96af8de96d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R51": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J202": {
+   "asset": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+   "sha256": "7eb17ded8ec4a3216753a234254e22a2d8e07826f0816045bfb803a19cac75ea",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C107": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C110": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R637": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "J800": {
+   "asset": "1b3115a220b94a7dbba9a80e5491ce2a.step",
+   "sha256": "144bf8244e1db46c7aaab4a12f84b6798654a2a306f59204e90657c5b79268b4",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R605": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C513": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J401": {
+   "asset": "JST-VH-display-tin.step",
+   "sha256": "623e037fb90427ea3582ddd7ad4653aa09078902be95bd76bee3535c6486cc66",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R201": {
+   "asset": "R_2512_6332Metric.step",
+   "sha256": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U940": {
+   "asset": "TQFP-32_7x7mm_P0.8mm.step",
+   "sha256": "53431be61c684e9d923915676a90cb08050c23ee3f834d76a77a3b19b41422f1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C942": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R215": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D801": {
+   "asset": "D_SOD-523.step",
+   "sha256": "b525222377930c32abea58606bffba3aaf171cc66ac292b82d28a82d646d995d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C518": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U635": {
+   "asset": "RDL0020A-max-envelope.step",
+   "sha256": "30b4318e084e4b0f6f2379d60d515da74e6204422a78bc725425da7a11ba4389",
+   "basis": "RDL0020A maximum package envelope; not an internal or vendor model"
+  },
+  "C521": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R800": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C201": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C81": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C635": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R101": {
+   "asset": "R_2010_5025Metric.step",
+   "sha256": "6f990878f55f2458c0263e55075c72360fd33db78dbf5aa5c5ba731c9bca560b",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C532": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C940": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R114": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C802": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R106": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D800": {
+   "asset": "D_SOD-323.step",
+   "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U970": {
+   "asset": "VSSOP-10_3x3mm_P0.5mm.step",
+   "sha256": "bc262100f46f22cfc4b251fb05142a6eb384549011ccd750c9bc7efb6b1bca4b",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "J103": {
+   "asset": "JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step",
+   "sha256": "aacba39c0ebf407941d81e202e5fc85121532adadfd38f26725330dea8815ac7",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R207": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q101": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C40": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U931": {
+   "asset": "VSSOP-8_2.3x2mm_P0.5mm.step",
+   "sha256": "353552981eef35cb93635057d4aeb89aef22648c77af6fd095e328bfe6b834bd",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C630": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J105": {
+   "asset": "e666c00194a94807bbb009ad63cd29a8.step",
+   "sha256": "e50206197ab439993d4001bb6aa6c5f0769de5f3d665849e09b43af5e83c821c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C522": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R206": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q602": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R301": {
+   "asset": "R_2010_5025Metric.step",
+   "sha256": "6f990878f55f2458c0263e55075c72360fd33db78dbf5aa5c5ba731c9bca560b",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C108": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C206": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "SW2": {
+   "asset": "TS-1928-B.step",
+   "sha256": "161496bebd772deac5f1377781439aba55942d9f9ab2163ada274e40ca909af1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J610": {
+   "asset": "940ff860f93e40919354956f39674985.step",
+   "sha256": "9381c38f6dba4855346bca9dcf748053ccf714e19b95814c52b261daa2ca2d38",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q202": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R510": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R801": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C116": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R211": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R105": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C529": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C803": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R530": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R935": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R970": {
+   "asset": "WSK2512-T119.wrl",
+   "sha256": "a4fb41faa2e4079cd2a2693217eb88c595ddccb0ac8dbf20a2096da336f40616",
+   "basis": "illustrated dimensioned package; not vendor STEP"
+  },
+  "Y940": {
+   "asset": "Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+   "sha256": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R635": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "J102": {
+   "asset": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step",
+   "sha256": "4b0f89a75d3758add0041ca9e5ded3a780c23ef4e3e99bcc398b41177dff5d0f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C517": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C531": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D530": {
+   "asset": "SOT-23-6.step",
+   "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R514": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R515": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C112": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C639": {
+   "asset": "CP_EIA-7343-31_Kemet-D.step",
+   "sha256": "1d578cc03d3128d635ae0205945d796d728d36c1e32e83d288ba1795bc01429b",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R802": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q102": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R203": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C944": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "L101": {
+   "asset": "L_Vishay_IHLP-2020.step",
+   "sha256": "b264b23efd4841783ff1203e2279140ec56057368848fe974a0026ba1f60966e",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C525": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R214": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C945": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C514": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U930": {
+   "asset": "VSSOP-8_3x3mm_P0.65mm.step",
+   "sha256": "0af17c38f7022ea10ff245f82773c9b00d4163a407490c6b2d91869a0861df56",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C82": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R216": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C205": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R636": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U101": {
+   "asset": "Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm.step",
+   "sha256": "0ec267e666eae1fdb199d704ee3f551d1158df162777bed43f7d13a5405138a7",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R112": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C524": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q201": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C105": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U934": {
+   "asset": "VSSOP-8_3x3mm_P0.65mm.step",
+   "sha256": "0af17c38f7022ea10ff245f82773c9b00d4163a407490c6b2d91869a0861df56",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C512": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R209": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J201": {
+   "asset": "d22c67b9ac914fc88e11c9408076081e.step",
+   "sha256": "3b036d033f3037f3bb025b765d33774d9f1a53459046d49200378027d424d01a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C302": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C637": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R512": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C113": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U802": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U24": {
+   "asset": "83ec6157b4954879af30009d604f164f.step",
+   "sha256": "8f144c4a436f87effdb4b8c5b6af86837c7c5ebeb277b9dec62cf7b867d140e1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "LED1": {
+   "asset": "360da66ef6f244ab93e657a2a335fe09.step",
+   "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R932": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R108": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R931": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R204": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R119": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C515": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C931": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C109": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C303": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q301": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U16": {
+   "asset": "14b0731a8b3a44979ce09f6307b39ccd.step",
+   "sha256": "3d0db90d420fea5be9fabed5426fa2b1be12d0ef537f3596b5f1dc8435942609",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C603": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R213": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C115": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C528": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C641": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U510": {
+   "asset": "TPS552892-RYQ0021A.step",
+   "sha256": "59932d068bfd76c0841c644ff6f9ebd5049b5371dfdccc30ba8c808f61213c64",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C106": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R210": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R202": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J530": {
+   "asset": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step",
+   "sha256": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C301": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "K301": {
+   "asset": "01b8c0fcef8c491fbeef6716ef863f8d.step",
+   "sha256": "3567829b94fe95c4bcd9ae48bdfbd529d3353a6f5b9836632ead5b8bad318091",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R208": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "HDMI1": {
+   "asset": "03d0a7eca75b4768824b5c0eb4613873.step",
+   "sha256": "92fc7f73c92d091ab1e40fb5aee45ccc6482772ce82a007311a6845c64ee0d77",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C801": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D102": {
+   "asset": "LED_0805_2012Metric.step",
+   "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R115": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R949": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U530": {
+   "asset": "b92c5708b0b84dc4a412331b9c6217c9.step",
+   "sha256": "7ae6a7890730e3759f02306265c2ac7389be7fe8e882e36802e198a91659b349",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R531": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U932": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C77": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C111": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C78": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C519": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R950": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C510": {
+   "asset": "CP_Elec_8x10.5.step",
+   "sha256": "ae35c4f1043bc64d44be9822563a47867ce2b6bed1663a1144d81c9b58368562",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C202": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C970": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U800": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C527": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R518": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R109": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U201": {
+   "asset": "TSSOP-24_4.4x7.8mm_P0.65mm.step",
+   "sha256": "706322f42d9793ebf28d5b80100a68bfa8769998a00b78acadf7af937fc1454f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U301": {
+   "asset": "SOT-23-6.step",
+   "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R116": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C941": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "J611": {
+   "asset": "a7829fa02b834b5b9c99d6b1ea7dddc1.step",
+   "sha256": "99915bd86f02d44481ba36bf62c37f7c743ca1ca56b625151fdd564d252c4270",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R102": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R107": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R212": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C523": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D101": {
+   "asset": "D_SMA.step",
+   "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C631": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U11": {
+   "asset": "TSOT-23-5.step",
+   "sha256": "5120f0cee43ef7743cc08408d2c12f234fcac7355386e330a3a16f336e23da8d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C511": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D301": {
+   "asset": "8d14ac3e48bd482c825c185be51a1996.step",
+   "sha256": "41e036c000797f93803ae08c35ff7056bbb0a94d53a0b3c637761ef45ba7ceaa",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C930": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "L510": {
+   "asset": "L_Coilcraft_XAL7070-XXX.step",
+   "sha256": "5e7dc37afe061c360cdf2609f506edb1b16befaa5bfbcd9b75b26649c42d1df4",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R103": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C800": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R111": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R113": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R519": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C203": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R933": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U23": {
+   "asset": "1e27b85210a0453eb361fa5def23f788.step",
+   "sha256": "d3fe1fdbb4892058ee0c127242297d38d1cf24a405634b2196f446cd75e86831",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C52": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R604": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U12": {
+   "asset": "TSOT-23-6.step",
+   "sha256": "1007b8f67a3e81e2c5182bfd1fd27afe4d8d3710e0bfa1a14b8a91db8b595eb5",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C41": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R516": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C934": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C53": {
+   "asset": "Panasonic-10TPB220ML.step",
+   "sha256": "eb0e1612657b0b50596a50b6fa8e04bd53dee9c91adbbc30e1948938548c223a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C640": {
+   "asset": "CP_EIA-7343-31_Kemet-D.step",
+   "sha256": "1d578cc03d3128d635ae0205945d796d728d36c1e32e83d288ba1795bc01429b",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q601": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C114": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C102": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R104": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C103": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R552": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C51": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R513": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R34": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C204": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C530": {
+   "asset": "Panasonic-10TPB220ML.step",
+   "sha256": "eb0e1612657b0b50596a50b6fa8e04bd53dee9c91adbbc30e1948938548c223a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R511": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C533": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C207": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C520": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U14": {
+   "asset": "360da66ef6f244ab93e657a2a335fe09.step",
+   "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R29": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C104": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R120": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C101": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U801": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C636": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C932": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C526": {
+   "asset": "CP_Elec_6.3x7.7.step",
+   "sha256": "c2a2efc3a0562b25c21f2b732dd2d6f0c3ff67148e12d40edff0e8fbdf71989b",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R803": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J203": {
+   "asset": "JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.step",
+   "sha256": "0703774983dd0bf32b5175315a63ebb9c9439b35cb491768770aaa13ded27934",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C638": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R517": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R205": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R110": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q941": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R910": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R952": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R942": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R914": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J101": {
+   "asset": "f9331a6cb062454db225042d1559f175.step",
+   "sha256": "995539117e4ee5b8e389ee490d3335c14112e0173e010416c564ca2f1be715fa",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R946": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R915": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R943": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "CN1": {
+   "asset": "10164227-1004A1RLF.step",
+   "sha256": "ced086828c9be06f6bd07a544059009673ced8e99b50b3328c56947b2cc5cdbb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R904": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "J104": {
+   "asset": "007dbba047754cac9da90cd1932acd70.step",
+   "sha256": "189db0e3213e6ef3667ce46e3df79307aeb0000bab8b151a3f4d0705c72ca749",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R916": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R907": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R971": {
+   "asset": "WSK2512-T119.wrl",
+   "sha256": "a4fb41faa2e4079cd2a2693217eb88c595ddccb0ac8dbf20a2096da336f40616",
+   "basis": "illustrated dimensioned package; not vendor STEP"
+  },
+  "C500": {
+   "asset": "C_2220_5750Metric.step",
+   "sha256": "1a60085b73865333329ed5d226bf83cf3c9cc17629a75c881068a7d923308f08",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D900": {
+   "asset": "D_SOD-123.step",
+   "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R940": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U902": {
+   "asset": "TSSOP-14_4.4x5mm_P0.65mm.step",
+   "sha256": "3ee5786aae56190997aa793ba3cfc003fd616782770e29719b4562f012982245",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R601": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C904": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R951": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U904": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R603": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C900": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D902": {
+   "asset": "D_SMC.step",
+   "sha256": "30dab4c2e22239b7e3694a4d45304e04255c6b70a79d28e9c34c6072ba647991",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C971": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q903": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R602": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R500": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R7": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R918": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior exact-revision fitted asset at unchanged pose; RC replacement same package"
+  },
+  "R48": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R911": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R906": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U971": {
+   "asset": "VSSOP-10_3x3mm_P0.5mm.step",
+   "sha256": "bc262100f46f22cfc4b251fb05142a6eb384549011ccd750c9bc7efb6b1bca4b",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U901": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R921": {
+   "asset": "R_2512_6332Metric.step",
+   "sha256": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R934": {
+   "asset": "R_Shunt_Vishay_WSKW0612.step",
+   "sha256": "ccb96fc01d8cf79b82182bf4d9d483714101eaa07ee7eadc8669daaf200c42d0",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R947": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q900": {
+   "asset": "TO-252-2.step",
+   "sha256": "3eb4c99603a4fe837c2fe9308bc174769ded87a785a0df48d2dc441432ee8b4c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C906": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "F500": {
+   "asset": "7fd7f90ca3ad4eb69fac3d6fa5526814.step",
+   "sha256": "80e41a34764cae48e12d5599ab86b7cf89dfcf1ef554308be31b702be97cda7a",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R909": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C909": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R900": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R922": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "D930": {
+   "asset": "D_SOD-323.step",
+   "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "D934": {
+   "asset": "D_SOD-323.step",
+   "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q940": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R47": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C908": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "basis": "prior exact-revision fitted asset at unchanged pose; RC replacement same package"
+  },
+  "D931": {
+   "asset": "D_SOD-323.step",
+   "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "D901": {
+   "asset": "D_SMA.step",
+   "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R936": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U935": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C910": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "MODULE1": {
+   "asset": "CM5R5-display-soldermask.step",
+   "sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R920": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U941": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q904": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R53": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C903": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R913": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U7": {
+   "asset": "TSOT-23-5.step",
+   "sha256": "5120f0cee43ef7743cc08408d2c12f234fcac7355386e330a3a16f336e23da8d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R901": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R938": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "Q902": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R917": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C117": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U903": {
+   "asset": "TSSOP-14_4.4x5mm_P0.65mm.step",
+   "sha256": "3ee5786aae56190997aa793ba3cfc003fd616782770e29719b4562f012982245",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C902": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R930": {
+   "asset": "WSK2512-T119.wrl",
+   "sha256": "a4fb41faa2e4079cd2a2693217eb88c595ddccb0ac8dbf20a2096da336f40616",
+   "basis": "illustrated dimensioned package; not vendor STEP"
+  },
+  "R903": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "Q901": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C936": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R6": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C943": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U500": {
+   "asset": "OKR-T10-W12-C.step",
+   "sha256": "ac065914a58030da6202a573757fe5f691013605ded6bd6e61c725f123e982e2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U22": {
+   "asset": "db8cca3278554dd79dd0e7b7f825ecec.step",
+   "sha256": "a301493220f788f0a62bd40219c75ce57edd82db9fa5f83db33fd09f733a79fa",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C901": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R912": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R945": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R944": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R46": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R937": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C501": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "SW900": {
+   "asset": "SW_TH_Tactile_Omron_B3F-100x.step",
+   "sha256": "af86e67d5eb9f32dd54dbebfbba107aa3ca7fce4201554c4f4f51ff06827f84f",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C602": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R939": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "R919": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C935": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "U900": {
+   "asset": "SOT-223.step",
+   "sha256": "77ad6dbacc493cb619c728f26d2ddcf461eb0feb6b977b47d01d51e67016f654",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "CN2": {
+   "asset": "10164227-1004A1RLF.step",
+   "sha256": "ced086828c9be06f6bd07a544059009673ced8e99b50b3328c56947b2cc5cdbb",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R902": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C907": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R948": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  },
+  "C601": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C911": {
+   "asset": "Panasonic-EEU-FR1E102.step",
+   "sha256": "4bd4c2d87b92939691a13bc1eb15a9d603566eb9608e43cffa59207f19122792",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R12": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C905": {
+   "asset": "C_2220_5750Metric.step",
+   "sha256": "1a60085b73865333329ed5d226bf83cf3c9cc17629a75c881068a7d923308f08",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "C30": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R908": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "U905": {
+   "asset": "262834a5342148ebb2da8f3848ec58ce.step",
+   "sha256": "d7a805b97e8c24cc388b72ed83b5ae958a63b7f9920c710381bf13da05fc5dd2",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R905": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "prior fitted asset at unchanged pose"
+  },
+  "R941": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "basis": "KiCad package family matched to fitted land pattern, not individual vendor solid"
+  }
+ },
+ "views": [
+  {
+   "image": "carrier-top.jpg",
+   "sha256": "387bc48b2c1b3a00c5429fe3817c96095d4cd71f16133cb1bce8558da2dcc292",
+   "pivot_cm": "0,0,0",
+   "angle": "26,0,18",
+   "zoom": 0.88
+  },
+  {
+   "image": "carrier-cm5.jpg",
+   "sha256": "ddadd138376c7528af7035c51e84153fbc65a8ac90897707e025c722c1dd11d7",
+   "pivot_cm": "0,0,0",
+   "angle": "26,0,-16",
+   "zoom": 0.88
+  },
+  {
+   "image": "control.jpg",
+   "sha256": "270a220f25c50a95779251db47fdc0eb0b0238b4c0061c1d5381f7a06b313a2f",
+   "pivot_cm": "4.530000000000001,-0.3474999999999994,0",
+   "angle": "12,0,5",
+   "zoom": 2.1
+  },
+  {
+   "image": "control-bottom.jpg",
+   "sha256": "d4bc71ca922c27c1e537c7a7818a4059e9634cdc21009981a02a5bdd1a92ea16",
+   "pivot_cm": "4.530000000000001,-0.3474999999999994,0",
+   "angle": "12,0,5",
+   "zoom": 2.1
+  },
+  {
+   "image": "two-monitors.jpg",
+   "sha256": "7046b9f8fc6971a489faa1c713d505698a87a48654071f6a23d9c39a29176c1d",
+   "pivot_cm": "-0.7699999999999989,3.5525000000000007,0",
+   "angle": "8,0,-12",
+   "zoom": 2.1
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "board_sha256": "73195b45e8856e0b551175dae074cb8522f19ff64fa748c0b9e6efa789b25aef",
+ "scale_px_mm": 13,
+ "origin_px": [
+  42,
+  104
+ ],
+ "bounds_mm": [
+  96.9,
+  90.35,
+  208.5,
+  198.7
+ ],
+ "mirror": "bottom X only",
+ "images": {
+  "service-top.png": "1560f385cd94cf602b2ee2cde5ed9e75709126e701f231df075af10c5ecfd861",
+  "service-bottom.png": "d6a3369cc8093e5abc1299ce5aa0b10ef6190175c10c458b29ab5e00251a31ad"
+ }
+}

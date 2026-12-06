@@ -1,0 +1,5 @@
+#include <assert.h>
+#include <stdio.h>
+#include "governor.h"
+static bool reference(const struct gov*g,uint16_t ceil){uint32_t q=sq(ceil),d=q>LIMIT2?q-LIMIT2:0;if(g->credit<(uint64_t)FUTURE_FRAMES*(d+(d+999)/1000))return false;uint64_t total=g->sum;uint16_t i=g->pos,h=g->bin[i],sub=g->sub;for(unsigned k=0;k<FUTURE_FRAMES;k++){if(!sub){i=(i+1)%BUCKETS;total-=sq(g->bin[i]);h=0;}if(ceil>h){total+=q-sq(h);h=ceil;}if(total>400ULL*LIMIT2*999/1000)return false;sub=(sub+1)%5;}return true;}
+int main(void){struct gov g;init(&g);g.sum=0;for(int j=0;j<402;j++){g.bin[j]=6300+j%51*24;g.sum+=sq(g.bin[j]);}unsigned a=0,b=0;for(int k=0;k<402;k++)for(int s=0;s<5;s++)for(unsigned c=0;c<2;c++)for(int i=-3;i<=3;i++){g.pos=k;g.sub=s;g.credit=c?MAXCREDIT:13ULL*15000000;g.sum=400ULL*LIMIT2*999/1000+i*14000030L;for(int m=7000;m<=8000;m+=1000){bool ok=enough(&g,m);assert(ok==reference(&g,m));a+=ok;b+=!ok;}}assert(a&&b);printf("dose forecast vs sample-by-sample: %u pass / %u veto decisions matched across wrap, subframe, credit, predecessor maxima\n",a,b);}

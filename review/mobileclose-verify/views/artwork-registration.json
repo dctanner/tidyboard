@@ -1,0 +1,18 @@
+{
+ "board_sha256": "73195b45e8856e0b551175dae074cb8522f19ff64fa748c0b9e6efa789b25aef",
+ "overlay_sha256": "2b5b52d2afdedf073d6b8ea89b2a1cc0f630981c4a427c0d740b4c240251036e",
+ "images": [
+  {
+   "file": "artwork-top.jpg",
+   "sha256": "2f9d2ad60c898359029330f2d748d5ced8b4bf133574b152a8d7ec0755dfc6f3",
+   "side": "top",
+   "rotate": "28,0,18"
+  },
+  {
+   "file": "artwork-bottom.jpg",
+   "sha256": "f3b91f7ffa42d34b75fa871279de72cae9530822333d8a5e813a71aad5330376",
+   "side": "bottom",
+   "rotate": "25,0,-18"
+  }
+ ]
+}

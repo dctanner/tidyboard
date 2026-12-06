@@ -1,0 +1,14 @@
+pass: healthy boot, physical-edge model, both profiles, priority, missing PG/heartbeat/observation, OV, peak expiry/spacing, RMS windows and no credit on reset
+pass: 16 signed corners x two modes, two repeated bounded ramps via paired epochs, ADC code, actual governor and guards; 4.56/7.08 & exact-edge refusal; slot echoes and stuck line
+paired frozen shunt+VBUS epoch, NACK, stale/stuck ready, bad config, late/skew, timer wrap/generation rollover, disconnected VBUS: passed
+pass: 20-bit reverse, no cancellation credit, saturation, reserved, no late or overrange measurements, both voltage guard bands and local clipping
+dose forecast vs sample-by-sample: 11690 pass / 44590 veto decisions matched across wrap, subframe, credit, predecessor maxima
+avr-gcc (GCC) 14.3.0
+   text	   data	    bss	    dec	    hex	filename
+   7702	     40	    906	   8648	   21c8	/home/dctanner/.cache/tidyboard-budgetclose-P5JDLh/verify/.git/joint/final-fw/inspection-only.elf
+Loaded 5166 .text at address 0x0
+Loaded 36 .data
+Virtual Timer1: trigger2, epoch complete, codec complete, two-lookahead tick complete (0.5us ticks); remaining peak frames; pack/motor/five upper mA:
+501 7177 8040 8729 185 6587 1314 6240
+fixture result 10 (10=pass), no pins actuated
+PASS conditional continuous trajectory and ideal RC/gate transients; not powered tests.

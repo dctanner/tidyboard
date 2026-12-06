@@ -1,0 +1,74 @@
+[
+ {
+  "whole_pack_A": 7,
+  "vin_V": 10.45,
+  "nominal": {
+   "det": -0.4568955,
+   "vfinal": 8.601944
+  }
+ },
+ {
+  "whole_pack_A": 8,
+  "vin_V": 10.45,
+  "nominal": {
+   "det": -0.2068955,
+   "vfinal": 8.601944
+  }
+ },
+ {
+  "whole_pack_A": 8.8,
+  "vin_V": 10.45,
+  "nominal": {
+   "det": 0.2371265,
+   "vfinal": 5.034258e-05,
+   "tcross": 0.0111008,
+   "goff": 0.0189169
+  }
+ },
+ {
+  "whole_pack_A": 9.5,
+  "vin_V": 10.45,
+  "nominal": {
+   "det": 0.4121265,
+   "vfinal": 5.034258e-05,
+   "tcross": 0.0100009,
+   "goff": 0.0178138
+  }
+ },
+ {
+  "whole_pack_A": 7,
+  "vin_V": 12.6,
+  "nominal": {
+   "det": -0.4568955,
+   "vfinal": 10.37172
+  }
+ },
+ {
+  "whole_pack_A": 8,
+  "vin_V": 12.6,
+  "nominal": {
+   "det": -0.2068955,
+   "vfinal": 10.37172
+  }
+ },
+ {
+  "whole_pack_A": 8.8,
+  "vin_V": 12.6,
+  "nominal": {
+   "det": 0.2371265,
+   "vfinal": 6.070015e-05,
+   "tcross": 0.0111008,
+   "goff": 0.0194307
+  }
+ },
+ {
+  "whole_pack_A": 9.5,
+  "vin_V": 12.6,
+  "nominal": {
+   "det": 0.4121265,
+   "vfinal": 6.070015e-05,
+   "tcross": 0.0100009,
+   "goff": 0.0183276
+  }
+ }
+]

@@ -1,0 +1,245 @@
+{
+ "native": "73195b45e8856e0b551175dae074cb8522f19ff64fa748c0b9e6efa789b25aef",
+ "conditional_only": true,
+ "results": {
+  "mobile": {
+   "motor_A_t_s": [
+    [
+     0,
+     2.38
+    ],
+    [
+     0.02,
+     2.38
+    ],
+    [
+     0.45529411764705896,
+     2.75
+    ],
+    [
+     0.4897058823529411,
+     2.75
+    ],
+    [
+     0.925,
+     2.38
+    ],
+    [
+     11.035,
+     2.38
+    ]
+   ],
+   "J201_A_t_s": [
+    [
+     0,
+     6.4958823529411776
+    ],
+    [
+     0.02,
+     6.4958823529411776
+    ],
+    [
+     0.45529411764705896,
+     7.045609460278958
+    ],
+    [
+     0.4897058823529411,
+     7.045609460278958
+    ],
+    [
+     0.925,
+     6.4958823529411776
+    ],
+    [
+     11.035,
+     6.4958823529411776
+    ]
+   ],
+   "whole_continuous_RMS_A": 6.51992130949135,
+   "worst_any_10s_RMS_A": 6.522404282012543,
+   "flat_top_ms": 34.411764705882156
+  },
+  "usb": {
+   "motor_A_t_s": [
+    [
+     0,
+     1.28
+    ],
+    [
+     0.02,
+     1.28
+    ],
+    [
+     0.45529411764705874,
+     1.65
+    ],
+    [
+     0.4897058823529413,
+     1.65
+    ],
+    [
+     0.925,
+     1.28
+    ],
+    [
+     11.035,
+     1.28
+    ]
+   ],
+   "J201_A_t_s": [
+    [
+     0,
+     6.522898726500911
+    ],
+    [
+     0.02,
+     6.522898726500911
+    ],
+    [
+     0.45529411764705874,
+     7.072625833838691
+    ],
+    [
+     0.4897058823529413,
+     7.072625833838691
+    ],
+    [
+     0.925,
+     6.522898726500911
+    ],
+    [
+     11.035,
+     6.522898726500911
+    ]
+   ],
+   "whole_continuous_RMS_A": 6.546935043009243,
+   "worst_any_10s_RMS_A": 6.549417764260892,
+   "flat_top_ms": 34.4117647058826
+  },
+  "drive_higher_estimate": {
+   "arm_A": [
+    0.2,
+    0.12,
+    0.09,
+    0.07,
+    0.1
+   ],
+   "wheels_A": [
+    0.9,
+    0.9
+   ],
+   "total_A": 2.38,
+   "power_at_12V_W": 28.56,
+   "within_Mobile_cont_physical": true,
+   "guaranteed_count_admission": true,
+   "motor_VI_not_fault_peak": true
+  },
+  "two_rated_arm_plus_hold": {
+   "arm_A": [
+    0.9,
+    0.9,
+    0.15,
+    0.1,
+    0.35
+   ],
+   "wheels_A": [
+    0.05,
+    0.05
+   ],
+   "total_A": 2.5,
+   "power_at_12V_W": 30.0,
+   "within_Mobile_cont_physical": true,
+   "guaranteed_count_admission": false,
+   "motor_VI_not_fault_peak": true
+  },
+  "unloaded_running": {
+   "arm_A": [
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18
+   ],
+   "wheels_A": [
+    0.24,
+    0.24
+   ],
+   "total_A": 1.38,
+   "power_at_12V_W": 16.56,
+   "within_Mobile_cont_physical": true,
+   "guaranteed_count_admission": true,
+   "motor_VI_not_fault_peak": true
+  },
+  "two_wheel_nominal_stall_with_hold": {
+   "arm_A": [
+    0.2,
+    0.12,
+    0.09,
+    0.07,
+    0.1
+   ],
+   "wheels_A": [
+    2.4,
+    2.4
+   ],
+   "total_A": 5.38,
+   "power_at_12V_W": 64.56,
+   "within_Mobile_cont_physical": false,
+   "guaranteed_count_admission": false,
+   "motor_VI_not_fault_peak": true
+  },
+  "all_arm_rated_wheels_locked": {
+   "arm_A": [
+    0.9,
+    0.9,
+    0.9,
+    0.9,
+    0.9
+   ],
+   "wheels_A": [
+    2.4,
+    2.4
+   ],
+   "total_A": 9.3,
+   "power_at_12V_W": 111.60000000000001,
+   "within_Mobile_cont_physical": false,
+   "guaranteed_count_admission": false,
+   "motor_VI_not_fault_peak": true
+  },
+  "all_assumed_C018_high_lock_plus_HS_listed_lock": {
+   "arm_A": [
+    2.9700000000000006,
+    2.9700000000000006,
+    2.9700000000000006,
+    2.9700000000000006,
+    2.9700000000000006
+   ],
+   "wheels_A": [
+    2.4,
+    2.4
+   ],
+   "total_A": 19.650000000000002,
+   "power_at_12V_W": 235.8,
+   "within_Mobile_cont_physical": false,
+   "guaranteed_count_admission": false,
+   "motor_VI_not_fault_peak": true
+  },
+  "single_faults": {
+   "opposed_motor_branches_A": [
+    0.5,
+    -0.4
+   ],
+   "net_at_R930_A": 0.1,
+   "hidden_return_W_at12V": 4.8,
+   "C911_open_bleed_10ms_0p4A_linear_rise_V": 5.555555555555555,
+   "remote_open_branch": "without its cap/sink R921 cannot absorb its energy",
+   "AON_sense_pair_short": "can report a plausible low value; CRC/identity/CNVRF cannot detect it",
+   "K301_weld_or_Q900_DS_short": "cleared latch cannot open a welded conductor",
+   "two_USB_limit_motor_requested_A": 8.740242571255306,
+   "unsafe_9s7_1s8_RMS_A": 7.106335201775948,
+   "legal_other9s_for8_A_RMS_max": 6.879922480183431,
+   "outside_slew_after_sample": "6.920 + 0.300 A in 1 ms exceeds 7 A before next paired trigger",
+   "loss_of_support": "an immediate electronic veto may drop an arm or release wheels; not a brake"
+  }
+ }
+}
