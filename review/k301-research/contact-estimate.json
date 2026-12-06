@@ -1,0 +1,138 @@
+{
+  "candidate": [
+    "V23086-C1001-A403",
+    "1393280-6"
+  ],
+  "catalog_nc_covers_9A_and_11A_at_85C": true,
+  "catalog_no_covers_2p4A_at_85C": true,
+  "pack_max_regulation_full_range_V": 12.688199999999998,
+  "normal_pack_within_TE_13p5V_condition": true,
+  "rms_A": 9.219544457292887,
+  "contact_sensitivity": [
+    {
+      "mOhm": 3.0,
+      "NC_steady_mV_W": [
+        27.0,
+        0.243
+      ],
+      "NC_pulse_mV_W": [
+        33.0,
+        0.363
+      ],
+      "NC_cycle_avg_W": 0.255,
+      "NO_charge_mV_W": [
+        7.2,
+        0.01728
+      ]
+    },
+    {
+      "mOhm": 30.0,
+      "NC_steady_mV_W": [
+        270.0,
+        2.4299999999999997
+      ],
+      "NC_pulse_mV_W": [
+        330.0,
+        3.63
+      ],
+      "NC_cycle_avg_W": 2.55,
+      "NO_charge_mV_W": [
+        72.0,
+        0.17279999999999998
+      ]
+    }
+  ],
+  "coil_1393280-6": {
+    "nominal_I_A_Vcoil_V_Pcoil_W_Pballast_W": [
+      [
+        0.04241071428571429,
+        10.772321428571429,
+        0.45686184630102045,
+        0.14749083227040818
+      ],
+      [
+        0.044642857142857144,
+        11.339285714285715,
+        0.506218112244898,
+        0.1634247448979592
+      ],
+      [
+        0.046875,
+        11.90625,
+        0.55810546875,
+        0.18017578125
+      ]
+    ],
+    "sensitivity_minmax": [
+      [
+        0.031508463093586604,
+        0.06220847774290864
+      ],
+      [
+        9.618571103928883,
+        12.912605792927124
+      ],
+      [
+        0.3667732906068302,
+        0.6656254724539682
+      ],
+      [
+        0.08118184569452577,
+        0.31639248773460177
+      ]
+    ]
+  },
+  "coil_control": {
+    "nominal_I_A_Vcoil_V_Pcoil_W_Pballast_W": [
+      [
+        0.03223981900452489,
+        11.60633484162896,
+        0.37418613460002875,
+        0.085231286214451
+      ],
+      [
+        0.033936651583710405,
+        12.217194570135746,
+        0.4146106754570954,
+        0.09443909829856062
+      ],
+      [
+        0.035633484162895926,
+        12.828054298642533,
+        0.45710826969144774,
+        0.10411910587416309
+      ]
+    ],
+    "sensitivity_minmax": [
+      [
+        0.02349798567021927,
+        0.04846737840781061
+      ],
+      [
+        10.63646061045036,
+        13.635919882665691
+      ],
+      [
+        0.2891167913238251,
+        0.572662345956668
+      ],
+      [
+        0.0450673943138447,
+        0.19260242355994195
+      ]
+    ]
+  },
+  "inrush_illustration_only": {
+    "C_F": 0.00015,
+    "deltaV_V": 12.688199999999998,
+    "stored_J": 0.012074281442999997,
+    "peak_Rloop_floor_for_40A_ohm": 0.31720499999999996
+  },
+  "release": false,
+  "holds": [
+    "hot and aged four-wire drops and temperature, at both load extremes",
+    "bounded make/break waveform, short let-through, inrush and regen, including faults during transfer",
+    "BBM gap and isolation including bounce, brownout, wetting, R/TVS faults and welded contacts",
+    "HF1/HH1 clearing coordination and hot harness, pack and BMS native variants; independent release gates"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "mode": "physical projection only, not a routed board; unchanged control copper AND old pads retained in pocket test",
+  "baseline_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "measured_native_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "grid_step_mm": 0.25,
+  "clearance_screen_mm": 0.25,
+  "outline_bounds": [
+    96.9,
+    100.0,
+    188.6,
+    198.7
+  ],
+  "outline_native_chord_mm2": 9045.41271,
+  "outline_saving_mm2": 0,
+  "before_transfer_site_mm2": 424.8747,
+  "old_K301_bounds": [
+    152.505,
+    159.805,
+    165.495,
+    189.095
+  ],
+  "after_K301_site_bounds": [
+    152.65,
+    160.65,
+    165.35,
+    174.35
+  ],
+  "after_K301_site_mm2": 173.99,
+  "after_transfer_site_mm2": 218.3876,
+  "new_site_net_saving_mm2": 206.4871,
+  "old_only_mm2": 206.4871,
+  "new_only_mm2": 0.0,
+  "old_only_outside_other_top_sites_mm2": 206.4871,
+  "outside_buffered_pads_shaft_explicit_tracks_vias_mm2": 150.6309,
+  "grid_witness_explicit": {
+    "area": 40.625,
+    "bounds": [
+      152.75,
+      174.75,
+      165.25,
+      178.0
+    ]
+  },
+  "outside_buffered_all_F_copper_mm2": 0.0,
+  "grid_witness_all_F_copper": {
+    "area": 0,
+    "bounds": null
+  },
+  "held": [
+    "route/spread and thermal",
+    "hole/land insertion, underside access",
+    "enclosure/wetting/inrush/fault",
+    "cannot cut outline from a top pocket"
+  ],
+  "release": false
+}
