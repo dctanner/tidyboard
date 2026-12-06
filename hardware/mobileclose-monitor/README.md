@@ -1,0 +1,3 @@
+# Isolated dual-output metrology carrier — not released
+
+Native full carrier based solely on the 59e93e50 pragmatic-fit two-buck artwork. R970/R971 are the separate series shunts. U970/U971 communicate only over SAF_SDA/SAF_SCL; these are NOT connected to an arbiter on this snapshot. Monitor outputs alone do not limit power. Inherits the old fixed-low motor cutoff and the independent pack short/UV shutdown; cannot authorize the requested mobile modes on its own. The copied baseline delta-bom.csv is only the prior control/buck delta; population.csv includes the additional six parts. See `../../review/mobileclose-monitor/SENSING.md` and current evidence. No fabrication, orders, power, motion or operating approval.
