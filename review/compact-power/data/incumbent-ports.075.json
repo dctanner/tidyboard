@@ -1,0 +1,7569 @@
+{
+ "native_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+ "area_mm2": 0.075,
+ "barrel_mm": 0.018,
+ "Cu_C": 80,
+ "min_foil": 0.9,
+ "rows": [
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 1.0114579688073731e-07,
+   "switch_contact_W": 3.336081073617498e-08,
+   "kcl_A": 9.764411501578252e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7691511,
+    "j611": 4.7725344,
+    "cc530": 4.7205405,
+    "cc611": 4.6381297,
+    "cm5": 4.9551106
+   },
+   "contact_volts_hi": {
+    "j530": 5.0391511,
+    "j611": 5.0425344,
+    "cc530": 4.9905405,
+    "cc611": 4.9081297,
+    "cm5": 5.2251106
+   },
+   "plug_contact_max_A": 0.43857858773502184,
+   "cm5_max_positive_A": 2.7841034382842537e-05,
+   "copper_W": 0.19142249634430797,
+   "switch_contact_W": 0.5004626431552184,
+   "kcl_A": 3.134346115984954e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 1.0114579688073731e-07,
+   "switch_contact_W": 3.336081073617498e-08,
+   "kcl_A": 9.764411501578252e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.769131,
+    "j611": 4.7722559,
+    "cc530": 4.7205205,
+    "cc611": 4.6226932,
+    "cm5": 4.9550937
+   },
+   "contact_volts_hi": {
+    "j530": 5.039131,
+    "j611": 5.0422559,
+    "cc530": 4.9905205,
+    "cc611": 4.8926932,
+    "cm5": 5.2250937
+   },
+   "plug_contact_max_A": 0.4385797289949549,
+   "cm5_max_positive_A": 2.794272292847628e-05,
+   "copper_W": 0.1923267931146162,
+   "switch_contact_W": 0.5068092944017446,
+   "kcl_A": 1.9912249626941048e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 1.0114579688073731e-07,
+   "switch_contact_W": 3.336081073617498e-08,
+   "kcl_A": 9.764411501578252e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76906,
+    "j611": 4.7712684,
+    "cc530": 4.7204494,
+    "cc611": 4.5679635,
+    "cm5": 4.9550339
+   },
+   "contact_volts_hi": {
+    "j530": 5.03906,
+    "j611": 5.0412684,
+    "cc530": 4.9904494,
+    "cc611": 4.8379635,
+    "cm5": 5.2250339
+   },
+   "plug_contact_max_A": 0.4415354609178501,
+   "cm5_max_positive_A": 2.8303255044824158e-05,
+   "copper_W": 0.19571003067665493,
+   "switch_contact_W": 0.5318704466411415,
+   "kcl_A": 2.5272584025515243e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.09659299386272846,
+   "switch_contact_W": 0.14613729993527927,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7587939,
+    "j611": 4.7537199,
+    "cc530": 4.7101833,
+    "cc611": 4.6183382,
+    "cm5": 4.8950048
+   },
+   "contact_volts_hi": {
+    "j530": 5.0287939,
+    "j611": 5.0237199,
+    "cc530": 4.9801833,
+    "cc611": 4.8883382,
+    "cm5": 5.1650048
+   },
+   "plug_contact_max_A": 0.43865562274977676,
+   "cm5_max_positive_A": 0.4918396802713557,
+   "copper_W": 0.3884799856222969,
+   "switch_contact_W": 0.6467456456601792,
+   "kcl_A": 3.863647179969121e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.09659299386272846,
+   "switch_contact_W": 0.14613729993527927,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7588254,
+    "j611": 4.7534606,
+    "cc530": 4.7102148,
+    "cc611": 4.6029209,
+    "cm5": 4.8950031
+   },
+   "contact_volts_hi": {
+    "j530": 5.0288254,
+    "j611": 5.0234606,
+    "cc530": 4.9802148,
+    "cc611": 4.8729209,
+    "cm5": 5.1650031
+   },
+   "plug_contact_max_A": 0.4386585948560069,
+   "cm5_max_positive_A": 0.49183969075254175,
+   "copper_W": 0.38871582259360205,
+   "switch_contact_W": 0.6530923066877521,
+   "kcl_A": 4.574758349917829e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.09659299386272846,
+   "switch_contact_W": 0.14613729993527927,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7589368,
+    "j611": 4.7525415,
+    "cc530": 4.7103262,
+    "cc611": 4.5482596,
+    "cm5": 4.8949968
+   },
+   "contact_volts_hi": {
+    "j530": 5.0289368,
+    "j611": 5.0225415,
+    "cc530": 4.9803262,
+    "cc611": 4.8182596,
+    "cm5": 5.1649968
+   },
+   "plug_contact_max_A": 0.4452626506414803,
+   "cm5_max_positive_A": 0.4918397279131103,
+   "copper_W": 0.3897904794412279,
+   "switch_contact_W": 0.6781534850462372,
+   "kcl_A": 3.7749714465462603e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351795596,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624292,
+    "j611": 4.7647775,
+    "cc530": 4.7138187,
+    "cc611": 4.6303728,
+    "cm5": 4.8584401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324292,
+    "j611": 5.0347775,
+    "cc530": 4.9838187,
+    "cc611": 4.9003728,
+    "cm5": 5.1284401
+   },
+   "plug_contact_max_A": 0.43880689248064003,
+   "cm5_max_positive_A": 0.8336085335413667,
+   "copper_W": 0.30548272738091165,
+   "switch_contact_W": 0.9201002766244922,
+   "kcl_A": 3.128661774098873e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351795596,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624092,
+    "j611": 4.764499,
+    "cc530": 4.7137986,
+    "cc611": 4.6149362,
+    "cm5": 4.8584232
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324092,
+    "j611": 5.034499,
+    "cc530": 4.9837986,
+    "cc611": 4.8849362,
+    "cm5": 5.1284232
+   },
+   "plug_contact_max_A": 0.4388080337405732,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.3065569529774881,
+   "switch_contact_W": 0.9264476514526878,
+   "kcl_A": 3.9813130570109934e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351795596,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7623381,
+    "j611": 4.7635115,
+    "cc530": 4.7137276,
+    "cc611": 4.5602066,
+    "cm5": 4.8583633
+   },
+   "contact_volts_hi": {
+    "j530": 5.0323381,
+    "j611": 5.0335115,
+    "cc530": 4.9837276,
+    "cc611": 4.8302066,
+    "cm5": 5.1283633
+   },
+   "plug_contact_max_A": 0.4436887347367652,
+   "cm5_max_positive_A": 0.8336087071512508,
+   "copper_W": 0.3105426654612382,
+   "switch_contact_W": 0.9515113691331298,
+   "kcl_A": 3.242917046009097e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759179033e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706694,
+    "j611": 4.7738425,
+    "cc530": 4.7220588,
+    "cc611": 4.6394378,
+    "cm5": 4.9564621
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406694,
+    "j611": 5.0438425,
+    "cc530": 4.9920588,
+    "cc611": 4.9094378,
+    "cm5": 5.2264621
+   },
+   "plug_contact_max_A": 0.4395649090228288,
+   "cm5_max_positive_A": 2.7841034382842537e-05,
+   "copper_W": 0.20586500424258347,
+   "switch_contact_W": 0.5004411452745745,
+   "kcl_A": 3.134346115984954e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759179033e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706541,
+    "j611": 4.7735679,
+    "cc530": 4.7220436,
+    "cc611": 4.6240051,
+    "cm5": 4.9564491
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406541,
+    "j611": 5.0435679,
+    "cc530": 4.9920436,
+    "cc611": 4.8940051,
+    "cm5": 5.2264491
+   },
+   "plug_contact_max_A": 0.43956806656922265,
+   "cm5_max_positive_A": 2.794272292847628e-05,
+   "copper_W": 0.20677237636861157,
+   "switch_contact_W": 0.50678760283939,
+   "kcl_A": 1.9912249626941048e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759179033e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706001,
+    "j611": 4.7725942,
+    "cc530": 4.7219896,
+    "cc611": 4.5692893,
+    "cm5": 4.956403
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406001,
+    "j611": 5.0425942,
+    "cc530": 4.9919896,
+    "cc611": 4.8392893,
+    "cm5": 5.226403
+   },
+   "plug_contact_max_A": 0.4410984449366562,
+   "cm5_max_positive_A": 2.8303255044824158e-05,
+   "copper_W": 0.21016611175791522,
+   "switch_contact_W": 0.5318480631783977,
+   "kcl_A": 2.5272584025515243e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.10940987178078784,
+   "switch_contact_W": 0.14602171477386047,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625136,
+    "j611": 4.7568146,
+    "cc530": 4.713903,
+    "cc611": 4.6214329,
+    "cm5": 4.8981401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325136,
+    "j611": 5.0268146,
+    "cc530": 4.983903,
+    "cc611": 4.8914329,
+    "cm5": 5.1681401
+   },
+   "plug_contact_max_A": 0.4405670529254822,
+   "cm5_max_positive_A": 0.4918396802713557,
+   "copper_W": 0.3952469672167226,
+   "switch_contact_W": 0.6465176633637718,
+   "kcl_A": 3.863647179969121e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.10940987178078784,
+   "switch_contact_W": 0.14602171477386047,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.762545,
+    "j611": 4.7565554,
+    "cc530": 4.7139345,
+    "cc611": 4.6060156,
+    "cm5": 4.8981384
+   },
+   "contact_volts_hi": {
+    "j530": 5.032545,
+    "j611": 5.0265554,
+    "cc530": 4.9839345,
+    "cc611": 4.8760156,
+    "cm5": 5.1681384
+   },
+   "plug_contact_max_A": 0.4405700250317128,
+   "cm5_max_positive_A": 0.49183969075254175,
+   "copper_W": 0.39552277130616953,
+   "switch_contact_W": 0.6528642354021816,
+   "kcl_A": 4.574758349917829e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.10940987178078784,
+   "switch_contact_W": 0.14602171477386047,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626565,
+    "j611": 4.7556362,
+    "cc530": 4.7140459,
+    "cc611": 4.5513544,
+    "cm5": 4.8981321
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326565,
+    "j611": 5.0256362,
+    "cc530": 4.9840459,
+    "cc611": 4.8213544,
+    "cm5": 5.1681321
+   },
+   "plug_contact_max_A": 0.44454083045545245,
+   "cm5_max_positive_A": 0.4918397279131103,
+   "copper_W": 0.39673912975447645,
+   "switch_contact_W": 0.6779250982536382,
+   "kcl_A": 3.7749714465462603e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142828528,
+   "switch_contact_W": 0.41934983701890605,
+   "kcl_A": 1.000444171950221e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661489,
+    "j611": 4.7678722,
+    "cc530": 4.7175384,
+    "cc611": 4.6334675,
+    "cm5": 4.8615754
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361489,
+    "j611": 5.0378722,
+    "cc530": 4.9875384,
+    "cc611": 4.9034675,
+    "cm5": 5.1315754
+   },
+   "plug_contact_max_A": 0.44071832265634603,
+   "cm5_max_positive_A": 0.8336085335413667,
+   "copper_W": 0.3155516391296379,
+   "switch_contact_W": 0.919842457015975,
+   "kcl_A": 3.128661774098873e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142828528,
+   "switch_contact_W": 0.41934983701890605,
+   "kcl_A": 1.000444171950221e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661337,
+    "j611": 4.7675976,
+    "cc530": 4.7175231,
+    "cc611": 4.6180349,
+    "cm5": 4.8615624
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361337,
+    "j611": 5.0375976,
+    "cc530": 4.9875231,
+    "cc611": 4.8880349,
+    "cm5": 5.1315624
+   },
+   "plug_contact_max_A": 0.44072148020273993,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.31660581599208404,
+   "switch_contact_W": 0.9261892655595404,
+   "kcl_A": 3.9813130570109934e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142828528,
+   "switch_contact_W": 0.41934983701890605,
+   "kcl_A": 1.000444171950221e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7660796,
+    "j611": 4.7666239,
+    "cc530": 4.7174691,
+    "cc611": 4.563319,
+    "cm5": 4.8615163
+   },
+   "contact_volts_hi": {
+    "j530": 5.0360796,
+    "j611": 5.0366239,
+    "cc530": 4.9874691,
+    "cc611": 4.833319,
+    "cm5": 5.1315163
+   },
+   "plug_contact_max_A": 0.4429640647988376,
+   "cm5_max_positive_A": 0.8336087071512508,
+   "copper_W": 0.3205200408936344,
+   "switch_contact_W": 0.9512509702928769,
+   "kcl_A": 3.242917046009097e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202776299e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706797,
+    "j611": 4.7738846,
+    "cc530": 4.7220692,
+    "cc611": 4.6394799,
+    "cm5": 4.956526
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406797,
+    "j611": 5.0438846,
+    "cc530": 4.9920692,
+    "cc611": 4.9094799,
+    "cm5": 5.226526
+   },
+   "plug_contact_max_A": 0.4397348172990838,
+   "cm5_max_positive_A": 2.7841034382842537e-05,
+   "copper_W": 0.22239541096695736,
+   "switch_contact_W": 0.5004413252162947,
+   "kcl_A": 3.134346115984954e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202776299e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706645,
+    "j611": 4.77361,
+    "cc530": 4.7220539,
+    "cc611": 4.6240472,
+    "cm5": 4.956513
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406645,
+    "j611": 5.04361,
+    "cc530": 4.9920539,
+    "cc611": 4.8940472,
+    "cm5": 5.226513
+   },
+   "plug_contact_max_A": 0.439737974845478,
+   "cm5_max_positive_A": 2.794272292847628e-05,
+   "copper_W": 0.22331351201683547,
+   "switch_contact_W": 0.5067877678449034,
+   "kcl_A": 1.9912249626941048e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162571566e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202776299e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706104,
+    "j611": 4.7726363,
+    "cc530": 4.7219999,
+    "cc611": 4.5693314,
+    "cm5": 4.9564669
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406104,
+    "j611": 5.0426363,
+    "cc530": 4.9919999,
+    "cc611": 4.8393314,
+    "cm5": 5.2264669
+   },
+   "plug_contact_max_A": 0.4409836307143542,
+   "cm5_max_positive_A": 2.8303255044824158e-05,
+   "copper_W": 0.22674528631797197,
+   "switch_contact_W": 0.5318481752282685,
+   "kcl_A": 2.5272584025515243e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.12678406340420223,
+   "switch_contact_W": 0.14601031384940416,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625239,
+    "j611": 4.7568567,
+    "cc530": 4.7139134,
+    "cc611": 4.621475,
+    "cm5": 4.898204
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325239,
+    "j611": 5.0268567,
+    "cc530": 4.9839134,
+    "cc611": 4.891475,
+    "cm5": 5.168204
+   },
+   "plug_contact_max_A": 0.4407369612017376,
+   "cm5_max_positive_A": 0.4918396802713557,
+   "copper_W": 0.41609453554940357,
+   "switch_contact_W": 0.6465042638406083,
+   "kcl_A": 3.863647179969121e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.12678406340420223,
+   "switch_contact_W": 0.14601031384940416,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625554,
+    "j611": 4.7565974,
+    "cc530": 4.7139448,
+    "cc611": 4.6060577,
+    "cm5": 4.8982023
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325554,
+    "j611": 5.0265974,
+    "cc530": 4.9839448,
+    "cc611": 4.8760577,
+    "cm5": 5.1682023
+   },
+   "plug_contact_max_A": 0.4407399333079682,
+   "cm5_max_positive_A": 0.49183969075254175,
+   "copper_W": 0.41637563082142237,
+   "switch_contact_W": 0.652850833266454,
+   "kcl_A": 4.574758349917829e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574015,
+   "copper_W": 0.12678406340420223,
+   "switch_contact_W": 0.14601031384940416,
+   "kcl_A": 3.198863396391971e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626668,
+    "j611": 4.7556783,
+    "cc530": 4.7140563,
+    "cc611": 4.5513964,
+    "cm5": 4.8981961
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326668,
+    "j611": 5.0256783,
+    "cc530": 4.9840563,
+    "cc611": 4.8213964,
+    "cm5": 5.1681961
+   },
+   "plug_contact_max_A": 0.4444260162331502,
+   "cm5_max_positive_A": 0.4918397279131103,
+   "copper_W": 0.4176107489170353,
+   "switch_contact_W": 0.6779116868551787,
+   "kcl_A": 3.7749714465462603e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821093942,
+   "switch_contact_W": 0.41933504528121623,
+   "kcl_A": 1.1254996934439987e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661593,
+    "j611": 4.7679143,
+    "cc530": 4.7175487,
+    "cc611": 4.6335096,
+    "cm5": 4.8616393
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361593,
+    "j611": 5.0379143,
+    "cc530": 4.9875487,
+    "cc611": 4.9035096,
+    "cm5": 5.1316393
+   },
+   "plug_contact_max_A": 0.4408882309326012,
+   "cm5_max_positive_A": 0.8336085335413667,
+   "copper_W": 0.33677367652001267,
+   "switch_contact_W": 0.9198256666795783,
+   "kcl_A": 3.128661774098873e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821093942,
+   "switch_contact_W": 0.41933504528121623,
+   "kcl_A": 1.1254996934439987e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.766144,
+    "j611": 4.7676397,
+    "cc530": 4.7175335,
+    "cc611": 4.6180769,
+    "cm5": 4.8616263
+   },
+   "contact_volts_hi": {
+    "j530": 5.036144,
+    "j611": 5.0376397,
+    "cc530": 4.9875335,
+    "cc611": 4.8880769,
+    "cm5": 5.1316263
+   },
+   "plug_contact_max_A": 0.4408913884789951,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.3378385823063098,
+   "switch_contact_W": 0.9261724602869367,
+   "kcl_A": 3.9813130570109934e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821093942,
+   "switch_contact_W": 0.41933504528121623,
+   "kcl_A": 1.1254996934439987e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76609,
+    "j611": 4.766666,
+    "cc530": 4.7174794,
+    "cc611": 4.5633611,
+    "cm5": 4.8615802
+   },
+   "contact_volts_hi": {
+    "j530": 5.03609,
+    "j611": 5.036666,
+    "cc530": 4.9874794,
+    "cc611": 4.8333611,
+    "cm5": 5.1315802
+   },
+   "plug_contact_max_A": 0.44284925057653424,
+   "cm5_max_positive_A": 0.8336087071512508,
+   "copper_W": 0.34179084611969135,
+   "switch_contact_W": 0.9512341120646312,
+   "kcl_A": 3.242917046009097e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 1.0114579688602799e-07,
+   "switch_contact_W": 3.3360810737574435e-08,
+   "kcl_A": 7.846501226538294e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7691511,
+    "j611": 4.7725344,
+    "cc530": 4.7205405,
+    "cc611": 4.6227319,
+    "cm5": 4.9551106
+   },
+   "contact_volts_hi": {
+    "j530": 5.0391511,
+    "j611": 5.0425344,
+    "cc530": 4.9905405,
+    "cc611": 4.8927319,
+    "cm5": 5.2251106
+   },
+   "plug_contact_max_A": 0.43857858773502184,
+   "cm5_max_positive_A": 2.7841034395231356e-05,
+   "copper_W": 0.19450205970083567,
+   "switch_contact_W": 0.5004626438115676,
+   "kcl_A": 2.701767698454205e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 1.0114579688602799e-07,
+   "switch_contact_W": 3.3360810737574435e-08,
+   "kcl_A": 7.846501226538294e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.769131,
+    "j611": 4.7722559,
+    "cc530": 4.7205205,
+    "cc611": 4.6064485,
+    "cm5": 4.9550937
+   },
+   "contact_volts_hi": {
+    "j530": 5.039131,
+    "j611": 5.0422559,
+    "cc530": 4.9905205,
+    "cc611": 4.8764485,
+    "cm5": 5.2250937
+   },
+   "plug_contact_max_A": 0.4385797289949549,
+   "cm5_max_positive_A": 2.794272294150116e-05,
+   "copper_W": 0.19575442411702537,
+   "switch_contact_W": 0.5068092951377847,
+   "kcl_A": 3.356390720909985e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 1.0114579688602799e-07,
+   "switch_contact_W": 3.3360810737574435e-08,
+   "kcl_A": 7.846501226538294e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76906,
+    "j611": 4.7712684,
+    "cc530": 4.7204494,
+    "cc611": 4.5487162,
+    "cm5": 4.9550339
+   },
+   "contact_volts_hi": {
+    "j530": 5.03906,
+    "j611": 5.0412684,
+    "cc530": 4.9904494,
+    "cc611": 4.8187162,
+    "cm5": 5.2250339
+   },
+   "plug_contact_max_A": 0.4415354609178501,
+   "cm5_max_positive_A": 2.8303255060089724e-05,
+   "copper_W": 0.20052184840592924,
+   "switch_contact_W": 0.5318704476679188,
+   "kcl_A": 3.560103323252406e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.09659299386407191,
+   "switch_contact_W": 0.14613729993527944,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7587939,
+    "j611": 4.7537199,
+    "cc530": 4.7101833,
+    "cc611": 4.6029404,
+    "cm5": 4.8950048
+   },
+   "contact_volts_hi": {
+    "j530": 5.0287939,
+    "j611": 5.0237199,
+    "cc530": 4.9801833,
+    "cc611": 4.8729404,
+    "cm5": 5.1650048
+   },
+   "plug_contact_max_A": 0.43865562274977676,
+   "cm5_max_positive_A": 0.4918396802713607,
+   "copper_W": 0.39155954898545964,
+   "switch_contact_W": 0.6467456463539748,
+   "kcl_A": 3.007016857736744e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.09659299386407191,
+   "switch_contact_W": 0.14613729993527944,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7588254,
+    "j611": 4.7534606,
+    "cc530": 4.7102148,
+    "cc611": 4.5866762,
+    "cm5": 4.8950031
+   },
+   "contact_volts_hi": {
+    "j530": 5.0288254,
+    "j611": 5.0234606,
+    "cc530": 4.9802148,
+    "cc611": 4.8566762,
+    "cm5": 5.1650031
+   },
+   "plug_contact_max_A": 0.4386585948560069,
+   "cm5_max_positive_A": 0.4918396907525468,
+   "copper_W": 0.3921434536007071,
+   "switch_contact_W": 0.6530923074667891,
+   "kcl_A": 4.0688519220566377e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.09659299386407191,
+   "switch_contact_W": 0.14613729993527944,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7589368,
+    "j611": 4.7525415,
+    "cc530": 4.7103262,
+    "cc611": 4.5290124,
+    "cm5": 4.8949968
+   },
+   "contact_volts_hi": {
+    "j530": 5.0289368,
+    "j611": 5.0225415,
+    "cc530": 4.9803262,
+    "cc611": 4.7990124,
+    "cm5": 5.1649968
+   },
+   "plug_contact_max_A": 0.4452626506414803,
+   "cm5_max_positive_A": 0.4918397279131165,
+   "copper_W": 0.3946022971809371,
+   "switch_contact_W": 0.6781534861197471,
+   "kcl_A": 2.654019226611126e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.06431201351804522,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624292,
+    "j611": 4.7647775,
+    "cc530": 4.7138187,
+    "cc611": 4.614975,
+    "cm5": 4.8584401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324292,
+    "j611": 5.0347775,
+    "cc530": 4.9838187,
+    "cc611": 4.884975,
+    "cm5": 5.1284401
+   },
+   "plug_contact_max_A": 0.43880689248064003,
+   "cm5_max_positive_A": 0.8336085335413713,
+   "copper_W": 0.3085622907332588,
+   "switch_contact_W": 0.9201002772954749,
+   "kcl_A": 2.856950231944211e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.06431201351804522,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624092,
+    "j611": 4.764499,
+    "cc530": 4.7137986,
+    "cc611": 4.5986915,
+    "cm5": 4.8584232
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324092,
+    "j611": 5.034499,
+    "cc530": 4.9837986,
+    "cc611": 4.8686915,
+    "cm5": 5.1284232
+   },
+   "plug_contact_max_A": 0.4388080337405732,
+   "cm5_max_positive_A": 0.8336085717355458,
+   "copper_W": 0.30998458397846484,
+   "switch_contact_W": 0.9264476522030783,
+   "kcl_A": 2.2743051886209287e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.06431201351804522,
+   "switch_contact_W": 0.419485988664833,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7623381,
+    "j611": 4.7635115,
+    "cc530": 4.7137276,
+    "cc611": 4.5409593,
+    "cm5": 4.8583633
+   },
+   "contact_volts_hi": {
+    "j530": 5.0323381,
+    "j611": 5.0335115,
+    "cc530": 4.9837276,
+    "cc611": 4.8109593,
+    "cm5": 5.1283633
+   },
+   "plug_contact_max_A": 0.4436887347367652,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.3153544832013343,
+   "switch_contact_W": 0.9515113701612087,
+   "kcl_A": 3.6266101233195513e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759193026e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706694,
+    "j611": 4.7738425,
+    "cc530": 4.7220588,
+    "cc611": 4.62404,
+    "cm5": 4.9564621
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406694,
+    "j611": 5.0438425,
+    "cc530": 4.9920588,
+    "cc611": 4.89404,
+    "cm5": 5.2264621
+   },
+   "plug_contact_max_A": 0.4395649090228288,
+   "cm5_max_positive_A": 2.7841034395231356e-05,
+   "copper_W": 0.20894456759911129,
+   "switch_contact_W": 0.5004411459309237,
+   "kcl_A": 2.701767698454205e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759193026e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706541,
+    "j611": 4.7735679,
+    "cc530": 4.7220436,
+    "cc611": 4.6077604,
+    "cm5": 4.9564491
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406541,
+    "j611": 5.0435679,
+    "cc530": 4.9920436,
+    "cc611": 4.8777604,
+    "cm5": 5.2264491
+   },
+   "plug_contact_max_A": 0.43956806656922265,
+   "cm5_max_positive_A": 2.794272294150116e-05,
+   "copper_W": 0.21020000737102063,
+   "switch_contact_W": 0.5067876035754302,
+   "kcl_A": 3.356390720909985e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759193026e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706001,
+    "j611": 4.7725942,
+    "cc530": 4.7219896,
+    "cc611": 4.550042,
+    "cm5": 4.956403
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406001,
+    "j611": 5.0425942,
+    "cc530": 4.9919896,
+    "cc611": 4.820042,
+    "cm5": 5.226403
+   },
+   "plug_contact_max_A": 0.4410984449366562,
+   "cm5_max_positive_A": 2.8303255060089724e-05,
+   "copper_W": 0.2149779294871894,
+   "switch_contact_W": 0.5318480642051752,
+   "kcl_A": 3.560103323252406e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.1094098717821313,
+   "switch_contact_W": 0.14602171477386067,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625136,
+    "j611": 4.7568146,
+    "cc530": 4.713903,
+    "cc611": 4.6060351,
+    "cm5": 4.8981401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325136,
+    "j611": 5.0268146,
+    "cc530": 4.983903,
+    "cc611": 4.8760351,
+    "cm5": 5.1681401
+   },
+   "plug_contact_max_A": 0.4405670529254822,
+   "cm5_max_positive_A": 0.4918396802713607,
+   "copper_W": 0.3983265305798852,
+   "switch_contact_W": 0.6465176640575675,
+   "kcl_A": 3.007016857736744e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.1094098717821313,
+   "switch_contact_W": 0.14602171477386067,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.762545,
+    "j611": 4.7565554,
+    "cc530": 4.7139345,
+    "cc611": 4.5897709,
+    "cm5": 4.8981384
+   },
+   "contact_volts_hi": {
+    "j530": 5.032545,
+    "j611": 5.0265554,
+    "cc530": 4.9839345,
+    "cc611": 4.8597709,
+    "cm5": 5.1681384
+   },
+   "plug_contact_max_A": 0.4405700250317128,
+   "cm5_max_positive_A": 0.4918396907525468,
+   "copper_W": 0.3989504023132745,
+   "switch_contact_W": 0.6528642361812188,
+   "kcl_A": 4.0688519220566377e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.1094098717821313,
+   "switch_contact_W": 0.14602171477386067,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626565,
+    "j611": 4.7556362,
+    "cc530": 4.7140459,
+    "cc611": 4.5321071,
+    "cm5": 4.8981321
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326565,
+    "j611": 5.0256362,
+    "cc530": 4.9840459,
+    "cc611": 4.8021071,
+    "cm5": 5.1681321
+   },
+   "plug_contact_max_A": 0.44454083045545245,
+   "cm5_max_positive_A": 0.4918397279131165,
+   "copper_W": 0.40155094749418574,
+   "switch_contact_W": 0.6779250993271481,
+   "kcl_A": 2.654019226611126e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189061,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661489,
+    "j611": 4.7678722,
+    "cc530": 4.7175384,
+    "cc611": 4.6180697,
+    "cm5": 4.8615754
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361489,
+    "j611": 5.0378722,
+    "cc530": 4.9875384,
+    "cc611": 4.8880697,
+    "cm5": 5.1315754
+   },
+   "plug_contact_max_A": 0.44071832265634603,
+   "cm5_max_positive_A": 0.8336085335413713,
+   "copper_W": 0.31863120248198495,
+   "switch_contact_W": 0.9198424576869578,
+   "kcl_A": 2.856950231944211e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189061,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661337,
+    "j611": 4.7675976,
+    "cc530": 4.7175231,
+    "cc611": 4.6017902,
+    "cm5": 4.8615624
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361337,
+    "j611": 5.0375976,
+    "cc530": 4.9875231,
+    "cc611": 4.8717902,
+    "cm5": 5.1315624
+   },
+   "plug_contact_max_A": 0.44072148020273993,
+   "cm5_max_positive_A": 0.8336085717355458,
+   "copper_W": 0.320033446993061,
+   "switch_contact_W": 0.9261892663099309,
+   "kcl_A": 2.2743051886209287e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189061,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7660796,
+    "j611": 4.7666239,
+    "cc530": 4.7174691,
+    "cc611": 4.5440717,
+    "cm5": 4.8615163
+   },
+   "contact_volts_hi": {
+    "j530": 5.0360796,
+    "j611": 5.0366239,
+    "cc530": 4.9874691,
+    "cc611": 4.8140717,
+    "cm5": 5.1315163
+   },
+   "plug_contact_max_A": 0.4429640647988376,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.3253318586337306,
+   "switch_contact_W": 0.9512509713209558,
+   "kcl_A": 3.6266101233195513e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.0155352027776986e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706797,
+    "j611": 4.7738846,
+    "cc530": 4.7220692,
+    "cc611": 4.6240821,
+    "cm5": 4.956526
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406797,
+    "j611": 5.0438846,
+    "cc530": 4.9920692,
+    "cc611": 4.8940821,
+    "cm5": 5.226526
+   },
+   "plug_contact_max_A": 0.4397348172990838,
+   "cm5_max_positive_A": 2.7841034395231356e-05,
+   "copper_W": 0.22547497432348496,
+   "switch_contact_W": 0.5004413258726439,
+   "kcl_A": 2.701767698454205e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.0155352027776986e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706645,
+    "j611": 4.77361,
+    "cc530": 4.7220539,
+    "cc611": 4.6078025,
+    "cm5": 4.956513
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406645,
+    "j611": 5.04361,
+    "cc530": 4.9920539,
+    "cc611": 4.8778025,
+    "cm5": 5.226513
+   },
+   "plug_contact_max_A": 0.439737974845478,
+   "cm5_max_positive_A": 2.794272294150116e-05,
+   "copper_W": 0.22674114301924464,
+   "switch_contact_W": 0.5067877685809435,
+   "kcl_A": 3.356390720909985e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162732973e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.0155352027776986e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706104,
+    "j611": 4.7726363,
+    "cc530": 4.7219999,
+    "cc611": 4.5500841,
+    "cm5": 4.9564669
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406104,
+    "j611": 5.0426363,
+    "cc530": 4.9919999,
+    "cc611": 4.8200841,
+    "cm5": 5.2264669
+   },
+   "plug_contact_max_A": 0.4409836307143542,
+   "cm5_max_positive_A": 2.8303255060089724e-05,
+   "copper_W": 0.23155710404724617,
+   "switch_contact_W": 0.531848176255046,
+   "kcl_A": 3.560103323252406e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.12678406340554568,
+   "switch_contact_W": 0.14601031384940436,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625239,
+    "j611": 4.7568567,
+    "cc530": 4.7139134,
+    "cc611": 4.6060772,
+    "cm5": 4.898204
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325239,
+    "j611": 5.0268567,
+    "cc530": 4.9839134,
+    "cc611": 4.8760772,
+    "cm5": 5.168204
+   },
+   "plug_contact_max_A": 0.4407369612017376,
+   "cm5_max_positive_A": 0.4918396802713607,
+   "copper_W": 0.4191740989125661,
+   "switch_contact_W": 0.6465042645344039,
+   "kcl_A": 3.007016857736744e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.12678406340554568,
+   "switch_contact_W": 0.14601031384940436,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625554,
+    "j611": 4.7565974,
+    "cc530": 4.7139448,
+    "cc611": 4.589813,
+    "cm5": 4.8982023
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325554,
+    "j611": 5.0265974,
+    "cc530": 4.9839448,
+    "cc611": 4.859813,
+    "cm5": 5.1682023
+   },
+   "plug_contact_max_A": 0.4407399333079682,
+   "cm5_max_positive_A": 0.4918396907525468,
+   "copper_W": 0.41980326182852756,
+   "switch_contact_W": 0.6528508340454912,
+   "kcl_A": 4.0688519220566377e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.4918291174757404,
+   "copper_W": 0.12678406340554568,
+   "switch_contact_W": 0.14601031384940436,
+   "kcl_A": 4.739320047519868e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626668,
+    "j611": 4.7556783,
+    "cc530": 4.7140563,
+    "cc611": 4.5321492,
+    "cm5": 4.8981961
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326668,
+    "j611": 5.0256783,
+    "cc530": 4.9840563,
+    "cc611": 4.8021492,
+    "cm5": 5.1681961
+   },
+   "plug_contact_max_A": 0.4444260162331502,
+   "cm5_max_positive_A": 0.4918397279131165,
+   "copper_W": 0.4224225666567447,
+   "switch_contact_W": 0.6779116879286886,
+   "kcl_A": 2.654019226611126e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812163,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661593,
+    "j611": 4.7679143,
+    "cc530": 4.7175487,
+    "cc611": 4.6181118,
+    "cm5": 4.8616393
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361593,
+    "j611": 5.0379143,
+    "cc530": 4.9875487,
+    "cc611": 4.8881118,
+    "cm5": 5.1316393
+   },
+   "plug_contact_max_A": 0.4408882309326012,
+   "cm5_max_positive_A": 0.8336085335413713,
+   "copper_W": 0.3398532398723598,
+   "switch_contact_W": 0.919825667350561,
+   "kcl_A": 2.856950231944211e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812163,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.766144,
+    "j611": 4.7676397,
+    "cc530": 4.7175335,
+    "cc611": 4.6018322,
+    "cm5": 4.8616263
+   },
+   "contact_volts_hi": {
+    "j530": 5.036144,
+    "j611": 5.0376397,
+    "cc530": 4.9875335,
+    "cc611": 4.8718322,
+    "cm5": 5.1316263
+   },
+   "plug_contact_max_A": 0.4408913884789951,
+   "cm5_max_positive_A": 0.8336085717355458,
+   "copper_W": 0.3412662133072868,
+   "switch_contact_W": 0.926172461037327,
+   "kcl_A": 2.2743051886209287e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457509,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812163,
+   "kcl_A": 1.2732925824820995e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    0,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76609,
+    "j611": 4.766666,
+    "cc530": 4.7174794,
+    "cc611": 4.5441138,
+    "cm5": 4.8615802
+   },
+   "contact_volts_hi": {
+    "j530": 5.03609,
+    "j611": 5.036666,
+    "cc530": 4.9874794,
+    "cc611": 4.8141138,
+    "cm5": 5.1315802
+   },
+   "plug_contact_max_A": 0.44284925057653424,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.34660266385978766,
+   "switch_contact_W": 0.95123411309271,
+   "kcl_A": 3.6266101233195513e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 1.0114579688147799e-07,
+   "switch_contact_W": 3.336081073482043e-08,
+   "kcl_A": 1.2073675392798577e-13
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7691511,
+    "j611": 4.7725344,
+    "cc530": 4.7120406,
+    "cc611": 4.6381297,
+    "cm5": 4.9551106
+   },
+   "contact_volts_hi": {
+    "j530": 5.0391511,
+    "j611": 5.0425344,
+    "cc530": 4.9820406,
+    "cc611": 4.9081297,
+    "cm5": 5.2251106
+   },
+   "plug_contact_max_A": 0.43857858773502184,
+   "cm5_max_positive_A": 2.7841034383787e-05,
+   "copper_W": 0.1935474770302138,
+   "switch_contact_W": 0.5004626432069952,
+   "kcl_A": 2.610818228276912e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 1.0114579688147799e-07,
+   "switch_contact_W": 3.336081073482043e-08,
+   "kcl_A": 1.2073675392798577e-13
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.769131,
+    "j611": 4.7722559,
+    "cc530": 4.7120206,
+    "cc611": 4.6226932,
+    "cm5": 4.9550937
+   },
+   "contact_volts_hi": {
+    "j530": 5.039131,
+    "j611": 5.0422559,
+    "cc530": 4.9820206,
+    "cc611": 4.8926932,
+    "cm5": 5.2250937
+   },
+   "plug_contact_max_A": 0.4385797289949549,
+   "cm5_max_positive_A": 2.7942722929420738e-05,
+   "copper_W": 0.19445177380083134,
+   "switch_contact_W": 0.5068092944531946,
+   "kcl_A": 2.5414692572667263e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 1.0114579688147799e-07,
+   "switch_contact_W": 3.336081073482043e-08,
+   "kcl_A": 1.2073675392798577e-13
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76906,
+    "j611": 4.7712684,
+    "cc530": 4.7119495,
+    "cc611": 4.5679635,
+    "cm5": 4.9550339
+   },
+   "contact_volts_hi": {
+    "j530": 5.03906,
+    "j611": 5.0412684,
+    "cc530": 4.9819495,
+    "cc611": 4.8379635,
+    "cm5": 5.2250339
+   },
+   "plug_contact_max_A": 0.4415354609178501,
+   "cm5_max_positive_A": 2.830325504576862e-05,
+   "copper_W": 0.19783501136215786,
+   "switch_contact_W": 0.5318704466941317,
+   "kcl_A": 3.325340003357269e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.09659299386271719,
+   "switch_contact_W": 0.1461372999352806,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7587939,
+    "j611": 4.7537199,
+    "cc530": 4.7016834,
+    "cc611": 4.6183382,
+    "cm5": 4.8950048
+   },
+   "contact_volts_hi": {
+    "j530": 5.0287939,
+    "j611": 5.0237199,
+    "cc530": 4.9716834,
+    "cc611": 4.8883382,
+    "cm5": 5.1650048
+   },
+   "plug_contact_max_A": 0.43865562274977676,
+   "cm5_max_positive_A": 0.491839680271356,
+   "copper_W": 0.3906049663047336,
+   "switch_contact_W": 0.6467456457210242,
+   "kcl_A": 3.0541968953912146e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.09659299386271719,
+   "switch_contact_W": 0.1461372999352806,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7588254,
+    "j611": 4.7534606,
+    "cc530": 4.7017149,
+    "cc611": 4.6029209,
+    "cm5": 4.8950031
+   },
+   "contact_volts_hi": {
+    "j530": 5.0288254,
+    "j611": 5.0234606,
+    "cc530": 4.9717149,
+    "cc611": 4.8729209,
+    "cm5": 5.1650031
+   },
+   "plug_contact_max_A": 0.4386585948560069,
+   "cm5_max_positive_A": 0.4918396907525421,
+   "copper_W": 0.39084080328111304,
+   "switch_contact_W": 0.65309230673844,
+   "kcl_A": 3.709601514856331e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.09659299386271719,
+   "switch_contact_W": 0.1461372999352806,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7589368,
+    "j611": 4.7525415,
+    "cc530": 4.7018263,
+    "cc611": 4.5482596,
+    "cm5": 4.8949968
+   },
+   "contact_volts_hi": {
+    "j530": 5.0289368,
+    "j611": 5.0225415,
+    "cc530": 4.9718263,
+    "cc611": 4.8182596,
+    "cm5": 5.1649968
+   },
+   "plug_contact_max_A": 0.4452626506414803,
+   "cm5_max_positive_A": 0.4918397279131106,
+   "copper_W": 0.3919154601365714,
+   "switch_contact_W": 0.6781534850812455,
+   "kcl_A": 2.2919266484677792e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.06431201351795601,
+   "switch_contact_W": 0.41948598866483344,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624292,
+    "j611": 4.7647775,
+    "cc530": 4.7053188,
+    "cc611": 4.6303728,
+    "cm5": 4.8584401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324292,
+    "j611": 5.0347775,
+    "cc530": 4.9753188,
+    "cc611": 4.9003728,
+    "cm5": 5.1284401
+   },
+   "plug_contact_max_A": 0.43880689248064003,
+   "cm5_max_positive_A": 0.8336085335413672,
+   "copper_W": 0.3076077080686368,
+   "switch_contact_W": 0.9201002766741164,
+   "kcl_A": 2.615934135974385e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.06431201351795601,
+   "switch_contact_W": 0.41948598866483344,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624092,
+    "j611": 4.764499,
+    "cc530": 4.7052987,
+    "cc611": 4.6149362,
+    "cm5": 4.8584232
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324092,
+    "j611": 5.034499,
+    "cc530": 4.9752987,
+    "cc611": 4.8849362,
+    "cm5": 5.1284232
+   },
+   "plug_contact_max_A": 0.4388080337405732,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.30868193366092334,
+   "switch_contact_W": 0.9264476515109458,
+   "kcl_A": 3.099103196291253e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.06431201351795601,
+   "switch_contact_W": 0.41948598866483344,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7623381,
+    "j611": 4.7635115,
+    "cc530": 4.7052277,
+    "cc611": 4.5602066,
+    "cm5": 4.8583633
+   },
+   "contact_volts_hi": {
+    "j530": 5.0323381,
+    "j611": 5.0335115,
+    "cc530": 4.9752277,
+    "cc611": 4.8302066,
+    "cm5": 5.1283633
+   },
+   "plug_contact_max_A": 0.4436887347367652,
+   "cm5_max_positive_A": 0.833608707151251,
+   "copper_W": 0.31266764615369136,
+   "switch_contact_W": 0.9515113691733924,
+   "kcl_A": 2.4914470486692153e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759165485e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706694,
+    "j611": 4.7738425,
+    "cc530": 4.7135589,
+    "cc611": 4.6394378,
+    "cm5": 4.9564621
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406694,
+    "j611": 5.0438425,
+    "cc530": 4.9835589,
+    "cc611": 4.9094378,
+    "cm5": 5.2264621
+   },
+   "plug_contact_max_A": 0.4395649090228288,
+   "cm5_max_positive_A": 2.7841034383787e-05,
+   "copper_W": 0.2079899849284894,
+   "switch_contact_W": 0.5004411453263513,
+   "kcl_A": 2.610818228276912e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759165485e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706541,
+    "j611": 4.7735679,
+    "cc530": 4.7135437,
+    "cc611": 4.6240051,
+    "cm5": 4.9564491
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406541,
+    "j611": 5.0435679,
+    "cc530": 4.9835437,
+    "cc611": 4.8940051,
+    "cm5": 5.2264491
+   },
+   "plug_contact_max_A": 0.43956806656922265,
+   "cm5_max_positive_A": 2.7942722929420738e-05,
+   "copper_W": 0.2088973570548266,
+   "switch_contact_W": 0.50678760289084,
+   "kcl_A": 2.5414692572667263e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.010742888301313957,
+   "switch_contact_W": 1.8369947759165485e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706001,
+    "j611": 4.7725942,
+    "cc530": 4.7134896,
+    "cc611": 4.5692893,
+    "cm5": 4.956403
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406001,
+    "j611": 5.0425942,
+    "cc530": 4.9834896,
+    "cc611": 4.8392893,
+    "cm5": 5.226403
+   },
+   "plug_contact_max_A": 0.4410984449366562,
+   "cm5_max_positive_A": 2.830325504576862e-05,
+   "copper_W": 0.21229109244341793,
+   "switch_contact_W": 0.5318480632313881,
+   "kcl_A": 3.325340003357269e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.10940987178077655,
+   "switch_contact_W": 0.14602171477386183,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625136,
+    "j611": 4.7568146,
+    "cc530": 4.7054031,
+    "cc611": 4.6214329,
+    "cm5": 4.8981401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325136,
+    "j611": 5.0268146,
+    "cc530": 4.9754031,
+    "cc611": 4.8914329,
+    "cm5": 5.1681401
+   },
+   "plug_contact_max_A": 0.4405670529254822,
+   "cm5_max_positive_A": 0.491839680271356,
+   "copper_W": 0.3973719478991595,
+   "switch_contact_W": 0.6465176634246168,
+   "kcl_A": 3.0541968953912146e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.10940987178077655,
+   "switch_contact_W": 0.14602171477386183,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.762545,
+    "j611": 4.7565554,
+    "cc530": 4.7054345,
+    "cc611": 4.6060156,
+    "cm5": 4.8981384
+   },
+   "contact_volts_hi": {
+    "j530": 5.032545,
+    "j611": 5.0265554,
+    "cc530": 4.9754345,
+    "cc611": 4.8760156,
+    "cm5": 5.1681384
+   },
+   "plug_contact_max_A": 0.4405700250317128,
+   "cm5_max_positive_A": 0.4918396907525421,
+   "copper_W": 0.3976477519936805,
+   "switch_contact_W": 0.6528642354528695,
+   "kcl_A": 3.709601514856331e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.10940987178077655,
+   "switch_contact_W": 0.14602171477386183,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626565,
+    "j611": 4.7556362,
+    "cc530": 4.705546,
+    "cc611": 4.5513544,
+    "cm5": 4.8981321
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326565,
+    "j611": 5.0256362,
+    "cc530": 4.975546,
+    "cc611": 4.8213544,
+    "cm5": 5.1681321
+   },
+   "plug_contact_max_A": 0.44454083045545245,
+   "cm5_max_positive_A": 0.4918397279131106,
+   "copper_W": 0.3988641104498203,
+   "switch_contact_W": 0.6779250982886464,
+   "kcl_A": 2.2919266484677792e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.07940382142828539,
+   "switch_contact_W": 0.4193498370189065,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661489,
+    "j611": 4.7678722,
+    "cc530": 4.7090384,
+    "cc611": 4.6334675,
+    "cm5": 4.8615754
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361489,
+    "j611": 5.0378722,
+    "cc530": 4.9790384,
+    "cc611": 4.9034675,
+    "cm5": 5.1315754
+   },
+   "plug_contact_max_A": 0.44071832265634603,
+   "cm5_max_positive_A": 0.8336085335413672,
+   "copper_W": 0.3176766198173634,
+   "switch_contact_W": 0.9198424570655991,
+   "kcl_A": 2.615934135974385e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.07940382142828539,
+   "switch_contact_W": 0.4193498370189065,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661337,
+    "j611": 4.7675976,
+    "cc530": 4.7090232,
+    "cc611": 4.6180349,
+    "cm5": 4.8615624
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361337,
+    "j611": 5.0375976,
+    "cc530": 4.9790232,
+    "cc611": 4.8880349,
+    "cm5": 5.1315624
+   },
+   "plug_contact_max_A": 0.44072148020273993,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.3187307966755195,
+   "switch_contact_W": 0.9261892656177984,
+   "kcl_A": 3.099103196291253e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.07940382142828539,
+   "switch_contact_W": 0.4193498370189065,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7660796,
+    "j611": 4.7666239,
+    "cc530": 4.7089692,
+    "cc611": 4.563319,
+    "cm5": 4.8615163
+   },
+   "contact_volts_hi": {
+    "j530": 5.0360796,
+    "j611": 5.0366239,
+    "cc530": 4.9789692,
+    "cc611": 4.833319,
+    "cm5": 5.1315163
+   },
+   "plug_contact_max_A": 0.4429640647988376,
+   "cm5_max_positive_A": 0.833608707151251,
+   "copper_W": 0.32264502158608765,
+   "switch_contact_W": 0.9512509703331393,
+   "kcl_A": 2.4914470486692153e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202774945e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706797,
+    "j611": 4.7738846,
+    "cc530": 4.7135693,
+    "cc611": 4.6394799,
+    "cm5": 4.956526
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406797,
+    "j611": 5.0438846,
+    "cc530": 4.9835693,
+    "cc611": 4.9094799,
+    "cm5": 5.226526
+   },
+   "plug_contact_max_A": 0.4397348172990838,
+   "cm5_max_positive_A": 2.7841034383787e-05,
+   "copper_W": 0.22452039165286308,
+   "switch_contact_W": 0.5004413252680715,
+   "kcl_A": 2.610818228276912e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202774945e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706645,
+    "j611": 4.77361,
+    "cc530": 4.713554,
+    "cc611": 4.6240472,
+    "cm5": 4.956513
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406645,
+    "j611": 5.04361,
+    "cc530": 4.983554,
+    "cc611": 4.8940472,
+    "cm5": 5.226513
+   },
+   "plug_contact_max_A": 0.439737974845478,
+   "cm5_max_positive_A": 2.7942722929420738e-05,
+   "copper_W": 0.2254384927030505,
+   "switch_contact_W": 0.5067877678963534,
+   "kcl_A": 2.5414692572667263e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.5403161625720368e-08,
+   "copper_W": 0.023799918316422097,
+   "switch_contact_W": 4.015535202774945e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706104,
+    "j611": 4.7726363,
+    "cc530": 4.7135,
+    "cc611": 4.5693314,
+    "cm5": 4.9564669
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406104,
+    "j611": 5.0426363,
+    "cc530": 4.9835,
+    "cc611": 4.8393314,
+    "cm5": 5.2264669
+   },
+   "plug_contact_max_A": 0.4409836307143542,
+   "cm5_max_positive_A": 2.830325504576862e-05,
+   "copper_W": 0.2288702670034748,
+   "switch_contact_W": 0.5318481752812589,
+   "kcl_A": 3.325340003357269e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.12678406340419093,
+   "switch_contact_W": 0.14601031384940552,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625239,
+    "j611": 4.7568567,
+    "cc530": 4.7054134,
+    "cc611": 4.621475,
+    "cm5": 4.898204
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325239,
+    "j611": 5.0268567,
+    "cc530": 4.9754134,
+    "cc611": 4.891475,
+    "cm5": 5.168204
+   },
+   "plug_contact_max_A": 0.4407369612017376,
+   "cm5_max_positive_A": 0.491839680271356,
+   "copper_W": 0.41821951623184017,
+   "switch_contact_W": 0.6465042639014534,
+   "kcl_A": 3.0541968953912146e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.12678406340419093,
+   "switch_contact_W": 0.14601031384940552,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625554,
+    "j611": 4.7565974,
+    "cc530": 4.7054449,
+    "cc611": 4.6060577,
+    "cm5": 4.8982023
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325554,
+    "j611": 5.0265974,
+    "cc530": 4.9754449,
+    "cc611": 4.8760577,
+    "cm5": 5.1682023
+   },
+   "plug_contact_max_A": 0.4407399333079682,
+   "cm5_max_positive_A": 0.4918396907525421,
+   "copper_W": 0.41850061150893336,
+   "switch_contact_W": 0.6528508333171419,
+   "kcl_A": 3.709601514856331e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574004,
+   "copper_W": 0.12678406340419093,
+   "switch_contact_W": 0.14601031384940552,
+   "kcl_A": 2.809485977195436e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626668,
+    "j611": 4.7556783,
+    "cc530": 4.7055564,
+    "cc611": 4.5513964,
+    "cm5": 4.8981961
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326668,
+    "j611": 5.0256783,
+    "cc530": 4.9755564,
+    "cc611": 4.8213964,
+    "cm5": 5.1681961
+   },
+   "plug_contact_max_A": 0.4444260162331502,
+   "cm5_max_positive_A": 0.4918397279131106,
+   "copper_W": 0.4197357296123788,
+   "switch_contact_W": 0.677911686890187,
+   "kcl_A": 2.2919266484677792e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.09715248210939426,
+   "switch_contact_W": 0.41933504528121673,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661593,
+    "j611": 4.7679143,
+    "cc530": 4.7090488,
+    "cc611": 4.6335096,
+    "cm5": 4.8616393
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361593,
+    "j611": 5.0379143,
+    "cc530": 4.9790488,
+    "cc611": 4.9035096,
+    "cm5": 5.1316393
+   },
+   "plug_contact_max_A": 0.4408882309326012,
+   "cm5_max_positive_A": 0.8336085335413672,
+   "copper_W": 0.33889865720773804,
+   "switch_contact_W": 0.9198256667292025,
+   "kcl_A": 2.615934135974385e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.09715248210939426,
+   "switch_contact_W": 0.41933504528121673,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.766144,
+    "j611": 4.7676397,
+    "cc530": 4.7090335,
+    "cc611": 4.6180769,
+    "cm5": 4.8616263
+   },
+   "contact_volts_hi": {
+    "j530": 5.036144,
+    "j611": 5.0376397,
+    "cc530": 4.9790335,
+    "cc611": 4.8880769,
+    "cm5": 5.1316263
+   },
+   "plug_contact_max_A": 0.4408913884789951,
+   "cm5_max_positive_A": 0.8336085717355414,
+   "copper_W": 0.3399635629897453,
+   "switch_contact_W": 0.9261724603451946,
+   "kcl_A": 3.099103196291253e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457514,
+   "copper_W": 0.09715248210939426,
+   "switch_contact_W": 0.41933504528121673,
+   "kcl_A": 1.3869794202037156e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    0
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76609,
+    "j611": 4.766666,
+    "cc530": 4.7089795,
+    "cc611": 4.5633611,
+    "cm5": 4.8615802
+   },
+   "contact_volts_hi": {
+    "j530": 5.03609,
+    "j611": 5.036666,
+    "cc530": 4.9789795,
+    "cc611": 4.8333611,
+    "cm5": 5.1315802
+   },
+   "plug_contact_max_A": 0.44284925057653424,
+   "cm5_max_positive_A": 0.833608707151251,
+   "copper_W": 0.3439158268121445,
+   "switch_contact_W": 0.9512341121048937,
+   "kcl_A": 2.4914470486692153e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 1.0114579688599024e-07,
+   "switch_contact_W": 3.33608107377418e-08,
+   "kcl_A": 8.79296635503124e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7691511,
+    "j611": 4.7725344,
+    "cc530": 4.7120406,
+    "cc611": 4.6227319,
+    "cm5": 4.9551106
+   },
+   "contact_volts_hi": {
+    "j530": 5.0391511,
+    "j611": 5.0425344,
+    "cc530": 4.9820406,
+    "cc611": 4.8927319,
+    "cm5": 5.2251106
+   },
+   "plug_contact_max_A": 0.43857858773502184,
+   "cm5_max_positive_A": 2.784103439616618e-05,
+   "copper_W": 0.19662704038726164,
+   "switch_contact_W": 0.5004626438650084,
+   "kcl_A": 3.4651748137548566e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 1.0114579688599024e-07,
+   "switch_contact_W": 3.33608107377418e-08,
+   "kcl_A": 8.79296635503124e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.769131,
+    "j611": 4.7722559,
+    "cc530": 4.7120206,
+    "cc611": 4.6064485,
+    "cm5": 4.9550937
+   },
+   "contact_volts_hi": {
+    "j530": 5.039131,
+    "j611": 5.0422559,
+    "cc530": 4.9820206,
+    "cc611": 4.8764485,
+    "cm5": 5.2250937
+   },
+   "plug_contact_max_A": 0.4385797289949549,
+   "cm5_max_positive_A": 2.7942722942431164e-05,
+   "copper_W": 0.19787940479981714,
+   "switch_contact_W": 0.5068092951869432,
+   "kcl_A": 2.808064891723916e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599698,
+    "j611": 4.959924,
+    "cc530": 4.9599691,
+    "cc611": 4.9599638,
+    "cm5": 4.9599956
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299698,
+    "j611": 5.229924,
+    "cc530": 5.2299691,
+    "cc611": 5.2299638,
+    "cm5": 5.2299956
+   },
+   "plug_contact_max_A": 1.699215976439434e-06,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 1.0114579688599024e-07,
+   "switch_contact_W": 3.33608107377418e-08,
+   "kcl_A": 8.79296635503124e-14
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76906,
+    "j611": 4.7712684,
+    "cc530": 4.7119495,
+    "cc611": 4.5487162,
+    "cm5": 4.9550339
+   },
+   "contact_volts_hi": {
+    "j530": 5.03906,
+    "j611": 5.0412684,
+    "cc530": 4.9819495,
+    "cc611": 4.8187162,
+    "cm5": 5.2250339
+   },
+   "plug_contact_max_A": 0.4415354609178501,
+   "cm5_max_positive_A": 2.8303255061024547e-05,
+   "copper_W": 0.2026468290977167,
+   "switch_contact_W": 0.5318704477220028,
+   "kcl_A": 2.937667886726558e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.09659299386405279,
+   "switch_contact_W": 0.14613729993528016,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7587939,
+    "j611": 4.7537199,
+    "cc530": 4.7016834,
+    "cc611": 4.6029404,
+    "cm5": 4.8950048
+   },
+   "contact_volts_hi": {
+    "j530": 5.0287939,
+    "j611": 5.0237199,
+    "cc530": 4.9716834,
+    "cc611": 4.8729404,
+    "cm5": 5.1650048
+   },
+   "plug_contact_max_A": 0.43865562274977676,
+   "cm5_max_positive_A": 0.49183968027136127,
+   "copper_W": 0.39368452966876155,
+   "switch_contact_W": 0.646745646417387,
+   "kcl_A": 3.1934632716001943e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.09659299386405279,
+   "switch_contact_W": 0.14613729993528016,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7588254,
+    "j611": 4.7534606,
+    "cc530": 4.7017149,
+    "cc611": 4.5866762,
+    "cm5": 4.8950031
+   },
+   "contact_volts_hi": {
+    "j530": 5.0288254,
+    "j611": 5.0234606,
+    "cc530": 4.9717149,
+    "cc611": 4.8566762,
+    "cm5": 5.1650031
+   },
+   "plug_contact_max_A": 0.4386585948560069,
+   "cm5_max_positive_A": 0.4918396907525473,
+   "copper_W": 0.39426843427617964,
+   "switch_contact_W": 0.653092307531545,
+   "kcl_A": 3.133040493707995e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9496126,
+    "j611": 4.9411094,
+    "cc530": 4.9496119,
+    "cc611": 4.9401723,
+    "cm5": 4.8998898
+   },
+   "contact_volts_hi": {
+    "j530": 5.2196126,
+    "j611": 5.2111094,
+    "cc530": 5.2196119,
+    "cc611": 5.2101723,
+    "cm5": 5.1698898
+   },
+   "plug_contact_max_A": 0.0044895873348954705,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.09659299386405279,
+   "switch_contact_W": 0.14613729993528016,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7589368,
+    "j611": 4.7525415,
+    "cc530": 4.7018263,
+    "cc611": 4.5290124,
+    "cm5": 4.8949968
+   },
+   "contact_volts_hi": {
+    "j530": 5.0289368,
+    "j611": 5.0225415,
+    "cc530": 4.9718263,
+    "cc611": 4.7990124,
+    "cm5": 5.1649968
+   },
+   "plug_contact_max_A": 0.4452626506414803,
+   "cm5_max_positive_A": 0.4918397279131167,
+   "copper_W": 0.3967272778750127,
+   "switch_contact_W": 0.6781534861571158,
+   "kcl_A": 4.4929038267582655e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351804516,
+   "switch_contact_W": 0.4194859886648331,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624292,
+    "j611": 4.7647775,
+    "cc530": 4.7053188,
+    "cc611": 4.614975,
+    "cm5": 4.8584401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324292,
+    "j611": 5.0347775,
+    "cc530": 4.9753188,
+    "cc611": 4.884975,
+    "cm5": 5.1284401
+   },
+   "plug_contact_max_A": 0.43880689248064003,
+   "cm5_max_positive_A": 0.8336085335413717,
+   "copper_W": 0.3106872714217146,
+   "switch_contact_W": 0.9201002773452778,
+   "kcl_A": 3.1326408134191297e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351804516,
+   "switch_contact_W": 0.4194859886648331,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7624092,
+    "j611": 4.764499,
+    "cc530": 4.7052987,
+    "cc611": 4.5986915,
+    "cm5": 4.8584232
+   },
+   "contact_volts_hi": {
+    "j530": 5.0324092,
+    "j611": 5.034499,
+    "cc530": 4.9752987,
+    "cc611": 4.8686915,
+    "cm5": 5.1284232
+   },
+   "plug_contact_max_A": 0.4388080337405732,
+   "cm5_max_positive_A": 0.8336085717355468,
+   "copper_W": 0.31210956466474615,
+   "switch_contact_W": 0.9264476522503259,
+   "kcl_A": 3.13548298436217e-10
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9532479,
+    "j611": 4.9521671,
+    "cc530": 4.9532472,
+    "cc611": 4.9522069,
+    "cm5": 4.8633251
+   },
+   "contact_volts_hi": {
+    "j530": 5.2232479,
+    "j611": 5.2221671,
+    "cc530": 5.2232472,
+    "cc611": 5.2222069,
+    "cm5": 5.1333251
+   },
+   "plug_contact_max_A": 0.0025649674466267976,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.06431201351804516,
+   "switch_contact_W": 0.4194859886648331,
+   "kcl_A": 1.4302781181640967e-11
+  },
+  {
+   "mode": "host",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7623381,
+    "j611": 4.7635115,
+    "cc530": 4.7052277,
+    "cc611": 4.5409593,
+    "cm5": 4.8583633
+   },
+   "contact_volts_hi": {
+    "j530": 5.0323381,
+    "j611": 5.0335115,
+    "cc530": 4.9752277,
+    "cc611": 4.8109593,
+    "cm5": 5.1283633
+   },
+   "plug_contact_max_A": 0.4436887347367652,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.3174794638883891,
+   "switch_contact_W": 0.9515113702185001,
+   "kcl_A": 3.714717422553804e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759194699e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706694,
+    "j611": 4.7738425,
+    "cc530": 4.7135589,
+    "cc611": 4.62404,
+    "cm5": 4.9564621
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406694,
+    "j611": 5.0438425,
+    "cc530": 4.9835589,
+    "cc611": 4.89404,
+    "cm5": 5.2264621
+   },
+   "plug_contact_max_A": 0.4395649090228288,
+   "cm5_max_positive_A": 2.784103439616618e-05,
+   "copper_W": 0.21106954828553726,
+   "switch_contact_W": 0.5004411459843645,
+   "kcl_A": 3.4651748137548566e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759194699e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706541,
+    "j611": 4.7735679,
+    "cc530": 4.7135437,
+    "cc611": 4.6077604,
+    "cm5": 4.9564491
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406541,
+    "j611": 5.0435679,
+    "cc530": 4.9835437,
+    "cc611": 4.8777604,
+    "cm5": 5.2264491
+   },
+   "plug_contact_max_A": 0.43956806656922265,
+   "cm5_max_positive_A": 2.7942722942431164e-05,
+   "copper_W": 0.2123249880538125,
+   "switch_contact_W": 0.5067876036245885,
+   "kcl_A": 2.808064891723916e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599833,
+    "j611": 4.9600108,
+    "cc530": 4.9599826,
+    "cc611": 4.9600506,
+    "cm5": 4.9601277
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299833,
+    "j611": 5.2300108,
+    "cc530": 5.2299826,
+    "cc611": 5.2300506,
+    "cm5": 5.2301277
+   },
+   "plug_contact_max_A": 0.00035313629815352426,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.010742888301313962,
+   "switch_contact_W": 1.8369947759194699e-06,
+   "kcl_A": 3.962163930282259e-12
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706001,
+    "j611": 4.7725942,
+    "cc530": 4.7134896,
+    "cc611": 4.550042,
+    "cm5": 4.956403
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406001,
+    "j611": 5.0425942,
+    "cc530": 4.9834896,
+    "cc611": 4.820042,
+    "cm5": 5.226403
+   },
+   "plug_contact_max_A": 0.4410984449366562,
+   "cm5_max_positive_A": 2.8303255061024547e-05,
+   "copper_W": 0.21710291017897676,
+   "switch_contact_W": 0.5318480642592591,
+   "kcl_A": 2.937667886726558e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.10940987178211214,
+   "switch_contact_W": 0.1460217147738614,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625136,
+    "j611": 4.7568146,
+    "cc530": 4.7054031,
+    "cc611": 4.6060351,
+    "cm5": 4.8981401
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325136,
+    "j611": 5.0268146,
+    "cc530": 4.9754031,
+    "cc611": 4.8760351,
+    "cm5": 5.1681401
+   },
+   "plug_contact_max_A": 0.4405670529254822,
+   "cm5_max_positive_A": 0.49183968027136127,
+   "copper_W": 0.40045151126318723,
+   "switch_contact_W": 0.6465176641209796,
+   "kcl_A": 3.1934632716001943e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.10940987178211214,
+   "switch_contact_W": 0.1460217147738614,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.762545,
+    "j611": 4.7565554,
+    "cc530": 4.7054345,
+    "cc611": 4.5897709,
+    "cm5": 4.8981384
+   },
+   "contact_volts_hi": {
+    "j530": 5.032545,
+    "j611": 5.0265554,
+    "cc530": 4.9754345,
+    "cc611": 4.8597709,
+    "cm5": 5.1681384
+   },
+   "plug_contact_max_A": 0.4405700250317128,
+   "cm5_max_positive_A": 0.4918396907525473,
+   "copper_W": 0.4010753829887471,
+   "switch_contact_W": 0.6528642362459746,
+   "kcl_A": 3.133040493707995e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518275,
+    "j611": 4.9429829,
+    "cc530": 4.9518268,
+    "cc611": 4.9420457,
+    "cm5": 4.9018057
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218275,
+    "j611": 5.2129829,
+    "cc530": 5.2218268,
+    "cc611": 5.2120457,
+    "cm5": 5.1718057
+   },
+   "plug_contact_max_A": 0.003845877775342111,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.10940987178211214,
+   "switch_contact_W": 0.1460217147738614,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626565,
+    "j611": 4.7556362,
+    "cc530": 4.705546,
+    "cc611": 4.5321071,
+    "cm5": 4.8981321
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326565,
+    "j611": 5.0256362,
+    "cc530": 4.975546,
+    "cc611": 4.8021071,
+    "cm5": 5.1681321
+   },
+   "plug_contact_max_A": 0.44454083045545245,
+   "cm5_max_positive_A": 0.4918397279131167,
+   "copper_W": 0.40367592818826137,
+   "switch_contact_W": 0.6779250993645167,
+   "kcl_A": 4.4929038267582655e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189062,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661489,
+    "j611": 4.7678722,
+    "cc530": 4.7090384,
+    "cc611": 4.6180697,
+    "cm5": 4.8615754
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361489,
+    "j611": 5.0378722,
+    "cc530": 4.9790384,
+    "cc611": 4.8880697,
+    "cm5": 5.1315754
+   },
+   "plug_contact_max_A": 0.44071832265634603,
+   "cm5_max_positive_A": 0.8336085335413717,
+   "copper_W": 0.32075618317044097,
+   "switch_contact_W": 0.9198424577367604,
+   "kcl_A": 3.1326408134191297e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189062,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661337,
+    "j611": 4.7675976,
+    "cc530": 4.7090232,
+    "cc611": 4.6017902,
+    "cm5": 4.8615624
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361337,
+    "j611": 5.0375976,
+    "cc530": 4.9790232,
+    "cc611": 4.8717902,
+    "cm5": 5.1315624
+   },
+   "plug_contact_max_A": 0.44072148020273993,
+   "cm5_max_positive_A": 0.8336085717355468,
+   "copper_W": 0.32215842767934233,
+   "switch_contact_W": 0.9261892663571785,
+   "kcl_A": 3.13548298436217e-10
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554628,
+    "j611": 4.9540405,
+    "cc530": 4.9554621,
+    "cc611": 4.9540803,
+    "cm5": 4.865241
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254628,
+    "j611": 5.2240405,
+    "cc530": 5.2254621,
+    "cc611": 5.2240803,
+    "cm5": 5.135241
+   },
+   "plug_contact_max_A": 0.0019212578870734295,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.07940382142837449,
+   "switch_contact_W": 0.4193498370189062,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "run",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7660796,
+    "j611": 4.7666239,
+    "cc530": 4.7089692,
+    "cc611": 4.5440717,
+    "cm5": 4.8615163
+   },
+   "contact_volts_hi": {
+    "j530": 5.0360796,
+    "j611": 5.0366239,
+    "cc530": 4.9789692,
+    "cc611": 4.8140717,
+    "cm5": 5.1315163
+   },
+   "plug_contact_max_A": 0.4429640647988376,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.3274568393207853,
+   "switch_contact_W": 0.9512509713782471,
+   "kcl_A": 3.714717422553804e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.015535202777866e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 3.453,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706797,
+    "j611": 4.7738846,
+    "cc530": 4.7135693,
+    "cc611": 4.6240821,
+    "cm5": 4.956526
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406797,
+    "j611": 5.0438846,
+    "cc530": 4.9835693,
+    "cc611": 4.8940821,
+    "cm5": 5.226526
+   },
+   "plug_contact_max_A": 0.4397348172990838,
+   "cm5_max_positive_A": 2.784103439616618e-05,
+   "copper_W": 0.22759995500991093,
+   "switch_contact_W": 0.5004413259260847,
+   "kcl_A": 3.4651748137548566e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.015535202777866e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 3.464,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706645,
+    "j611": 4.77361,
+    "cc530": 4.713554,
+    "cc611": 4.6078025,
+    "cm5": 4.956513
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406645,
+    "j611": 5.04361,
+    "cc530": 4.983554,
+    "cc611": 4.8778025,
+    "cm5": 5.226513
+   },
+   "plug_contact_max_A": 0.439737974845478,
+   "cm5_max_positive_A": 2.7942722942431164e-05,
+   "copper_W": 0.2288661237020364,
+   "switch_contact_W": 0.506787768630102,
+   "kcl_A": 2.808064891723916e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 0.003,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9599936,
+    "j611": 4.9600529,
+    "cc530": 4.9599929,
+    "cc611": 4.9600927,
+    "cm5": 4.9601916
+   },
+   "contact_volts_hi": {
+    "j530": 5.2299936,
+    "j611": 5.2300529,
+    "cc530": 5.2299929,
+    "cc611": 5.2300927,
+    "cm5": 5.2301916
+   },
+   "plug_contact_max_A": 0.0005230445744086894,
+   "cm5_max_positive_A": 2.540316162734855e-08,
+   "copper_W": 0.023799918316422104,
+   "switch_contact_W": 4.015535202777866e-06,
+   "kcl_A": 5.000444502911705e-12
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 0.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 3.503,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7706104,
+    "j611": 4.7726363,
+    "cc530": 4.7135,
+    "cc611": 4.5500841,
+    "cm5": 4.9564669
+   },
+   "contact_volts_hi": {
+    "j530": 5.0406104,
+    "j611": 5.0426363,
+    "cc530": 4.9835,
+    "cc611": 4.8200841,
+    "cm5": 5.2264669
+   },
+   "plug_contact_max_A": 0.4409836307143542,
+   "cm5_max_positive_A": 2.8303255061024547e-05,
+   "copper_W": 0.23368208473903374,
+   "switch_contact_W": 0.5318481763091298,
+   "kcl_A": 2.937667886726558e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.12678406340552653,
+   "switch_contact_W": 0.14601031384940508,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625239,
+    "j611": 4.7568567,
+    "cc530": 4.7054134,
+    "cc611": 4.6060772,
+    "cm5": 4.898204
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325239,
+    "j611": 5.0268567,
+    "cc530": 4.9754134,
+    "cc611": 4.8760772,
+    "cm5": 5.168204
+   },
+   "plug_contact_max_A": 0.4407369612017376,
+   "cm5_max_positive_A": 0.49183968027136127,
+   "copper_W": 0.421299079595868,
+   "switch_contact_W": 0.6465042645978161,
+   "kcl_A": 3.1934632716001943e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.12678406340552653,
+   "switch_contact_W": 0.14601031384940508,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7625554,
+    "j611": 4.7565974,
+    "cc530": 4.7054449,
+    "cc611": 4.589813,
+    "cm5": 4.8982023
+   },
+   "contact_volts_hi": {
+    "j530": 5.0325554,
+    "j611": 5.0265974,
+    "cc530": 4.9754449,
+    "cc611": 4.859813,
+    "cm5": 5.1682023
+   },
+   "plug_contact_max_A": 0.4407399333079682,
+   "cm5_max_positive_A": 0.4918396907525473,
+   "copper_W": 0.42192824250399996,
+   "switch_contact_W": 0.6528508341102469,
+   "kcl_A": 3.133040493707995e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9518378,
+    "j611": 4.9430249,
+    "cc530": 4.9518371,
+    "cc611": 4.9420878,
+    "cm5": 4.9018697
+   },
+   "contact_volts_hi": {
+    "j530": 5.2218378,
+    "j611": 5.2130249,
+    "cc530": 5.2218371,
+    "cc611": 5.2120878,
+    "cm5": 5.1718697
+   },
+   "plug_contact_max_A": 0.003703212330292624,
+   "cm5_max_positive_A": 0.49182911747574043,
+   "copper_W": 0.12678406340552653,
+   "switch_contact_W": 0.14601031384940508,
+   "kcl_A": 2.630429207783891e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 2.95,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7626668,
+    "j611": 4.7556783,
+    "cc530": 4.7055564,
+    "cc611": 4.5321492,
+    "cm5": 4.8981961
+   },
+   "contact_volts_hi": {
+    "j530": 5.0326668,
+    "j611": 5.0256783,
+    "cc530": 4.9755564,
+    "cc611": 4.8021492,
+    "cm5": 5.1681961
+   },
+   "plug_contact_max_A": 0.4444260162331502,
+   "cm5_max_positive_A": 0.4918397279131167,
+   "copper_W": 0.42454754735082023,
+   "switch_contact_W": 0.6779116879660572,
+   "kcl_A": 4.4929038267582655e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812164,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.2,
+   "loaded": 1,
+   "rail_A": 8.5,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.7661593,
+    "j611": 4.7679143,
+    "cc530": 4.7090488,
+    "cc611": 4.6181118,
+    "cm5": 4.8616393
+   },
+   "contact_volts_hi": {
+    "j530": 5.0361593,
+    "j611": 5.0379143,
+    "cc530": 4.9790488,
+    "cc611": 4.8881118,
+    "cm5": 5.1316393
+   },
+   "plug_contact_max_A": 0.4408882309326012,
+   "cm5_max_positive_A": 0.8336085335413717,
+   "copper_W": 0.34197822056081606,
+   "switch_contact_W": 0.9198256674003636,
+   "kcl_A": 3.1326408134191297e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812164,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.211,
+   "loaded": 1,
+   "rail_A": 8.511,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.766144,
+    "j611": 4.7676397,
+    "cc530": 4.7090335,
+    "cc611": 4.6018322,
+    "cm5": 4.8616263
+   },
+   "contact_volts_hi": {
+    "j530": 5.036144,
+    "j611": 5.0376397,
+    "cc530": 4.9790335,
+    "cc611": 4.8718322,
+    "cm5": 5.1316263
+   },
+   "plug_contact_max_A": 0.4408913884789951,
+   "cm5_max_positive_A": 0.8336085717355468,
+   "copper_W": 0.3433911939935682,
+   "switch_contact_W": 0.9261724610845746,
+   "kcl_A": 3.13548298436217e-10
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 0,
+   "rail_A": 5.05,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.9554732,
+    "j611": 4.9540826,
+    "cc530": 4.9554725,
+    "cc611": 4.9541224,
+    "cm5": 4.8653049
+   },
+   "contact_volts_hi": {
+    "j530": 5.2254732,
+    "j611": 5.2240826,
+    "cc530": 5.2254725,
+    "cc611": 5.2241224,
+    "cm5": 5.1353049
+   },
+   "plug_contact_max_A": 0.0017785924420239338,
+   "cm5_max_positive_A": 0.8335979707457513,
+   "copper_W": 0.0971524821094834,
+   "switch_contact_W": 0.4193350452812164,
+   "kcl_A": 1.2278178473934531e-11
+  },
+  {
+   "mode": "pulse",
+   "flips": [
+    1,
+    1
+   ],
+   "CM5_A": 5.0,
+   "VCONN1_A": 0.25,
+   "loaded": 1,
+   "rail_A": 8.55,
+   "boost_output_A": 0,
+   "boost_input_A": 0.0,
+   "local_source_lo": 4.96,
+   "local_source_hi": 5.23,
+   "sense_correction": 0,
+   "contact_volts_lo": {
+    "j530": 4.76609,
+    "j611": 4.766666,
+    "cc530": 4.7089795,
+    "cc611": 4.5441138,
+    "cm5": 4.8615802
+   },
+   "contact_volts_hi": {
+    "j530": 5.03609,
+    "j611": 5.036666,
+    "cc530": 4.9789795,
+    "cc611": 4.8141138,
+    "cm5": 5.1315802
+   },
+   "plug_contact_max_A": 0.44284925057653424,
+   "cm5_max_positive_A": 0.8336087071512566,
+   "copper_W": 0.34872764454684224,
+   "switch_contact_W": 0.9512341131500014,
+   "kcl_A": 3.714717422553804e-10
+  }
+ ]
+}

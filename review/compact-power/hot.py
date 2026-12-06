@@ -21,7 +21,7 @@ for flips in itertools.product(range(2),repeat=2):
  rr=[];cc=[];vv=[]
  for a,b,r,_,_ in cov:rr.extend([a,b,a,b]);cc.extend([a,b,b,a]);vv.extend([1/r,1/r,-1/r,-1/r]);
  A=sp.block_diag((K,sp.csr_matrix((8,8))),format='csr')+sp.coo_matrix((vv,(rr,cc)),shape=(N+8,N+8)).tocsr();_,lab=sp.csgraph.connected_components(A,directed=False);keep=np.isin(lab,lab[fixed]);keep[fixed]=False;lu=spl.factorized(A[keep][:,keep].tocsc())
- for kind,rturn,cm,cc1,usb in itertools.product(['host','run','pulse'],[0],[2.95,5.0],[.20,.211,.25],[0,1]):
+ for kind,rturn,cm,cc1,usb in itertools.product(['host','run','pulse'],[0],[0.0,2.95,5.0],[.20,.211,.25],[0,1]):
   bI=np.zeros(N+8)
   def pair(a,b,i):bI[ids[a]]-=i;bI[ids[b]]+=i
   pair('CM+','CM-',cm); pair('U12.5','U12.3',.0007);pair('U12.2','U12.3',.0003);pair('U530.5','U530.21',.001);pair('U22.30','U22.31',.001)
@@ -32,6 +32,7 @@ for flips in itertools.product(range(2),repeat=2):
   else:fan=.047-(cc1-.2)*usb
   # For simultaneous 2x.25 +5A CM5 keep even the 47mA accessory, label 8.55A as stress.
   if cm==5:fan=.047
+  if cm==0:fan=0
   aux=(.001+(.097 if cm==2.95 else 0)+cc1*usb) if boost else 0;auxin=aux*5.50/(4.75*.85)
   if boost and cm==2.95:fan-=auxin-aux # only the extra stress ballast, never the 350mA cooler or any entitlements
   pair('J102.1','J102.3',fan);i5=cm+3*usb+(.25+cc1)*usb+.003+fan+(1+.055+.097 if cm==2.95 else 0)+auxin-aux

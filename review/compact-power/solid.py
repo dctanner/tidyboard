@@ -15,7 +15,7 @@ for r in sorted(changed):
 assert not allb;hits=[];count=0;mind=1e6;dm=1e6;samples=[]
 for a,b in itertools.combinations(sorted(boxes),2):
  if a not in changed and b not in changed:continue
- A,B=boxes[a],boxes[b];over=[min(A[1][i],B[1][i])-max(A[0][i],B[0][i])for i in range(3)];d=math.sqrt(sum(min(x,0)**2for x in over));mind=min(d,mind)
+ A,B=boxes[a],boxes[b];over=[min(A[1][i],B[1][i])-max(A[0][i],B[0][i])for i in range(3)];d=math.sqrt(sum(min(x,0)**2 for x in over));mind=min(d,mind)
  if 'MODULE1'in(a,b):dm=min(d,dm)
  if min(over)<=.00001:continue
  count+=1;v=0
