@@ -5,7 +5,7 @@ Gerber is independent of the connectivity labelling in this check. This is NOT S
 from pathlib import Path
 import json,math,sys,collections
 import pcbnew as k
-from shapely import Point, LineString, Polygon, union_all
+from shapely import Point, LineString, MultiPoint, Polygon, union_all
 from gerbonara import ExcellonFile
 ROOT=Path(__file__).resolve().parents[2];sys.path[:0]=[str(ROOT/'hardware/tidyboard/tools'),str(ROOT/'manufacturing/argo-process'),str(ROOT/'manufacturing/minsize/selected')]
 from fabstack import native,files,one,require,sha
@@ -26,7 +26,19 @@ def profile_check(b,cam):
         if e.GetLayer()!=k.Edge_Cuts:continue
         require(e.GetShape() in (k.SHAPE_T_SEGMENT,k.SHAPE_T_ARC),'explicit native line/arc perimeter required');typ='Arc' if e.GetShape()==k.SHAPE_T_ARC else 'Line';key=(typ,ends(xy(e.GetStart()),xy(e.GetEnd())));require(len(a[key])==1,('native/profile mismatch',key));m=a.pop(key)[0]
         if typ=='Arc':require(math.dist(m,xy(e.GetArcMid()))<.001,('profile sweep differs',key,m))
-    require(not a,'surplus profile stroke');x,y,X,Y=p.bounds;return p,outer,dict(bounds_mm=list(p.bounds),bbox_mm2=(X-x)*(Y-y),dielectric_mm2=p.area,cam_chordized_area_mm2=outer.area)
+    require(not a,'surplus profile stroke');adj=collections.defaultdict(list);xy_ext=[];arcs=[]
+    for i,(o,_) in enumerate(gs):
+        A=(o.x1,o.y1);C=(o.x2,o.y2);adj[A].append(i);adj[C].append(i);xy_ext.extend((A,C));integral=(A[0]*C[1]-A[1]*C[0])/2
+        if type(o).__name__=='Arc':
+            cx,cy=o.center;r=math.dist((cx,cy),A);sgn=-1 if o.clockwise else 1;ang=o.sweep_angle();t0=math.atan2(A[1]-cy,A[0]-cx);integral=(cx*(C[1]-A[1])-cy*(C[0]-A[0])+r*r*sgn*ang)/2
+            for t in (0,math.pi/2,math.pi,3*math.pi/2):
+                if (sgn*(t-t0))%(2*math.pi)<=ang+1e-10:xy_ext.append((cx+r*math.cos(t),cy+r*math.sin(t)))
+        arcs.append((A,C,integral))
+    require(all(len(z)==2 for z in adj.values()),'non-simple profile junction');todo=set(range(len(gs)));start=curr=arcs[0][0];area=0.
+    while todo:
+        i=next((i for i in adj[curr] if i in todo),None);require(i is not None,'disconnected outline');todo.remove(i);a,c,delta=arcs[i];area+=delta if curr==a else -delta;curr=c if curr==a else a
+    require(curr==start,'unclosed profile');xs,ys=zip(*xy_ext);bbox=(max(xs)-min(xs))*(max(ys)-min(ys));x,y,X,Y=p.bounds
+    return p,outer,dict(bounds_mm=list(p.bounds),bbox_mm2=max(bbox,(X-x)*(Y-y)),dielectric_mm2=p.area,exact_CAM_arc_integral_mm2=abs(area),cam_chordized_area_mm2=outer.area,perimeter_xy_mm=list(p.exterior.coords))
 
 def drill_check(b,cam,n,outer):
     # Check matching width and BOTH slot endpoints including rotation, independently of PTH registration by net.
@@ -98,6 +110,13 @@ def reg(board,cam):
     for v in vs:
         n=v.GetNetname()
         if n.startswith(('USB','CTX','CRX','HDMI0_','PCIE_')) and n.endswith(('_P','_N')):near_v.append([n,*xy(v.GetPosition()),min(math.dist(xy(v.GetPosition()),g) for g in gv)])
-    return dict(board_sha256=sha(board),stack=skin,outline=outline,drills=drills,layer_report=report,power_and_ground_film_mm2=netarea,adjacent_plane_projection_mm_total_GND_5V=coverage,through_transitions_nearest_ground_via_center_mm=near_v,films_sha256={p.name:sha(p) for p in sorted(cam.iterdir())},size_eligible_8L=outline['bbox_mm2']<=7125 and outline['dielectric_mm2']<=7120.967,notes='No product qualification. Native area is KiCad single explicit outline polygonization as on exact95. Frame registered; centres/midpoints checked. Pair-reference projections ignore finite field width, launch/stub effects and AC coupling.')
+    fs={f.GetReference():f for f in b.GetFootprints()};support={}
+    if all(n in fs for n in ('H1','H2','H3','H4','J201','HDMI1','J610','J611','J530')):
+        def loc(f):return tuple(v/1e6 for v in f.GetPosition())
+        posts={n:loc(fs[n]) for n in ('H1','H2','H3','H4')}; hull=MultiPoint(list(posts.values())).convex_hull
+        for n in posts:
+            q,=list(fs[n].Pads());require(q.GetAttribute()==k.PAD_ATTRIB_NPTH and tuple(q.GetDrillSize())==(3200000,3200000),'wrong support bore: '+n)
+        support=dict(posts_mm=posts,post_hull_mm2=hull.area,connector_centers_outside_hull_mm={n:hull.distance(Point(loc(fs[n]))) for n in ('J201','HDMI1','J610','J611','J530','J401','J800')},note='Distance proxy only; not a stiffness, attachment, enclosure or insertion-force test.')
+    return dict(board_sha256=sha(board),stack=skin,outline=outline,support=support,drills=drills,layer_report=report,power_and_ground_film_mm2=netarea,adjacent_plane_projection_mm_total_GND_5V=coverage,through_transitions_nearest_ground_via_center_mm=near_v,films_sha256={p.name:sha(p) for p in sorted(cam.iterdir())},size_eligible_8L=outline['bbox_mm2']<=7125 and max(outline['dielectric_mm2'],outline['exact_CAM_arc_integral_mm2'])<=7120.967,notes='No product qualification. Native area is KiCad single explicit outline polygonization as on exact95. Frame registered; centres/midpoints checked. Pair-reference projections ignore finite field width, launch/stub effects and AC coupling.')
 
 if __name__=='__main__':print(json.dumps(reg(*map(Path,sys.argv[1:3])),indent=2,allow_nan=False))

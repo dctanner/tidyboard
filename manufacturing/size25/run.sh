@@ -19,5 +19,10 @@ cadpy "$D/sample_contacts.py" --work "$W" --cache "$CACHE" --lib "$KICAD10_3DMOD
 pre=(); if [[ -n ${TB_KI:-} && $TB_KI != /usr ]]; then pre=(bwrap --bind / / --ro-bind "$TB_KI/lib/x86_64-linux-gnu/kicad/plugins/3d" /usr/lib/x86_64-linux-gnu/kicad/plugins/3d); fi
 "${pre[@]}" kicad-cli pcb export step --no-board-body -o "$W/native-all.step" "$W/assembled.kicad_pcb" > "$W/native-export.log" 2>&1
 cadpy "$D/verify_native.py" --step "$W/native-all.step" --work "$W"
+cadpy "$A/interference.py" "$W" > "$W/solid-fit.json"
+read -r x y X Y < <(python3 -c 'import json,sys;print(*json.load(open(sys.argv[1]))["outline"]["bounds_mm"])' "$W/fresh-fab/register.json")
+cadpy "$ROOT/manufacturing/assembly/installed.py" "$W/native-all.step" "$W/native-proof.json" "$W/fresh-fab/fit.json" "$x" "$y" "$X" "$Y" > "$W/installed.json"
+export PYTHONPATH="${PYTHONPATH:-}:${CAD_SITE:-$HOME/.cache/cad/base/064545004c6fa40f/lib/python3.14/site-packages}"
+python3 "$A/mechanical.py" "$B" "$W/fresh-fab/register.json" "$W/solid-fit.json" "$W/installed.json" > "$W/populated-panel.json"
 python3 "$D/render.py" --work "$W" --label "$LABEL"
 printf 'Private results: %s/images/images.json\n' "$W"

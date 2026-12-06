@@ -72,24 +72,28 @@ def main(cam,source,partitions=None):
     for p,ids in pin_islands.items():
         n=bypin[p]
         for i in ids:nets[n].add(root(i));tags[root(i)].add(n)
+    routed_isolation={}
     for l,groups in active_by_layer.items():
         # Pads/flashes alone are not eight-layer routing. At least one independently connected
         # functional route or plane on every layer; reject orphan or wrong-net labelled copper.
         assert groups,('blank/flash-only layer',l)
-        for n,ids in groups.items():assert all(tags.get(root(i))=={n} for i in ids),('routed copper not on its named island',l,n)
+        for n,ids in groups.items():
+            bad=[dict(area_mm2=island[i].area,bounds=island[i].bounds,physical_nets=sorted(tags.get(root(i),set()))) for i in ids if tags.get(root(i))!={n}]
+            if bad:routed_isolation[f'{l}:{n}']=bad
     if partitions is not None:
         import hashlib,json
         groups=collections.defaultdict(list)
         for p,ids in pin_islands.items():
             for i in {root(i) for i in ids}:groups[i].append(list(p))
         records=sorted([dict(pins=sorted(p),labels=sorted(tags[i])) for i,p in groups.items()],key=lambda r:r['pins'])
-        partitions.write_text(json.dumps(dict(components=records,film_sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(cam.iterdir()) if f.is_file()}),indent=1)+'\n')
+        partitions.write_text(json.dumps(dict(components=records,padless_or_mislabelled_routes=routed_isolation,film_sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(cam.iterdir()) if f.is_file()}),indent=1)+'\n')
     opens={n:sorted(v) for n,v in nets.items() if len(v)!=1};shorts={i:sorted(v) for i,v in tags.items() if len(v)!=1}
     print(f'{len(drilled[0])} plated and {len(drilled[1])} nonplated hits/slots; {len(nets)} distinct named nets. Geometric opens: {opens}; geometric shorts: {shorts}')
     assert not opens and not shorts,'Plotted artwork connectivity screen failed'
     orphans={root(i) for i in range(len(island))}-set(tags)
     # Some mechanically drilled, unnumbered battery connector pegs have isolated plated pads by design.
     # Report all; never group an unlabelled island as ground or bridge it to a named net.
+    assert not routed_isolation,('routed copper not on its named island',routed_isolation)
     print(f'CAM PASS: {len(films)} Gerber images, {len(drilled[0])} plated / {len(drilled[1])} nonplated drill hits/slots. {len(bypin)} numbered pin identities, {len(nets)} distinct nets. Zero geometric open or short on named nets. Unlabelled islands: {len(orphans)}.')
     for i in sorted(orphans):print('  unlabelled area representative bounds (mm):',tuple(round(v,3) for v in island[i].bounds))
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None)
