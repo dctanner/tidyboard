@@ -9,9 +9,11 @@ Use **JLC08161H-3313**, not generic 8-layer, “No requirement”, another 3313 
 | Gap | dielectric material | pressed mm | nominal model Dk |
 |---|---|---:|---:|
 | L1–2 and L7–8 | 3313×1 prepreg | .09940 | 4.10 |
-| L2–3 and L6–7 | FR-4 core | .10000 | 4.60 assumption |
+| L2–3 and L6–7 | FR-4 core | .10000 | 4.60 |
 | L3–4 and L5–6 | 2116×1 + 2116×1 + 2116×1 | .11640+.12400+.11640 = .35680 | 4.16 |
-| L4–5 | FR-4 core | .30000 | 4.60 assumption |
+| L4–5 | FR-4 core | .30000 | 4.60 |
+
+**Dk provenance:** [JLC’s official impedance page](https://jlcpcb.com/impedance), *Controlled Impedance PCB Parameters and Stackup*, §1 gives 3313=4.1 and 2116=4.16; §3 explicitly lists “Core dielectric constant” **4.6**. These are supplier-published nominal design-model values, not lot measurements. [Single, parsed writer handoff with individual plies, Dk and both raw hashes](JLC08161H-3313-parsed.json). Offline rebuild: `python3 manufacturing/size25/stack_record.py RAW_8_LAYER_CATALOGUE.json SAVED_IMPEDANCE_PAGE.html`.
 
 Sum Cu + dielectric 1.5736 mm; cured mask and finished-board tolerances distinct. Do not change core to force the sum to 1.600 or assert measured Dk/loss. KiCad tag `(property "FabStack" "JLC08161H-3313")` **or** include supplier name in an actual matching stack material (not just free text); expected PP layer material `3313`/`2116`, core `FR4`, `dielectric_constraints yes`, 1.6 nominal carrier, exact table weights and physical sequence. KiCad's gbrjob must also contain measured stack *declarations*, all 8 films and through drill spans. Preserve F/B mask/legend/paste stack entries so it actually exports thicknesses. [Comparable named six row](JLC06161H-3313.json): .0994/.550/.1088/.550/.0994; Cu .035/.0152/.0152/.0152/.0152/.035. Use same surface finish and green mask for commercial comparisons (propose ENIG; reference native `copper_finish None` means unspecified, **not confirmed ENIG**).
 
