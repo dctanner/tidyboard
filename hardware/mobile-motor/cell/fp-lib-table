@@ -1,0 +1,1 @@
+(fp_lib_table(version 7)(lib(name "Motor")(type "KiCad")(uri "${KIPRJMOD}/../Motor.pretty")(options "")(descr "")))

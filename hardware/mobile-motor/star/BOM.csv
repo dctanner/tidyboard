@@ -1,0 +1,16 @@
+ref,role,MPN,footprint
+J970,TRUNK - keyed 4p,B4B-XH-A(LF)(SN),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J971,YAW,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F971,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J972,SHOULDER,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F972,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J973,ELBOW,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F973,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J974,WRIST,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F974,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J975,GRIP,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F975,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J976,LEFT_W,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F976,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J977,RIGHT_W,B3B-XH-A(LF)(SN),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+F977,2A MINI 0297002.WXNV,Keystone 3568 + Littelfuse 0297002.WXNV,Fuse:Fuseholder_Blade_Mini_Keystone_3568

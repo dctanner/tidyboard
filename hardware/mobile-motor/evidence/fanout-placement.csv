@@ -1,0 +1,16 @@
+ref,x_mm,y_mm,angle_deg,side,fp
+F971,9.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F972,20.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F973,31.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F974,42.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F975,53.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F976,64.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+F977,75.5,19.0,-90.0,F,Fuse:Fuseholder_Blade_Mini_Keystone_3568
+J970,7.0,10.0,0.0,F,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J971,7.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J972,18.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J973,29.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J974,40.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J975,51.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J976,62.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical
+J977,73.0,36.5,0.0,F,Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical

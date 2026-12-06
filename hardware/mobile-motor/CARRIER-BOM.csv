@@ -1,0 +1,9 @@
+ref,fit,manufacturer,MPN,native footprint,role
+R918,replace,Yageo,RT0603BRD07750RL,Resistor_SMD:R_0603_1608Metric,750 ohm 0.1% <=25 ppm/K use TI tabulated test point
+C908,replace,KEMET,C1206C102J5GACTU,Capacitor_SMD:C_1206_3216Metric,1 nF C0G 5% 50V; breaker blanking NOT service interval
+U905,retain,Texas Instruments,TPS259474LRPWR,GuardParts:RPW0010A,reverse-blocking latching circuit breaker
+R510,retain,Bourns,CRF1206-FZ-R015ELF,Resistor_SMD:R_1206_3216Metric,15 mOhm 1% 1W Kelvin slow CC
+U510,retain,Texas Instruments,TPS552892RYQR,OutputParts:RYQ0021A,nonisolated regulated 12V four-switch converter
+L510,retain,Coilcraft,XAL7070-472MEC,Inductor_SMD:L_Coilcraft_XAL7070-XXX,4.7uH 20% existing ME component
+R921,retain,Vishay,CRCW2512330RFKEG,Resistor_SMD:R_2512_6332Metric,permanent motor-side 330 ohm bleed
+C911,retain,Panasonic,EEUFR1E102,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,1000uF - qualification 720uF..1.2mF ESR<=80mohm
