@@ -5,3 +5,5 @@ Open `tidyboard.kicad_pro` here. Native PCB at `e87ac1a`: `fc8a07c546285d876cad1
 **K301 remains Omron G2RL-1-E-DC12, with the 82 Ω R301 and bidirectional D301.** No compact relay or MOSFET selection is fitted. [Transfer-path decision and checks](../../review/k301-selection/README.md); rejected native experiments under `review/` are not overlays for this project.
 
 The earlier board `bdc0f75f`, its move log, BOM, films, renders and underside-fuse service analysis are historical, not manufacturing data for this project. Other feed/timing/support ledgers describe inherited unchanged geometry; none is the active electrical acceptance report.
+
+**Active load specification:** [robot operating estimate, shared rail limits, firmware interlock and hardware decisions](ROBOT-POWER.md) · [measurement and negative-test gates](ROBOT-QUALIFICATION.md) · [offline reference budget and tests](load_profile/). The one-load 12 V design target does not qualify a five-joint arm plus two wheels; retain both hosts, pack protections and charge-only isolation. No downrating or alternate K301 implementation here.

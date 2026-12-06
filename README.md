@@ -18,6 +18,10 @@ A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a
 
 **[Historical independent Astra 6.2 extra-high review of the input integrated ECO](review/ASTRA-ECO-XHIGH.md): pass for engineering review; hold fabrication, purchasing, assembly and powered operation.** Both host VBUS paths calculate above 4.75 V at 1.5 A simultaneously in the specified hot DC model (J530: 4.768 V; J611: 4.755 V). Loaded VCONN falls below target, converter transient limits are unverified, and the matched CM5 sockets lack grouped-current qualification. The conditional pack budget requires ≥9.70 V at both converters and ≥85% conversion efficiency. No live battery or actuator is approved. The [earlier review](review/ASTRA-6.2-XHIGH.md) applies to the superseded CAD.
 
+## Mobile robot power policy (active size25-six)
+
+[Operating allocation and device-by-device gates](hardware/size25-six/ROBOT-POWER.md) · [signed-current qualification protocol](hardware/size25-six/ROBOT-QUALIFICATION.md). J800 is a **shared 2 A continuous / 3 A for ≤1 s per ≥10 s** single-load design target, not a whole-chassis output. Keep the separate 9/11 A pack path and both 1.5 A hosts. No mobile or powered release from typical duty or alternating commands.
+
 ## Working on the design
 
 Use the [Seeed Studio KiCad MCP server](https://github.com/Seeed-Studio/kicad-mcp-server) for design inspection, edits it supports, and rule checks. The upstream Argo v2 board is **KiCad 10**, not KiCad 9. The tested environment uses KiCad CLI and `pcbnew` **10.0.8** and Seeed server revision `0b445be8668c00b0d71315e74fa2f180bca686c2`.
