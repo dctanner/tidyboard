@@ -4,7 +4,7 @@ Use the mounted-side courtyard in addition to silk, exposed lands and routed edg
 import sys,json,math,hashlib
 from pathlib import Path
 import pcbnew as k, shapely as s
-from shapely.affinity import translate
+from shapely.affinity import translate,rotate
 B=Path(sys.argv[1]);report=json.load(open(sys.argv[2]));b=k.LoadBoard(str(B));uid=lambda o:o.m_Uuid.AsString();xy=lambda p:tuple(x/1e6 for x in p)
 def polys(p):
  for j in range(p.OutlineCount()):
@@ -25,9 +25,10 @@ for lay,court,cu,mask in [(k.F_SilkS,k.F_CrtYd,k.F_Cu,k.F_Mask),(k.B_SilkS,k.B_C
   t=texts[u]
   if t.GetLayer()!=lay:continue
   obs=s.STRtree(obstacles);g=geo(t,lay);orig=xy(t.GetPosition());ans=None
-  for dx,dy in sorted([(ix*.25,iy*.25)for ix in range(-52,53) for iy in range(-52,53)],key=lambda p:p[0]**2+p[1]**2):
-   h=translate(g,dx,dy)
+  gs={0:g,90:rotate(g,-90,origin=orig)}
+  for dx,dy,ang in sorted([(ix*.50,iy*.50,a)for ix in range(-64,65) for iy in range(-64,65) for a in gs],key=lambda p:p[0]**2+p[1]**2+(4 if p[2] else 0)):
+   h=translate(gs[ang],dx,dy)
    if outline.covers(h) and not len(obs.query(h,predicate='dwithin',distance=.155)):
-    ans=(dx,dy);break
-  assert ans,('no legal site',t.GetText());dx,dy=ans;t.Move(k.VECTOR2I(round(dx*1e6),round(dy*1e6)));moves.append([t.GetText(),orig,[dx,dy]]);obstacles.append(h)
+    ans=(dx,dy,ang);break
+  assert ans,('no legal site',t.GetText());dx,dy,ang=ans;t.Rotate(t.GetPosition(),k.EDA_ANGLE(ang,k.DEGREES_T));t.Move(k.VECTOR2I(round(dx*1e6),round(dy*1e6)));moves.append([t.GetText(),orig,[dx,dy],ang]);obstacles.append(h)
 k.SaveBoard(str(B),b);print(json.dumps(moves));(B.parent/'legend-shifts.json').write_text(json.dumps(moves,indent=2)+'\n')
