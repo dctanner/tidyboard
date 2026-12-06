@@ -6,7 +6,7 @@
 |---|---|
 | Both complete fitted faces | `top-angle.png`, `bottom-angle.png`, `top-orthographic.png`, `bottom-orthographic.png` |
 | CM5R5 on bottom | `module-installed.png`, `module-lifted.png` (diagnostic +24 mm only) |
-| Service / hosts / video | `host-detail-J610.png` (service), `host-detail-J611.png`, `detail-J530.png`, `detail-HDMI1.png` |
+| Service / hosts / video | `service-detail-J610.png` (corrected service caption; run `python3 review/exact95/service_view.py "$W/images"` and check [digest](service-caption.sha256); `host-detail-J610.png` is the originally reviewed image), `host-detail-J611.png`, `detail-J530.png`, `detail-HDMI1.png` |
 | Pack, charger, servo | `power-detail.png`, `j401-detail.png`, `j800-detail.png` |
 
 All 248 fitted occurrences (172 top / 76 bottom, including MODULE1), 1,057/1,057 geometric pad/hole witnesses, 35 role/polarity witnesses, independent native STEP import. 218 KiCad library, 21 catalog, eight drawing-based and one official manufacturer CM5; **not 248 manufacturer models**. Both CM5 socket registrations within 0.013 mm; R5 at 4 mm nominal mate. Only intended socket/module intersections exceeded threshold ([results](interference.json)); never infer contact wipe or insertion force from that. The full views show the CM5 on one face and service/power fittings on the other. Nothing tests the real chassis, heatsink, fuse service or screw torques; an open J101 latch and J401/C102 grip remain critical.
