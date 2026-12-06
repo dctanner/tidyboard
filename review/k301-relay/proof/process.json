@@ -1,0 +1,21 @@
+{
+  "board_sha256": "53d6a03e4efee7a93f5da9067c3271925eff8fcc24d1da25c8d7d4e25617035d",
+  "registered_drills": 793,
+  "unique_in_land_by_kind": {
+    "via": 236,
+    "PTH": 6
+  },
+  "mismatches": [],
+  "stencil": {
+    "gtp": {
+      "count": 552,
+      "minimum_ratio": 0.9729310645150137,
+      "below_0p66": 0
+    },
+    "gbp": {
+      "count": 447,
+      "minimum_ratio": 0.8695844135797799,
+      "below_0p66": 0
+    }
+  }
+}

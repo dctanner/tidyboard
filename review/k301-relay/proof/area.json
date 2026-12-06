@@ -1,0 +1,46 @@
+{
+  "before_by_ref_mm2": {
+    "K301": 380.4771000000002,
+    "R301": 20.002500000000108,
+    "D301": 24.395100000000095
+  },
+  "after_by_ref_mm2": {
+    "K301": 173.72609999999995,
+    "R301": 20.002500000000108,
+    "D301": 24.395100000000095
+  },
+  "before_union_mm2": 424.87470000000036,
+  "after_union_mm2": 218.12370000000016,
+  "net_site_reduction_mm2": 206.7510000000002,
+  "old_only_mm2": 314.2175000000001,
+  "new_only_mm2": 107.46649999999991,
+  "outline_mm2": 9045.41271430582,
+  "outline_delta_mm2": 0.0,
+  "clearance_mm": 0.25,
+  "old_only_top_with_actual_fill_clear_mm2": 13.30549813244282,
+  "old_only_top_rect": {
+    "area_mm2": 5.6875,
+    "bounds_mm": [
+      157.25,
+      168.5,
+      160.5,
+      170.25
+    ]
+  },
+  "old_only_all_explicit_tracks_pads_vias_mm2_remaining": 85.67008077776318,
+  "all_explicit_rect": {
+    "area_mm2": 10.625,
+    "bounds_mm": [
+      161.0,
+      186.5,
+      165.25,
+      189.0
+    ]
+  },
+  "old_only_all_six_layers_including_fills_mm2_remaining": 0.0,
+  "all_incl_fill_rect": {
+    "area_mm2": 0,
+    "bounds_mm": null
+  },
+  "interpretation": "Top-only is no-drill geometric screen; heat spread, service, undersides and mating excluded; all-six with existing fills and .25 mm halo is board-preserving through-clear pocket. Not board shrink."
+}

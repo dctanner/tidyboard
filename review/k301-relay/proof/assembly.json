@@ -1,0 +1,41 @@
+{
+  "native_step_sha256": "023a83eafc748b8f775f94c58f9d85f9b63cb5afde2c8b8ccf39137b4524b903",
+  "native_count": 247,
+  "unchanged_boxes": 246,
+  "max_unchanged_corner_component_error_mm": 0.0,
+  "relay_solid_count": 1,
+  "relay_label": "TE_1393280-6",
+  "relay_bbox_xyz_y_up_mm": [
+    [
+      160.89999999999966,
+      -173.59000000000015,
+      -1.2466
+    ],
+    [
+      172.90000000000012,
+      -160.5899999999998,
+      11.453400000000117
+    ]
+  ],
+  "intersecting_K301_candidate_AABBs": [],
+  "overlap_volumes_mm3": [],
+  "reference_unchanged_nominal_mating_overlaps": [
+    {
+      "refs": [
+        "CN1",
+        "MODULE1"
+      ],
+      "common_mm3": 2.47587,
+      "mating_interfaces": true
+    },
+    {
+      "refs": [
+        "CN2",
+        "MODULE1"
+      ],
+      "common_mm3": 2.473338,
+      "mating_interfaces": true
+    }
+  ],
+  "notes": "No case, tolerance, service, lead-trim, enclosure, harness or thermal approval."
+}

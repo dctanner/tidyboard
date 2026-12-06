@@ -1,0 +1,18 @@
+{
+  "board": "53d6a03e4efee7a93f5da9067c3271925eff8fcc24d1da25c8d7d4e25617035d",
+  "active_frozen": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "saved_refill_clear": true,
+  "rules_exclusions_unchanged": true,
+  "ERC_inherited_warning_identities": 41,
+  "physical_native_XML_X2_pin_IDs": 1054,
+  "named_islands": 321,
+  "drill": {
+    "PTH": 781,
+    "NPTH": 12
+  },
+  "process_exceptions": 0,
+  "fitted_step": "023a83eafc748b8f775f94c58f9d85f9b63cb5afde2c8b8ccf39137b4524b903",
+  "fitted_occurrences": 247,
+  "inspection_only": true,
+  "release": false
+}

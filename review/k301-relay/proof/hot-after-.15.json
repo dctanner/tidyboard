@@ -1,0 +1,75 @@
+{
+ "board": "53d6a03e4efee7a93f5da9067c3271925eff8fcc24d1da25c8d7d4e25617035d",
+ "mesh_triangle_area_mm2": 0.15,
+ "barrel_mm": ".018",
+ "copper_C": 80,
+ "foil_factor": 0.9,
+ "legs": [
+  {
+   "net": "/battery/HARNESS_FUSED_POS",
+   "ends": [
+    "J201.2",
+    "K301.4"
+   ],
+   "unit_residual_A": 7.673861546209082e-13,
+   "nodes": 4212,
+   "hot_mOhm": 0.9962686924648273,
+   "stress": [
+    {
+     "current_A": 9.0,
+     "drop_mV": 8.966418232183445,
+     "sheet_W": 0.08069776408965101
+    },
+    {
+     "current_A": 11.0,
+     "drop_mV": 10.9589556171131,
+     "sheet_W": 0.12054851178824409
+    },
+    {
+     "current_A": -2.4,
+     "drop_mV": -2.3910448619155855,
+     "sheet_W": 0.005738507668597405
+    }
+   ]
+  },
+  {
+   "net": "/battery/RUN",
+   "ends": [
+    "K301.3",
+    "Q301.3"
+   ],
+   "unit_residual_A": 9.890754881780595e-12,
+   "nodes": 1305,
+   "hot_mOhm": 8.490180228990805,
+   "stress": [
+    {
+     "current_A": 9.0,
+     "drop_mV": 76.41162206091725,
+     "sheet_W": 0.6877045985482553
+    },
+    {
+     "current_A": 11.0,
+     "drop_mV": 93.39198251889886,
+     "sheet_W": 1.0273118077078875
+    }
+   ]
+  },
+  {
+   "net": "/battery/CHARGE_BAT",
+   "ends": [
+    "R116.2",
+    "K301.5"
+   ],
+   "unit_residual_A": 3.637978807091713e-11,
+   "nodes": 2768,
+   "hot_mOhm": 50.62957318872262,
+   "stress": [
+    {
+     "current_A": 2.4,
+     "drop_mV": 121.51097565293428,
+     "sheet_W": 0.29162634156704226
+    }
+   ]
+  }
+ ]
+}
