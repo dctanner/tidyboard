@@ -1,0 +1,12 @@
+id,section,refs,top_mm2,bottom_mm2,gross_face_mm2,pct_of_two_board_faces,exclusive_face_mm2
+A,CM5 and module sockets,3,0.0,2200.0,2200.0,12.16,1961.57
+C,"Pack entry, cell BMS and taps",30,777.01,119.22,896.24,4.95,896.24
+B,3S charger and adapter input,44,513.97,14.64,528.61,2.92,528.61
+K,"Expansion, video, sensors and local I/O",26,304.33,208.32,512.65,2.83,304.33
+D,Run/charge transfer and reverse block,8,502.07,0.0,502.07,2.78,502.07
+H,"ARM, undervoltage and shutdown",34,0.0,481.33,481.33,2.66,481.33
+G,"Servo cutoff, energy absorption and data",31,149.6,300.05,449.65,2.49,449.65
+I,Two powered USB hosts and controls,30,384.19,30.11,414.3,2.29,384.19
+F,12 V servo buck-boost,34,355.59,0.0,355.59,1.97,355.59
+E,5 V converter and branch fuse,5,0.0,186.86,186.86,1.03,186.86
+J,USB flashing/service port,3,85.0,8.32,93.32,0.52,93.32

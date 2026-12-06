@@ -1,0 +1,249 @@
+ref,section,sheet,side,value,courtyard_mm2,model_box_mm2,site_mm2
+MODULE1,A,/CM5 Connector/,bottom,Compute Module 5,0.0,2200.0,2200.0
+K301,D,/battery/,top,G2RL-1-E DC12,380.4771,368.59,380.4771
+J201,C,/battery/,top,AMASS XT60PW-M,311.5785,280.55,311.5785
+F201,C,/battery/,bottom,15 A MINI 0297015,119.2227,107.68,119.2227
+C911,G,/guard/,bottom,1000u 25V LOW ESR,86.3984,100.07,102.118
+CN1,A,/CM5 Connector/,bottom,10164227-1004A1RLF,98.9655,76.84,98.9655
+CN2,A,/CM5 Connector/,bottom,10164227-1004A1RLF,98.9655,76.84,98.9655
+U500,E,/rail5/,bottom,OKR-T/10-W12-C,96.2245,73.164,97.5245
+J104,K,/IO/,bottom,TF-123-ARP9H15,94.4213,78.75,94.4213
+J202,C,/battery/,top,B4B-XH-A / cell taps,90.2486,71.3,90.2486
+J530,I,/usb-argo/,top,USB4105-GF-A,89.6109,69.5532,89.6109
+C510,F,/servo12/,top,68u 50V EEHZA1H680P,81.0313,78.85,85.6152
+J610,J,/usb-argo/service/,top,TYPEC-304J-BCP16,85.0036,70.1795,85.0036
+J401,B,/battery/,top,B2P-VH / 15 V DC,83.9865,68.904,83.9865
+J101,K,/PCIe/,bottom,HC-FPC-05-20-16RLTAG,83.9848,68.322,83.9848
+J611,I,/usb-argo/usb31/,top,USB4081-03-A,78.7244,63.9968,78.7244
+Q900,H,/guard/,bottom,DMP3007LK3-13,77.5191,64.35,77.5191
+L510,F,/servo12/,top,4.7uH XAL7070-472MEB,69.5331,61.6,69.5331
+D902,G,/guard/,bottom,SS34,65.4951,47.2,65.4951
+J800,G,/servo/,top,5267-03A,63.7539,48.5199,63.7539
+HDMI1,K,/IO/,top,HDMI-101W,63.6324,48.7501,63.6324
+U900,H,/guard/,bottom,UA78M05CDCYR,63.2001,45.5,63.2001
+U201,C,/battery/,top,BQ7791501PWR,63.0781,49.92,63.0781
+J203,C,/battery/,top,B4B-PH-K / dual 103AT,59.7861,45.045,59.7861
+SW900,H,/guard/,bottom,ARM / B3F-1000,58.1361,46.0445,58.1361
+C526,F,/servo12/,top,100u 35V EEHZK1V101XP,53.7593,51.48,57.7752
+J103,K,/IO/,top,SM04B-GHS-TB(LF)(SN),54.193,40.8408,55.2962
+Q101,B,/battery/,top,CSD18535KCS,51.2961,45.6638,51.2961
+Q202,C,/battery/,top,CSD18535KCS,51.2961,45.6638,51.2961
+Q102,B,/battery/,top,CSD18535KCS,51.2961,45.6638,51.2961
+Q201,C,/battery/,top,CSD18535KCS,51.2961,45.6638,51.2961
+Q301,D,/battery/,top,CSD18535KCS,51.2961,45.6638,51.2961
+C500,E,/rail5/,bottom,22u 50V X7R,43.5271,28.5,43.5271
+C905,H,/guard/,bottom,47u 25V X7R,43.5271,28.5,43.5271
+C53,I,/usb-argo/usb31/,top,220u 10V 10TPB220ML,42.1999,31.476,42.1999
+C530,I,/usb-argo/,top,220u 10V 10TPB220ML,42.1999,31.476,42.1999
+J102,K,/IO/,top,SM04B-SRSS-TB(LF)(SN),41.8519,29.7,41.8519
+U902,H,/guard/,bottom,TLV1704AIPWR,40.2581,32.0,40.5752
+U903,H,/guard/,bottom,SN74HC74PWR,40.2581,32.0,40.5752
+L101,B,/battery/,top,IHLP2020CZER3R3M01,37.3471,28.4382,37.3471
+J105,K,/IO/,top,HDGC0802WV-S-10P,34.1121,18.9348,34.1121
+U101,B,/battery/,top,BQ24133RGYR,32.0625,19.25,32.0625
+SW3,K,/CM5 Connector/,top,TS35CA 250gf 031,20.8071,22.695,29.5514
+R201,C,/battery/,top,2 mΩ / 1% / 2 W,29.4525,20.16,29.4525
+R921,G,/guard/,bottom,330R 1W,29.4525,20.16,29.4525
+F500,E,/rail5/,bottom,10A fast 0451010.MRL,26.9005,16.47,26.9005
+D101,B,/battery/,top,SS14,24.3951,13.5,24.3951
+D301,D,/battery/,top,SMAJ15CA bidirectional,24.3951,13.77,24.3951
+D901,G,/guard/,bottom,SMAJ13A,24.3951,13.5,24.3951
+U510,F,/servo12/,top,TPS552892RYQR,23.9001,15.0,23.9001
+R101,B,/battery/,top,2 Ω pulse,20.0025,12.5,20.0025
+R301,D,/battery/,top,82 Ω / 0.5 W,20.0025,12.5,20.0025
+U22,I,/usb-argo/usb31/,bottom,HD3SS3220RNHR,18.316,11.264,18.316
+U530,I,/usb-argo/,top,TPS25810RVCR,17.8221,12.1404,17.8221
+U7,K,/IO/,bottom,RT9742GGJ5,14.5015,12.7513,16.1289
+U12,I,/usb-argo/usb31/,top,TPS22950CDDCR,14.8903,8.12,14.8903
+C107,B,/battery/,top,22 µF / 35 V,14.6421,8.0,14.6421
+C116,B,/battery/,top,10 µF / 50 V,14.6421,8.0,14.6421
+C603,I,/usb-argo/,top,100u 10V,14.6421,8.0,14.6421
+C115,B,/battery/,top,10 µF / 50 V,14.6421,8.0,14.6421
+C117,B,/battery/,bottom,22 µF / 35 V,14.6421,8.0,14.6421
+C501,E,/rail5/,bottom,22u 16V X7R,14.6421,8.0,14.6421
+U11,K,/IO/,top,RT9742GGJ5,14.5016,8.12,14.5016
+D530,I,/usb-argo/,top,USBLC6-2SC6,13.0651,8.12,13.0651
+U301,D,/battery/,top,LM74700QDBVRQ1,13.0651,8.12,13.0651
+U800,G,/servo/,top,SN74LVC1G07DBVR,12.2751,8.12,12.5556
+U801,G,/servo/,top,SN74LVC1G17DBVR,12.2751,8.12,12.5556
+U23,K,/IO/,top,LSM6DSV16XTR,10.9661,7.5,10.9661
+D900,H,/guard/,bottom,1N4148W-7-F,10.7401,6.08,10.7401
+C531,I,/usb-argo/,top,10u 16V X7R,10.5111,5.12,10.5111
+C525,F,/servo12/,top,10u 50V X7R,10.5111,5.12,10.5111
+C524,F,/servo12/,top,10u 50V X7R,10.5111,5.12,10.5111
+C512,F,/servo12/,top,10u 50V X7R,10.5111,5.12,10.5111
+C523,F,/servo12/,top,10u 50V X7R,10.5111,5.12,10.5111
+C511,F,/servo12/,top,10u 50V X7R,10.5111,5.12,10.5111
+C101,B,/battery/,top,2.2 µF / 50 V,10.5111,5.12,10.5111
+C908,G,/guard/,bottom,3.3u 25V X7R,10.5111,5.12,10.5111
+Q602,I,/usb-argo/,top,2N7002,9.4568,7.5,10.4189
+U802,G,/servo/,top,TLV76033DBZR,9.4568,7.5,10.4189
+Q601,I,/usb-argo/,top,2N7002,9.4568,7.5,10.4189
+U904,H,/guard/,bottom,TLV803EA43DBZR,9.4568,7.5,10.4189
+Q903,G,/guard/,bottom,2N7002-7-F,9.4568,7.5,10.4189
+U901,H,/guard/,bottom,LM4040AIM3-2.5/NOPB,9.4568,7.5,10.4189
+Q904,G,/guard/,bottom,2N7002-7-F,9.4568,7.5,10.4189
+Q902,H,/guard/,bottom,2N7002-7-F,9.4568,7.5,10.4189
+Q901,H,/guard/,bottom,2N7002-7-F,9.4568,7.5,10.4189
+R106,B,/battery/,top,10 Ω pulse,10.2375,5.12,10.2375
+R510,F,/servo12/,top,15m 1% 1W,10.2375,5.12,10.2375
+R211,C,/battery/,top,33 Ω / 0.25 W,10.2375,5.12,10.2375
+R105,B,/battery/,top,20 mΩ / 1%,10.2375,5.12,10.2375
+R530,I,/usb-argo/,top,0.10R 0.25W,10.2375,5.12,10.2375
+R214,C,/battery/,top,33 Ω / 0.25 W,10.2375,5.12,10.2375
+R213,C,/battery/,top,33 Ω / 0.25 W,10.2375,5.12,10.2375
+R116,B,/battery/,top,10 mΩ / 1%,10.2375,5.12,10.2375
+R212,C,/battery/,top,33 Ω / 0.25 W,10.2375,5.12,10.2375
+SW2,K,/CM5 Connector/,top,TS-1928-B,9.5543,5.85,9.5543
+U16,K,/CM5 Connector/,top,74LVC1G07SE-7,8.8029,4.2,8.8029
+U905,G,/guard/,bottom,TPS259474LRPWR,8.3521,4.02,8.3521
+C30,K,/IO/,bottom,10uF,7.293,5.2813,8.2452
+U24,K,/IO/,top,LIS3MDLTR,7.5076,4.0,7.5076
+C52,I,/usb-argo/usb31/,top,10uF,7.293,2.5,7.293
+C51,I,/usb-argo/usb31/,top,10uF,7.293,2.5,7.293
+C201,C,/battery/,top,1 µF / 35 V,6.6105,2.5,6.6105
+C802,G,/servo/,top,1u 50V X7R,6.6105,2.5,6.6105
+C106,B,/battery/,top,1 µF / 35 V,6.6105,2.5,6.6105
+C900,H,/guard/,bottom,470n 50V,6.6105,2.5,6.6105
+C909,G,/guard/,bottom,1u 50V,6.6105,2.5,6.6105
+C910,G,/guard/,bottom,1u 50V,6.6105,2.5,6.6105
+C902,H,/guard/,bottom,1u 25V,6.6105,2.5,6.6105
+C901,H,/guard/,bottom,1u 50V,6.6105,2.5,6.6105
+D102,B,/battery/,top,GREEN / charge,6.3315,2.5,6.3315
+D800,G,/servo/,top,BAT54WS-7-F,6.0291,3.125,6.0291
+R12,K,/IO/,bottom,12kΩ,4.1584,2.88,4.663
+LED1,K,/CM5 Connector/,top,YLED0603R,4.6041,1.2848,4.6041
+U14,K,/CM5 Connector/,top,YLED0603G,4.6041,1.2848,4.6041
+R804,G,/servo/,top,100k,4.2775,1.28,4.2775
+C516,F,/servo12/,top,100n 50V,4.2775,1.28,4.2775
+R118,B,/battery/,top,0 Ω Kelvin,4.2775,1.28,4.2775
+R117,B,/battery/,top,0 Ω Kelvin,4.2775,1.28,4.2775
+C110,B,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+C513,F,/servo12/,top,1u 50V,4.2775,1.28,4.2775
+R215,C,/battery/,top,100 Ω,4.2775,1.28,4.2775
+C518,F,/servo12/,top,4.7u 16V,4.2775,1.28,4.2775
+R800,G,/servo/,top,47k,4.2775,1.28,4.2775
+R114,B,/battery/,top,133 k,4.2775,1.28,4.2775
+R207,C,/battery/,top,100 k,4.2775,1.28,4.2775
+C522,F,/servo12/,top,1u 50V,4.2775,1.28,4.2775
+R206,C,/battery/,top,470 k,4.2775,1.28,4.2775
+C108,B,/battery/,top,100 nF / 50 V,4.2775,1.28,4.2775
+C206,C,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+R801,G,/servo/,top,10R,4.2775,1.28,4.2775
+C803,G,/servo/,top,1u 16V X7R,4.2775,1.28,4.2775
+C517,F,/servo12/,top,100n 50V,4.2775,1.28,4.2775
+C112,B,/battery/,top,100 nF / 16 V,4.2775,1.28,4.2775
+R802,G,/servo/,top,1k,4.2775,1.28,4.2775
+R203,C,/battery/,top,1.00 M,4.2775,1.28,4.2775
+R216,C,/battery/,top,100 Ω,4.2775,1.28,4.2775
+C205,C,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+R112,B,/battery/,top,32.4 k,4.2775,1.28,4.2775
+C105,B,/battery/,top,100 nF / 50 V,4.2775,1.28,4.2775
+R209,C,/battery/,top,10.0 k,4.2775,1.28,4.2775
+C302,D,/battery/,top,100 nF / 25 V,4.2775,1.28,4.2775
+C113,B,/battery/,top,100 nF / 25 V,4.2775,1.28,4.2775
+R108,B,/battery/,top,100 k,4.2775,1.28,4.2775
+R204,C,/battery/,top,1.00 k,4.2775,1.28,4.2775
+R119,B,/battery/,top,0 Ω Kelvin,4.2775,1.28,4.2775
+C109,B,/battery/,top,47 nF / 25 V,4.2775,1.28,4.2775
+C303,D,/battery/,top,220 nF / 50 V,4.2775,1.28,4.2775
+R210,C,/battery/,top,1.00 k,4.2775,1.28,4.2775
+R202,C,/battery/,top,4.53 k,4.2775,1.28,4.2775
+C301,D,/battery/,top,220 nF / 25 V,4.2775,1.28,4.2775
+R208,C,/battery/,top,10.0 k,4.2775,1.28,4.2775
+C801,G,/servo/,top,100n 16V,4.2775,1.28,4.2775
+R115,B,/battery/,top,1.50 k,4.2775,1.28,4.2775
+C111,B,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+C202,C,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+C527,F,/servo12/,top,1u 50V,4.2775,1.28,4.2775
+R109,B,/battery/,top,232 k,4.2775,1.28,4.2775
+R102,B,/battery/,top,4.02 k,4.2775,1.28,4.2775
+R107,B,/battery/,top,1.00 M,4.2775,1.28,4.2775
+R103,B,/battery/,top,4.02 k,4.2775,1.28,4.2775
+C800,G,/servo/,top,100n 16V,4.2775,1.28,4.2775
+R111,B,/battery/,top,100 k,4.2775,1.28,4.2775
+R113,B,/battery/,top,6.81 k,4.2775,1.28,4.2775
+C203,C,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+C114,B,/battery/,top,100 nF / 25 V,4.2775,1.28,4.2775
+C102,B,/battery/,top,4.7 nF / 50 V,4.2775,1.28,4.2775
+R104,B,/battery/,top,511 k,4.2775,1.28,4.2775
+C103,B,/battery/,top,47 nF / 25 V,4.2775,1.28,4.2775
+C204,C,/battery/,top,1 µF / 16 V,4.2775,1.28,4.2775
+C533,I,/usb-argo/,top,4.7u 16V,4.2775,1.28,4.2775
+C207,C,/battery/,top,100 nF / 16 V,4.2775,1.28,4.2775
+C104,B,/battery/,top,100 nF / 50 V,4.2775,1.28,4.2775
+R120,B,/battery/,top,0 Ω Kelvin,4.2775,1.28,4.2775
+R803,G,/servo/,top,2.7k,4.2775,1.28,4.2775
+R205,C,/battery/,top,1.00 M,4.2775,1.28,4.2775
+R110,B,/battery/,top,32.4 k,4.2775,1.28,4.2775
+R910,H,/guard/,bottom,4.70k,4.2775,1.28,4.2775
+R914,H,/guard/,bottom,10.0k,4.2775,1.28,4.2775
+R915,H,/guard/,bottom,10.0k,4.2775,1.28,4.2775
+R904,H,/guard/,bottom,33.2k 0.1%,4.2775,1.28,4.2775
+R916,G,/guard/,bottom,4.70k,4.2775,1.28,4.2775
+R907,H,/guard/,bottom,37.4k 0.1%,4.2775,1.28,4.2775
+C904,H,/guard/,bottom,100n 25V,4.2775,1.28,4.2775
+R500,E,/rail5/,bottom,264R 0.1%,4.2775,1.28,4.2775
+R918,G,/guard/,bottom,1.30k 0.1%,4.2775,1.28,4.2775
+R911,H,/guard/,bottom,4.70k,4.2775,1.28,4.2775
+R906,H,/guard/,bottom,332k 0.1%,4.2775,1.28,4.2775
+C906,H,/guard/,bottom,100n 25V,4.2775,1.28,4.2775
+R909,H,/guard/,bottom,332k 0.1%,4.2775,1.28,4.2775
+R900,H,/guard/,bottom,4.70k,4.2775,1.28,4.2775
+R922,H,/guard/,bottom,100k,4.2775,1.28,4.2775
+R920,G,/guard/,bottom,10.0k 0.1%,4.2775,1.28,4.2775
+C903,H,/guard/,bottom,100n 25V,4.2775,1.28,4.2775
+R913,H,/guard/,bottom,1.00k,4.2775,1.28,4.2775
+R901,H,/guard/,bottom,1.00k,4.2775,1.28,4.2775
+R917,G,/guard/,bottom,22.0k,4.2775,1.28,4.2775
+R903,H,/guard/,bottom,4.99k,4.2775,1.28,4.2775
+R912,H,/guard/,bottom,330k 1%,4.2775,1.28,4.2775
+R919,G,/guard/,bottom,100k 0.1%,4.2775,1.28,4.2775
+R902,H,/guard/,bottom,910R,4.2775,1.28,4.2775
+C907,G,/guard/,bottom,3.3n C0G,4.2775,1.28,4.2775
+R908,H,/guard/,bottom,10.0k 0.1%,4.2775,1.28,4.2775
+R905,H,/guard/,bottom,10.0k 0.1%,4.2775,1.28,4.2775
+R7,J,/usb-argo/service/,bottom,5.1kΩ,4.1584,1.28,4.1584
+R6,J,/usb-argo/service/,bottom,5.1kΩ,4.1584,1.28,4.1584
+D801,G,/servo/,top,TPD1E05U06DYAR,3.4611,1.28,3.4611
+C81,K,/IO/,top,100nF,2.5381,0.5,2.5381
+C40,K,/IO/,top,100nF,2.5381,0.5,2.5381
+C82,K,/IO/,top,100nF,2.5381,0.5,2.5381
+C77,K,/IO/,top,100nF,2.5381,0.5,2.5381
+C78,K,/IO/,top,100nF,2.5381,0.5,2.5381
+C41,K,/IO/,top,100nF,2.5381,0.5,2.5381
+R51,I,/usb-argo/usb31/,top,604R 0.1%,2.0578,0.5,2.0578
+R34,K,/CM5 Connector/,top,1kΩ,2.0578,0.5,2.0578
+R29,K,/CM5 Connector/,top,1kΩ,2.0578,0.5,2.0578
+R605,I,/usb-argo/,top,100k,1.7205,0.5,1.7205
+R514,F,/servo12/,top,11.3k,1.7205,0.5,1.7205
+R515,F,/servo12/,top,49.9R,1.7205,0.5,1.7205
+R512,F,/servo12/,top,10R,1.7205,0.5,1.7205
+R531,I,/usb-argo/,top,100k 1%,1.7205,0.5,1.7205
+R518,F,/servo12/,top,147k,1.7205,0.5,1.7205
+R519,F,/servo12/,top,115k,1.7205,0.5,1.7205
+R604,I,/usb-argo/,top,10k,1.7205,0.5,1.7205
+R516,F,/servo12/,top,15k,1.7205,0.5,1.7205
+R552,I,/usb-argo/,top,100k,1.7205,0.5,1.7205
+R513,F,/servo12/,top,102k,1.7205,0.5,1.7205
+R511,F,/servo12/,top,10R,1.7205,0.5,1.7205
+R517,F,/servo12/,top,49.9k,1.7205,0.5,1.7205
+R601,I,/usb-argo/,bottom,499k 1%,1.7205,0.5,1.7205
+R603,I,/usb-argo/,bottom,100k,1.7205,0.5,1.7205
+R602,I,/usb-argo/,bottom,100k,1.7205,0.5,1.7205
+C521,F,/servo12/,top,100n 50V,1.6471,0.5,1.6471
+C532,I,/usb-argo/,top,100n,1.6471,0.5,1.6471
+C630,F,/servo12/,top,100p,1.6471,0.5,1.6471
+C529,F,/servo12/,top,4700p,1.6471,0.5,1.6471
+C514,F,/servo12/,top,100n 50V,1.6471,0.5,1.6471
+C515,F,/servo12/,top,100n 50V,1.6471,0.5,1.6471
+C528,F,/servo12/,top,100n,1.6471,0.5,1.6471
+C519,F,/servo12/,top,100n,1.6471,0.5,1.6471
+C631,F,/servo12/,top,100n,1.6471,0.5,1.6471
+C520,F,/servo12/,top,100n 50V,1.6471,0.5,1.6471
+C602,I,/usb-argo/,bottom,100n,1.6471,0.5,1.6471
+C601,I,/usb-argo/,bottom,100n,1.6471,0.5,1.6471
+R48,I,/usb-argo/usb31/,bottom,4.7kΩ,1.1113,0.18,1.1113
+R47,I,/usb-argo/usb31/,bottom,910kΩ,1.1113,0.18,1.1113
+R53,K,/IO/,bottom,10kΩ,1.1113,0.18,1.1113
+R46,I,/usb-argo/usb31/,bottom,200kΩ,1.1113,0.18,1.1113

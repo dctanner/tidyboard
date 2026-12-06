@@ -1,0 +1,52 @@
+{
+  "board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "model_sha256": "d4cd936b64621c8b2e30208aded5a89737f93b44476046c5a45f9bc7893f3526",
+  "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc",
+  "board_area_mm2": 9045.41271430582,
+  "board_bounds": [
+    96.9,
+    100.0,
+    188.6,
+    198.7
+  ],
+  "fitted": 248,
+  "excluded": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "J301",
+    "TP500",
+    "TP501",
+    "TP502",
+    "TP510",
+    "TP511",
+    "TP512",
+    "TP553",
+    "TP554",
+    "TP601",
+    "TP800",
+    "TP801",
+    "TP802",
+    "TP803",
+    "TP804",
+    "TP900",
+    "TP901",
+    "TP902",
+    "TP903",
+    "TP904",
+    "TP905",
+    "TP906",
+    "TP907"
+  ],
+  "face_occupied_mm2": {
+    "top": 3071.7710068073966,
+    "bottom": 3310.4154335150474
+  },
+  "face_percent": {
+    "top": 33.9594345092648,
+    "bottom": 36.59772680443251
+  },
+  "sum_section_overlap_mm2": 238.43047283848136,
+  "all_fit_union_mm2": 6382.1864403224445
+}
