@@ -1,0 +1,61 @@
+(version 1)
+# JLCPCB JLC06161H-3313; 1 oz outer, 1/2 oz inner. See RETENTION.md.
+# Do not give future routes the inherited fine geometry by default.
+(rule "New routing minimum"
+    (constraint track_width (min 0.20mm)))
+(rule "Argo dense escape routing"
+    (condition "A.memberOfGroup('Argo retained carrier')")
+    (constraint track_width (min 0.10mm)))
+(rule "Argo dense escape spacing"
+    (condition "A.memberOfGroup('Argo retained carrier') && B.memberOfGroup('Argo retained carrier')")
+    (constraint clearance (min 0.10mm)))
+(rule "Surface lands different nets"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
+    (constraint clearance (min 0.15mm)))
+(rule "Argo HDMI TMDS artwork width"
+    (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'HDMI0_TX*' || A.NetName == 'HDMI0_CLK*')")
+    (constraint track_width (min 0.109mm) (max 0.109mm)))
+(rule "Argo PCIe data and clock artwork width"
+    (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'PCIE_TX*' || A.NetName == 'PCIE_RX*' || A.NetName == 'PCIE_CLK*')")
+    (constraint track_width (min 0.142mm) (max 0.142mm)))
+
+# BEGIN qualified-feature process scope
+# See PROCESS-CLOSURE.md; only applicable on this exact six-layer stack.
+(rule "3313: USB / integrated neck widths"
+    (condition "(A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes')) && A.Type != 'Via'")
+    (constraint track_width (min 0.10mm)))
+(rule "3313: reviewed copper spacing"
+    (condition "(A.Type == 'Track' || A.Type == 'Arc' || A.Type == 'Via') && (B.Type == 'Track' || B.Type == 'Arc' || B.Type == 'Via') && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes') || A.memberOfGroup('Argo retained carrier')) && (B.memberOfGroup('USB30-HS') || B.memberOfGroup('USB31-SS') || B.memberOfGroup('SERVICE-OTG') || B.memberOfGroup('Process-reviewed integrated escapes') || B.memberOfGroup('Argo retained carrier'))")
+    (constraint clearance (min 0.10mm)))
+(rule "3313: land to reviewed copper"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('C51') || A.memberOfFootprint('C515') || A.memberOfFootprint('C517') || A.memberOfFootprint('C519') || A.memberOfFootprint('C520') || A.memberOfFootprint('C521') || A.memberOfFootprint('C530') || A.memberOfFootprint('C532') || A.memberOfFootprint('C602') || A.memberOfFootprint('C902') || A.memberOfFootprint('C903') || A.memberOfFootprint('C908') || A.memberOfFootprint('C910') || A.memberOfFootprint('J103') || A.memberOfFootprint('J611') || A.memberOfFootprint('Q903') || A.memberOfFootprint('R46') || A.memberOfFootprint('R48') || A.memberOfFootprint('R511') || A.memberOfFootprint('R513') || A.memberOfFootprint('R514') || A.memberOfFootprint('R515') || A.memberOfFootprint('R519') || A.memberOfFootprint('R531') || A.memberOfFootprint('R902') || A.memberOfFootprint('R905') || A.memberOfFootprint('R910') || A.memberOfFootprint('R911') || A.memberOfFootprint('R916') || A.memberOfFootprint('R918') || A.memberOfFootprint('SW900') || A.memberOfFootprint('U12') || A.memberOfFootprint('U22') || A.memberOfFootprint('U510') || A.memberOfFootprint('U530') || A.memberOfFootprint('U900') || A.memberOfFootprint('U902') || A.memberOfFootprint('U903') || A.memberOfFootprint('U905')) && (B.Type == 'Track' || B.Type == 'Arc' || B.Type == 'Via') && (B.memberOfGroup('USB30-HS') || B.memberOfGroup('USB31-SS') || B.memberOfGroup('SERVICE-OTG') || B.memberOfGroup('Process-reviewed integrated escapes') || B.memberOfGroup('Argo retained carrier'))")
+    (constraint clearance (min 0.10mm)))
+(rule "3313: reviewed mechanical via land"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint via_diameter (min 0.40mm)))
+(rule "3313: reviewed mechanical via tool"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint hole_size (min 0.20mm)))
+(rule "3313: reviewed mechanical via annulus"
+    (condition "A.Type == 'Via' && (A.memberOfGroup('USB30-HS') || A.memberOfGroup('USB31-SS') || A.memberOfGroup('SERVICE-OTG') || A.memberOfGroup('Process-reviewed integrated escapes'))")
+    (constraint annular_width (min 0.10mm)))
+(rule "3313: J610 routed locator"
+    (condition "(A.memberOfGroup('SERVICE-OTG') || A.memberOfFootprint('J610')) && B.memberOfFootprint('J610')")
+    (constraint edge_clearance (min 0.20mm)))
+(rule "3313: J611 mechanical hole wall"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J611') && B.memberOfFootprint('J611')")
+    (constraint hole_to_hole (min 0.45mm)))
+# END qualified-feature process scope
+
+# New TMDS seam only. See exploration/closure/SI-SCOPE.md; tighter geometry defines this pair's impedance. No general clearance or drill feature changed.
+(rule "Spine95 TMDS exact outer 3313 line" (condition "A.memberOfGroup('Spine95 NEW TMDS outer microstrip') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && (A.NetName == 'HDMI0_CLK_N' || A.NetName == 'HDMI0_CLK_P' || A.NetName == 'HDMI0_TX0_N' || A.NetName == 'HDMI0_TX0_P' || A.NetName == 'HDMI0_TX1_N' || A.NetName == 'HDMI0_TX1_P' || A.NetName == 'HDMI0_TX2_N' || A.NetName == 'HDMI0_TX2_P')") (constraint track_width (min 0.109mm) (max 0.109mm)))
+(rule "Spine95 TMDS P-to-N on same outer layer only" (condition "A.memberOfGroup('Spine95 NEW TMDS outer microstrip') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && A.Layer == B.Layer && (B.Type == 'Track' || B.Type == 'Arc') && (B.memberOfGroup('Spine95 NEW TMDS outer microstrip') || B.memberOfGroup('Argo retained carrier')) && ((A.NetName == 'HDMI0_TX0_P' && B.NetName == 'HDMI0_TX0_N') || (A.NetName == 'HDMI0_TX0_N' && B.NetName == 'HDMI0_TX0_P') || (A.NetName == 'HDMI0_TX1_P' && B.NetName == 'HDMI0_TX1_N') || (A.NetName == 'HDMI0_TX1_N' && B.NetName == 'HDMI0_TX1_P') || (A.NetName == 'HDMI0_TX2_P' && B.NetName == 'HDMI0_TX2_N') || (A.NetName == 'HDMI0_TX2_N' && B.NetName == 'HDMI0_TX2_P') || (A.NetName == 'HDMI0_CLK_P' && B.NetName == 'HDMI0_CLK_N') || (A.NetName == 'HDMI0_CLK_N' && B.NetName == 'HDMI0_CLK_P'))") (constraint clearance (min 0.150mm)))
+
+# Carrier95 USB coupled seams only
+(rule "Carrier95 service pair width" (condition "A.memberOfGroup('Carrier95 service pair') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && (A.NetName == 'USB2_P' || A.NetName == 'USB2_N')") (constraint track_width (min 0.138mm) (max 0.138mm)))
+(rule "Carrier95 service pair P:N gap" (condition "A.memberOfGroup('Carrier95 service pair') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && A.Layer == B.Layer && (B.Type == 'Track' || B.Type == 'Arc') && (B.memberOfGroup('Carrier95 service pair') || B.memberOfGroup('SERVICE-OTG')) && ((A.NetName == 'USB2_P' && B.NetName == 'USB2_N') || (A.NetName == 'USB2_N' && B.NetName == 'USB2_P'))") (constraint clearance (min 0.150mm)))
+(rule "Carrier95 host companion pair width" (condition "A.memberOfGroup('Carrier95 host companion pair') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && (A.NetName == 'USB30_D_P' || A.NetName == 'USB30_D_N')") (constraint track_width (min 0.160mm) (max 0.160mm)))
+(rule "Carrier95 host companion pair P:N gap" (condition "A.memberOfGroup('Carrier95 host companion pair') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu') && (A.Type == 'Track' || A.Type == 'Arc') && A.Layer == B.Layer && (B.Type == 'Track' || B.Type == 'Arc') && (B.memberOfGroup('Carrier95 host companion pair') || B.memberOfGroup('USB30-HS')) && ((A.NetName == 'USB30_D_P' && B.NetName == 'USB30_D_N') || (A.NetName == 'USB30_D_N' && B.NetName == 'USB30_D_P'))") (constraint clearance (min 0.150mm)))
+
+(rule "Mobile governor local signal" (condition "A.memberOfGroup('Mobile motor local routing')") (constraint track_width (min 0.15mm)))
+(rule "Mobile governor within cell" (condition "A.memberOfGroup('Mobile motor local routing') && B.memberOfGroup('Mobile motor local routing')") (constraint clearance (min 0.15mm)))
