@@ -1,0 +1,5 @@
+# Review-only 89.82 × 93.95 mm six-layer bay candidate
+
+Open `tidyboard.kicad_pro` here. The authoritative native SHA-256 is `495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d`. **Not the active board; no fabrication, assembly or powered use.** R301/D301 and Q201 now fit on the underside; incumbent K301 retained. F201 remains absent: the mandatory covered fuse/holder is at the pack end of the harness. No added cap-enforcement hardware. The production schematic/BOM is unchanged. The nominal `mechanical/nominal-backup-lips.step` is separate fixture geometry, not populated PCB hardware or structural approval.
+
+[Evidence, selection blockers and comparison](../../review/compact-route/README.md) · [authoritative exact-artifact receipt](../../review/compact-route/native/bay/source-lock.json). `compact-moves.json` describes the pre-finish placement stage, not a competing release hash. Some `mechanical/` documents/models are inherited footprint references; the linked rechecks supersede old placement observations.

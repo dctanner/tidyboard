@@ -1,0 +1,9 @@
+{
+  "board": "hardware/compact-first-bay/tidyboard.kicad_pcb",
+  "sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+  "step_sha256": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+  "model_only_overlay_sha256": "00999a6803de822a6913f1b47b6c33a63748931b224800024a735a71c1b4d4ff",
+  "units": "mm/A/V/W",
+  "private_artifact_dir": "/var/tmp/compact-first-layout/model-bay-plus",
+  "fresh_film_dir": "/var/tmp/compact-first-layout/bay-plus-post/films"
+}

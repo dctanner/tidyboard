@@ -1,0 +1,42 @@
+{
+  "board_sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+  "same_population_source": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "copper_layers": 6,
+  "pure_named_islands": 321,
+  "numbered_identities": 1054,
+  "native_pcb_and_xml_pin_agreement": true,
+  "drills": {
+    "PTH": 788,
+    "NPTH": 12
+  },
+  "registered_plot_set": {
+    "tidyboard-Bottom Layer.gbl": "e3df821f0d928f7826fec74214e925e868964a818d11a6127e3b8d7f5082d3c4",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "e8a7a65b3b8a12b5e5dc87aa383f4a34829a6b1d52ebbd45ee89bd97bb851721",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "cd38c085de7085b486aab33ef91e0dfdefdfa9981afe32e46064911c11ccc61c",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "a9b4475b7621320da47bdb005366a8e0d94a4f075d7d1584c74cda3eb6970b16",
+    "tidyboard-Inner1.g1": "63edce8100bbd8dc630d90b5f9f106ea204925c130228e8f1fbdaa788def6504",
+    "tidyboard-Inner2.g2": "f1a29c90e77336d7bfc68e6ee837c0fc597e34f94658b4a13cc72d5725281e00",
+    "tidyboard-Inner3.g3": "1ac02135c55f7137ab30d76b32f4c01fa4e7920dfd1e316657e72c555c0ddf4d",
+    "tidyboard-Inner4.g4": "2f33264f5c096d88c47af831f5c0aa7b0ab2007597124fb432021a5de10cecfa",
+    "tidyboard-Multi-Layer.gm1": "9a27c963fc4f6c4e2082f638a2650e6b6f1e77bf5a2001e309c528fe88f06bc2",
+    "tidyboard-NPTH.drl": "746818650e722adcdedaaf697bac26542cd06089da59e4accffc872814e99c69",
+    "tidyboard-PTH.drl": "4c4b2d7281a37250c55839f1bb219bc88f25d2de4b3aef51fed77fdbdec1d4b5",
+    "tidyboard-Top Layer.gtl": "6ce8a55df4998d1e37464ac69318f529b9f0277673a0cc49b6d6632e104303f7",
+    "tidyboard-Top Paste Mask Layer.gtp": "50d6a29e678cd3a8e02d0ab3ea7172c4d7f88d36db5e71b14c50373766ae0e15",
+    "tidyboard-Top Silkscreen Layer.gto": "1bdbd3f928c78776eb57397adcbda5b750d924e058392a553852f8149f553bd0",
+    "tidyboard-Top Solder Mask Layer.gts": "8cbebdf4a9354d90b2742063ab439dc8fb6804f287799ab955e2ea4415930940",
+    "tidyboard-job.gbrjob": "2590ee8509668b3f942399685fa21ced87173556b6324eb6df73a52bbdc94b91"
+  },
+  "exact_CAM_arc_integral_mm2": 8433.223954084931,
+  "native_conditions": {
+    "saved": 0,
+    "refill": 0,
+    "opens": 0,
+    "parity": 0,
+    "inherited_erc_warnings": 41
+  },
+  "features_issues": [],
+  "process_mismatches": [],
+  "fit_objections": [],
+  "release": false
+}

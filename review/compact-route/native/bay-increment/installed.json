@@ -1,0 +1,82 @@
+{
+  "board_sha256": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+  "official_module_plus_refs": 247,
+  "nonmating_interferences": [],
+  "boolean_failures": [],
+  "xyz_nominal_mm": [
+    89.9000002,
+    97.54700000003379,
+    40.4314
+  ],
+  "installed_bbox_area_mm2": 8769.475319512438,
+  "simultaneous_service_xyz_mm": [
+    160.05200000000002,
+    176.9,
+    62.556400000000004
+  ],
+  "service_bbox_mm2": 28313.198800000006,
+  "proxy_post_tool": {
+    "H1": {
+      "primary_centre": [
+        161.945,
+        192.95
+      ],
+      "nearest_AABB_ref": "J201",
+      "3p2_radius_tool_to_body_AABB_mm": 0.8049999000000021
+    },
+    "H2": {
+      "primary_centre": [
+        143.52178,
+        150.1163
+      ],
+      "nearest_AABB_ref": "R112",
+      "3p2_radius_tool_to_body_AABB_mm": 0.723699999999996
+    },
+    "H3": {
+      "primary_centre": [
+        183.125,
+        141.0
+      ],
+      "nearest_AABB_ref": "J800",
+      "3p2_radius_tool_to_body_AABB_mm": 3.467021940859804
+    },
+    "H4": {
+      "primary_centre": [
+        144.70342,
+        105.0
+      ],
+      "nearest_AABB_ref": "C526",
+      "3p2_radius_tool_to_body_AABB_mm": 1.1050000000000066
+    }
+  },
+  "vertical_approach_neighbors": {
+    "J202": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J203": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J401": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "C102"
+      ]
+    },
+    "J800": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    }
+  },
+  "plug_conflicts": [],
+  "note": "R3.2 cylindrical tool vs fitted XY AABBs where Z ranges overlap a 2.5-mm fastener on either face. Finite load capacity/retention and actual cable/fastener signoff not proven."
+}

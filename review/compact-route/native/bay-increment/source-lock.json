@@ -1,0 +1,9 @@
+{
+  "board": "hardware/compact-first-bay-increment/tidyboard.kicad_pcb",
+  "sha256": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+  "step_sha256": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+  "model_only_overlay_sha256": "a5972345fc9d83418e27728dd8f0a20c69f03a689d040ba7a0558dec04978902",
+  "units": "mm/A/V/W",
+  "private_artifact_dir": "/var/tmp/compact-first-layout/model-bayi-plus",
+  "fresh_film_dir": "/var/tmp/compact-first-layout/bayi-plus-cam/films"
+}

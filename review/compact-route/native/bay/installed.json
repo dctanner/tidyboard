@@ -1,0 +1,86 @@
+{
+  "board_sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+  "official_module_plus_refs": 247,
+  "nonmating_interferences": [],
+  "boolean_failures": [],
+  "xyz_nominal_mm": [
+    89.82000009999999,
+    94.59700000003377,
+    40.4314
+  ],
+  "installed_bbox_area_mm2": 8496.702549462732,
+  "simultaneous_service_xyz_mm": [
+    159.964,
+    173.95,
+    62.556400000000004
+  ],
+  "service_bbox_mm2": 27825.7378,
+  "proxy_post_tool": {
+    "H1": {
+      "primary_centre": [
+        161.857,
+        190.0
+      ],
+      "nearest_AABB_ref": "K301",
+      "3p2_radius_tool_to_body_AABB_mm": 0.7299999000000121
+    },
+    "H2": {
+      "primary_centre": [
+        143.84175,
+        149.62301
+      ],
+      "nearest_AABB_ref": "R112",
+      "3p2_radius_tool_to_body_AABB_mm": 0.6375299999999866
+    },
+    "H3": {
+      "primary_centre": [
+        183.037,
+        141.0
+      ],
+      "nearest_AABB_ref": "J800",
+      "3p2_radius_tool_to_body_AABB_mm": 3.4249116739842087
+    },
+    "H4": {
+      "primary_centre": [
+        144.66961,
+        105.0
+      ],
+      "nearest_AABB_ref": "C526",
+      "3p2_radius_tool_to_body_AABB_mm": 1.1049999999999773
+    }
+  },
+  "vertical_approach_neighbors": {
+    "J202": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "J401"
+      ]
+    },
+    "J203": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    },
+    "J401": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": [
+        "C102",
+        "J202",
+        "J610"
+      ]
+    },
+    "J800": {
+      "axis": "+Z",
+      "straight_stroke_mm": 30,
+      "xy_grip_guard_mm": 1,
+      "adjacent_bodies_for_z_review": []
+    }
+  },
+  "plug_conflicts": [],
+  "note": "R3.2 cylindrical tool vs fitted XY AABBs where Z ranges overlap a 2.5-mm fastener on either face. Finite load capacity/retention and actual cable/fastener signoff not proven."
+}
