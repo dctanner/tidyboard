@@ -62,13 +62,20 @@
       "C303.1"
     ]
   },
+  "motor_command_series": {
+    "drive": "motor TP963.1 TO_R916 -> R916.1 ONLY. Keep R916.2, Q903/Q904, R917 and U905.1 together on G9_EN12 with TP947.1 open drain.",
+    "isolate": "R916.1 from old GPIO22 SERVO_ENABLE. No parallel host bypass.",
+    "source": "old GPIO22 command -> motor TP962.1"
+  },
+  "optional_witness": {
+    "TP949.1": "Leave unjoined; optionally connect motor TP967.1 M_SIGNED for instrumentation only. Not sampled by RUN governor."
+  },
   "parallel": {
     "TP944.1": "G9_AON5 @ U900.3",
     "TP945.1": "GND @ U903.7 (protected return only)",
     "TP946.1": "G9_CLEAR @ U903.1",
     "TP947.1": "G9_EN12 @ U905.1",
     "TP948.1": "PARK_N to independent stop arbiter (new; NOT G9_WARN_OK)",
-    "TP949.1": "M_SIGNED @ motor TP967.1",
     "TP950.1": "G9_CORE_ON @ U903.5",
     "TP955.1": "+3V3 @ R915.1",
     "TP956.1": "MOBILE_OK @ motor TP964.1"
