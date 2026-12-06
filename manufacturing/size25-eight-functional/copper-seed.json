@@ -1,0 +1,15 @@
+{
+ "source_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+ "result_sha256": "b1610d5a9e7c8b5cbb1e91b4fb902959d7eda59f86bd9fa5b3be5ea61ac92d6e",
+ "kept_local_geometry": {
+  "PCB_VIA": 559,
+  "PCB_TRACK": 3027,
+  "PCB_ARC": 700
+ },
+ "requires_reroute": {
+  "different-cell copper interference": 573,
+  "outside edge setback": 82,
+  "cut at cell boundary": 522
+ },
+ "area_analytic_mm2": 7034.634954084936
+}
