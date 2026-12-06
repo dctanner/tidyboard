@@ -1,0 +1,14 @@
+{
+  "edge": "west",
+  "trim_mm": 1.9,
+  "part_motion_inward_mm": {
+    "J610": 1.9,
+    "R7": 1.112,
+    "R6": 1.11
+  },
+  "rigid_launch_refs": [
+    "J201",
+    "HDMI1"
+  ],
+  "shifted_nodes": 245
+}
