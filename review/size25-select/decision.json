@@ -1,0 +1,15 @@
+{
+  "selected_project": "hardware/size25-six/tidyboard.kicad_pro",
+  "selected_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "reference_commit": "d82bc9a28b29715ef8f76731d7ad35d242a8390b",
+  "candidates": [
+    {"id":"exact95","native":"hardware/exact95/tidyboard.kicad_pcb","sha256":"02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7","branch_evidence_commit":"d82bc9a28b29715ef8f76731d7ad35d242a8390b","layers":6,"bbox_mm2":9500,"dielectric_mm2":9494.622714305819,"native_missing":0,"drc_violations":0,"pure_pad_islands":322,"split_nets":0,"drills":[779,12],"meets_both_bare_area_thresholds":false,"disposition":"fixed baseline"},
+    {"id":"compact-six","native":"hardware/size25-six/tidyboard.kicad_pcb","sha256":"bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af","branch_evidence_commit":"87aecf0aaa06845e1cbf2d6e653b72a03de50fed","layers":6,"bbox_mm2":9050.79,"dielectric_mm2":9045.41271430582,"native_missing":0,"drc_violations":0,"pure_pad_islands":322,"split_nets":0,"drills":[779,12],"meets_both_bare_area_thresholds":false,"disposition":"selected for layout, not production"},
+    {"id":"functional","native":"hardware/eight-functional/tidyboard.kicad_pcb","sha256":"d6cb9b1ad75e908d3204f9018c82996615df63f669dcb6cbdd8caa9e25bc3aa9","branch_evidence_commit":"e9bace22d712f4dea08dbbe9b6b2f92b6605b4da","layers":8,"bbox_mm2":7040,"dielectric_mm2":7034.622714305822,"native_missing":410,"drc_violations":375,"pure_pad_islands":549,"split_nets":128,"drills":[668,12],"meets_both_bare_area_thresholds":true,"disposition":"rejected, open and fit objections"},
+    {"id":"core","native":"exploration/eight-core/jlc08161h/tidyboard.kicad_pcb","sha256":"5608ef7b35eeb219de75c3f9b0a71b5f2243fe4815954aba4dde191561374c63","branch_evidence_commit":"16fb8409d1b9ee6debc0818ce9e56f557d98cda6","layers":8,"bbox_mm2":7052,"dielectric_mm2":7046.622714305821,"native_missing":388,"drc_violations":0,"pure_pad_islands":709,"split_nets":149,"drills":[409,12],"meets_both_bare_area_thresholds":true,"disposition":"rejected, open"},
+    {"id":"cross-study-core-with-functional-routes-and-return-fanout","native":"review/size25-select/combined/REJECTED-native.kicad_pcb.gz","sha256":"b0eb8fbb6383cb003d75ec33eb5358371869c138aeee58216827ac2bf4fffb5a","layers":8,"bbox_mm2":7052,"dielectric_mm2":7046.622714305821,"native_missing":368,"drc_violations":0,"pure_pad_islands":689,"split_nets":147,"drills":[438,12],"meets_both_bare_area_thresholds":true,"disposition":"rejected after actual 8-layer repair and reconstruction; no power/operation claim"}
+  ],
+  "fab_tools_commit": "e0f90fcf4b6696b1885e22675ce827b48fe30577",
+  "private_workstation_directory": "/var/tmp/size25-select-bdc0f75f",
+  "release": false
+}

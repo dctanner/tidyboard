@@ -1,0 +1,30 @@
+{
+  "board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "overlay_sha256": "690123aea451b47cba8677eb2771f0eea780d6490856c9dc12c3b49b85dd08bd",
+  "details": [
+    {
+      "ref": "F201",
+      "image": "F201.png",
+      "sha256": "5dd1f70d6af272e2b3f72eee8924677b3a678c6e724fe70996fb5896860852cb",
+      "description": "underside 3568 holder | system blade omitted; bottom hatch required",
+      "side": "bottom",
+      "center_mm": [
+        171.45,
+        175.91
+      ],
+      "pivot": "2.87000,-2.65600,0"
+    },
+    {
+      "ref": "J530",
+      "image": "J530.png",
+      "sha256": "e0735522d7ca8bfd7911e1cb1e6efd02608fc590ee8e73c51d01679be73f3a44",
+      "description": "east superspeed host | J610 is the separate west service port",
+      "side": "top",
+      "center_mm": [
+        184.925,
+        115.325
+      ],
+      "pivot": "4.21750,3.40250,0"
+    }
+  ]
+}

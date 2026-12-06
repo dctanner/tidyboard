@@ -1,0 +1,108 @@
+10:49:53: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+FAN_PWM 2 -> 2
+GPIO18 2 -> 1
+GPIO2 2 -> 2
+GPIO20 2 -> 2
+GPIO22 2 -> 2
+GPIO23 2 -> 1
+GPIO24 2 -> 2
+GPIO25 2 -> 2
+GPIO27 2 -> 2
+GPIO3 2 -> 1
+HDMI0_CEC 2 -> 2
+HDMI0_HOTPLUG 2 -> 1
+HDMI0_SCL 2 -> 2
+HDMI0_SDA 2 -> 1
+LED_NACT 2 -> 2
+OCC1 2 -> 2
+PCIE_PWR_EN 2 -> 2
+PWR_BUTTON 2 -> 2
+SD_PWR_ON 2 -> 2
+SS_ATT_N 2 -> 2
+TACHO 2 -> 2
+VBUS_EN 2 -> 2
+10:49:54: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:04: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:04: Debug: Adding duplicate image handler for 'PNG file'
+10:50:04: Debug: Adding duplicate image handler for 'JPEG file'
+10:50:04: Debug: Adding duplicate image handler for 'TIFF file'
+10:50:04: Debug: Adding duplicate image handler for 'GIF file'
+10:50:04: Debug: Adding duplicate image handler for 'PNM file'
+10:50:04: Debug: Adding duplicate image handler for 'PCX file'
+10:50:04: Debug: Adding duplicate image handler for 'IFF file'
+10:50:04: Debug: Adding duplicate image handler for 'Windows icon file'
+10:50:04: Debug: Adding duplicate image handler for 'Windows cursor file'
+10:50:04: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+10:50:04: Debug: Adding duplicate image handler for 'TGA file'
+10:50:04: Debug: Adding duplicate image handler for 'XPM file'
+10:50:05 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:06 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:08 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:10 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:12 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:14 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:15 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:17 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:19 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:21 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:23 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:25 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:26 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:28 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:30 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:32 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:50:33 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 368 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/size25-select-bdc0f75f/combined-review/gate/saved.json
+10:50:35 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 368 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /var/tmp/size25-select-bdc0f75f/combined-review/gate/refill.json
+Found 41 violations
+Saved ERC Report to /var/tmp/size25-select-bdc0f75f/combined-review/gate/erc.json
+10:50:38 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Top Layer.gtl'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Inner1.g1'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Inner2.g2'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Inner3.g3'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Inner4.g4'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Power distribution.g5'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Bottom reference.g6'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Bottom Layer.gbl'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Top Paste Mask Layer.gtp'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Bottom Paste Mask Layer.gbp'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Top Silkscreen Layer.gto'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Bottom Silkscreen Layer.gbo'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Top Solder Mask Layer.gts'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Bottom Solder Mask Layer.gbs'.
+Plotted to '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-Multi-Layer.gm1'.
+10:50:39 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Created file '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-PTH.drl'
+Created file '/var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-NPTH.drl'
+Done.
+10:50:39: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+438 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {'GND': [41, 53, 80, 83, 88, 100, 109, 163, 184, 326, 381, 496, 2577, 2578, 2579, 2581, 2585, 2601, 2630, 2702, 2706, 2727, 2733, 2744, 2745, 2762, 2763, 2784, 2785, 2796, 2821, 2831, 2842, 2843, 2889, 2895, 2957], 'S_BOOT1': [128, 155], 'S_SW1': [74, 157, 190], '/battery/PVCC': [116, 180, 292, 299, 399, 2556], '/battery/IAD_N': [118, 290, 397], '/battery/ACP': [293, 333, 471], '/battery/IAD_P': [119, 179, 291, 332], 'PWR_BUTTON': [692, 2965], '/battery/TAP0': [264, 563], '/battery/TAP1': [231, 595], '/battery/TAP2': [202, 556], '/battery/TAP3': [181, 553], '/battery/REGN': [24, 61], 'SERVO_12V_SW': [273, 311, 370, 414, 2523, 2618, 2660, 2684, 2778], '+PACK_RUN': [30, 33, 126, 129, 150, 156, 206, 208, 210, 635, 2894, 2996, 3118], '/battery/ADAPTER': [19, 22, 143, 148, 541, 675], '/battery/RAW_NEG': [389, 428, 431, 435, 507, 511, 513, 522, 529, 621, 686], '/battery/SHUNT_LOW': [638, 678], '+12V_SERVO': [212, 249, 278, 282, 411, 451, 2533, 2535, 2661, 2685], '/battery/BMS_SRP': [463, 508, 683], '+3V3': [250, 327, 331, 354, 358, 361, 374, 464, 488, 533, 565, 572, 574, 601, 603, 705, 2611, 2629, 2633, 2908, 2961, 2964, 3039, 3053], 'S_VCC': [9, 11, 152, 162], 'S_PRE': [27, 39, 131, 160, 194, 214, 313, 349, 410, 412], '/battery/BMS_VDD': [483, 501, 551], '/battery/RC_DAMP': [147, 262], '+5V': [380, 520, 545, 557, 558, 2576, 2641, 2644], '/battery/TS_CHG': [123, 401, 448, 589], '/battery/VBIAS': [56, 57], '/battery/AVCC': [18, 117, 146], 'GPIO2': [706, 2881], '/battery/OCDP': [390, 434], '/battery/AC_GATE': [13, 142, 168, 171, 343, 472], '/battery/AC_SOURCE': [97, 167, 170, 470], 'S_COMP': [2, 95, 188], 'GPIO20': [319, 2836], 'GPIO24': [321, 2845], 'GPIO18': [323, 2838], 'GPIO27': [324, 2825], 'GPIO25': [325, 2837], '/battery/LD': [388, 437], 'SS_ATT_N': [226, 2600], '/battery/COIL': [612, 668, 674], '/battery/VC0': [506, 528, 562], 'USB2_P': [265, 2731], 'USB2_N': [266, 2689], '/battery/CHG_G': [628, 641, 653], '/battery/CHARGE_BAT': [17, 70, 71, 111, 724, 728], 'S_RC': [96, 217], 'P0_BULK': [499, 500], 'FAN_PWM': [577, 2760], 'TACHO': [542, 2753], 'S_SW2': [34, 134, 159], 'S_BOOT2': [75, 161], '+PACK_PROTECTED': [610, 663, 700, 711, 732, 3071, 3088, 3121, 3125, 3128, 3156], 'USB30_D_P': [424, 427, 455, 456, 2790], 'USB30_D_N': [419, 454, 459, 460, 2792], 'P0_VBUS': [307, 403, 407, 426, 475], 'S_FB': [189, 244, 310], 'S_FEED': [213, 309], '/battery/TTC': [124, 375], '/battery/DSG_G': [631, 632, 691], '/battery/SW': [58, 113, 115, 300], '/battery/L_SENSE': [20, 112, 196], '/battery/VC3': [503, 554, 592], '/battery/BMS_SRN': [462, 509, 681], '/battery/VC1': [505, 512, 526, 594], '/battery/CMSRC': [98, 120], '/battery/ACDRV': [14, 121], '/battery/STAT': [122, 149], '/battery/VREF': [67, 125, 289, 339, 345, 373, 402], '/battery/ISET': [68, 335, 337], '/battery/IBAT_N': [55, 66, 138], '/battery/IBAT_P': [65, 139, 141, 195], '/battery/ACSET': [64, 288, 336], '/battery/OVPSET': [21, 63, 222], '/battery/BTST': [60, 301], '/battery/FUSED_POS': [485, 552, 636, 729], '/battery/PRES': [429, 484], '/battery/RAW_POS': [622, 627], '/battery/RUN': [606, 608, 611, 613, 667, 671], 'S_ISN': [187, 248, 497], '/battery/CHG': [438, 640], '/battery/ID_GATE': [609, 662], '/battery/VC2': [504, 555, 564, 593], 'S_ISP': [186, 215, 498], 'S_EN': [0, 73, 127, 153], 'S_FSW': [29, 185], '/battery/DSG': [510, 630], 'P0_CC1': [405, 418], 'P0_CC2': [406, 473], '/battery/VCAP': [604, 607], '/battery/VTB': [392, 432], '/battery/TS_BMS': [391, 433, 587], 'HDMI0_HOTPLUG': [77, 2867], 'HDMI0_TX2_P': [79, 2900], 'HDMI0_TX2_N': [81, 2898], 'HDMI0_TX1_P': [82, 2899], 'HDMI0_TX1_N': [84, 2896], 'HDMI0_TX0_P': [85, 2931], 'HDMI0_TX0_N': [86, 2935], 'HDMI0_CLK_P': [87, 2932], 'HDMI0_CLK_N': [89, 2933], 'HDMI0_CEC': [90, 2868], 'HDMI0_SCL': [91, 2930], 'Net-(HDMI1-+5V)': [92, 560], '/battery/LED_A': [114, 372], 'VBUS_EN': [548, 2728], 'P0_RTN': [379, 477], 'P0_REF': [404, 478], '/battery/AVDD': [502, 523], 'CTX1_P': [108, 2587], 'CTX1_N': [107, 2586], 'H1_VBUS': [172, 258], 'OCC1': [106, 219], 'USB31_D_P': [105, 251], 'USB31_D_N': [104, 252], 'CRX2_N': [102, 2590], 'CRX2_P': [101, 2589], 'CTX2_P': [42, 2591], 'CTX2_N': [43, 2593], 'LED_NACT': [297, 2759], 'BUCK_VIN': [549, 2928, 2983], 'TRIM5': [544, 2977], 'G9_AON5': [659, 714, 3041, 3045, 3048, 3060, 3075, 3081, 3097, 3104, 3124, 3126, 3132, 3134, 3161], 'PCIE_CLK_P': [2580, 2725], 'PCIE_CLK_N': [2574, 2724], 'PCIE_PWR_EN': [2582, 2723], 'GPIO23': [2844, 3042], 'GPIO22': [669, 2822], 'SD_PWR_ON': [2903, 2913], 'SD_DAT2': [2915, 3004], 'SD_DAT3': [2884, 3005], 'SD_CLK': [443, 2888], 'G9_HARD_IN': [3058, 3103], 'G9_DISCH': [3033, 3077], 'G9_DELAY': [3051, 3052, 3062, 3066], 'G9_WARN_OK': [3055, 3061, 3105, 3153, 3154], 'G9_REF': [664, 720, 3082, 3108], 'G9_GATE': [3070, 3112, 3120, 3122], 'G9_SHED': [3054, 3117, 3140, 3147], 'G9_ILM': [2659, 2666], 'G9_CORE_ON': [3034, 3089, 3094, 3131], 'G9_OCT': [2620, 2623], 'G9_OV12': [2663, 2718, 2719], 'G9_CORE_OFF': [3133, 3142], 'G9_PULL': [3111, 3115], 'G9_SLEW': [2664, 2680]}; geometric shorts: {}
+Traceback (most recent call last):
+  File "/home/dctanner/.cache/tidyboard-sub7100-jPco4C/select/manufacturing/size25/cam_audit.py", line 99, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dctanner/.cache/tidyboard-sub7100-jPco4C/select/manufacturing/size25/cam_audit.py", line 92, in main
+    assert not opens and not shorts,'Plotted artwork connectivity screen failed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Plotted artwork connectivity screen failed
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /var/tmp/size25-select-bdc0f75f/combined-review/gate/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+FORENSICS ONLY 1056 689 147 0
