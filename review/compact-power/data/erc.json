@@ -1,0 +1,741 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-06T23:21:33",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/usb-argo/usb31/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/f9ca8fb2-ca10-53f9-8ad3-4c4431903cea/a7cb2200-9ed0-5578-9d28-f9c562529cf7",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO26'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 207.01
+                            },
+                            "uuid": "2c664511-76ca-40da-ba3d-0b5c033e8637"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO13'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 212.09
+                            },
+                            "uuid": "12953469-e905-4674-9f39-87a437df1082"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO6'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 214.63
+                            },
+                            "uuid": "3271e049-e54e-46e3-9457-cb6b1b955e2d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO5'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 219.71
+                            },
+                            "uuid": "1e467ca0-de48-47e2-8b8f-22729e317db7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO11'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 224.79
+                            },
+                            "uuid": "bb7ab878-b23a-4340-a754-85a7af3f3be0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO9'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 227.33
+                            },
+                            "uuid": "be4b991d-47ed-489c-9285-f380e7cdc7db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO10'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 232.41
+                            },
+                            "uuid": "26369157-1e54-4c4b-ada4-e09661eec3c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO17'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 240.03
+                            },
+                            "uuid": "b8ac7dd6-bb7b-47de-9f10-d47777bcf353"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO4'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 245.11
+                            },
+                            "uuid": "65babf7f-4ffe-45c0-8a83-4f042ac95a4d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'SD_DAT5'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 257.81
+                            },
+                            "uuid": "bd9b93d6-0f44-4eaf-ae2c-35baa90d2ccf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'SD_DAT4'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 262.89
+                            },
+                            "uuid": "df30220d-f7b3-4d9f-a90d-40775e7ffa03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'SD_DAT7'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 265.43
+                            },
+                            "uuid": "8f85c8c2-4de0-4d07-9e2c-d6a1bf20d2a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'SD_DAT6'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 267.97
+                            },
+                            "uuid": "2ee7ff1a-ad28-4cf6-9e29-25604ba25c18"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'CC1'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 295.91
+                            },
+                            "uuid": "79051eec-46f1-49d5-b65c-3b77293185a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'CC2'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 298.45
+                            },
+                            "uuid": "2cf957f7-ebf7-4865-8f72-8a8b8c74d531"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO16'",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 214.63
+                            },
+                            "uuid": "3e49b40e-5285-4ddc-9ef9-50f287ca4e68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO12'",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 217.17
+                            },
+                            "uuid": "59abf93a-fbb7-407c-b48f-e4b32638e38b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO7'",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 224.79
+                            },
+                            "uuid": "f5a54458-f20a-4fed-b2db-67e5aa143999"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'GPIO8'",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 227.33
+                            },
+                            "uuid": "9232109c-93d8-477a-8619-fd7b7d451433"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PMIC_ENABLE'",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 303.53
+                            },
+                            "uuid": "316a6395-85b3-47f9-95c7-efa1c18269a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'USB30_RX_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 212.09
+                            },
+                            "uuid": "39020b09-5648-48f6-b8fb-c4b8b1768f18"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'USB30_RX_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 214.63
+                            },
+                            "uuid": "04969d8d-9e25-41f7-8566-9b9698865953"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'USB30_TX_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 227.33
+                            },
+                            "uuid": "45cac247-02fe-4851-a28c-3381345a126c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'USB30_TX_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 229.87
+                            },
+                            "uuid": "3a0e9406-d44d-4442-a699-c4063fb55bed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX2_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 234.95
+                            },
+                            "uuid": "ffc0e8f0-d371-4337-9b7c-54aff4284696"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX2_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 237.49
+                            },
+                            "uuid": "b7e9f295-b013-4fa1-a5ac-7198bd98ffc2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX1_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 242.57
+                            },
+                            "uuid": "42d4d22e-6f6b-4bbc-9aaf-28bbefbf9e2b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX1_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 245.11
+                            },
+                            "uuid": "2073b9e4-ba20-4127-bcc5-35e54fd6edc7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX0_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 250.19
+                            },
+                            "uuid": "8b766208-16f0-48db-a002-39ac04cd3b83"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_TX0_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 252.73
+                            },
+                            "uuid": "fb26d1d9-ed8b-4cfc-9b94-1776bb41aa02"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_CLK_P'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 257.81
+                            },
+                            "uuid": "a0815976-2fb7-4776-9665-2c915a589c4b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_CLK_N'",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 260.35
+                            },
+                            "uuid": "241e2a66-c146-4c03-99e4-5f8c9e7f5676"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'USB_OTG_ID'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 179.07
+                            },
+                            "uuid": "fff1d09e-d183-4975-b25a-85d4d63d3f32"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_HOTPLUG'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 232.41
+                            },
+                            "uuid": "5c7a1f20-bfb1-487a-a850-8535f28e5d7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_SDA'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 234.95
+                            },
+                            "uuid": "69ed6e83-2a99-4609-bff5-5a11d3f720bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_SCL'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 237.49
+                            },
+                            "uuid": "8ea079b8-324a-4d53-835b-e095ee36a69a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'HDMI1_CEC'",
+                            "pos": {
+                                "x": 190.5,
+                                "y": 240.03
+                            },
+                            "uuid": "74b768b8-f0a2-4871-9efc-22eb608b8f7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/CM5 Connector/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/3d5fc253-2342-466e-898b-3c2706d3273b",
+            "violations": []
+        },
+        {
+            "path": "/usb-argo/service/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/f9ca8fb2-ca10-53f9-8ad3-4c4431903cea/7d8fb678-33f2-5789-ace9-6d2e486c088a",
+            "violations": []
+        },
+        {
+            "path": "/IO/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/fb0e41d8-b560-43da-b67c-59d153557c2c",
+            "violations": [
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 Pin 1 [SDO/SA0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 191.77,
+                                "y": 115.57
+                            },
+                            "uuid": "490b83fd-3b92-4dd7-ac76-3d68ca1b2f8c"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 533.4
+                            },
+                            "uuid": "a5ce9db8-ada9-472d-b8b7-ea28675639a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 Pin 2 [SDx/AH1/Qvar1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 191.77,
+                                "y": 118.11
+                            },
+                            "uuid": "100946b7-0e92-4183-9436-fd2de48491e7"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 533.4
+                            },
+                            "uuid": "a5ce9db8-ada9-472d-b8b7-ea28675639a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U23 Pin 3 [SCx/AH2/Qvar2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 191.77,
+                                "y": 120.65
+                            },
+                            "uuid": "a6c0ac1a-4966-423e-b990-182d5c444514"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 533.4
+                            },
+                            "uuid": "a5ce9db8-ada9-472d-b8b7-ea28675639a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U24 Pin 9 [SD0/SA1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 328.93,
+                                "y": 119.38
+                            },
+                            "uuid": "1bc7275c-5710-45a1-be93-d20a27222203"
+                        },
+                        {
+                            "description": "Symbol #FLG01 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 533.4
+                            },
+                            "uuid": "a5ce9db8-ada9-472d-b8b7-ea28675639a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/battery/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/fc156f30-a4ba-5137-9b78-63724acbfc52",
+            "violations": []
+        },
+        {
+            "path": "/rail5/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/3c669f05-3f95-54f3-a93c-d0663cad27b0",
+            "violations": []
+        },
+        {
+            "path": "/servo12/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/ef7b1ec0-bb4d-5e4b-b92c-f528680cdee4",
+            "violations": []
+        },
+        {
+            "path": "/usb-argo/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/f9ca8fb2-ca10-53f9-8ad3-4c4431903cea",
+            "violations": []
+        },
+        {
+            "path": "/servo/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/15d14f03-8d4d-55f7-a32a-5f96f89fbf32",
+            "violations": []
+        },
+        {
+            "path": "/guard/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/e684322f-f56a-549a-8309-87c6afcfcfde",
+            "violations": []
+        },
+        {
+            "path": "/PCIe/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639/8beb2b6c-dda2-4711-9234-4aed6ee6d7ce",
+            "violations": []
+        },
+        {
+            "path": "/",
+            "uuid_path": "/c0ff6298-3bc0-45c7-9f5b-319c9f0b6639",
+            "violations": []
+        }
+    ],
+    "source": "tidyboard.kicad_sch"
+}

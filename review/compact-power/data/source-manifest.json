@@ -1,0 +1,82 @@
+[
+ {
+  "file": "tps61033.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tps61033.pdf",
+  "sha256": "ad649d9686d7262bb812fd429800c73427c01807eafb9bb0ab55210ee4eaac42"
+ },
+ {
+  "file": "tps61099.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tps61099.pdf",
+  "sha256": "5059ccabb57f6543f43c9f9f45a69217f1d6856dc433443e8597d960e31b0948"
+ },
+ {
+  "file": "tpsm365r6.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm365r6.pdf",
+  "sha256": "7df0255ac96f552474cf03f6cfd509038f3fee2e54d8924e5f586370b8cbe2ab"
+ },
+ {
+  "file": "tpsm5d1806.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm5d1806.pdf",
+  "sha256": "900f6da89b262fb2bb844c24b222016ec772bc0867813b2e847a1893c07dfdd3"
+ },
+ {
+  "file": "tpsm81033.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm81033.pdf",
+  "sha256": "2aa949e543a939180083dbabe251551164f140c83cc6b817ee64aed2afbb81c3"
+ },
+ {
+  "file": "tpsm831d31.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm831d31.pdf",
+  "sha256": "7693fa1f50d049e466c673d5c191cf5f31bd701f1791e9967ebe206d88edbac1"
+ },
+ {
+  "file": "tpsm843620.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm843620.pdf",
+  "sha256": "fb4dd593c6788307d9e611a430c267231cbd021c14e6bf38b80078c5a3033530"
+ },
+ {
+  "file": "tpsm843a22.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm843a22.pdf",
+  "sha256": "ec1ce2f13f27c59f7f575654d7b0c94eb38fae299f662726e0e877b079cf33b7"
+ },
+ {
+  "file": "tpsm843b22.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm843b22.pdf",
+  "sha256": "34530cd004a0e65f0935e62a5b0a5aaa38a5e2f6f5c7750388782aed285ceffd"
+ },
+ {
+  "file": "tpsm846c24.pdf",
+  "url": "https://www.ti.com/lit/ds/symlink/tpsm846c24.pdf",
+  "sha256": "05e8db6c9133531940ef0d252f6cc1081a75f547a805a591f286f7372caa3fa6"
+ },
+ {
+  "file": "TPSM81033.html",
+  "url": "https://www.ti.com/product/TPSM81033",
+  "sha256": "82e9cf23daafea3405be3115ee78b4bdf94c5dd52a594c174076960dd0c8ea91"
+ },
+ {
+  "file": "TPSM843A22.html",
+  "url": "https://www.ti.com/product/TPSM843A22",
+  "sha256": "300401042a0523522de376aa5633657e49a2cdbc6793fa3e9109af588327392d"
+ },
+ {
+  "file": "TPSM843B22.html",
+  "url": "https://www.ti.com/product/TPSM843B22",
+  "sha256": "f97c390dc01fed2b445cd74148fb2c4a0d4fc930dc7863be54db5a57a56bc92b"
+ },
+ {
+  "file": "/var/tmp/pwrcf/fit6/native-all.step",
+  "url": "private native assembly, do not distribute",
+  "sha256": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840"
+ },
+ {
+  "file": "/var/tmp/pwrcf/fit6/top.png",
+  "url": "private native assembly, do not distribute",
+  "sha256": "2c1780323a10dbe2850c9960b6ce76882aebd376a2d49ad913e33bfe8d20cfff"
+ },
+ {
+  "file": "/var/tmp/pwrcf/fit6/bottom.png",
+  "url": "private native assembly, do not distribute",
+  "sha256": "5c2b8b8bb54321785e23d82d6f9a7cc168384da7b919108c8e56b115a457fbef"
+ }
+]

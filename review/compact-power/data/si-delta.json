@@ -1,0 +1,15 @@
+{
+ "board_sha256": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+ "mate_lengths_and_gap_histograms_identical": true,
+ "all_registered_paths_identical": true,
+ "nearest_ground_at_transitions_identical": 60,
+ "max_adjacent_reference_delta_mm": 6.25724525527005e-08,
+ "side_copper_changes_mm": [
+  [
+   "USB30_D_P:gtl:0.16",
+   "side_ground_open_ge_0p49_mm",
+   31.890049,
+   33.08239
+  ]
+ ]
+}

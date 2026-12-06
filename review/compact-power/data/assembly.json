@@ -1,0 +1,2928 @@
+{
+ "board_sha256": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+ "before": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+ "overlay": "f9554171041628094fa94ebc4a973d29644f9c0b9a07f39ee409f2cc4e8a816b",
+ "items": {
+  "R804": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    122.526,
+    138.675
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C516": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    152.4,
+    126.6
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R118": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    131.6,
+    171.6
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R117": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    131.6,
+    175.0
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "SW3": {
+   "asset": "462182912da14b2d8a3400f197936563.step",
+   "sha256": "48417cc67b87678aacedf1d62311181b7abb02d0767222607b972d96af8de96d",
+   "xy": [
+    115.5,
+    195.95
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R51": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    120.074,
+    120.4565
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J202": {
+   "asset": "JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+   "sha256": "7eb17ded8ec4a3216753a234254e22a2d8e07826f0816045bfb803a19cac75ea",
+   "xy": [
+    103.14,
+    184.415
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C107": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    135.7,
+    169.6
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C110": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    139.3,
+    158.7
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J800": {
+   "asset": "1b3115a220b94a7dbba9a80e5491ce2a.step",
+   "sha256": "144bf8244e1db46c7aaab4a12f84b6798654a2a306f59204e90657c5b79268b4",
+   "xy": [
+    171.75,
+    135.75
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R605": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    130.684,
+    121.06
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C513": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    158.749999,
+    124.3
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J401": {
+   "asset": "JST-VH-display-tin.step",
+   "sha256": "623e037fb90427ea3582ddd7ad4653aa09078902be95bd76bee3535c6486cc66",
+   "xy": [
+    108.23,
+    175.3
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R201": {
+   "asset": "R_2512_6332Metric.step",
+   "sha256": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+   "xy": [
+    180.74,
+    175.45
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R507": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    131.25,
+    113.25
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R215": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    177.24,
+    178.45
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D801": {
+   "asset": "D_SOD-523.step",
+   "sha256": "b525222377930c32abea58606bffba3aaf171cc66ac292b82d28a82d646d995d",
+   "xy": [
+    176.65,
+    140.65
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C518": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    155.3,
+    115.05
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C521": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    157.7,
+    117.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R800": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    121.926,
+    146.175
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C201": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    140.02,
+    193.715
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C81": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    116.489,
+    129.203
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R101": {
+   "asset": "R_2010_5025Metric.step",
+   "sha256": "6f990878f55f2458c0263e55075c72360fd33db78dbf5aa5c5ba731c9bca560b",
+   "xy": [
+    125.8,
+    169.5
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C532": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    178.994,
+    125.025
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R114": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    149.0,
+    166.5
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C802": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    129.476,
+    130.075
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R106": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    121.5,
+    154.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D800": {
+   "asset": "D_SOD-323.step",
+   "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+   "xy": [
+    128.926,
+    137.075
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J103": {
+   "asset": "JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step",
+   "sha256": "aacba39c0ebf407941d81e202e5fc85121532adadfd38f26725330dea8815ac7",
+   "xy": [
+    129.0,
+    109.25
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R207": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    132.22,
+    188.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q101": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "xy": [
+    120.5,
+    175.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C40": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    101.091,
+    147.383
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C630": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    153.9,
+    114.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J105": {
+   "asset": "e666c00194a94807bbb009ad63cd29a8.step",
+   "sha256": "e50206197ab439993d4001bb6aa6c5f0769de5f3d665849e09b43af5e83c821c",
+   "xy": [
+    106.5,
+    128.225
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C522": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    159.8,
+    117.6
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R206": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    132.22,
+    191.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q602": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    130.684,
+    117.06
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R301": {
+   "asset": "R_2010_5025Metric.step",
+   "sha256": "6f990878f55f2458c0263e55075c72360fd33db78dbf5aa5c5ba731c9bca560b",
+   "xy": [
+    156.75,
+    142.665
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C108": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    135.2,
+    166.5
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C206": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.98,
+    181.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "SW2": {
+   "asset": "TS-1928-B.step",
+   "sha256": "161496bebd772deac5f1377781439aba55942d9f9ab2163ada274e40ca909af1",
+   "xy": [
+    137.667,
+    137.077
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J610": {
+   "asset": "940ff860f93e40919354956f39674985.step",
+   "sha256": "9381c38f6dba4855346bca9dcf748053ccf714e19b95814c52b261daa2ca2d38",
+   "xy": [
+    101.9815,
+    161.5
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q202": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "xy": [
+    181.82,
+    160.4
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R510": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    163.1,
+    109.6
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R801": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    116.126,
+    140.725
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C116": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    134.2,
+    145.0
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R211": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    148.98,
+    180.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R105": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    135.0,
+    174.5
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C529": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    153.1,
+    112.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C803": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    125.826,
+    136.675
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R530": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    171.047,
+    121.825
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U508": {
+   "asset": "VCD0009A-envelope.step",
+   "sha256": "0404b1315bc14942643d4431f5379d517691a154a6429b985d12ca77efea915e",
+   "xy": [
+    146.2,
+    111.45
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "drawing-derived overmold and terminal approximation"
+  },
+  "J102": {
+   "asset": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step",
+   "sha256": "4b0f89a75d3758add0041ca9e5ded3a780c23ef4e3e99bcc398b41177dff5d0f",
+   "xy": [
+    149.5,
+    194.088
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C517": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    153.65,
+    117.45
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C531": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    174.627,
+    125.025
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D530": {
+   "asset": "SOT-23-6.step",
+   "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+   "xy": [
+    177.037,
+    115.325
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R514": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    165.1,
+    118.7
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R515": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    165.1,
+    113.2
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C112": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.15,
+    173.5
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R802": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    127.926,
+    139.675
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q102": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "xy": [
+    113.82,
+    159.0
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R203": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    186.74,
+    167.4
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "L101": {
+   "asset": "L_Vishay_IHLP-2020.step",
+   "sha256": "b264b23efd4841783ff1203e2279140ec56057368848fe974a0026ba1f60966e",
+   "xy": [
+    133.3,
+    161.3
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C525": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    159.1,
+    109.45
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R214": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    148.98,
+    188.215
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C514": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    158.1,
+    122.2
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C82": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    119.492,
+    126.46
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R216": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    176.04,
+    173.75
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C205": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.98,
+    183.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U101": {
+   "asset": "Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm.step",
+   "sha256": "0ec267e666eae1fdb199d704ee3f551d1158df162777bed43f7d13a5405138a7",
+   "xy": [
+    140.5,
+    165.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R112": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    144.5,
+    155.0
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R506": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    127.75,
+    118.4
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C524": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    159.1,
+    112.0
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q201": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "xy": [
+    181.82,
+    168.07
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C105": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    125.9,
+    173.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C512": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    157.6,
+    126.35
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R209": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    132.22,
+    183.215
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J201": {
+   "asset": "d22c67b9ac914fc88e11c9408076081e.step",
+   "sha256": "3b036d033f3037f3bb025b765d33774d9f1a53459046d49200378027d424d01a",
+   "xy": [
+    179.1,
+    182.35
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C302": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    149.165,
+    154.815
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R512": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    165.45,
+    108.1375
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C113": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    126.5,
+    149.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U802": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    128.726,
+    133.675
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U24": {
+   "asset": "83ec6157b4954879af30009d604f164f.step",
+   "sha256": "8f144c4a436f87effdb4b8c5b6af86837c7c5ebeb277b9dec62cf7b867d140e1",
+   "xy": [
+    118.617,
+    129.203
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "LED1": {
+   "asset": "360da66ef6f244ab93e657a2a335fe09.step",
+   "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+   "xy": [
+    120.395,
+    148.888
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R108": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    138.0,
+    148.25
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R204": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    182.74,
+    153.4
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R119": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    129.85,
+    156.1
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C515": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    154.5,
+    126.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C109": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    138.2,
+    161.4
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R508": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    147.0,
+    114.05
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C303": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    155.165,
+    152.98
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q301": {
+   "asset": "TO-220-render-trim.step",
+   "sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+   "xy": [
+    158.665,
+    151.86
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U16": {
+   "asset": "14b0731a8b3a44979ce09f6307b39ccd.step",
+   "sha256": "3d0db90d420fea5be9fabed5426fa2b1be12d0ef537f3596b5f1dc8435942609",
+   "xy": [
+    116.276,
+    149.269
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C603": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    127.184,
+    115.41
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R213": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    148.98,
+    185.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C115": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    130.35,
+    152.85
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C528": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    162.9,
+    116.7
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U510": {
+   "asset": "TPS552892-RYQ0021A.step",
+   "sha256": "59932d068bfd76c0841c644ff6f9ebd5049b5371dfdccc30ba8c808f61213c64",
+   "xy": [
+    155.1,
+    121.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C106": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    139.25,
+    173.35
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R210": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    142.22,
+    193.715
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R202": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    182.74,
+    157.4
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J530": {
+   "asset": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step",
+   "sha256": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+   "xy": [
+    184.925,
+    115.325
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C301": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    151.165,
+    160.415
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "K301": {
+   "asset": "01b8c0fcef8c491fbeef6716ef863f8d.step",
+   "sha256": "3567829b94fe95c4bcd9ae48bdfbd529d3353a6f5b9836632ead5b8bad318091",
+   "xy": [
+    162.75,
+    186.55
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R208": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    130.22,
+    186.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "HDMI1": {
+   "asset": "03d0a7eca75b4768824b5c0eb4613873.step",
+   "sha256": "92fc7f73c92d091ab1e40fb5aee45ccc6482772ce82a007311a6845c64ee0d77",
+   "xy": [
+    105.5,
+    193.786
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C801": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    116.926,
+    136.625
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D102": {
+   "asset": "LED_0805_2012Metric.step",
+   "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
+   "xy": [
+    124.5,
+    150.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R115": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    147.15,
+    173.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U530": {
+   "asset": "b92c5708b0b84dc4a412331b9c6217c9.step",
+   "sha256": "7ae6a7890730e3759f02306265c2ac7389be7fe8e882e36802e198a91659b349",
+   "xy": [
+    176.36,
+    121.625
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R531": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    179.545,
+    121.375
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C77": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    122.0025,
+    127.0
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C111": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    146.0,
+    166.9
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C78": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    122.0025,
+    125.738
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C519": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    156.7,
+    114.6
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C510": {
+   "asset": "CP_Elec_8x10.5.step",
+   "sha256": "ae35c4f1043bc64d44be9822563a47867ce2b6bed1663a1144d81c9b58368562",
+   "xy": [
+    156.1,
+    134.8
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C202": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.42,
+    190.715
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U800": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "xy": [
+    119.726,
+    141.675
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C527": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    163.1,
+    106.100001
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R518": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    154.65,
+    128.1
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R109": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    146.0,
+    164.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U201": {
+   "asset": "TSSOP-24_4.4x7.8mm_P0.65mm.step",
+   "sha256": "706322f42d9793ebf28d5b80100a68bfa8769998a00b78acadf7af937fc1454f",
+   "xy": [
+    138.22,
+    187.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U301": {
+   "asset": "SOT-23-6.step",
+   "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+   "xy": [
+    152.665,
+    156.815
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R116": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    128.75,
+    159.45
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J611": {
+   "asset": "a7829fa02b834b5b9c99d6b1ea7dddc1.step",
+   "sha256": "99915bd86f02d44481ba36bf62c37f7c743ca1ca56b625151fdd564d252c4270",
+   "xy": [
+    112.116,
+    104.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R102": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    113.5,
+    154.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R107": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    144.5,
+    145.8
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R212": {
+   "asset": "R_1206_3216Metric.step",
+   "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+   "xy": [
+    148.98,
+    183.215
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C523": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    159.85,
+    114.55
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D101": {
+   "asset": "D_SMA.step",
+   "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+   "xy": [
+    125.5,
+    158.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C631": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    152.6,
+    128.6
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U11": {
+   "asset": "TSOT-23-5.step",
+   "sha256": "5120f0cee43ef7743cc08408d2c12f234fcac7355386e330a3a16f336e23da8d",
+   "xy": [
+    102.361,
+    144.189
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C511": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    157.6,
+    128.9
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D301": {
+   "asset": "8d14ac3e48bd482c825c185be51a1996.step",
+   "sha256": "41e036c000797f93803ae08c35ff7056bbb0a94d53a0b3c637761ef45ba7ceaa",
+   "xy": [
+    156.75,
+    147.25
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "L510": {
+   "asset": "L_Coilcraft_XAL7070-XXX.step",
+   "sha256": "5e7dc37afe061c360cdf2609f506edb1b16befaa5bfbcd9b75b26649c42d1df4",
+   "xy": [
+    147.65,
+    121.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R103": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    111.5,
+    154.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C800": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    118.426,
+    144.875
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R111": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    144.5,
+    158.0
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R113": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    149.0,
+    170.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R519": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    151.45,
+    128.6
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C203": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.98,
+    187.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U23": {
+   "asset": "1e27b85210a0453eb361fa5def23f788.step",
+   "sha256": "d3fe1fdbb4892058ee0c127242297d38d1cf24a405634b2196f446cd75e86831",
+   "xy": [
+    121.8755,
+    129.305
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C52": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    117.5705,
+    114.1185
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R604": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    129.284,
+    121.06
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U12": {
+   "asset": "TSOT-23-6.step",
+   "sha256": "1007b8f67a3e81e2c5182bfd1fd27afe4d8d3710e0bfa1a14b8a91db8b595eb5",
+   "xy": [
+    116.6205,
+    120.4685
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C41": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    105.155,
+    144.189
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R516": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    152.6,
+    114.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C508": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    143.0,
+    111.3
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C53": {
+   "asset": "Panasonic-10TPB220ML.step",
+   "sha256": "eb0e1612657b0b50596a50b6fa8e04bd53dee9c91adbbc30e1948938548c223a",
+   "xy": [
+    123.034,
+    118.06
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q601": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    121.684,
+    111.46
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C114": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    128.7,
+    146.5
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C102": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    112.9,
+    170.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C530": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    174.025,
+    109.075
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R104": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    107.81,
+    162.71
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C103": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    108.5,
+    166.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R552": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    170.625,
+    104.225
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C51": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    119.384,
+    117.36
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R513": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    165.1,
+    116.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R34": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    119.036,
+    151.234
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C204": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    144.98,
+    185.715
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R511": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    165.45,
+    110.7625
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C509": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    149.35,
+    111.4
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C533": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    182.724999,
+    122.475
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C207": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    141.42,
+    181.315
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C520": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    158.1,
+    120.1
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U14": {
+   "asset": "360da66ef6f244ab93e657a2a335fe09.step",
+   "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+   "xy": [
+    138.7175,
+    128.0985
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R29": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    138.175,
+    125.139
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C104": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    128.0,
+    173.0
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R120": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    126.25,
+    153.4875
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C101": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    125.5,
+    177.5
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U801": {
+   "asset": "SOT-23-5.step",
+   "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+   "xy": [
+    120.726,
+    135.675
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C526": {
+   "asset": "CP_Elec_6.3x7.7.step",
+   "sha256": "c2a2efc3a0562b25c21f2b732dd2d6f0c3ff67148e12d40edff0e8fbdf71989b",
+   "xy": [
+    153.6,
+    104.5
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R803": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    125.826,
+    131.775
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J203": {
+   "asset": "JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.step",
+   "sha256": "0703774983dd0bf32b5175315a63ebb9c9439b35cb491768770aaa13ded27934",
+   "xy": [
+    117.8,
+    185.2
+   ],
+   "rot": 0.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R509": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    144.9,
+    114.05
+   ],
+   "rot": 180.0,
+   "side": "Top Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R517": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    161.05,
+    125.4
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R205": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    185.74,
+    159.4
+   ],
+   "rot": -90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R110": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    146.0,
+    160.65
+   ],
+   "rot": 90.0,
+   "side": "Top Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R910": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    133.549,
+    175.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R914": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    129.299,
+    189.065
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J101": {
+   "asset": "f9331a6cb062454db225042d1559f175.step",
+   "sha256": "995539117e4ee5b8e389ee490d3335c14112e0173e010416c564ca2f1be715fa",
+   "xy": [
+    104.448,
+    112.507
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R915": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    115.549,
+    191.749
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "CN1": {
+   "asset": "10164227-1004A1RLF.step",
+   "sha256": "ced086828c9be06f6bd07a544059009673ced8e99b50b3328c56947b2cc5cdbb",
+   "xy": [
+    136.7695,
+    130.9435
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R904": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    147.299,
+    176.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "J104": {
+   "asset": "007dbba047754cac9da90cd1932acd70.step",
+   "sha256": "189db0e3213e6ef3667ce46e3df79307aeb0000bab8b151a3f4d0705c72ca749",
+   "xy": [
+    118.744,
+    144.316
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R916": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    185.06,
+    125.175
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R907": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    145.299,
+    172.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R502": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    154.05,
+    133.2
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "D900": {
+   "asset": "D_SOD-123.step",
+   "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+   "xy": [
+    134.299,
+    191.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U902": {
+   "asset": "TSSOP-14_4.4x5mm_P0.65mm.step",
+   "sha256": "3ee5786aae56190997aa793ba3cfc003fd616782770e29719b4562f012982245",
+   "xy": [
+    139.299,
+    178.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R601": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    115.984,
+    123.66
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C904": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    129.299,
+    178.565
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U904": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    137.299,
+    188.065
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R603": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    119.484,
+    112.26
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C900": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    164.851,
+    148.534
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D902": {
+   "asset": "D_SMC.step",
+   "sha256": "30dab4c2e22239b7e3694a4d45304e04255c6b70a79d28e9c34c6072ba647991",
+   "xy": [
+    180.06,
+    128.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C505": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    153.15,
+    130.61
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "Q903": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    121.299,
+    178.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R602": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    118.184,
+    116.31
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C503": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    151.45,
+    137.65
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R7": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    99.2885,
+    163.024
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R918": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    176.41,
+    112.925
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R48": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "xy": [
+    113.029,
+    118.408
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R911": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    133.299,
+    177.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R906": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    143.299,
+    174.565
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U901": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    146.299,
+    181.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R921": {
+   "asset": "R_2512_6332Metric.step",
+   "sha256": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+   "xy": [
+    174.632,
+    118.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R500": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    143.55,
+    134.3
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "Q900": {
+   "asset": "TO-252-2.step",
+   "sha256": "3eb4c99603a4fe837c2fe9308bc174769ded87a785a0df48d2dc441432ee8b4c",
+   "xy": [
+    162.851,
+    140.199
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C906": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    139.299,
+    192.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "F500": {
+   "asset": "7fd7f90ca3ad4eb69fac3d6fa5526814.step",
+   "sha256": "80e41a34764cae48e12d5599ab86b7cf89dfcf1ef554308be31b702be97cda7a",
+   "xy": [
+    142.415,
+    122.525
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U500": {
+   "asset": "RDG0025A-envelope.step",
+   "sha256": "6a7f92d8fe2b3b766e3ced5dbb83c28fe287477ec850750cc88e51defba4e353",
+   "xy": [
+    148.65,
+    131.6
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "drawing-derived overmold and terminal approximation"
+  },
+  "R909": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    137.299,
+    172.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C909": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    166.86,
+    110.875
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R900": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    156.851,
+    146.899
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C500": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    146.85,
+    126.0
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R504": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    141.3,
+    134.65
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R922": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    149.549,
+    178.065
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R503": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    154.05,
+    134.5
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R47": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "xy": [
+    113.029,
+    119.53
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C908": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    166.66,
+    116.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "D901": {
+   "asset": "D_SMA.step",
+   "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+   "xy": [
+    169.786,
+    104.925
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R501": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    143.55,
+    133.15
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C910": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    167.232,
+    120.925
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "MODULE1": {
+   "asset": "CM5R5-display-soldermask.step",
+   "sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+   "xy": [
+    136.25,
+    152.444
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R920": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    176.06,
+    109.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q904": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    117.549,
+    182.065
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R53": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "xy": [
+    120.364,
+    130.11
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C903": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    142.299,
+    182.065
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R913": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    133.549,
+    187.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U7": {
+   "asset": "TSOT-23-5.step",
+   "sha256": "5120f0cee43ef7743cc08408d2c12f234fcac7355386e330a3a16f336e23da8d",
+   "xy": [
+    114.172,
+    137.204
+   ],
+   "rot": -135.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C504": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    144.15,
+    130.61
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "R901": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    156.851,
+    142.899
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q902": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    119.299,
+    190.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R917": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    184.131,
+    117.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C501": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    145.85,
+    137.65
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C117": {
+   "asset": "C_1210_3225Metric.step",
+   "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+   "xy": [
+    135.7,
+    169.6
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U903": {
+   "asset": "TSSOP-14_4.4x5mm_P0.65mm.step",
+   "sha256": "3ee5786aae56190997aa793ba3cfc003fd616782770e29719b4562f012982245",
+   "xy": [
+    129.299,
+    182.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C902": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    155.299,
+    182.911
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R903": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    149.179,
+    181.795
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "Q901": {
+   "asset": "SOT-23.step",
+   "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+   "xy": [
+    157.351,
+    137.899
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R6": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    99.2865,
+    160.103
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U22": {
+   "asset": "db8cca3278554dd79dd0e7b7f825ecec.step",
+   "sha256": "a301493220f788f0a62bd40219c75ce57edd82db9fa5f83db33fd09f733a79fa",
+   "xy": [
+    111.886,
+    115.36
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C901": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    160.999,
+    182.297
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R912": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    136.299,
+    183.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R46": {
+   "asset": "R_0201_0603Metric.step",
+   "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+   "xy": [
+    108.711,
+    116.249
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "SW900": {
+   "asset": "SW_TH_Tactile_Omron_B3F-100x.step",
+   "sha256": "af86e67d5eb9f32dd54dbebfbba107aa3ca7fce4201554c4f4f51ff06827f84f",
+   "xy": [
+    129.299,
+    191.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R505": {
+   "asset": "R_0402_1005Metric.step",
+   "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+   "xy": [
+    141.7,
+    133.05
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C602": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    115.784,
+    116.66
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R919": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    174.06,
+    109.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U900": {
+   "asset": "SOT-223.step",
+   "sha256": "77ad6dbacc493cb619c728f26d2ddcf461eb0feb6b977b47d01d51e67016f654",
+   "xy": [
+    156.299,
+    177.567
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "CN2": {
+   "asset": "10164227-1004A1RLF.step",
+   "sha256": "ced086828c9be06f6bd07a544059009673ced8e99b50b3328c56947b2cc5cdbb",
+   "xy": [
+    102.7705,
+    130.931
+   ],
+   "rot": 90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R902": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    154.299,
+    184.8
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C907": {
+   "asset": "C_0603_1608Metric.step",
+   "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+   "xy": [
+    174.097,
+    112.925
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C601": {
+   "asset": "C_0402_1005Metric.step",
+   "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+   "xy": [
+    127.284,
+    113.06
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C502": {
+   "asset": "C_1206_3216Metric.step",
+   "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+   "xy": [
+    154.95,
+    128.25
+   ],
+   "rot": 0.0,
+   "side": "Bottom Layer",
+   "basis": "standard package-family model; electrical MPN differs by value"
+  },
+  "C911": {
+   "asset": "Panasonic-EEU-FR1E102.step",
+   "sha256": "4bd4c2d87b92939691a13bc1eb15a9d603566eb9608e43cffa59207f19122792",
+   "xy": [
+    170.52,
+    125.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R12": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    116.577,
+    134.799
+   ],
+   "rot": 135.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C905": {
+   "asset": "C_2220_5750Metric.step",
+   "sha256": "1a60085b73865333329ed5d226bf83cf3c9cc17629a75c881068a7d923308f08",
+   "xy": [
+    142.999,
+    188.115
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "C30": {
+   "asset": "C_0805_2012Metric.step",
+   "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+   "xy": [
+    110.855,
+    139.602
+   ],
+   "rot": 45.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R908": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    141.299,
+    171.315
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "U905": {
+   "asset": "262834a5342148ebb2da8f3848ec58ce.step",
+   "sha256": "d7a805b97e8c24cc388b72ed83b5ae958a63b7f9920c710381bf13da05fc5dd2",
+   "xy": [
+    170.712,
+    114.675
+   ],
+   "rot": -90.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  },
+  "R905": {
+   "asset": "R_0603_1608Metric.step",
+   "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+   "xy": [
+    146.299,
+    178.565
+   ],
+   "rot": 180.0,
+   "side": "Bottom Layer",
+   "basis": "registered prior exact-revision asset; unchanged pose"
+  }
+ },
+ "delta": [
+  "U500",
+  "C500",
+  "C504",
+  "C501",
+  "C502",
+  "C505",
+  "C503",
+  "R500",
+  "R501",
+  "R502",
+  "R503",
+  "R504",
+  "R505",
+  "R506",
+  "R507",
+  "U508",
+  "C508",
+  "C509",
+  "R508",
+  "R509",
+  "C530"
+ ],
+ "new_placements": 16,
+ "yards_mm2_before_after": [
+  200.8711000000001,
+  175.36889999999974
+ ]
+}
