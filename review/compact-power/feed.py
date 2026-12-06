@@ -9,7 +9,7 @@ for case,motor in [('run_steady',pc.IMOTOR),('run_1s',pc.IPULSE)]:
 cases['charge_only']=[('J401.1','Q101.2',3),('Q101.3','Q102.3',3),('Q102.2','R105.1',3),('R105.2','U101.2',1.5),('R105.2','U101.3',1.5),('U101.24','L101.1',1.2),('U101.1','L101.1',1.2),('L101.2','R116.1',2.4),('R116.2','K301.14',2.4),('K301.11','F201.2',2.4),('F201.1','J201.2',2.4),('J201.1','R201.1',2.4),('R201.2','Q201.3',2.4),('Q201.2','Q202.2',2.4),('Q202.3','U101.25',2.4),('U101.25','J401.2',3.)]
 sys.path.append(str(root/'manufacturing/size25'));from population import board_sha,HARNESS
 rev=board_sha(src) if mode=='export' else json.load(gzip.open(src))['sha256']
-target='04dd239fd811669fd3c9f469fb1e4fd328d59cfb251766c114146fb45fd3ee60';assert rev in (HARNESS,target)
+target='a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd';assert rev in (HARNESS,target)
 if rev in (HARNESS,target):
  for name,rows in cases.items():
   links=[i for i,(a,e,_) in enumerate(rows) if a.startswith('F201.') or e.startswith('F201.')];i,j=links
