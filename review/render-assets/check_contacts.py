@@ -5,11 +5,12 @@ Report raw misses (never silently convert misses into exemptions).
 """
 import argparse,csv,gzip,json,math
 from pathlib import Path
+from revision import work_lock
 from overlay import HERE,K,registered,require,rotate,vec,world,sha
 
 def check(work):
-    manifest=json.loads((work/'surface-samples-manifest.json').read_text());coverage=json.loads((work/'coverage.json').read_text());require(sha(work/'assembled.kicad_pcb')==coverage['assembled_sha256'] and sha(HERE/'asset-lock.json')==manifest['lock_sha256']==coverage['lock_sha256'] and sha(work/'surface-samples.json.gz')==manifest['samples_sha256'] and coverage['trimmed_to220_display_sha256']==manifest['trim_sha256'],'stale samples or overlay');
-    pts=json.loads(gzip.decompress((work/'surface-samples.json.gz').read_bytes()));lock=json.loads((HERE/'asset-lock.json').read_text());b=K.LoadBoard(str(work/'assembled.kicad_pcb'));result=[]
+    manifest=json.loads((work/'surface-samples-manifest.json').read_text());coverage=json.loads((work/'coverage.json').read_text());require(sha(work/'assembled.kicad_pcb')==coverage['assembled_sha256'] and sha(work_lock(work))==manifest['lock_sha256']==coverage['lock_sha256'] and sha(work/'surface-samples.json.gz')==manifest['samples_sha256'] and coverage['trimmed_to220_display_sha256']==manifest['trim_sha256'],'stale samples or overlay');
+    pts=json.loads(gzip.decompress((work/'surface-samples.json.gz').read_bytes()));lock=json.loads(work_lock(work).read_text());b=K.LoadBoard(str(work/'assembled.kicad_pcb'));result=[]
     for f in sorted(b.GetFootprints(),key=lambda q:q.GetReference()):
         ref=f.GetReference();rec=lock['placements'].get(ref)
         if not rec:continue

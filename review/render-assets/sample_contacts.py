@@ -5,12 +5,13 @@ Only copied locally in private scratch; never commit the resulting point cache.
 import argparse,gzip,json,hashlib
 from pathlib import Path
 from build123d import import_step
+from revision import work_lock
 HERE=Path(__file__).resolve().parent
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
 def sample(work,cache,lib):
-    lock=json.loads((HERE/'asset-lock.json').read_text());coverage=json.loads((work/'coverage.json').read_text());assert coverage['lock_sha256']==sha(HERE/'asset-lock.json');work=work.resolve();assert not work.is_relative_to(HERE.parents[1]);samples={}
+    lock=json.loads(work_lock(work).read_text());coverage=json.loads((work/'coverage.json').read_text());assert coverage['lock_sha256']==sha(work_lock(work));work=work.resolve();assert not work.is_relative_to(HERE.parents[1]);samples={}
     for key,a in lock['assets'].items():
         if a['kind']=='manufacturer':continue # 4 actual hole witnesses checked separately
         p=({'catalog':cache,'library':lib,'drawing':HERE/'drawings'}[a['kind']])/a['file'];p=(work/'TO-220-render-trim.step' if key=='library:TO-220-3_Vertical' else work/'JST-VH-display-tin.step' if key=='catalog:C160315' else p);expected=coverage['trimmed_to220_display_sha256'] if key=='library:TO-220-3_Vertical' else coverage['tin_vh_display_sha256'] if key=='catalog:C160315' else a['sha256'];assert sha(p)==expected,key;shape=import_step(str(p));cloud=set();skipped=0

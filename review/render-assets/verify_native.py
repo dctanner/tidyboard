@@ -6,6 +6,7 @@ Needs build123d==0.11.1. Output public-safe scalar observations, not vendor shap
 import argparse,csv,hashlib,json,math,statistics
 from pathlib import Path
 from build123d import import_step
+from revision import work_lock
 HERE=Path(__file__).resolve().parent
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def require(ok,msg):
@@ -15,7 +16,7 @@ def rz(v,a):
 def flip(v,back):return (v[0],-v[1],-v[2]) if back else v
 
 def check(work,step):
-    cov=json.loads((work/'coverage.json').read_text());lock=json.loads((HERE/'asset-lock.json').read_text());require(cov['lock_sha256']==sha(HERE/'asset-lock.json') and cov['per_ref_sha256']==sha(work/'per-ref.csv'),'stale BOM/pose proof'); native=import_step(str(step));parts=list(native.children);rows=list(csv.DictReader((work/'per-ref.csv').open()));require(len(parts)==len(rows)==cov['count'],'native export occurrence count mismatch');results=[];zsets={True:[],False:[]}
+    cov=json.loads((work/'coverage.json').read_text());lock=json.loads(work_lock(work).read_text());require(cov['lock_sha256']==sha(work_lock(work)) and cov['per_ref_sha256']==sha(work/'per-ref.csv'),'stale BOM/pose proof'); native=import_step(str(step));parts=list(native.children);rows=list(csv.DictReader((work/'per-ref.csv').open()));require(len(parts)==len(rows)==cov['count'],'native export occurrence count mismatch');results=[];zsets={True:[],False:[]}
     for r in rows:
         ref=r['ref'];rec=lock['placements'][ref];a=lock['assets'][rec['asset']];label=Path(a['file']).stem.replace('.','_');label='CM5R5-display-soldermask' if ref=='MODULE1' else 'TO-220-render-trim' if rec['asset']=='library:TO-220-3_Vertical' else 'JST-VH-display-tin' if ref=='J401' else label
         back=r['side']=='bottom';ang=float(r['angle_deg']);dx,dy,dz=rz(flip(rec['offset'],back),ang);xy=(float(r['x_mm'])+dx,-float(r['y_mm'])+dy);matches=[p for p in parts if p.label==label and math.dist(tuple(p.location.position)[:2],xy)<.005 and abs(p.location.position.Z-dz-(0 if back else 1.6))<.15];require(len(matches)==1,ref+': missing/ambiguous actual occurrence');p=matches[0];parts.remove(p);loc=p.location;M=loc.wrapped.Transformation();err=0

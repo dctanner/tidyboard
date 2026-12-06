@@ -6,7 +6,15 @@ mode,src,out=sys.argv[1:4];pairs={};branch5=pc.branch5();cx=pc.evaluate();cases=
 for case,motor in [('run_steady',pc.IMOTOR),('run_1s',pc.IPULSE)]:
  v=pc.branch12(motor);pack=branch5+v+pc.BIAS; servo=motor+pc.BLEED
  pairs=[('J201.2','F201.1',pack),('F201.2','K301.11',pack),('K301.12','Q301.3',pack),('Q301.2','Q900.3',pack),('Q900.2','F500.1',branch5),('F500.2','U500.2',branch5),('Q900.2','U510.7',v),('Q900.2','TP902.1',pc.BIAS),('U510.11','R510.1',servo),('R510.2','U905.5',servo),('U905.6','J800.2',motor),('U905.6','R921.1',pc.BLEED),('J800.1','U510.9',motor),('R921.2','U510.9',pc.BLEED),('U510.9','Q202.3',v),('U500.3','Q202.3',branch5),('TP901.1','Q202.3',pc.BIAS),('Q202.2','Q201.2',pack),('Q201.3','R201.2',pack),('R201.1','J201.1',pack)];cases[case]=pairs
-cases['charge_only']=[('J401.1','Q101.2',3),('Q101.3','Q102.3',3),('Q102.2','R105.1',3),('R105.2','U101.2',1.5),('R105.2','U101.3',1.5),('U101.24','L101.1',1.2),('U101.1','L101.1',1.2),('L101.2','R116.1',2.4),('R116.2','K301.14',2.4),('K301.11','F201.2',2.4),('F201.1','J201.2',2.4),('J201.1','R201.1',2.4),('R201.2','Q201.3',2.4),('Q201.2','Q202.2',2.4),('Q202.3','U101.25',2.4),('U101.25','J401.2',3.)];allpins=set(q for rows in cases.values() for a,e,i in rows for q in (a,e));refs={q.split('.')[0] for q in allpins}
+cases['charge_only']=[('J401.1','Q101.2',3),('Q101.3','Q102.3',3),('Q102.2','R105.1',3),('R105.2','U101.2',1.5),('R105.2','U101.3',1.5),('U101.24','L101.1',1.2),('U101.1','L101.1',1.2),('L101.2','R116.1',2.4),('R116.2','K301.14',2.4),('K301.11','F201.2',2.4),('F201.1','J201.2',2.4),('J201.1','R201.1',2.4),('R201.2','Q201.3',2.4),('Q201.2','Q202.2',2.4),('Q202.3','U101.25',2.4),('U101.25','J401.2',3.)]
+sys.path.append(str(Path(__file__).resolve().parents[1]));from population import board_sha,HARNESS
+rev=board_sha(src) if mode=='export' else json.load(gzip.open(src))['sha256']
+if rev==HARNESS:
+ for name,rows in cases.items():
+  links=[i for i,(a,e,_) in enumerate(rows) if a.startswith('F201.') or e.startswith('F201.')];i,j=links
+  assert j==i+1 and rows[i][2]==rows[j][2] and {rows[i][0],rows[j][1]}=={'K301.11','J201.2'}
+  cases[name]=rows[:i]+[(rows[i][0],rows[j][1],rows[i][2])]+rows[j+1:]
+allpins=set(q for rows in cases.values() for a,e,i in rows for q in (a,e));refs={q.split('.')[0] for q in allpins}
 if mode=='export':
  import pcbnew as k,host_copper as hc
  b=k.LoadBoard(src);fs={f.GetReference():f for f in b.GetFootprints()};N={fs[r].FindPadByNumber(i).GetNetname() for r,i in (p.split('.') for p in allpins)};hc.export(src,out,nets=N,terminal_refs=refs,all_occurrences=True);sys.exit()
