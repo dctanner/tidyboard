@@ -1,6 +1,8 @@
 # K301 — independent contact and area screen (engineering only)
 
-**Electrical choice: TE Connectivity V23086-C1001-A403 / 1393280-6** (sealed, five-terminal THT, single AgSnO₂ Form C, 12 V). It is not pin-compatible with the Omron. This is the smallest *in this screen with explicit hot NC continuous and applicable DC switching evidence*, not an exhaustive world minimum. No release or authority to install, buy, switch a pack or test a fault. Inspection applies to `hardware/size25-six` at `6556828`, *after* the main fuse moved to the protected external harness. The control design stays available.
+**Archived shortlist for routing, not selected hardware.** The later [routed trial](../k301-relay/TRIAL.md) and [delivery decision](../k301-selection/README.md) retain the Omron. Paper site projections and the 82 Ω TE comparison in this archive are not the routed trial's area or coil drive.
+
+**Part studied: TE Connectivity V23086-C1001-A403 / 1393280-6** (sealed, five-terminal THT, single AgSnO₂ Form C, 12 V). It is not pin-compatible with the Omron. This is the smallest *in this screen with explicit hot NC continuous and applicable DC switching evidence*, not an exhaustive world minimum. No release or authority to install, buy, switch a pack or test a fault. Inspection applies to `hardware/size25-six` at `6556828`, *after* the main fuse moved to the protected external harness. The control design stays available.
 
 ### Primary evidence and exclusions
 

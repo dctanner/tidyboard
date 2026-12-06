@@ -13,7 +13,9 @@ def font(size,b=False):
 def txt(x,y,t,size=22,c=ink,b=False,anchor=None):g.text((x,y),str(t),font=font(size,b),fill=c,anchor=anchor)
 def blend(a,b,f):return tuple(round(x*(1-f)+y*f) for x,y in zip(ImageColor.getrgb(a),ImageColor.getrgb(b)))
 def panel(x,y,w,h):g.rounded_rectangle((x,y,x+w,y+h),radius=24,fill='#fffef9',outline='#d4d8ce',width=2)
-header='#173446';g.rectangle((0,0,W,145),fill=header);txt(43,18,'TIDYBOARD   /   LAYOUT STUDY',22,'#8ed8c5',True);txt(43,51,'Where the board space goes',53,white,True);txt(1418,42,'91.7 × 98.7 mm     •     6 copper layers',31,white,True);txt(1418,88,f"{s['fitted']} mounted references, including CM5     |     PCB {s['board_sha256'][:12]}",20,'#c7dadb')
+# Bind the decision callout to the actual retained native revision, not an input filename.
+retained=(s['board_sha256']=='fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a')
+header='#173446';g.rectangle((0,0,W,145),fill=header);txt(43,18,'SELECTED BOARD   /   K301 RETAINED   /   NO OUTLINE CHANGE' if retained else 'TIDYBOARD   /   LAYOUT STUDY',22,'#8ed8c5',True);txt(43,51,'Where the board space goes',53,white,True);txt(1418,42,'91.7 × 98.7 mm     •     6 copper layers',31,white,True);txt(1418,88,f"{s['fitted']} mounted references, including CM5     |     PCB {s['board_sha256'][:12]}",20,'#c7dadb')
 minx,miny,maxx,maxy=s['board_bounds'];top_y=285;scale=7.65
 for which,x0 in [('top',37),('bottom',805)]:
  panel(x0,169,746,969);txt(x0+21,187,'01   COMPONENT SIDE' if which=='top' else '02   MODULE SIDE',31,ink,True);txt(x0+22,236,'Looking down on top' if which=='top' else 'Looking at underside • left/right mirrored',19,muted)
@@ -26,6 +28,10 @@ for which,x0 in [('top',37),('bottom',805)]:
  pts=[(r,p) for r,p in data['parts'].items() if p['side']==which];pts.sort(key=lambda v:-v[1]['site_mm2'])
  for r,p in pts:
   c=lg[p['section']][1];drawpoly(p['rings'],blend(c,'#ffffff',.63) if r=='MODULE1' else c,blend(c,'#000000',.32),2 if r=='MODULE1' else 1)
+ if retained and which=='top':
+  # White/ink contour traces the actual K301 site, not an extra keepout or new cutting line.
+  for paths in data['parts']['K301']['rings']:
+   pts_ring=[pt(x,y) for x,y in paths[0]];g.line(pts_ring,fill=white,width=5,joint='curve');g.line(pts_ring,fill=ink,width=2,joint='curve')
  for r,xy in data['posts'].items():
   for x,y in xy:
    u,v=pt(x,y);rad=1.35*scale if r=='MODULE1' else 1.6*scale;g.ellipse((u-rad,v-rad,u+rad,v+rad),fill='#fffef9',outline='#727d7b',width=2)

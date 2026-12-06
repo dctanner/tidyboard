@@ -1,4 +1,6 @@
-# What the relay has to do
+# Historical pre-layout screen: what the relay has to do
+
+**Archive, not final coil or selection data.** The 82 Ω calculation below holds the incumbent resistor fixed for a paper comparison only. The [routed TE trial](../k301-relay/TRIAL.md) uses **68 Ω**; the [retained Omron](../k301-selection/README.md) uses **82 Ω**.
 
 **Fixed load envelope**, not selected to suit a smaller relay. [BMS/charger design](../../hardware/battery/DESIGN.md) for circuit values; for pack entry the authoritative [HF1/HH1 harness contract](../harness-fuse/HARNESS.md) supersedes old F201 prose. NC = RUN with adapter absent; NO = CHARGE_BAT when adapter in-spec and contact settled. One moving pole, *no diode-OR*, no common positive on foil, no GPIO/software power decision. One throw opening before the other closes is required; Form C and static schematic are not timing or DC arc evidence. Electrically powered-off CM5 ≠ guaranteed no peripheral injection. Require charger-only operation including pre-biased RUN, all USB ports in all orientations and external servo/HDMI/harness grounds.
 
