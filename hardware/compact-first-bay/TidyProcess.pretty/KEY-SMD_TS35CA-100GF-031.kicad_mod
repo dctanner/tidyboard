@@ -1,0 +1,176 @@
+(footprint "KEY-SMD_TS35CA-100GF-031"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.5 -2.002 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3b1b2f0c-007e-4d5c-9a69-f364a987fe00")
+		(effects
+			(font
+				(size 0.686 0.6285)
+				(thickness 0.1525)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "KEY-SMD_TS35CA-100GF-031"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b591ff4d-043b-4aa4-afc6-47a73fcd5623")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "851ac9ab-05db-43d7-99ff-a7565e33a4fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b30d9a88-a256-40d1-bfba-f2a7a4271463")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "6b832ba6a6c5410bb0ff5efa00a98969"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "56f76c76-1694-4835-8f6e-461a59e8c990")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "4.45 3.5"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "9644d69b-2505-4242-a975-805ef4de83fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "CM5 Connector")
+	(sheetfile "cm5.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.75 -2.125)
+		(end 2.75 1.675)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cf1c3ee6-b0a4-40e3-a16c-88c64d71c741")
+	)
+	(fp_poly
+		(pts
+			(xy 2.280433 -1.647961) (xy 2.247961 -1.680433) (xy 2.202039 -1.680433) (xy 2.169567 -1.647961) (xy 2.169567 -1.602039)
+			(xy 2.202039 -1.569567) (xy 2.247961 -1.569567) (xy 2.280433 -1.602039)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "2da0ef39-6fd2-42b9-8cd3-e71c644bc92e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f72d78fc-31a8-490e-80e3-9e7d49c3edb6")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1.225 -0.975 180)
+		(size 0.75 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d61fa899-e6f0-44e8-be33-f4ad6db5085a")
+	)
+	(pad "2" smd rect
+		(at 0 -0.975 180)
+		(size 0.6 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5d83a9af-1c7f-4809-a138-ff6081f0b355")
+	)
+	(pad "3" smd rect
+		(at -1.225 -0.975 180)
+		(size 0.75 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe88e3c8-ec85-485b-9d7c-b2ea4f9657ec")
+	)
+	(pad "4" thru_hole oval
+		(at -2.15 -0.075 180)
+		(size 0.72 1.22)
+		(drill oval 0.4 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.165)
+		(uuid "fd49c599-ab8f-4f25-acc0-0b713186bc9f")
+	)
+	(pad "4" smd rect
+		(at -1.85 0.925 180)
+		(size 1.3 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "75f152ed-4a10-40bd-9f7f-7e09ae5a48ce")
+	)
+	(pad "4" smd rect
+		(at 1.85 0.975 180)
+		(size 1.3 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6ba27720-d1da-4a06-907a-a6ea3ed2d295")
+	)
+	(pad "4" thru_hole oval
+		(at 2.15 -0.075 180)
+		(size 0.72 1.22)
+		(drill oval 0.4 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.165)
+		(uuid "61c9af0d-d517-44c6-ae03-1005bd95c9a0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/EASYEDA_MODELS/KEY-SMD_TS35CA-100GF-031.step"
+		(offset
+			(xyz 0 -0.257 -0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
