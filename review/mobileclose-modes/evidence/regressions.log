@@ -1,0 +1,5 @@
+pass: healthy boot, physical-edge model, both profiles, priority, missing PG/heartbeat/observation, OV, peak expiry/spacing, RMS windows and no credit on reset
+pass: actual acquisition callbacks checked against reset, NACK, stale ready, sticky flags, timeouts, reverse, saturation, reserved bits, rail voltage & ADC faults
+avr-gcc (GCC) 14.3.0
+   text	   data	    bss	    dec	    hex	filename
+   5208	     36	    890	   6134	   17f6	/home/dctanner/.cache/tidyboard-budgetclose-P5JDLh/modes/.git/work/test-final/inspection-only.elf

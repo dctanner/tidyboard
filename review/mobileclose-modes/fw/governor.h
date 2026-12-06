@@ -25,8 +25,8 @@ static inline void tick(struct gov *g,struct frame f){
  if(g->locked)g->locked--;
  if(g->pulse)g->pulse--;
  if(!f.valid || f.pack>8000 || corefall || (f.core && g->sum>400ULL*LIMIT2*999/1000)){stopall(g);return;}
- if(f.core){uint32_t s=sq(b);if(s>LIMIT2){if(g->credit<s-LIMIT2){stopall(g);return;}g->credit-=s-LIMIT2;}
- else{g->credit+=LIMIT2-s;if(g->credit>MAXCREDIT)g->credit=MAXCREDIT;}}
+ if(f.core){uint32_t s=sq(b);if(s>LIMIT2){uint32_t d=s-LIMIT2;d+=(d+999u)/1000u;if(g->credit<d){stopall(g);return;}g->credit-=d;}
+ else{uint32_t d=LIMIT2-s;g->credit+=d-(d+999u)/1000u;if(g->credit>MAXCREDIT)g->credit=MAXCREDIT;}}
  if(!f.core){g->credit=0;stopmot(g);g->settle=0;
   if(!f.warn || f.bootmv<12400 || f.pack>160 || f.motor>80 || f.five>100 || f.vcore>300 || f.vhost>300 || !f.park){stopall(g);return;}
   if(!f.arm){if(g->quiet<DWELL)g->quiet++;if(g->quiet>=DWELL)g->main_ready=true;}else if(!g->main_ready||edge)g->quiet=0;

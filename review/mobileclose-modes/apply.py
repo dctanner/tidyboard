@@ -14,6 +14,8 @@ for name in ['GuardSymbols.kicad_sym','guard.kicad_sch','compact.kicad_sch','Com
  if name=='guard.kicad_sch':
   s=s.replace('(no_connect (at 41.91 95.25) (uuid "eb454135-9a61-554c-a56f-ce002fcb393a"))','(global_label "SUP_PG" (shape passive)(at 41.91 95.25 180)(effects(font(size .85 .85))(justify right))(uuid '+uid('pg')+'))');s=s.replace('"GND" (shape passive) (at 39.37 97.79','"SUP_OUT_DIV" (shape passive) (at 39.37 97.79')
  if name=='compact.kicad_sch':s=s.replace('(no_connect(at 100.33 27.94)(uuid 37155ea7-2314-51d3-8abc-d969c61d7a48))','(global_label "MC_CURRENT" (shape passive)(at 100.33 27.94 180)(effects(font(size .85 .85))(justify right))(uuid '+uid('mo')+'))')
+ if name=='population.csv':s=re.sub(r'^(R918,[^\n]*?,fit,)retained,',r'\1replaced,',s,flags=re.M)
+ if name=='delta-bom.csv' and '\nR918,' not in s:s=s.rstrip()+'\nR918,1.00k 0.1%,RT0603BRD071KL,Resistor_SMD:R_0603_1608Metric\n'
  f.write_text(s)
 for table,line in [('sym-lib-table','(lib (name "Governor") (type "KiCad") (uri "${KIPRJMOD}/Governor.kicad_sym") (options "") (descr ""))'),('fp-lib-table','(lib (name "Package_QFP") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Package_QFP.pretty") (options "") (descr ""))\n(lib (name "Crystal") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Crystal.pretty") (options "") (descr ""))')]:
  f=dst/table;f.write_text(f.read_text().rstrip()[:-1]+'\n'+line+')\n')
