@@ -1,0 +1,276 @@
+{
+  "envelope": {
+    "pack_regulation_full_T_V": 12.6882,
+    "pack_reg_0_85_C_max_V": 12.663,
+    "adapter_V": [
+      14.25,
+      15.75
+    ],
+    "target_A": [
+      "9 continuous",
+      "11 for 1 s / 10 s",
+      "2.4 reverse charge"
+    ],
+    "repeating_RMS_A": 9.219544457292887
+  },
+  "resistance_screen": {
+    "10_V": {
+      "assumed_hot_factor": 1.6,
+      "pair_mohm": 13.440000000000001,
+      "drop_V": [
+        0.12096,
+        0.14784,
+        0.032256
+      ],
+      "watts": [
+        1.08864,
+        1.62624,
+        0.077414
+      ],
+      "period_avg_pair_W": 1.1424
+    },
+    "4p5_V": {
+      "assumed_hot_factor": 1.6,
+      "pair_mohm": 18.56,
+      "drop_V": [
+        0.16704,
+        0.20416,
+        0.044544
+      ],
+      "watts": [
+        1.50336,
+        2.24576,
+        0.106906
+      ],
+      "period_avg_pair_W": 1.5776
+    }
+  },
+  "cold_bulk_150uF_at_packmax": {
+    "charge_mC": 1.90323,
+    "cap_energy_mJ": 12.074281442999999,
+    "ramp_ms_at_1A": 1.90323
+  },
+  "nominal_command_table": {
+    "00": {
+      "gate": [
+        0,
+        0
+      ],
+      "paths": {
+        "COM->PROTECTED": false,
+        "COM->CHG": false,
+        "CHG->COM": false,
+        "CHG->PROTECTED": false,
+        "RUN->COM": false,
+        "PROTECTED->COM": false
+      }
+    },
+    "10": {
+      "gate": [
+        1,
+        0
+      ],
+      "paths": {
+        "COM->PROTECTED": true,
+        "COM->CHG": false,
+        "CHG->COM": false,
+        "CHG->PROTECTED": false,
+        "RUN->COM": true,
+        "PROTECTED->COM": false
+      }
+    },
+    "01": {
+      "gate": [
+        0,
+        1
+      ],
+      "paths": {
+        "COM->PROTECTED": false,
+        "COM->CHG": true,
+        "CHG->COM": true,
+        "CHG->PROTECTED": false,
+        "RUN->COM": false,
+        "PROTECTED->COM": false
+      }
+    },
+    "11": {
+      "gate": [
+        0,
+        0
+      ],
+      "paths": {
+        "COM->PROTECTED": false,
+        "COM->CHG": false,
+        "CHG->COM": false,
+        "CHG->PROTECTED": false,
+        "RUN->COM": false,
+        "PROTECTED->COM": false
+      }
+    }
+  },
+  "single_fault_witnesses": [
+    {
+      "cmd": [
+        0,
+        0
+      ],
+      "DS_short": "Rin",
+      "added_paths": [
+        "COM->PROTECTED"
+      ]
+    },
+    {
+      "cmd": [
+        0,
+        0
+      ],
+      "DS_short": "Rout",
+      "added_paths": [
+        "RUN->COM"
+      ]
+    },
+    {
+      "cmd": [
+        0,
+        0
+      ],
+      "DS_short": "Cin",
+      "added_paths": [
+        "COM->CHG"
+      ]
+    },
+    {
+      "cmd": [
+        0,
+        0
+      ],
+      "DS_short": "Cout",
+      "added_paths": [
+        "CHG->COM"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        0
+      ],
+      "DS_short": "Cin",
+      "added_paths": [
+        "COM->CHG"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        0
+      ],
+      "DS_short": "Cout",
+      "added_paths": [
+        "CHG->COM",
+        "CHG->PROTECTED"
+      ]
+    },
+    {
+      "cmd": [
+        0,
+        1
+      ],
+      "DS_short": "Rin",
+      "added_paths": [
+        "COM->PROTECTED",
+        "CHG->PROTECTED"
+      ]
+    },
+    {
+      "cmd": [
+        0,
+        1
+      ],
+      "DS_short": "Rout",
+      "added_paths": [
+        "RUN->COM"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        1
+      ],
+      "DS_short": "Rin",
+      "added_paths": [
+        "COM->PROTECTED"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        1
+      ],
+      "DS_short": "Rout",
+      "added_paths": [
+        "RUN->COM"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        1
+      ],
+      "DS_short": "Cin",
+      "added_paths": [
+        "COM->CHG"
+      ]
+    },
+    {
+      "cmd": [
+        1,
+        1
+      ],
+      "DS_short": "Cout",
+      "added_paths": [
+        "CHG->COM"
+      ]
+    }
+  ],
+  "dual_gate_stuck_on_graph": {
+    "COM->PROTECTED": true,
+    "COM->CHG": true,
+    "CHG->COM": true,
+    "CHG->PROTECTED": true,
+    "RUN->COM": true,
+    "PROTECTED->COM": false
+  },
+  "reference_coil_23C_min_max": {
+    "I_A": [
+      0.02976,
+      0.03887
+    ],
+    "winding_W": [
+      0.35074,
+      0.48956
+    ],
+    "series_W": [
+      0.0724,
+      0.12413
+    ],
+    "adapter_W": [
+      0.42409,
+      0.61223
+    ]
+  },
+  "seven_power_packages_nominal_rectangular_allocation_mm2": {
+    "four_FETs": 126.1,
+    "two_DWN0036A": 302.78799999999995,
+    "one_DW0016B": 116.39000000000001
+  },
+  "seven_package_subtotal_mm2": 545.278,
+  "SOA_counterexample": "12.69 V \u00d7 11 A \u00d7 1 ms = 139.6 mJ in ONE partially-on FET for a hypothetical short/slow transition. Above ~5 A 1-ms graphical envelope at this VDS; not an estimate of pack fault current.",
+  "unresolved_actual_HF1": {
+    "part": null,
+    "clearing_time_max": null,
+    "clearing_I2t_max": null,
+    "fault_current_bounds": null,
+    "result": "HOLD"
+  },
+  "decision": "Reject these K301 replacements; do not lay out a bridge. No claimed placement or outline reduction."
+}
