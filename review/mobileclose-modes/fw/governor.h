@@ -1,0 +1,52 @@
+/* Inspection firmware, no calibration record or operational image issued. 5 ms crystal frames. */
+#pragma once
+#include <stdint.h>
+#include <stdbool.h>
+#define BUCKETS 402u
+#define LIMIT2 49000000UL
+#define PEAK 188u
+#define SPACING 2004u
+#define DWELL 202u
+#define MAXCREDIT 490000000000ULL
+struct frame { bool valid,warn,arm,core,armed,pg,pgfell,park,beat,slot,mobile,clear;
+ uint16_t bootmv,outmv,ovpinmv,pack,motor,five,vcore,vhost; }; /* currents are conservative forward upper mA */
+struct gov {bool main_ready,mot_ready,lastarm,lastcore,lastarmed,lastpg,lastslot,mobile,runpg;uint16_t quiet,locked,pulse,pgwait,settle,clocked,bin[BUCKETS],pos,sub,hostquiet;uint64_t sum,credit;};
+static inline uint32_t sq(uint16_t x){return (uint32_t)x*x;}
+static inline void init(struct gov *g){*g=(struct gov){0};for(unsigned i=0;i<BUCKETS;i++)g->bin[i]=7000;g->sum=(uint64_t)BUCKETS*LIMIT2;g->locked=SPACING;}
+static inline void stopmot(struct gov *g){g->mot_ready=false;g->runpg=false;g->pulse=g->pgwait=g->hostquiet=0;}
+static inline void stopall(struct gov *g){g->main_ready=false;g->quiet=0;stopmot(g);}
+static inline bool hotbus(uint16_t v){return v>=4750 && v<=5500;}
+static inline void tick(struct gov *g,struct frame f){
+ /* A locked power-up history requires measured fresh off frames. Unknown values never become zero current. */
+ const uint16_t b=f.valid?f.pack:16000; if(!g->sub){g->pos=(g->pos+1)%BUCKETS;g->sum-=sq(g->bin[g->pos]);g->bin[g->pos]=0;}
+ if(b>g->bin[g->pos]){g->sum+=sq(b)-sq(g->bin[g->pos]);g->bin[g->pos]=b;}g->sub=(g->sub+1)%5;
+ bool edge=f.arm&&!g->lastarm,slot=f.slot&&!g->lastslot,armedfall=g->lastarmed&&!f.armed,corefall=g->lastcore&&!f.core;
+ g->lastarm=f.arm;g->lastslot=f.slot;g->lastarmed=f.armed;g->lastcore=f.core;
+ if(g->locked)g->locked--;
+ if(g->pulse)g->pulse--;
+ if(!f.valid || f.pack>8000 || corefall || (f.core && g->sum>400ULL*LIMIT2*999/1000)){stopall(g);return;}
+ if(f.core){uint32_t s=sq(b);if(s>LIMIT2){if(g->credit<s-LIMIT2){stopall(g);return;}g->credit-=s-LIMIT2;}
+ else{g->credit+=LIMIT2-s;if(g->credit>MAXCREDIT)g->credit=MAXCREDIT;}}
+ if(!f.core){g->credit=0;stopmot(g);g->settle=0;
+  if(!f.warn || f.bootmv<12400 || f.pack>160 || f.motor>80 || f.five>100 || f.vcore>300 || f.vhost>300 || !f.park){stopall(g);return;}
+  if(!f.arm){if(g->quiet<DWELL)g->quiet++;if(g->quiet>=DWELL)g->main_ready=true;}else if(!g->main_ready||edge)g->quiet=0;
+  return;}
+ if(!g->main_ready){stopall(g);return;} /* no permission merely from a GPIO level or a live bus */
+ if(g->settle<200)g->settle++;
+ bool rails=hotbus(f.vhost)&&hotbus(f.vcore);
+ if(!rails && (g->settle>=200 || f.armed)){stopall(g);return;}
+ if(f.pack>7000&&!g->pulse){stopall(g);return;}
+ if(!f.warn || !f.beat || !rails || f.ovpinmv>1155 || armedfall || f.pgfell || (g->mot_ready&&g->mobile!=f.mobile)){stopmot(g);return;}
+ if(!g->mot_ready){
+  if(!f.arm && !f.armed && !f.pg && f.outmv<600 && f.park && f.motor<=80 && f.five<=(f.mobile?4500:7000)){
+   if(g->hostquiet<DWELL)g->hostquiet++;
+   if(g->hostquiet>=DWELL){g->mot_ready=true;g->mobile=f.mobile;}
+  }else g->hostquiet=0;return;}
+ if(f.five>(g->mobile?4500:7000)){stopmot(g);return;}
+ if(!f.armed){if(!f.park || f.pg){stopmot(g);}return;}
+ if(!g->runpg){if(f.pg && f.outmv>=11000)g->runpg=true;else if(++g->pgwait>16){stopmot(g);return;}}
+ else if(!f.pg || f.outmv<10500){stopmot(g);return;}
+ if(!f.clear){stopmot(g);return;}
+ if(slot && g->runpg && !g->locked){g->pulse=PEAK;g->locked=SPACING;}
+ if(f.motor>(g->mobile?(g->pulse?3000:2500):(g->pulse?2000:1400)))stopmot(g);
+}

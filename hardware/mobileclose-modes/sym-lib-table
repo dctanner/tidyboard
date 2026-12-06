@@ -1,0 +1,17 @@
+(sym_lib_table
+(version 7)
+(lib (name "argo-v2-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/../carrier/argo-v2-easyedapro.kicad_sym") (options "") (descr "Project-local footprints or symbols derived from embedded Argo KiCad export"))
+(lib (name "Battery") (type "KiCad") (uri "${KIPRJMOD}/../battery/Battery.kicad_sym") (options "") (descr "Original 3S power symbols"))
+(lib (name "rail5") (type "KiCad") (uri "${KIPRJMOD}/rail5.kicad_sym") (options "") (descr ""))
+(lib (name "servo12") (type "KiCad") (uri "${KIPRJMOD}/servo12.kicad_sym") (options "") (descr ""))
+(lib (name "usb-argo") (type "KiCad") (uri "${KIPRJMOD}/usb-argo.kicad_sym") (options "") (descr ""))
+(lib (name "usb-argo-lib") (type "KiCad") (uri "${KIPRJMOD}/usb-argo-lib.kicad_sym") (options "") (descr ""))
+(lib (name "Servo") (type "KiCad") (uri "${KIPRJMOD}/../servo/Servo.kicad_sym") (options "") (descr "Original UART servo symbols"))
+(lib (name "GuardSymbols") (type "KiCad") (uri "${KIPRJMOD}/GuardSymbols.kicad_sym") (options "") (descr ""))
+(lib (name "AssembledPower") (type "KiCad") (uri "${KIPRJMOD}/AssembledPower.kicad_sym") (options "") (descr "Physical board supply roles"))
+(lib (name "PackCM5") (type "KiCad") (uri "${KIPRJMOD}/PackCM5.kicad_sym") (options "") (descr "CM5R5 mating pin views"))
+(lib (name "KeyedEco") (type "KiCad") (uri "${KIPRJMOD}/KeyedEco.kicad_sym") (options "") (descr "GH keyed harness"))
+(lib (name "CompactControl") (type "KiCad") (uri "${KIPRJMOD}/CompactControl.kicad_sym") (options "") (descr "Reduced analog control"))
+
+(lib (name "HostBuck") (type "KiCad") (uri "${KIPRJMOD}/HostBuck.kicad_sym") (options "") (descr ""))
+(lib (name "Governor") (type "KiCad") (uri "${KIPRJMOD}/Governor.kicad_sym") (options "") (descr "")))
