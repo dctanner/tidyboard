@@ -1,0 +1,45 @@
+PASS combined inspection 59e93e50b4b3: 1168 pins/345 nets/33 functional partitions; zero DRC/open/parity; two hot meshes, 1024 transient sensitivities, selected ground-projection recovered; 281 fitted. NO service release.
+PASS combined inspection 59e93e50b4b3: 1168 pins/345 nets/33 functional partitions; zero DRC/open/parity; two hot meshes, 1024 transient sensitivities, selected ground-projection recovered; 281 fitted. NO service release.
+REFUSED: installed thresholds deny service, no bounded split 5 V admission, ticket/RMS or qualified fault clearing/torque/harness.
+Expected refusal confirmed
+test_held_manual_no_restart (test_analog.Native.test_held_manual_no_restart) ... ok
+test_installed_limits (test_analog.Native.test_installed_limits) ... ok
+test_precedence_and_stale_arm (test_analog.Native.test_precedence_and_stale_arm) ... ok
+test_supply_load_persistence (test_analog.Native.test_supply_load_persistence) ... ok
+test_hidden_load_on_split_rail (test_joint.Joint.test_hidden_load_on_split_rail) ... ok
+test_low_threshold_not_entitlement (test_joint.Joint.test_low_threshold_not_entitlement) ... ok
+test_settled_double_fault_is_not_a_pulse (test_joint.Joint.test_settled_double_fault_is_not_a_pulse) ... ok
+test_whole_allocation (test_joint.Joint.test_whole_allocation) ... ok
+test_5V_guards (test_safety.T.test_5V_guards) ... ok
+test_actual_analog (test_safety.T.test_actual_analog) ... ok
+test_cannot_infer (test_safety.T.test_cannot_infer) ... ok
+test_fault_and_reset (test_safety.T.test_fault_and_reset) ... ok
+test_recovery_and_rms (test_safety.T.test_recovery_and_rms) ... ok
+test_supply_and_expansion (test_safety.T.test_supply_and_expansion) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.102s
+
+OK
+test_both_settles (test_profile.Interlock.test_both_settles) ... ok
+test_charge_isolation (test_profile.Interlock.test_charge_isolation) ... ok
+test_direct_handover_rejected (test_profile.Interlock.test_direct_handover_rejected) ... ok
+test_fresh_reset_edge_and_progress (test_profile.Interlock.test_fresh_reset_edge_and_progress) ... ok
+test_no_blind_start_or_combined_command (test_profile.Interlock.test_no_blind_start_or_combined_command) ... ok
+test_park_wrong_bank (test_profile.Interlock.test_park_wrong_bank) ... ok
+test_signed_fault (test_profile.Interlock.test_signed_fault) ... ok
+test_stale (test_profile.Interlock.test_stale) ... ok
+test_unverified_hold (test_profile.Interlock.test_unverified_hold) ... ok
+test_hard_envelope (test_profile.Ledger.test_hard_envelope) ... ok
+test_no_average_or_idle_credit (test_profile.Ledger.test_no_average_or_idle_credit) ... ok
+test_pack_energy_not_only_timing (test_profile.Ledger.test_pack_energy_not_only_timing) ... ok
+test_pack_is_not_motor (test_profile.Ledger.test_pack_is_not_motor) ... ok
+test_reverse_is_not_negative_operating_headroom (test_profile.Ledger.test_reverse_is_not_negative_operating_headroom) ... ok
+test_revision_witness (test_profile.Ledger.test_revision_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.010s
+
+OK
+PASS open/close cold proof, held/early core, full low reset, late physical PARK, debounce, non-cancellable deadline, cold restart; synthetic 700 ticks only
+PASS inspection only, 949bfbd0. 1392 native/film land identities. Modeled USB7 minima: J530_V=4.74194 V, J611_V=4.73680 V, VCONN0_V=4.68483 V, VCONN1_V=4.58606 V, CM5_V=4.86730 V. Loaded VBUS and VCONN fail. No release.

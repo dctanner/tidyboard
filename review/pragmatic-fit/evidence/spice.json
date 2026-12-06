@@ -1,0 +1,26 @@
+[
+  {
+    "comparator_cross": 0.041152,
+    "gate_near_off": 0.0489666,
+    "Vin": 10.45,
+    "pack_demand_A": 7.0
+  },
+  {
+    "comparator_cross": 0.0100009,
+    "gate_near_off": 0.0178138,
+    "Vin": 10.45,
+    "pack_demand_A": 8.25
+  },
+  {
+    "comparator_cross": 0.041152,
+    "gate_near_off": 0.0494804,
+    "Vin": 12.6,
+    "pack_demand_A": 7.0
+  },
+  {
+    "comparator_cross": 0.0100009,
+    "gate_near_off": 0.0183276,
+    "Vin": 12.6,
+    "pack_demand_A": 8.25
+  }
+]

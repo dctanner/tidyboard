@@ -1,0 +1,19 @@
+{
+  "early_run_A": [
+    6.32813578928858,
+    6.7999751840469855
+  ],
+  "fast_run_A": [
+    7.201595204464582,
+    7.891831037623548
+  ],
+  "persistent_run_A": [
+    6.071888435506904,
+    6.621038325437763
+  ],
+  "AON_max_required_A": 0.04,
+  "early_whole_pack_upper_A": 6.839975184046986,
+  "fast_whole_pack_upper_A": 7.931831037623548,
+  "worst_threshold_decay_at_whole_7A_s": 0.061488913180897116,
+  "shunt_loss_at_7A_W": 0.2487975
+}

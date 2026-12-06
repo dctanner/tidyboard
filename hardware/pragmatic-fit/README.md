@@ -1,0 +1,3 @@
+# Combined Mobile-7A carrier — inspection only
+
+Open `tidyboard.kicad_pro`. This is a **routed negative service result**, not a build candidate or the selected board. [Engineering disposition, hot limits, CAM, fitted CM5 renders and checks](../../review/pragmatic-fit/README.md). [All native population and positions](population.csv), including retained DNP/land dispositions. `delta-bom.csv` covers the analog control substitutions only; use `population.csv` for the full combined board. Do not widen R918 or bypass R930/R934. The mission in [size25-six/MOBILE-7A.md](../size25-six/MOBILE-7A.md) is a design input, not this PCB's rating. No shop archive, approvals or operational permission.

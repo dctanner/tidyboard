@@ -1,0 +1,260 @@
+{
+ "native": "59e93e50b4b3f6386228f3f0c76110b3e8f81b6336f648a21251212b366b8c16",
+ "mixed_RUN_transfer_mohm": 0.4258543540338125,
+ "input_assumptions": "9.70 V delivered across each converter input, separate eta>=.85; AON <=.040 A. 5.50/5.25/12.25 V power ceilings. Loaded battery terminal, not OCV. Actual pack SKU/ESR/interrupt and max component R over life unknown. Ground offsets from distributed-return solver; non-negative for droop floors. Source-loop sensitivity excludes switching/resonance/inrush and reverse. Motor rail is 11.75 V across R510.2 and U510.9 before U905, assume .045 ohm U905 hot; branch return/harness model not seven independent branches.",
+ "mode_rows": [
+  {
+   "host_in_A": 0.5670103092783505,
+   "core_in_A": 2.3241358399029717,
+   "motor_in_A": 3.7812310491206795,
+   "F500_A": 2.8911461491813224,
+   "R934_A": 6.6723771983020015,
+   "J201_A": 6.7123771983020015,
+   "loss_U635_U500_U510_W": [
+    0.8250000000000002,
+    3.3816176470588237,
+    5.501691176470589
+   ],
+   "mode": "mobile",
+   "phase": "steady",
+   "motor_A": 2.5,
+   "R934_W": 0.22605343523652496,
+   "R930_W": 0.0628125,
+   "K301_hot_W": 0.4505600765228463,
+   "Q900_hot_W": 0.8013711145755684,
+   "F500_hot_W": 0.12538089083888984,
+   "common_RUN_plane_W": 0.21233992112574626,
+   "J800_lower_V_sensitivity": 11.48152256520622,
+   "far_end_lower_V_with_100mohm": 11.23152256520622,
+   "measured_hot_resistance_screen_ohm": {
+    "external_lead_pair_and_contacts": 0.02,
+    "HF1_plus_holder": 0.01,
+    "K301_NC": 0.01,
+    "Q301": 0.005,
+    "Q201": 0.005,
+    "Q202": 0.005,
+    "R201": 0.00205,
+    "Q900": 0.018,
+    "R934": 0.0050775,
+    "F500": 0.015
+   },
+   "required_J201_loaded_V": {
+    "U635": 10.267455784583277,
+    "U500": 10.256976035627115,
+    "U510": 10.20687804423252
+   },
+   "required_pack_loaded_posts_V": 10.468827100532337,
+   "max_admissible_pack_internal_R": null,
+   "hot_reference_F500_drop_V": 0.07963198540536842,
+   "return_offsets_V": {
+    "GND_return_U635_vs_Q202": 0.004686883008098355,
+    "GND_return_U500_vs_Q202": 0.003953863083266485,
+    "GND_return_U510_vs_Q202": 0.009756168000397133,
+    "GND_return_J800_vs_U510": -0.004710159997288266
+   }
+  },
+  {
+   "host_in_A": 0.5670103092783505,
+   "core_in_A": 2.3241358399029717,
+   "motor_in_A": 4.524105518496058,
+   "F500_A": 2.8911461491813224,
+   "R934_A": 7.4152516676773805,
+   "J201_A": 7.455251667677381,
+   "loss_U635_U500_U510_W": [
+    0.8250000000000002,
+    3.3816176470588237,
+    6.582573529411765
+   ],
+   "mode": "mobile",
+   "phase": "brief",
+   "motor_A": 3.0,
+   "R934_W": 0.2791911981653228,
+   "R930_W": 0.09045,
+   "K301_hot_W": 0.5558077742840637,
+   "Q900_hot_W": 0.9897472313098591,
+   "F500_hot_W": 0.12538089083888984,
+   "common_RUN_plane_W": 0.258546220468855,
+   "J800_lower_V_sensitivity": 11.428541636429914,
+   "far_end_lower_V_with_100mohm": 11.128541636429913,
+   "measured_hot_resistance_screen_ohm": {
+    "external_lead_pair_and_contacts": 0.02,
+    "HF1_plus_holder": 0.01,
+    "K301_NC": 0.01,
+    "Q301": 0.005,
+    "Q201": 0.005,
+    "Q202": 0.005,
+    "R201": 0.00205,
+    "Q900": 0.018,
+    "R934": 0.0050775,
+    "F500": 0.015
+   },
+   "required_J201_loaded_V": {
+    "U635": 10.320294498755167,
+    "U500": 10.309803264066565,
+    "U510": 10.26575623722886
+   },
+   "required_pack_loaded_posts_V": 10.543952048785489,
+   "max_admissible_pack_internal_R": null,
+   "hot_reference_F500_drop_V": 0.07994834173265249,
+   "return_offsets_V": {
+    "GND_return_U635_vs_Q202": 0.0052141055336540456,
+    "GND_return_U500_vs_Q202": 0.00446959987637895,
+    "GND_return_U510_vs_Q202": 0.011296030464942736,
+    "GND_return_J800_vs_U510": -0.005568020762113945
+   }
+  },
+  {
+   "host_in_A": 2.3754396604002426,
+   "core_in_A": 2.1897816858702246,
+   "motor_in_A": 2.1469072164948453,
+   "F500_A": 4.565221346270468,
+   "R934_A": 6.712128562765313,
+   "J201_A": 6.752128562765313,
+   "loss_U635_U500_U510_W": [
+    3.4562647058823535,
+    3.186132352941177,
+    3.1237500000000002
+   ],
+   "mode": "usb7",
+   "phase": "steady",
+   "motor_A": 1.4,
+   "R934_W": 0.22875493112828924,
+   "R930_W": 0.019697999999999997,
+   "K301_hot_W": 0.45591240128111177,
+   "Q900_hot_W": 0.810948057175619,
+   "F500_hot_W": 0.31261868910665314,
+   "common_RUN_plane_W": 0.29131214220653595,
+   "J800_lower_V_sensitivity": 11.598080608514096,
+   "far_end_lower_V_with_100mohm": 11.458080608514095,
+   "measured_hot_resistance_screen_ohm": {
+    "external_lead_pair_and_contacts": 0.02,
+    "HF1_plus_holder": 0.01,
+    "K301_NC": 0.01,
+    "Q301": 0.005,
+    "Q201": 0.005,
+    "Q202": 0.005,
+    "R201": 0.00205,
+    "Q900": 0.018,
+    "R934": 0.0050775,
+    "F500": 0.015
+   },
+   "required_J201_loaded_V": {
+    "U635": 10.348133325768512,
+    "U500": 10.30718087685036,
+    "U510": 10.19657717874424
+   },
+   "required_pack_loaded_posts_V": 10.55069718265147,
+   "max_admissible_pack_internal_R": null,
+   "hot_reference_F500_drop_V": 0.12411332533285983,
+   "return_offsets_V": {
+    "GND_return_U635_vs_Q202": 0.0042951117094780925,
+    "GND_return_U500_vs_Q202": 0.004175724062494102,
+    "GND_return_U510_vs_Q202": 0.007715149466319791,
+    "GND_return_J800_vs_U510": -0.0030167421957974375
+   }
+  },
+  {
+   "host_in_A": 2.3754396604002426,
+   "core_in_A": 2.1897816858702246,
+   "motor_in_A": 3.0383565797453005,
+   "F500_A": 4.565221346270468,
+   "R934_A": 7.6035779260157685,
+   "J201_A": 7.643577926015769,
+   "loss_U635_U500_U510_W": [
+    3.4562647058823535,
+    3.186132352941177,
+    4.420808823529413
+   ],
+   "mode": "usb7",
+   "phase": "brief",
+   "motor_A": 2.0,
+   "R934_W": 0.29355260217393836,
+   "R930_W": 0.0402,
+   "K301_hot_W": 0.5842428351107551,
+   "Q900_hot_W": 1.0406591509858965,
+   "F500_hot_W": 0.31261868910665314,
+   "common_RUN_plane_W": 0.3280253622180248,
+   "J800_lower_V_sensitivity": 11.534503493982527,
+   "far_end_lower_V_with_100mohm": 11.334503493982528,
+   "measured_hot_resistance_screen_ohm": {
+    "external_lead_pair_and_contacts": 0.02,
+    "HF1_plus_holder": 0.01,
+    "K301_NC": 0.01,
+    "Q301": 0.005,
+    "Q201": 0.005,
+    "Q202": 0.005,
+    "R201": 0.00205,
+    "Q900": 0.018,
+    "R934": 0.0050775,
+    "F500": 0.015
+   },
+   "required_J201_loaded_V": {
+    "U635": 10.411539782774781,
+    "U500": 10.3705735509777,
+    "U510": 10.26723101033985
+   },
+   "required_pack_loaded_posts_V": 10.640847120555254,
+   "max_admissible_pack_internal_R": null,
+   "hot_reference_F500_drop_V": 0.12449295292560071,
+   "return_offsets_V": {
+    "GND_return_U635_vs_Q202": 0.004927778740144915,
+    "GND_return_U500_vs_Q202": 0.004794608214229047,
+    "GND_return_U510_vs_Q202": 0.009562984423774502,
+    "GND_return_J800_vs_U510": -0.004046175113588243
+   }
+  }
+ ],
+ "allocation": {
+  "mobile-example": {
+   "steady_A": 6.7123771983020015,
+   "one_second_A": 7.455251667677381,
+   "ten_second_RMS_A": 6.790322866395735
+  },
+  "mobile-max-host-sensitivity": {
+   "steady_A": 6.794578532443906,
+   "one_second_A": 7.5374530018192845,
+   "ten_second_RMS_A": 6.872480444908977
+  },
+  "usb": {
+   "steady_A": 6.752128562765313,
+   "one_second_A": 7.643577926015769,
+   "ten_second_RMS_A": 6.846498701263852
+  },
+  "forbidden-both-full": {
+   "steady_A": 8.386452395391146,
+   "one_second_A": 9.129326864766526,
+   "ten_second_RMS_A": 8.463674515393446
+  },
+  "host-current-limit-not-a-grant": {
+   "steady_A": 7.848793208004852,
+   "one_second_A": 8.740242571255306,
+   "ten_second_RMS_A": 7.942441901597968
+  }
+ },
+ "pack_static": {
+  "early_run_A": [
+   6.32813578928858,
+   6.7999751840469855
+  ],
+  "fast_run_A": [
+   7.201595204464582,
+   7.891831037623548
+  ],
+  "persistent_run_A": [
+   6.071888435506904,
+   6.621038325437763
+  ],
+  "AON_max_required_A": 0.04,
+  "early_whole_pack_upper_A": 6.839975184046986,
+  "fast_whole_pack_upper_A": 7.931831037623548,
+  "worst_threshold_decay_at_whole_7A_s": 0.061488913180897116,
+  "shunt_loss_at_7A_W": 0.2487975
+ },
+ "cable_trip_A": [
+  1.4117853477966618,
+  1.4974757972668715
+ ],
+ "burst_ticket_present": false,
+ "sliding_RMS_present": false,
+ "release": false
+}
