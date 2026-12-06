@@ -2,5 +2,6 @@ pass: healthy boot, physical-edge model, both profiles, priority, missing PG/hea
 pass: actual acquisition callbacks checked against reset, NACK, stale ready, sticky flags, timeouts, reverse, saturation, reserved bits, rail voltage & ADC faults
 avr-gcc (GCC) 14.3.0
    text	   data	    bss	    dec	    hex	filename
-   5208	     36	    890	   6134	   17f6	/home/dctanner/.cache/tidyboard-budgetclose-P5JDLh/modes/.git/work/test-neg/inspection-only.elf
+   6264	     36	    890	   7190	   1c16	/home/dctanner/.cache/tidyboard-budgetclose-P5JDLh/modes/.git/work/timed-negative/inspection-only.elf
+pass: TWBR/max-age, full 5ms + watchdog/tail lookahead, all-sign intersample inequalities, hotplug negative control, pulse and spacing phase reserve
 REFUSED: exact-edge and dynamic bounds, absence of end-to-end loaded hardware/park/brake/thermal/fault evidence. No operation.

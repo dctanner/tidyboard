@@ -35,9 +35,9 @@
     0.48868,
     1.5233750000000004
   ],
-  "normal_peak_s_upper": 0.9454699999999999,
-  "stalled_clock_peak_upper_with_25ms_wdt_and_5ms_tail": 0.99547,
-  "earliest_reissue_s": 10.014990000000001,
+  "normal_peak_s_upper": 0.9454702351175588,
+  "stalled_clock_peak_upper_with_25ms_wdt_and_5ms_tail": 0.9954702351175588,
+  "earliest_reissue_s": 10.009990002497501,
   "operating_examples": [
     {
       "case": "mobile steady",

@@ -1,0 +1,55 @@
+{
+  "SCL_min_Hz": 380761.90476190473,
+  "SCL_max_Hz": 381142.85714285716,
+  "half_period_min_us": 1.3118440779610194,
+  "wire_clocks": 468,
+  "ideal_wire_at_minclock_ms": 1.2291145572786393,
+  "age_hard_bound_ms": 1.470735367683842,
+  "time_left_for_all_non_wire_ms": 0.2416208104052026,
+  "unobserved_horizon_ms": 61.47323661830915,
+  "excursion_including_pairwise_ripple_uA": 2921.250625312656,
+  "per_rail_dynamic_mA": 3,
+  "worst_normal_peak_ms": 945.4702351175588,
+  "assumed_clock_stall_peak_ms": 995.4702351175588,
+  "min_actuated_start_spacing_ms": 10009.990002497501,
+  "cases": [
+    {
+      "true_mA": [
+        3590,
+        850
+      ],
+      "highsign_indicated_upper_mA": 4496,
+      "lowsign_upper_mA": 4448,
+      "all_corners_and_times_grant": true
+    },
+    {
+      "true_mA": [
+        3359,
+        3561
+      ],
+      "highsign_indicated_upper_mA": 7000,
+      "lowsign_upper_mA": 6928,
+      "all_corners_and_times_grant": true
+    },
+    {
+      "true_mA": [
+        3600,
+        960
+      ],
+      "highsign_indicated_upper_mA": 4618,
+      "lowsign_upper_mA": 4568,
+      "all_corners_and_times_grant": false
+    },
+    {
+      "true_mA": [
+        3460,
+        3620
+      ],
+      "highsign_indicated_upper_mA": 7160,
+      "lowsign_upper_mA": 7088,
+      "all_corners_and_times_grant": false
+    }
+  ],
+  "unlicensed_hotplug_counterexample": "6920mA sample passes, +300mA at 1ms gives 7220mA before next observation",
+  "release": "no measured proof rows; default electrically blocked"
+}

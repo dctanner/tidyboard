@@ -1,5 +1,6 @@
 """Apparatus-independent threshold ledger on fitted values (A/V/ohm/s). Deliberately includes negative controls."""
 from itertools import product
+import timing
 from math import inf,log,sqrt,ceil
 import json
 sg=(-1,1)
@@ -28,7 +29,7 @@ def limits():
     gl=1/ra+1/rb+1/rt;lo=(ref/ra+al/rt+leak)/gl;slow+=pack(lo+vos);sig=(8.5-.04)*.005*(1-.0155)*50*(1-.0021)-.000112*50*(1+.0021)
     times.append(0 if hi+vos<=sig else 2.50e-6/gl*log((hi-lo)/(sig-vos-lo)) if sig>lo+vos else inf)
   ov.append((ref+vos+leak*8050)*(1+40200*(1+a*.0025)/(10000*(1+b*.0025))))
- r={'uncorrected_donor_recomputed_decay_at_7A_s':legacy_decay(),'cable_analog_lifetime_screen_A':motor(.001),'cable_analog_manufacturer_life_A':motor(.06),'pack_forward_early_A':extent(early),'pack_main_fast_A':extent(fast),'pack_main_persistent_A':extent(slow),'at_pack_8p5A_threshold_decay_s_both_initials':max(times),'independent_early_ov_input_V':extent(ov),'u905_min_OVLO_input_V':(1.183-1.1e-6*9200)*(1+100000*(1-.0025)/(10000*(1+.0025))),'R918_screen_required_A':[3.10,3.58],'R918_nominal_3334over1000_A':3.334,'C908_timeout_ms':[.95e-9*1.286/2.5e-6*1000,1.05e-9*1.741/1.2e-6*1000], 'normal_peak_s_upper':.940*1.0005+.005,'stalled_clock_peak_upper_with_25ms_wdt_and_5ms_tail':.940*1.0005+.050+.005,'earliest_reissue_s':10.020*.9995,'operating_examples':[]}
+ r={'uncorrected_donor_recomputed_decay_at_7A_s':legacy_decay(),'cable_analog_lifetime_screen_A':motor(.001),'cable_analog_manufacturer_life_A':motor(.06),'pack_forward_early_A':extent(early),'pack_main_fast_A':extent(fast),'pack_main_persistent_A':extent(slow),'at_pack_8p5A_threshold_decay_s_both_initials':max(times),'independent_early_ov_input_V':extent(ov),'u905_min_OVLO_input_V':(1.183-1.1e-6*9200)*(1+100000*(1-.0025)/(10000*(1+.0025))),'R918_screen_required_A':[3.10,3.58],'R918_nominal_3334over1000_A':3.334,'C908_timeout_ms':[.95e-9*1.286/2.5e-6*1000,1.05e-9*1.741/1.2e-6*1000], 'normal_peak_s_upper':float(timing.burst-50)/1000,'stalled_clock_peak_upper_with_25ms_wdt_and_5ms_tail':float(timing.burst)/1000,'earliest_reissue_s':float(timing.start_min)/1000,'operating_examples':[]}
  # Expected at hard pins. Here reproduce finite-interior examples for the commanded maxima; explicit physical limit counterexample.
  for label,p,pk,rail,m,stage in [('mobile steady',6.795,6.795,4.500,2.500,2500),('mobile pulse',7.537,7.537,4.500,3.000,3000),('USB steady',6.752,6.752,7.000,1.400,1400),('USB pulse',7.644,7.644,7.000,2.000,2000)]:
   # Expose most pessimistic finite double-sided sensor displacement PLUS decision reserve, relative to actual bus load.

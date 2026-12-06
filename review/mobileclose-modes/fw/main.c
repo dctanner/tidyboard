@@ -1,6 +1,7 @@
 /* ATmega328P-AU inspection build. Failure defaults to asserted Q940/Q941 gates. No flash recipe. */
 #include <avr/io.h>
 #include <avr/eeprom.h>
+#include <avr/pgmspace.h>
 #include <avr/wdt.h>
 #include <avr/interrupt.h>
 #include <util/twi.h>
@@ -14,6 +15,9 @@
 static struct gov g;
 /* Per-assembly calibration in raw ADC counts. Analog pack@6A, cable@3A; INA counts @4A/5mOhm; VBAT-divider @12.500V. No nominal fallbacks. */
 struct __attribute__((packed)) cal {uint32_t tag,serial;uint16_t pk0,pkspan,mt0,mtspan,vbspan;int32_t z[2],span[2];uint16_t crc;};static struct cal c;static struct cal EEMEM nv;
+/* No measured hot-harness/discharge/clock report exists. Empty read-only authorization table: calibration alone must NEVER enable this inspection article. Real entries require a separately reviewed build, matching physical assembly and installed load profile. */
+static const struct proof authorized[] PROGMEM={{0}};
+static bool installed(uint32_t serial){struct proof p;for(unsigned i=0;i<sizeof(authorized)/sizeof(*authorized);i++){memcpy_P(&p,&authorized[i],sizeof(p));if(matches(p,serial))return true;}return false;}
 static volatile uint8_t completed,watch_frames,lostpg;static volatile bool pgarmed;
 static void halt(void){DDRD&=~(B(PD5)|B(PD6));for(;;){} } /* watchdog resets from independent 128kHz domain */
 static void deadline(void){if(TIFR1&B(OCF1A))halt();}
@@ -34,10 +38,13 @@ static uint16_t adc(uint8_t mux){ADMUX=mux;for(uint8_t j=0;j<2;j++){ADCSRA|=B(AD
 #define NOW() TCNT1
 #include "measure.h"
 int main(void){PORTD=0;DDRD=0;MCUSR=0;wdt_enable(WDTO_15MS);PORTB=B(PB1)|B(PB2);DDRB=B(PB3); /* alternating physical contact excitation; parked only if returned challenge tracks */
- PORTD=B(PD7);DIDR0=B(ADC0D)|B(ADC1D)|B(ADC2D)|B(ADC3D);TWSR=0;TWBR=12;TWCR=B(TWEN); /* 16MHz/(16+2*12)=400kHz */
+ PORTD=B(PD7);DIDR0=B(ADC0D)|B(ADC1D)|B(ADC2D)|B(ADC3D);TWSR=0;TWBR=SOURCE_TWBR;TWCR=B(TWEN); /* /42, nominal 380.95kHz; max <400kHz under crystal bound */
  ADCSRA=B(ADEN)|B(ADPS2)|B(ADPS1)|B(ADPS0);OCR1A=9999;TCCR1B=B(WGM12)|B(CS11);TIFR1=B(OCF1A);EICRA=B(ISC01);EIFR=B(INTF0);EIMSK=B(INT0);sei();
- eeprom_read_block(&c,&nv,sizeof(c));if(!calok())halt();init(&g);
- for(uint8_t a=0x40;a<=0x41;a++){uint32_t id;if(!eq(a,0x3e,0x5449)||!regr(a,0x3f,2,&id)||(id>>4)!=0x228||!regw(a,0,CFG)||!regw(a,11,0x8000)||!regw(a,1,TRIG))halt();}
+ eeprom_read_block(&c,&nv,sizeof(c));if(!calok()||!installed(c.serial))halt();init(&g);
+ for(uint8_t a=0x40;a<=0x41;a++){uint32_t id;if(!eq(a,0x3e,0x5449)||!regr(a,0x3f,2,&id)||(id>>4)!=0x228||!regw(a,0,CFG)||!regw(a,11,0x8000)||!regw(a,1,TRIG))halt();
+  /* Discard one genuine warm-up conversion. Poll only cleared/not-ready; timeout, wrong flags or trim fault never arms. */
+  uint32_t diag;do{if(!regr(a,11,2,&diag)||(diag!=0x8003 && diag!=0x8001))halt();deadline();}while(diag!=0x8003);
+ }
  wdt_reset();WDTCSR|=B(WDIE);bool prevbeat=false;uint8_t age=255,edges=0;uint16_t parkshift=0;
  for(;;){while(!(TIFR1&B(OCF1A))){}TIFR1=B(OCF1A);struct frame f={0};f.valid=sense(&f);uint8_t b=PINB,d=PIND;
   bool ex=PORTB&B(PB3),ret=b&B(PB4);parkshift=(parkshift<<1)|(ex==ret);f.park=parkshift==0xffff;PORTB^=B(PB3);
@@ -45,7 +52,7 @@ int main(void){PORTD=0;DDRD=0;MCUSR=0;wdt_enable(WDTO_15MS);PORTB=B(PB1)|B(PB2);
   f.slot=!(b&B(PB2));f.mobile=!(d&B(PD7));f.arm=d&B(PD3);f.core=d&B(PD4);f.armed=b&B(PB0);f.warn=d&B(PD0);f.clear=d&B(PD1);f.pg=d&B(PD2);f.pgfell=lostpg;
   /* Board-only cross checks: uncalibrated/stuck ADC cannot prove safety. Gross power without pack response is invalid. */
   if(f.core&&f.five>1000&&f.pack<200)f.valid=false;
-  tick(&g,f);deadline();cli();if((uint16_t)(NOW()-stamp)>2940u)stopall(&g);if(lostpg)stopmot(&g);pgarmed=g.runpg;if(!pgarmed)lostpg=0;
+  tick(&g,f);deadline();cli();if((uint16_t)(NOW()-stamp)>SOURCE_AGE_TICKS)stopall(&g);if(lostpg)stopmot(&g);pgarmed=g.runpg;if(!pgarmed)lostpg=0;
   if(g.main_ready)DDRD|=B(PD5);else DDRD&=~B(PD5);if(g.mot_ready)DDRD|=B(PD6);else DDRD&=~B(PD6);if(++watch_frames>6)halt();completed++;sei();
  }
 }

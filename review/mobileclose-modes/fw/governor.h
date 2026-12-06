@@ -2,9 +2,10 @@
 #pragma once
 #include <stdint.h>
 #include <stdbool.h>
+#include "contract.h"
 #define BUCKETS 402u
 #define LIMIT2 49000000UL
-#define PEAK 188u
+#define PEAK 187u
 #define SPACING 2004u
 #define DWELL 202u
 #define MAXCREDIT 490000000000ULL
@@ -16,6 +17,17 @@ static inline void init(struct gov *g){*g=(struct gov){0};for(unsigned i=0;i<BUC
 static inline void stopmot(struct gov *g){g->mot_ready=false;g->runpg=false;g->pulse=g->pgwait=g->hostquiet=0;}
 static inline void stopall(struct gov *g){g->main_ready=false;g->quiet=0;stopmot(g);}
 static inline bool hotbus(uint16_t v){return v>=4750 && v<=5500;}
+/* Reserve future dose BEFORE leaving either grant enabled. Any point inside an active frame can be the last observation before a failed next transaction. */
+static inline bool enough(const struct gov *g,uint16_t ceiling){
+ uint32_t power=sq(ceiling),excess=power>LIMIT2?power-LIMIT2:0;
+ if(g->credit<(uint64_t)FUTURE_FRAMES*(excess+(excess+999u)/1000u))return false;
+ uint64_t total=g->sum;uint16_t i=g->pos,sub=g->sub,high=g->bin[i];
+ for(uint8_t k=0;k<FUTURE_FRAMES;k++){
+  if(sub==0){i=(i+1)%BUCKETS;total-=sq(g->bin[i]);high=0;}
+  if(ceiling>high){total+=power-sq(high);high=ceiling;}
+  if(total>400ULL*LIMIT2*999/1000)return false;
+  sub=(sub+1)%5;
+ }return true;}
 static inline void tick(struct gov *g,struct frame f){
  /* A locked power-up history requires measured fresh off frames. Unknown values never become zero current. */
  const uint16_t b=f.valid?f.pack:16000; if(!g->sub){g->pos=(g->pos+1)%BUCKETS;g->sum-=sq(g->bin[g->pos]);g->bin[g->pos]=0;}
@@ -35,7 +47,7 @@ static inline void tick(struct gov *g,struct frame f){
  if(g->settle<200)g->settle++;
  bool rails=hotbus(f.vhost)&&hotbus(f.vcore);
  if(!rails && (g->settle>=200 || f.armed)){stopall(g);return;}
- if(f.pack>7000&&!g->pulse){stopall(g);return;}
+ if(f.five>7000 || (f.pack>7000&&!g->pulse) || !enough(g,g->pulse?8000:7000)){stopall(g);return;}
  if(!f.warn || !f.beat || !rails || f.ovpinmv>1155 || armedfall || f.pgfell || (g->mot_ready&&g->mobile!=f.mobile)){stopmot(g);return;}
  if(!g->mot_ready){
   if(!f.arm && !f.armed && !f.pg && f.outmv<600 && f.park && f.motor<=80 && f.five<=(f.mobile?4500:7000)){
@@ -47,6 +59,6 @@ static inline void tick(struct gov *g,struct frame f){
  if(!g->runpg){if(f.pg && f.outmv>=11000)g->runpg=true;else if(++g->pgwait>16){stopmot(g);return;}}
  else if(!f.pg || f.outmv<10500){stopmot(g);return;}
  if(!f.clear){stopmot(g);return;}
- if(slot && g->runpg && !g->locked){g->pulse=PEAK;g->locked=SPACING;}
+ if(slot && g->runpg && !g->locked && enough(g,8000)){g->pulse=PEAK;g->locked=SPACING;}
  if(f.motor>(g->mobile?(g->pulse?3000:2500):(g->pulse?2000:1400)))stopmot(g);
 }
