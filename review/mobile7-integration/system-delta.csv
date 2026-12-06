@@ -1,0 +1,10 @@
+item,qty,selection,status
+3S source and harness,1,See review/harness-fuse/bom/system-materials.csv and HARNESS.md,mandatory actual pack and thermal/fault proof unapproved
+HF1 and covered HH1,1 set,No universal approved SKU,retain exact conditional DC interrupt/TCC/I2t specification; not 7 A nameplate
+Compute module,1,Raspberry Pi CM5004032 / SC1565 R5 eMMC no radio,4 mm mating stack; separate cooler/mount and contact qualification
+Passive seven-branch delivery,1,hardware/mobile-motor/star/BOM.csv and BRAKE-DISTRIBUTION.md,passive fanout OR separately retained/fused protected loom; separate enclosure cost
+Motor trunk adapter,1,0022035035 keyed J800 mating half 0050375033 to J970 4p XH mapping,verify both ends insulated counted loop R/L; no interchangeable connector or second power input
+Branch fuses and holders,7 each,Littelfuse 0297002.WXNV and Keystone 3568,2 A MINI branch inserts only; insufficient to infer fault clearing against common converter CC
+Physical park loop mate,1 plus two contacts,JST PHR-2 plus SPH-002T-P0.5S contacts subject to actual wire range,J945.1 current-limited AON dry-chain excitation from R938; J945.2 proof return at R946 PA3; no external voltage
+Independent park proof/command/actuation and restraints,1 set,no qualified SKU or measurements; missing,Cold reset/discharge and independent joint/wheel signed hold and actual supported PARK status required; monitor real PARK_N plus physical fault/link loss; inhibit ARM if absent
+Five arm/gripper and two wheel units,7,12 V-class designed arm suffix not established / ST3215-HS wheels,not approved loads; signed per-branch traces and mechanics required

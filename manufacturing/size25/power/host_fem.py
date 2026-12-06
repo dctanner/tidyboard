@@ -65,11 +65,18 @@ def assemble(d,area):
         if (net,i,tuple(xy)) in nd:term[pin]=nd[net,i,tuple(xy)]
     return sp.coo_matrix((vals,(rows,cols)),shape=(base,base)).tocsr(),term
 
-def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=False,extra_ground_pairs=(),contact_stats=False):
+def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=False,extra_ground_pairs=(),contact_stats=False,*,mobile=None):
     # Measurements in the hot mated configuration: common plug and CM5 electrode nodes let current redistribute.
-    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-'];N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
+    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-']+(['IS+','IS-'] if mobile else []);N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
     def R(a,b,r):
         a,b=idx[a],idx[b];g=1/r;rows.extend([a,b,a,b]);cols.extend([a,b,b,a]);data.extend([g,g,-g,-g]);
+    if mobile:
+        assert (mobile in ('usb7','mobile4.5','full8.5') and distributed) or (mobile=='stress5cm' and not distributed)
+        # INA253 package model: 2mΩ internal shunt, 2.5mΩ remaining typical burden;
+        # three fingers per side. No Kelvin sense pins used as parallel current leads.
+        for pin in (18,19,20):R('U941.'+str(pin),'IS+',.00375)
+        for pin in (1,2,3):R('U941.'+str(pin),'IS-',.00375)
+        R('IS+','IS-',.002)
     ron0,ron1=(.055,.051) if temp==20 else (.055,.068) # 3.3V RON row for U12 if its VIN falls below 5V; hot full-temperature maxima
     for ip,op in itertools.product((2,3),(14,15)):R(f'U530.{ip}',f'U530.{op}',ron0*4)
     R('U12.2','U12.5',ron1)
@@ -79,7 +86,8 @@ def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=F
         for pad in ('A4','A9','B4','B9'):R(j+'.'+pad,c+'+',port_mohm/1000)
         for pad in ('A1','A12','B1','B12'):R(j+'.'+pad,c+'-',port_mohm/1000)
         o=orientation[a];R(u,cc[o],ron);R(j+'.'+'AB'[o]+'5','CC'+str(a),port_mohm/1000)
-        I[idx[c+'+']]=-1.5;ic=(.25,.20)[a];I[idx['CC'+str(a)]]=-ic;I[idx[c+'-']]=1.5+ic
+        load=(.40,.35)[a] if mobile=='mobile4.5' else 1.5
+        I[idx[c+'+']]=-load;ic=0 if mobile=='mobile4.5' else (.25,.20)[a];I[idx['CC'+str(a)]]=-ic;I[idx[c+'-']]=load+ic
     for pin,(net,_,_) in d['pins'].items():
         if pin.startswith(('CN1.','CN2.')) and net in ('+5V','GND'):R(pin,'CM+' if net=='+5V' else 'CM-',.09) # what-if, not approval of socket pairing/current
     I[idx['CM+']]=-5;I[idx['CM-']]=5;I[idx['J102.1']]=-.047;I[idx['J102.3']]=.047
@@ -87,9 +95,13 @@ def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=F
         # Entire 8.50 A rail under the joined budget, including 0.595 A unused capacity deliberately stress-loaded at the fan branch, not a fan rating. 90 mOhm per CM terminal is a sensitivity assumption only.
         I[idx['CM+']]=-2.95;I[idx['CM-']]=2.95
         def pair(pos,neg,amps): I[idx[pos]]-=amps;I[idx[neg]]+=amps
-        for pp in ('J101.1','J101.2'):pair(pp,'J101.3',.50)
-        pair('U11.4','U11.2',.055);pair('J102.1','J102.3',.945-.047);pair('U22.30','U22.31',.097)
-        assert abs(-I[I<0].sum()-8.50)<1e-9
+        total={'usb7':7.,'mobile4.5':4.50}.get(mobile,8.50)
+        if total==8.50:
+            for pp in ('J101.1','J101.2'):pair(pp,'J101.3',.50)
+        if mobile!='mobile4.5':pair('U11.4','U11.2',.055)
+        pair('U22.30','U22.31',.097)
+        pair('J102.1','J102.3',(.945-.047) if total==8.50 else total+I[I<0].sum())  # fan + explicit reserve test load
+        assert abs(-I[I<0].sum()-total)<1e-9
     # Optional *additional* simultaneous pack/converter/servo return current on the same solved GND sheets. Does not alter any 5V allocation. Signs are conventional current injected at load return and removed at source return.
     for start,end,amp in extra_ground_pairs:
         assert d['pins'][start][0]==d['pins'][end][0]=='GND' and amp>0

@@ -11,6 +11,12 @@ C='fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a'; TE='53d6a0
 def read(p):
     return json.loads(gzip.decompress(p.read_bytes()) if p.suffix=='.gz' else p.read_bytes())
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def bind_trial(trial, mesh):
+    archived=read(P/f'trial-joined{mesh}.json.gz')
+    # Compare ALL solved rows, including every individual drop, loss and residual.
+    for key in ('board_sha256','stack','area_mm2','barrel_mm','case'):
+        if trial[key]!=archived[key]:raise ValueError(f'TE {mesh}: changed private {key}')
+
 def check(w):
     # An engineering README is the only active-tree edit permitted. Check files against the input commit, not just against one another.
     subprocess.run(['git','-C',str(ROOT),'diff','--exit-code','6556828','--','hardware','manufacturing','review/harness-fuse/bom','review/harness-fuse/HARNESS.md',':!hardware/size25-six/README.md'],check=True)
@@ -46,7 +52,7 @@ def check(w):
         assert sha(w/'bom/bom-per-ref.csv')==sha(H/'bom/bom-per-ref.csv') and read(w/'area/summary.json')==read(HERE.parent/'space-budget/current/summary.json')
         assert all(sha(w/'views'/r['file'])==r['sha256'] for r in v['views']) and sha(w/'views'/v['plate'])==v['plate_sha256']
         for m in ('.30','.15'):
-            ctrl=read(w/f'power/joined_power-{m}.json'); trial=read(w/f'te/joined_power-{m}.json'); assert read(w/f'paired-control-{m}.json')['case']==ctrl['case']
+            ctrl=read(w/f'power/joined_power-{m}.json'); trial=read(w/f'te/joined_power-{m}.json'); assert read(w/f'paired-control-{m}.json')['case']==ctrl['case']; bind_trial(trial,m)
             for mode,rows in trial['case'].items():
                 remap={'K301.11':'K301.4','K301.12':'K301.3','K301.14':'K301.5'}
                 for u,s in zip(ctrl['case'][mode],rows,strict=True):

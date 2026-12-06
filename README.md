@@ -4,6 +4,8 @@
 
 **K301 decision: retain the Omron G2RL-1-E-DC12.** The smaller TE transfer relay fits but does not qualify both the hot RUN and low-current charge contacts. No screened solid-state circuit preserved the same default and isolation in less verified space. **No K301 area or outline saving was implemented.** [Selection, matched fitted views, refreshed map and reopening criteria](review/k301-selection/README.md). Keep the harness-fuse BOM above; candidate BOMs are not substitutes.
 
+**Mobile-7A integration — P0 FAIL, isolated; not the active board.** [Open the single routed candidate](hardware/mobile7-candidate/tidyboard.kicad_pro) · [exact baseline comparison, physical controls, hot budgets, BOM, space and fitted views](review/mobile7-integration/README.md) · [verification](review/mobile7-integration/REPLAY.md). Candidate `fa7f273d…b8bf`: 1,400 pin identities match schematic, copper and inspection films, but modeled 7 A USB-priority J530/J611 mated VBUS is only **4.190 / 4.145 V** vs ≥4.75 V. No motion, charge, fabrication, assembly or operating release. Do not mix its R918/C908, AVR, harness or assembly data with the selected fc8a07c5 PCB.
+
 **New mobile-robot design target:** [7 A continuous / 8 A brief at the 3S pack](hardware/size25-six/MOBILE-7A.md), with a 2.5 A continuous / 3 A brief shared motor rail and hardware load shedding for high USB demand. These are calculated redesign inputs, **not capabilities already enforced or qualified by the current hardware**.
 
 ### Prior 95 mm engineering fallback — separate, unchanged
