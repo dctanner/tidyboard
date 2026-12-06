@@ -54,7 +54,7 @@ class Ledger(unittest.TestCase):
         self.assertLess(max(sum(a)+sum(w) for _,_,a,w in b.CYCLE),2)
         self.assertGreater(min(b.STRESS.values()),2)
         self.assertGreater(b.STRESS['loss of interlock (loaded wheels + stressed moving arm)'],3)
-        self.assertGreater(b.hot(b.STRESS['both HS blocked (V1 planning lock) + carry grip']),11)
+        self.assertGreater(b.hot(b.STRESS['both HS blocked (nominal spec point) + carry grip']),11)
         self.assertGreater(b.rms([(9,2),(1,3)]),2)  # actually 2.121 A motor RMS
 
     def test_reverse_is_not_negative_operating_headroom(self):

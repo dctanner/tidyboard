@@ -2,8 +2,6 @@
 
 **Active engineering board: [91.7 × 98.7 mm six-layer KiCad project](hardware/size25-six/tidyboard.kicad_pro). Do not order, fabricate, assemble or energize.** Native PCB `fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a` (CAD commit `e87ac1a`). [Harness-fuse ECO and exact-revision evidence](review/harness-fuse/README.md) · [required pack-side fuse, matched holder and wiring](review/harness-fuse/HARNESS.md) · [active BOM and pick/place](review/harness-fuse/bom/) · [fitted render index](review/harness-fuse/proof/images.json). No main fuse or service hatch on board: J201.2 accepts an already harness-fused feed only. F500 and all other protection remain. This ECO saves **zero** outline area; it retires 119.22 mm² of underside placement envelope. See the [current color-coded space budget and ranked feature tradeoffs](review/space-budget/README.md). The earlier [six/eight layer comparison](review/size25-select/README.md) and its BOMs/renders are historical for `bdc0f75f`; they are not current assembly instructions.
 
-**Mobile robot power decision:** [active operating allocation and device-by-device gates](hardware/size25-six/ROBOT-POWER.md) · [signed-current qualification protocol](hardware/size25-six/ROBOT-QUALIFICATION.md). J800 is a **shared 2 A continuous / 3 A for ≤1 s per ≥10 s** single-load design target, not a whole-chassis output. Keep the separate 9/11 A pack path and both 1.5 A hosts. No mobile or powered release from typical duty or alternating commands.
-
 ### Prior 95 mm engineering fallback — separate, unchanged
 
 [95 × 100 mm native KiCad project](hardware/exact95/tidyboard.kicad_pro). [Decision, blockers and reproduction](review/exact95/README.md) · [fresh inspection films and validation](review/exact95/native/) · [BOM/placement](review/exact95/bom/) · [local model views and digests](review/exact95/models/README.md). Board commit `0fd8a43`; PCB SHA-256 `02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7`. [Independent Astra 6.2 extra-high review](review/exact95/ASTRA-XHIGH.md): accepted for layout selection only. Nominal seated assembly 95.000 × 100.647 × 40.431 mm; 25.0% less laminate than consolidated. Loaded VCONN still fails. Four M3 holes are **not** a demonstrated four-corner load-bearing fixture. No hardware was built or tested.
@@ -17,6 +15,10 @@ This is a connected, 22-junction rounded profile, **not** the 95 × 100 trial or
 A compact Raspberry Pi CM5 carrier intended to power two USB-C peripherals and a 12 V serial bus servo from a protected, balance-charged 3S LiPo pack.
 
 **[Historical independent Astra 6.2 extra-high review of the input integrated ECO](review/ASTRA-ECO-XHIGH.md): pass for engineering review; hold fabrication, purchasing, assembly and powered operation.** Both host VBUS paths calculate above 4.75 V at 1.5 A simultaneously in the specified hot DC model (J530: 4.768 V; J611: 4.755 V). Loaded VCONN falls below target, converter transient limits are unverified, and the matched CM5 sockets lack grouped-current qualification. The conditional pack budget requires ≥9.70 V at both converters and ≥85% conversion efficiency. No live battery or actuator is approved. The [earlier review](review/ASTRA-6.2-XHIGH.md) applies to the superseded CAD.
+
+## Mobile robot power policy (active size25-six)
+
+[Operating allocation and device-by-device gates](hardware/size25-six/ROBOT-POWER.md) · [signed-current qualification protocol](hardware/size25-six/ROBOT-QUALIFICATION.md). J800 is a **shared 2 A continuous / 3 A for ≤1 s per ≥10 s** single-load design target, not a whole-chassis output. Keep the separate 9/11 A pack path and both 1.5 A hosts. No mobile or powered release from typical duty or alternating commands.
 
 ## Working on the design
 

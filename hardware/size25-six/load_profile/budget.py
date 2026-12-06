@@ -27,9 +27,10 @@ CAM5 = sum((.9, .10, .75/5, 3/5, 1/5, .10))
 FULL5 = sum((2.50, .45, 1.5, 1.5, .25, .20, .35, 1, .055, .10))
 TEST5 = 8.50  # .595 stress margin includes .050 reserved for second VCONN
 # seconds, name, arms (shoulder, elbow, flex, roll, gripper), wheels (L,R).
-# V1 4 W wheel pair and 9 W arm group at 12 V; splits/holds/times illustrative.
+# HS 0.240 A unloaded per unit + illustrative 0.060 A per wheel traction;
+# not a current-vs-speed curve. V1 9 W arm group at 12 V; holds/times assumed.
 CYCLE = (
-    (4, 'DRIVE', (.20, .15, .07, .04, .12), (2/12, 2/12)),
+    (4, 'DRIVE', (.20, .15, .07, .04, .12), (.30, .30)),
     (1, 'PARK after DRIVE', (.20, .15, .07, .04, .12), (.25, .25)),
     (4, 'ARM', (.30, .20, .08, .05, .12), (.05, .05)),
     (1, 'PARK after ARM', (.25, .18, .07, .05, .12), (.05, .05)),
@@ -39,7 +40,7 @@ STRESS = {  # not additive to CYCLE, not guaranteed faults or part ratings
     'two rated C018 + other holds + wheel hold': 2*.9 + .15+.10+.35 + 2*.05,
     'loss of interlock (loaded wheels + stressed moving arm)': 2*.90 + 16.2/12,
     'one C018 high lock + four unloaded idle C018 + wheel holds': 2.97 + 4*.033 + 2*.05,
-    'both HS blocked (V1 planning lock) + carry grip': 2*2.4 + sum(CYCLE[0][2]),
+    'both HS blocked (nominal spec point) + carry grip': 2*2.4 + sum(CYCLE[0][2]),
 }
 
 
