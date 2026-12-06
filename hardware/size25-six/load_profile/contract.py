@@ -105,6 +105,24 @@ class Contract:
         return self.state
 
 
+def reverse_event(*, returned_J, reverse_peak_A, slew_A_per_us, duration_s,
+                  separation_s, initial_V, remote_peak_V, allowed_terminal_V):
+    """Independent bounds on ONE complete return event at the downstream port.
+    Use upper magnitude/energy/time/voltage and lower gap with uncertainty;
+    not net pack watts, signed cancellation, or an uncalibrated logger sample.
+    Assumes the guard's qualified C/ESR/L/R/temperature window. For a first
+    event use actual known quiescent time, not an invented infinite gap.
+    """
+    vals = (returned_J, reverse_peak_A, slew_A_per_us, duration_s, separation_s,
+            initial_V, remote_peak_V, allowed_terminal_V)
+    if (not all(isfinite(x) and x >= 0 for x in vals) or duration_s <= 0
+            or slew_A_per_us > .05 or separation_s < 1 or initial_V > 12.25
+            or allowed_terminal_V < 12.60 or remote_peak_V > min(12.60, allowed_terminal_V)):
+        return False
+    return ((reverse_peak_A <= .20 and returned_J <= .001) or
+            (reverse_peak_A <= .025 and duration_s <= 1 and returned_J <= .30))
+
+
 def allowed_bouts(bouts, continuous, peak):
     """Candidate positive-port envelope: (start, end, level) for complete
     piecewise-constant nonnegative segments incl startup, gap-free record.

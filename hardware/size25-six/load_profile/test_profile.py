@@ -7,7 +7,7 @@ from pathlib import Path
 import unittest
 
 import budget as b
-from contract import Contract, Proof, State, allowed_bouts
+from contract import Contract, Proof, State, allowed_bouts, reverse_event
 
 ROOT = Path(__file__).resolve().parents[3]
 GOOD = Proof(True, True, True, True, True, True, True)
@@ -56,6 +56,17 @@ class Ledger(unittest.TestCase):
         self.assertGreater(b.STRESS['loss of interlock (loaded wheels + stressed moving arm)'],3)
         self.assertGreater(b.hot(b.STRESS['both HS blocked (V1 planning lock) + carry grip']),11)
         self.assertGreater(b.rms([(9,2),(1,3)]),2)  # actually 2.121 A motor RMS
+
+    def test_reverse_is_not_negative_operating_headroom(self):
+        case = dict(returned_J=.001,reverse_peak_A=.20,slew_A_per_us=.05,
+                    duration_s=.0005,separation_s=1,initial_V=12.25,
+                    remote_peak_V=12.45,allowed_terminal_V=12.60)
+        self.assertTrue(reverse_event(**case))
+        self.assertTrue(reverse_event(**(case | dict(returned_J=.30,reverse_peak_A=.025,duration_s=1))))
+        for changes in (dict(returned_J=.002),dict(remote_peak_V=12.61),
+                        dict(separation_s=.99),dict(initial_V=12.3),dict(slew_A_per_us=.051),
+                        dict(allowed_terminal_V=7.4),dict(reverse_peak_A=float('nan'))):
+            self.assertFalse(reverse_event(**(case | changes)))
 
     def test_hard_envelope(self):
         self.assertTrue(allowed_bouts([(0,1,3),(1,10,2),(10,11,3)],2,3))
