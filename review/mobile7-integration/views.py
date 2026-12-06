@@ -3,7 +3,7 @@ from pathlib import Path
 import os,json,sys,hashlib,subprocess,shutil
 from PIL import Image,ImageDraw,ImageFont
 import pcbnew as k
-D=Path(__file__).resolve().parent;R=D.parents[1];H=R/'hardware';B=H/'mobile7-candidate/tidyboard.kicad_pcb';W=Path(sys.argv[1]);W.mkdir(exist_ok=True,parents=True);out=D/'views';out.mkdir(exist_ok=True);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();prev=Path('/var/tmp/tb-harness-reloc/model/assembled.kicad_pcb');assert sha(prev)=='9376c14ce4a2b027847892dab78d317afda0adc54632011babf2ae4d4777c8ac';old=k.LoadBoard(str(prev));b=k.LoadBoard(str(B));fps={f.GetReference():f for f in b.GetFootprints()};orig={f.GetReference():f for f in old.GetFootprints()};models={};gray=(.67,.66,.63);black=(.13,.12,.11);tan=(.71,.52,.31)
+D=Path(__file__).resolve().parent;R=D.parents[1];H=R/'hardware';variant=sys.argv[2] if len(sys.argv)>2 else 'mobile7-candidate';assert variant in ('mobile7-candidate','mobile7-local');B=H/variant/'tidyboard.kicad_pcb';W=Path(sys.argv[1]);W.mkdir(exist_ok=True,parents=True);out=D/('views' if variant=='mobile7-candidate' else 'local/views');out.mkdir(exist_ok=True,parents=True);sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();prev=Path('/var/tmp/tb-harness-reloc/model/assembled.kicad_pcb');assert sha(prev)=='9376c14ce4a2b027847892dab78d317afda0adc54632011babf2ae4d4777c8ac';old=k.LoadBoard(str(prev));b=k.LoadBoard(str(B));fps={f.GetReference():f for f in b.GetFootprints()};orig={f.GetReference():f for f in old.GetFootprints()};models={};gray=(.67,.66,.63);black=(.13,.12,.11);tan=(.71,.52,.31)
 # Local body + termination solids, dimensions in mm; WRL uses 0.1in units. They are illustrated nominal packages, NOT exact vendor solids.
 def body(ref,parts):
  p=W/(ref+'.wrl');s='#VRML V2.0 utf8\n'
@@ -11,6 +11,7 @@ def body(ref,parts):
   dims=' '.join(f'{i/2.54:.6f}' for i in (w,h,t));pos=' '.join(f'{i/2.54:.6f}' for i in (x,y,z));color=' '.join(map(str,col));s+=f'Transform {{ translation {pos} children [ Shape {{ appearance Appearance {{ material Material {{ diffuseColor {color} }} }} geometry Box {{ size {dims} }} }} ] }}\n'
  p.write_text(s);return p
 custom={'Y960':body('SiT1534-J',[(0,0,.30,2,1.2,.52,black)]+[(x,y,.04,w,h,.08,gray) for x,y,w,h in [(-.8,0,.38,1.0),(-.1,-.43,.2,.24),(.8,0,.38,1.0),(.1,.43,.2,.24)]]), 'Y940':body('CSTCR8M00',[(0,0,.61,4.5,2,1.08,tan)]+[(x,0,.1,.65,2,.2,gray) for x in (-1.5,0,1.5)]), 'R960':body('WSK2512-10m',[(0,0,.38,6.35,3.18,.55,black)]+[(x,y,.25,1.19,1.45,.5,gray) for x in (-2.58,2.58) for y in (-.84,.84)])}
+if variant=='mobile7-local':custom['R936']=body('WSK2512-L5000',[(0,0,.34,6.35,3.18,.58,black)]+[(x,y,.12,2.66,1.40,.23,gray) for x in (-1.84,1.84) for y in (-.84,.84)])
 for r,f in fps.items():
  if r in orig:
   src=orig[r];assert f.GetPosition()==src.GetPosition() and f.IsFlipped()==src.IsFlipped() and abs(f.GetOrientationDegrees()-src.GetOrientationDegrees())<1e-5,(r,'pose drift');assert f.GetFPIDAsString()==src.GetFPIDAsString(),r
@@ -31,7 +32,7 @@ for r,f in fps.items():
  if chosen:models[r]={'asset':Path(chosen[0][1]).name,'sha256':sha(chosen[0][1]),'basis':basis}
 assert all(r in models for r in ['MODULE1','J530','J611','K301','U940','U941','U942','U960','Y960','J945','Q945','R938']) and 'J301' not in models
 ov=W/'assembled.kicad_pcb';k.SaveBoard(str(ov),b);center=b.GetBoardEdgesBoundingBox().GetCenter();man={'board_sha256':sha(B),'overlay_sha256':sha(ov),'models':models,'views':[]};env=os.environ.copy();env['KICAD_CONFIG_HOME']=str(W/'cfg');env['XDG_CACHE_HOME']=str(W/'cache');env['KICAD10_3DMODEL_DIR']=env['KICAD9_3DMODEL_DIR']='/usr/share/kicad/3dmodels';pl=Path(env['KICAD_PATH']).parents[1]/'lib/x86_64-linux-gnu/kicad/plugins/3d';pre=['bwrap','--bind','/','/','--ro-bind',str(pl),'/usr/lib/x86_64-linux-gnu/kicad/plugins/3d'];
-for name,side,angle,zoom,center2 in [('carrier-top','top','26,0,18',.88,None),('carrier-cm5','bottom','26,0,-16',.88,None),('limiters','top','12,0,5',1.65,(203,160))]:
+for name,side,angle,zoom,center2 in [('carrier-top','top','26,0,18',.88,None),('carrier-cm5','bottom','26,0,-16',.88,None),('limiters','top','12,0,5',1.65,(203,160))]+([('local-shunt','top','8,0,-15',3.0,(144,138))] if variant=='mobile7-local' else []):
  pivot='0,0,0' if center2 is None else f'{(center2[0]-center.x/1e6)/10},{(center.y/1e6-center2[1])/10},0';img=W/(name+'.png');log=W/(name+'.log');
  with log.open('w') as l:subprocess.run(pre+['kicad-cli','pcb','render','--side',side,'--width','1400','--height','1050','--quality','high','--background','opaque','--light-top','.65','--light-bottom','.65','--light-side','.38','--light-camera','.40','--rotate',angle,'--zoom',str(zoom),'--pivot',pivot,'-o',str(img),str(ov)],env=env,stdout=l,stderr=subprocess.STDOUT,check=True)
  assert not any(x in log.read_text().lower() for x in ('failed to load','could not load','unable to load','model not found'))

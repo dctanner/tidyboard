@@ -5,6 +5,10 @@ from pathlib import Path
 import os,sys,json,gzip,collections
 D=Path(__file__).resolve().parent;R=D.parents[1];sys.path.insert(0,str(R/'manufacturing/size25/power'));mode,src,out=sys.argv[1:4]
 cases={'run_in':[('Q301.2','U940.'+str(i),1/3) for i in (18,19,20)],'run_out':[('U940.'+str(i),'Q900.3',1/3) for i in (1,2,3)],'motor_to_force':[('U905.6','R960.1',1)],'force_to_motor':[('R960.4','J800.2',1)],'5v_input':[('U500.4','U941.'+str(i),1/3) for i in (18,19,20)],'feed_to_com':[('J201.2','K301.11',1)],'NC_idealdiode':[('K301.12','Q301.3',1)],'NO_charge':[('R116.2','K301.14',1)]}
+if '--negative-spine' in sys.argv:cases={'5v_output_to_spine':[('U941.'+str(i),'TP502.1',1/3) for i in (1,2,3)]}
+if '--uncut-spine' in sys.argv:cases={'5v_uncut_to_spine':[('U500.4','TP502.1',1)]}
+if '--local' in sys.argv:
+ cases['5v_input']=[('U500.4','R936.1',1)];cases['5v_load_to_spine']=[('R936.4','TP502.1',1)]
 if mode=='export':
  import host_copper as h,pcbnew as k
  b=k.LoadBoard(src);pins={p for c in cases.values() for a,e,_ in c for p in (a,e)};n={b.FindFootprintByReference(p.split('.')[0]).FindPadByNumber(p.split('.')[1]).GetNetname() for p in pins};h.export(src,out,nets=n,terminal_refs={p.split('.')[0] for p in pins},all_occurrences=True);sys.exit()

@@ -1,0 +1,17 @@
+{
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "mesh_area_mm2": 0.15,
+  "case": {
+    "5v_uncut_to_spine": {
+      "unit_A": [
+        [
+          "U500.4",
+          "TP502.1",
+          1
+        ]
+      ],
+      "copper_mohm": 1.687424692446145,
+      "kcl_A": 2.1742607714259066e-12
+    }
+  }
+}

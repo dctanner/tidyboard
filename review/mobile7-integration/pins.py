@@ -13,7 +13,13 @@ def xml(sch):
 for p in [H/'mobile7-maincut/maincut.kicad_sch',H/'mobile-motor/cell/motor.kicad_sch']:
  for key,n in xml(p).items():assert key not in exp;exp[key]=names.get(n,n)
 exp.update({('Q945','1'):'MOT_BLOCK',('Q945','2'):'GND',('Q945','3'):'MFAULT_N',('R938','1'):'G9_AON5',('R938','2'):'PARK_EXC',('J945','1'):'PARK_EXC',('J945','2'):'PARK_PROOF'})
-bp=H/'mobile7-candidate/tidyboard.kicad_pcb';native={}
+variant=sys.argv[2] if len(sys.argv)>2 else 'mobile7-candidate';assert variant in ('mobile7-candidate','mobile7-local')
+if variant=='mobile7-local':
+ # Independent datasheet pin contract: no conductive alias from force rails to Kelvin taps in the artwork.
+ for pin in range(1,21):del exp['U941',str(pin)]
+ for r,ns in [('U941',('unconnected-(U941-NC-Pad1)','U941_KP','U941_KN','GND','G9_AON5','GND','GND','FIVE_I')),('R936',('FIVE_IN','U941_KP','U941_KN','+5V'))]:
+  for i,n in enumerate(ns,1):exp[r,str(i)]=n
+bp=H/variant/'tidyboard.kicad_pcb';native={}
 board=k.LoadBoard(str(bp))
 for f in board.GetFootprints():
  for p in f.Pads():

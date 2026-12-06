@@ -70,12 +70,17 @@ def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=F
     if uncut_control:
         assert mobile and 'U941.18' not in p and d['sha256']=='fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a', 'do not bypass the sensor on a cut board'
     sensor=mobile and not uncut_control
-    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-']+(['IS+','IS-'] if sensor else []);N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
+    local=sensor and 'R936.1' in p and 'R936.4' in p
+    if local:assert 'U941.18' not in p and d['pins']['R936.1'][0]=='FIVE_IN' and d['pins']['R936.4'][0]=='+5V'
+    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-']+(['IS+','IS-'] if sensor and not local else []);N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
     def R(a,b,r):
         a,b=idx[a],idx[b];g=1/r;rows.extend([a,b,a,b]);cols.extend([a,b,b,a]);data.extend([g,g,-g,-g]);
     if mobile:
         assert (mobile in ('usb7','mobile4.5','full8.5') and distributed) or (mobile=='stress5cm' and not distributed)
-    if sensor:
+    if local:
+        # New native force pads only. Kelvin contacts do not carry load. WSK 0.5mΩ, +1% and +350ppm/K at 80°C; extra solder/contact allowance 0.10mΩ total, not a qualified maximum.
+        R('R936.1','R936.4',.0005*1.01*(1+.00035*(temp-25))+.00010)
+    elif sensor:
         # INA253 package model: 2mΩ internal shunt, 2.5mΩ remaining typical burden;
         # three fingers per side. No Kelvin sense pins used as parallel current leads.
         for pin in (18,19,20):R('U941.'+str(pin),'IS+',.00375)

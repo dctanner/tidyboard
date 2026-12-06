@@ -1,7 +1,7 @@
 """Two independent refill passes in a disposable mirrored project. Compare actual plotted copper geometry bodies (ignore creation timestamps and plot identity)."""
 from pathlib import Path
 import shutil,subprocess,sys,json,hashlib,re
-D=Path(__file__).resolve().parent;R=D.parents[1];src=R/'hardware/mobile7-candidate';W=Path(sys.argv[1]);assert not W.exists();W.mkdir(parents=True);H=W/'hardware';H.mkdir();dest=H/src.name;shutil.copytree(src,dest)
+D=Path(__file__).resolve().parent;R=D.parents[1];variant=sys.argv[2] if len(sys.argv)>2 else 'mobile7-candidate';assert variant in ('mobile7-candidate','mobile7-local');src=R/'hardware'/variant;W=Path(sys.argv[1]);assert not W.exists();W.mkdir(parents=True);H=W/'hardware';H.mkdir();dest=H/src.name;shutil.copytree(src,dest)
 for p in src.parent.iterdir():
  if p!=src:(H/p.name).symlink_to(p.resolve(),target_is_directory=p.is_dir())
 b=dest/'tidyboard.kicad_pcb';out={};sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()

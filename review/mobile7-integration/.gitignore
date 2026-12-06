@@ -1,3 +1,4 @@
 # Licensed fitted overlays and derived images are local/private. Deliver manifests only in Git.
 views/*.jpg
+local/views/*.jpg
 __pycache__/

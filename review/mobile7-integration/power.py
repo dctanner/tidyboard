@@ -5,7 +5,7 @@ D=Path(__file__).resolve().parent;R=D.parents[1];sys.path.insert(0,str(R/'manufa
 mode,src,out=sys.argv[1:4]
 if mode=='export':
  import host_copper as h
- h.export(src,out,nets=h.NETS|{'FIVE_IN'},terminal_refs={'J611','J530','U500','U941','U530','U22','U12','CN1','CN2','J102','J101','U11','J800','R921','U510','TP901','Q202'});sys.exit()
+ h.export(src,out,nets=h.NETS|{'FIVE_IN'},terminal_refs={'J611','J530','U500','U941','R936','U530','U22','U12','CN1','CN2','J102','J101','U11','J800','R921','U510','TP901','Q202'});sys.exit()
 import host_fem as h
 area=float(sys.argv[4]);d=json.load(gzip.open(src));orig=h.triangle.triangulate;h.triangle.triangulate=lambda inputs,opts:orig(inputs,opts+'q8');K,p=h.assemble(d,area);rows=[]
 for name,i5,im in [('usb7',7,1.4),('mobile4.5',4.5,2.5),('full8.5',8.5,2),('stress5cm',8.5,2)]:
