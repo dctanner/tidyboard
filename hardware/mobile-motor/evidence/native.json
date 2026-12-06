@@ -1,0 +1,26 @@
+{
+  "motor": {
+    "kicad": "9.0.8",
+    "sha256": "092a53ba7a6a53863c64226ed9f438cfe24decc65159ce7df13f178caa68bfaf",
+    "components": 63,
+    "pads_match_schematic": 177,
+    "copper_layers": 6,
+    "tracks_and_vias": 699,
+    "drc": 0,
+    "erc": 0,
+    "unconnected": 0,
+    "parity": 0
+  },
+  "fanout": {
+    "kicad": "9.0.8",
+    "sha256": "7fa1687bd70e5ba68fff1717e2a92eb23151ce2e8f0ac7261988e126a56f85d9",
+    "components": 15,
+    "pads_match_schematic": 53,
+    "copper_layers": 2,
+    "tracks_and_vias": 59,
+    "drc": 0,
+    "erc": 0,
+    "unconnected": 0,
+    "parity": 0
+  }
+}

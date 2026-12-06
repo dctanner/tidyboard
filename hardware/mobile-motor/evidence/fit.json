@@ -1,0 +1,42 @@
+{
+  "grid_mm": 0.5,
+  "method": "Dual-face courtyard bounding boxes, raster outward, both faces, ignoring copper, service keepouts and corner rounding. Drop splice pads. Repacking NOT excluded.",
+  "results": [
+    {
+      "quarter_turns": 0,
+      "zero_overlap_origins": 0,
+      "minimum_overlap_grid_cells": 403,
+      "best_origin_mm": [
+        100.4,
+        155.0
+      ]
+    },
+    {
+      "quarter_turns": 1,
+      "zero_overlap_origins": 0,
+      "minimum_overlap_grid_cells": 377,
+      "best_origin_mm": [
+        162.4,
+        154.0
+      ]
+    },
+    {
+      "quarter_turns": 2,
+      "zero_overlap_origins": 0,
+      "minimum_overlap_grid_cells": 340,
+      "best_origin_mm": [
+        160.4,
+        153.0
+      ]
+    },
+    {
+      "quarter_turns": 3,
+      "zero_overlap_origins": 0,
+      "minimum_overlap_grid_cells": 280,
+      "best_origin_mm": [
+        161.9,
+        138.0
+      ]
+    }
+  ]
+}
