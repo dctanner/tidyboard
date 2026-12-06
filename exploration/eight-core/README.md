@@ -1,5 +1,7 @@
 # Rotated CM5 core, 82 × 86 mm — reject for electrical closure
 
+**Stack correction: [current JLC08161H-3313 board, fresh artwork and provisional SI](jlc08161h/README.md).** The 5608ef7b revision replaces the custom-stack c45a1850 trial for all current engineering comparisons. The initial record below remains for reproducible routing history, NOT as the fabrication stack or current model/impedance evidence. The eight-layer model entry point now refuses the retired custom stack.
+
 **UNVERIFIED PARTIAL ROUTE. DO NOT BUILD.** [Native checkpoint](unverified/tidyboard.kicad_pcb), SHA-256 `c45a1850d0a81539c24c7e18650016687fb571990ae53f0b409db8d4dd24b701`. This is not a second finished PCB. All eight layers carry copper beyond pad flashes, and the assembly fits nominally, but the source and films independently agree that **149 of 322 named nets are split**. Keep the exact95 six-layer engineering baseline and its existing holds. No upload, push, order, or energized test.
 
 | Measured | Exact95 (six Cu) | Independent core trial (eight Cu) |

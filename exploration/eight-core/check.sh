@@ -3,10 +3,12 @@
 set -eu
 source exploration/eight-core/env.sh
 W=${1:?new output directory}; W=$(realpath -m "$W"); test ! -e "$W"; mkdir -p "$W/films" "$W/tmp";export TMPDIR=$W/tmp
-H=$(realpath "${CORE8_PROJECT:-$PWD/.git/core-work/project}"); B=$H/tidyboard.kicad_pcb;N=exploration/eight-core/unverified/tidyboard.kicad_pcb; cmp "$B" "$N"; [[ $(kicad-cli version) == 10.0.8 ]];sha256sum "$B" > "$W/source.sha256"
+H=$(realpath "${CORE8_PROJECT:-$PWD/.git/core-work/project}"); B=$H/tidyboard.kicad_pcb;N=exploration/eight-core/unverified/tidyboard.kicad_pcb; A=exploration/eight-core/eightfilms.py
+if [[ ${CORE8_STACK:-retired-custom} != retired-custom ]]; then [[ $CORE8_STACK == JLC08161H-3313 ]]; N=exploration/eight-core/jlc08161h/tidyboard.kicad_pcb; A=exploration/eight-core/jlc08161h/audit.py; fi
+cmp "$B" "$N"; [[ $(kicad-cli version) == 10.0.8 ]];sha256sum "$B" > "$W/source.sha256"
 for phase in saved refill; do opts=(); [[ $phase == saved ]] || opts+=(--refill-zones); (rc=0; kicad-cli pcb drc "${opts[@]}" --severity-all --schematic-parity --format json --exit-code-violations -o "$W/$phase.json" "$B" || rc=$?; echo "$rc" >"$W/$phase.rc") & done
 (kicad-cli sch erc --severity-all --format json -o "$W/erc.json" "$H/tidyboard.kicad_sch" >"$W/erc.log") &
-(kicad-cli pcb export gerbers --check-zones -l F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,In5.Cu,In6.Cu,B.Cu,Edge.Cuts,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste -o "$W/films" "$B" && kicad-cli pcb export drill --excellon-separate-th -o "$W/films" "$B" && python3 exploration/eight-core/eightfilms.py "$B" "$W") >"$W/artwork.log" 2>&1 &
+(kicad-cli pcb export gerbers --check-zones -l F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,In5.Cu,In6.Cu,B.Cu,Edge.Cuts,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste -o "$W/films" "$B" && kicad-cli pcb export drill --excellon-separate-th -o "$W/films" "$B" && python3 "$A" "$B" "$W") >"$W/artwork.log" 2>&1 &
 (bo=${CM5_BOUNDS:-/var/tmp/fit-close/cm5bounds.json}; [[ $(sha256sum "$bo"|cut -c1-64) == 345cff9ebe01c9bf778234ca0ff8c0e0393abf292c1c7974a1dbd810b9327cd8 ]];python3 hardware/tidyboard/tools/fit_paths.py "$B" --cm5-bounds "$bo" >"$W/fit.json"; python3 manufacturing/minsize/selected/panel.py "$B" >"$W/panel.json") &
 wait
 # A nonzero exit is mandatory for this incomplete checkpoint even when manufacturing images exist.

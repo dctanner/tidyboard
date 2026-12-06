@@ -1,0 +1,31 @@
+{"name": "JLC08161H-3313", "layers": ["F.Cu", "In1.Cu", "In2.Cu", "In3.Cu", "In4.Cu", "In5.Cu", "In6.Cu", "B.Cu"], "mm_center_depths_from_L1": [0.0, 0.1245, 0.2397, 0.6117, 0.9269, 1.2989, 1.4141, 1.5386], "copper_mm": [0.035, 0.0152, 0.0152, 0.0152, 0.0152, 0.0152, 0.0152, 0.035], "dielectric_mm": [0.0994, 0.1, 0.3568, 0.3, 0.3568, 0.1, 0.0994]}
+5608ef7b35eeb219de75c3f9b0a71b5f2243fe4815954aba4dde191561374c63
+10:28:37: Warning: Invalid lock file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/tmp/org.kicad.kicad/instances/kicad-cli-10.0'.
+10:28:38 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:38 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:38: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:39: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 388 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/saved.json
+Found 0 violations
+Found 388 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/refill.json
+[(0, 388, 0), (0, 388, 0)]
+10:28:46: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+{'native_sha256': '5608ef7b35eeb219de75c3f9b0a71b5f2243fe4815954aba4dde191561374c63', 'native_physical_pin_instances': 1085, 'unique_identities': 1056, 'labels': 322, 'native_named_components': 709, 'film_named_components': 709, 'native_only': 0, 'film_only': 0}
+10:28:47: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+10:28:50: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/jlc-core-repeat/check/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+0.294 17.03418156703056 [88.346, 88.592, 96.14, 80.926]
+10:28:56: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Verified named 8-Cu source/films/job, unchanged ERC identities, 149 split nets / one padless fragment. Old native and +1 um wrong job rejected. NO BUILD.

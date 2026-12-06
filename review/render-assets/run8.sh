@@ -20,5 +20,6 @@ cadpy "$D/sample_contacts.py" --work "$W" --cache "$CACHE" --lib "$KICAD10_3DMOD
 pre=(); if [[ -n ${TB_KI:-} && $TB_KI != /usr ]]; then pre=(bwrap --bind / / --ro-bind "$TB_KI/lib/x86_64-linux-gnu/kicad/plugins/3d" /usr/lib/x86_64-linux-gnu/kicad/plugins/3d); fi
 "${pre[@]}" kicad-cli pcb export step --no-board-body -o "$W/native-all.step" "$W/assembled.kicad_pcb" > "$W/native-export.log" 2>&1
 cadpy "$D/verify_native.py" --step "$W/native-all.step" --work "$W"
-python3 "$D/render.py" --work "$W" --label "$LABEL"
+WIDTH=${CORE8_RENDER_WIDTH:-1800}; [[ $WIDTH =~ ^[0-9]+$ && $WIDTH -ge 900 && $WIDTH -le 3000 ]] || { echo 'render width must be 900..3000' >&2; exit 64; }
+python3 "$D/render.py" --work "$W" --label "$LABEL" --width "$WIDTH"
 printf 'Private results: %s/images/images.json\n' "$W"
