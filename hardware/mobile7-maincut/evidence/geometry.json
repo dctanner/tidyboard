@@ -1,0 +1,35 @@
+{
+  "copper_fills_mm2": {
+    "FIVE_IN B.Cu": 27.122,
+    "FIVE_IN F.Cu": 26.931,
+    "FIVE_IN In1.Cu": 27.122,
+    "FIVE_IN In4.Cu": 27.122,
+    "FIVE_OUT B.Cu": 27.122,
+    "FIVE_OUT F.Cu": 26.931,
+    "FIVE_OUT In1.Cu": 27.122,
+    "FIVE_OUT In4.Cu": 27.122,
+    "RUN_IN B.Cu": 27.122,
+    "RUN_IN F.Cu": 26.931,
+    "RUN_IN In1.Cu": 27.122,
+    "RUN_IN In4.Cu": 27.122,
+    "RUN_OUT B.Cu": 27.122,
+    "RUN_OUT F.Cu": 26.931,
+    "RUN_OUT In1.Cu": 27.122,
+    "RUN_OUT In4.Cu": 27.122
+  },
+  "courtyard_area_both_faces_mm2": 489.14,
+  "current_vias": {
+    "FIVE_IN": 6,
+    "FIVE_OUT": 6,
+    "RUN_IN": 6,
+    "RUN_OUT": 6
+  },
+  "footprints": 55,
+  "region_mm": [
+    40,
+    23.6
+  ],
+  "segments": 493,
+  "smd_placed": 38,
+  "vias": 62
+}

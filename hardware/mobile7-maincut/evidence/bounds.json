@@ -1,0 +1,40 @@
+{
+  "RC_persistent_s": [
+    1.0023,
+    1.8438
+  ],
+  "analog_A": {
+    "fast_cut": [
+      8.2819,
+      8.5771
+    ],
+    "same_unit_min_hyst": 0.2155,
+    "slow_backstop": [
+      7.0658,
+      7.3393
+    ],
+    "warning_assert": [
+      6.7294,
+      7.0237
+    ],
+    "warning_release": [
+      6.4801,
+      6.769
+    ]
+  },
+  "qualified_service": {
+    "any_10s_max_RMS_A": 6.962675059545564,
+    "base_max_A": 6.86,
+    "max_grant_s": 0.9341740890688259,
+    "peak_max_A": 7.89,
+    "post_inhibit_trip_s": 0.028291497975708502,
+    "spacing_min_s": 10.273679841897234
+  },
+  "typical_package_W_per_sensor": {
+    "11": 0.5445,
+    "15": 1.0125,
+    "7": 0.2205,
+    "8": 0.288,
+    "9": 0.3645
+  }
+}

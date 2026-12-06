@@ -1,0 +1,8 @@
+Found 0 violations
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+PASS native footprint + pin parity, 6-layer copper/joins, qualified numerical envelope
+1698	     16	     38	   1752	    6d8	governor.elf
+PASS six copper films, 62 PTH; 24 current stitches matched to flashes on F/In1/In4/B and Excellon; front/back component paste; inspection only
+Separate disk replay from capture + stored Specctra session also passed DRC/parity, bounds, geometry and HEX comparison. No powered tests.

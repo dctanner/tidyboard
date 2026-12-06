@@ -1,0 +1,76 @@
+{
+  "+5V": {
+    "load_land": "TP943.1",
+    "load_nodes": [
+      "C40.1",
+      "C51.1",
+      "C531.1",
+      "C532.1",
+      "C602.1",
+      "C603.1",
+      "CN1.57",
+      "CN1.58",
+      "CN1.59",
+      "CN1.60",
+      "CN1.61",
+      "CN1.62",
+      "J101.1",
+      "J101.2",
+      "J102.1",
+      "R48.1",
+      "R530.1",
+      "R601.1",
+      "R602.1",
+      "R603.1",
+      "TP502.1",
+      "TP553.1",
+      "U11.4",
+      "U11.5",
+      "U12.2",
+      "U22.30",
+      "U530.2",
+      "U530.3",
+      "U530.4",
+      "U530.5",
+      "U530.7"
+    ],
+    "sever_all_old_copper": true,
+    "source_land": "TP942.1",
+    "source_nodes": [
+      "U500.4",
+      "C501.1"
+    ]
+  },
+  "+PACK_PROTECTED": {
+    "load_land": "TP941.1",
+    "load_nodes": [
+      "C900.2",
+      "C901.1",
+      "J301.1",
+      "Q900.3",
+      "R900.1",
+      "R904.1",
+      "R907.1",
+      "TP900.1",
+      "U900.1"
+    ],
+    "sever_all_old_copper": true,
+    "source_land": "TP940.1",
+    "source_nodes": [
+      "Q301.2",
+      "U301.4",
+      "C303.1"
+    ]
+  },
+  "parallel": {
+    "TP944.1": "G9_AON5 @ U900.3",
+    "TP945.1": "GND @ U903.7 (protected return only)",
+    "TP946.1": "G9_CLEAR @ U903.1",
+    "TP947.1": "G9_EN12 @ U905.1",
+    "TP948.1": "PARK_N to independent stop arbiter (new; NOT G9_WARN_OK)",
+    "TP949.1": "M_SIGNED @ motor TP967.1",
+    "TP950.1": "G9_CORE_ON @ U903.5",
+    "TP955.1": "+3V3 @ R915.1",
+    "TP956.1": "MOBILE_OK @ motor TP964.1"
+  }
+}
