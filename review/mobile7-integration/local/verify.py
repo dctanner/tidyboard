@@ -23,5 +23,10 @@ for m in ('.15','.30'):
 v=read(D/'views/manifest.json');assert v['board_sha256']==L and len(v['models'])==340 and len(v['views'])==4 and v['models']['R936'] and 'J301' not in v['models'];cost=read(D/'cost.json');assert cost['board_sha256']==L and cost['candidate']['placements']==339 and cost['additions']==93
 if '--private-views' in sys.argv:
  for a in v['views']:assert sha(D/'views'/a['image'])==a['sha256']
-print('PASS inspection only, 949bfbd0. 1392 native/film land identities. USB7: 4.74194 / 4.73680 V FAIL. VCONN FAIL. No release.')
+usb7=[r for r in read(E/'ports.075.json.gz')['rows'] if r['mode']=='usb7'];assert len(usb7)==12
+expected={'J530_V':4.74194,'J611_V':4.73680,'VCONN0_V':4.68483,'VCONN1_V':4.58606,'CM5_V':4.86730}
+minimum={k:min(r[k] for r in usb7) for k in expected}
+for k,v in expected.items():assert abs(minimum[k]-v)<.000006,(k,minimum[k],v)
+assert max(minimum[k] for k in ('J530_V','J611_V','VCONN0_V','VCONN1_V'))<4.75
+print('PASS inspection only, 949bfbd0. 1392 native/film land identities. Modeled USB7 minima: '+', '.join(f'{k}={v:.5f} V' for k,v in minimum.items())+'. Loaded VBUS and VCONN fail. No release.')
 if '--release' in sys.argv:raise SystemExit('REFUSED: local bus, metrology and mechanical/pack protections unqualified.')
