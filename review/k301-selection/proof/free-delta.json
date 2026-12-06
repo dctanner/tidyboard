@@ -1,0 +1,38 @@
+{
+  "scope": "union of both final K301/R301/D301 sites; every fitted site on relevant face(s), actual films including fills, both drills all reserved + 0.25 mm each. No reroute or thermal credit.",
+  "fixed_window_mm2": 532.3412000000002,
+  "clearance_mm": 0.25,
+  "board_sha256": [
+    "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+    "53d6a03e4efee7a93f5da9067c3271925eff8fcc24d1da25c8d7d4e25617035d"
+  ],
+  "top": {
+    "control_clear_mm2": 0.0,
+    "trial_clear_mm2": 12.244484618444226,
+    "newly_clear_mm2": 12.244484618444226,
+    "newly_blocked_mm2": 0.0,
+    "net_clear_delta_mm2": 12.244484618444226,
+    "selected_vs_control_delta_mm2": 0,
+    "largest_newly_clear_0p25_grid_rectangle": {
+      "mm2": 5.25,
+      "XYXY_KiCad_mm": [
+        157.25,
+        168.5,
+        160.25,
+        170.25
+      ]
+    }
+  },
+  "through": {
+    "control_clear_mm2": 0.0,
+    "trial_clear_mm2": 0.0,
+    "newly_clear_mm2": 0.0,
+    "newly_blocked_mm2": 0.0,
+    "net_clear_delta_mm2": 0.0,
+    "selected_vs_control_delta_mm2": 0,
+    "largest_newly_clear_0p25_grid_rectangle": {
+      "mm2": 0,
+      "XYXY_KiCad_mm": null
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ports_.15": {
+    "host_only": {
+      "J530_V": 4.7590649663087286,
+      "J611_V": 4.754347779875268,
+      "CM5_V": 4.895110635730222,
+      "VCONN0_V": 4.701926334939031,
+      "VCONN1_V": 4.603335187733592,
+      "max_solved_positive_CM5_pin_A": 0.4918418858254147
+    },
+    "normal": {
+      "J530_V": 4.762761388924576,
+      "J611_V": 4.757424146430076,
+      "CM5_V": 4.898227314624913,
+      "VCONN0_V": 4.705622757554878,
+      "VCONN1_V": 4.6064115542884005,
+      "max_solved_positive_CM5_pin_A": 0.4918418858254147
+    },
+    "pulse": {
+      "J530_V": 4.76277125085322,
+      "J611_V": 4.757466019830689,
+      "CM5_V": 4.898290928766797,
+      "VCONN0_V": 4.705632619483522,
+      "VCONN1_V": 4.606453427689013,
+      "max_solved_positive_CM5_pin_A": 0.4918418858254147
+    },
+    "5A_CM5_pulse_stress_not_rating": {
+      "J530_V": 4.766390311758311,
+      "J611_V": 4.768427312483956,
+      "CM5_V": 4.861740629317287,
+      "VCONN0_V": 4.7092517142459025,
+      "VCONN1_V": 4.618388729629396,
+      "max_solved_positive_CM5_pin_A": 0.8336124109001856
+    }
+  },
+  "ports_.075": {
+    "host_only": {
+      "J530_V": 4.758793920628042,
+      "J611_V": 4.753719877463723,
+      "CM5_V": 4.895004821753297,
+      "VCONN0_V": 4.7016834254149975,
+      "VCONN1_V": 4.602940390683422,
+      "max_solved_positive_CM5_pin_A": 0.49183968027136293
+    },
+    "normal": {
+      "J530_V": 4.76251359418438,
+      "J611_V": 4.756814592784179,
+      "CM5_V": 4.8981401089619006,
+      "VCONN0_V": 4.705403098971336,
+      "VCONN1_V": 4.606035106003878,
+      "max_solved_positive_CM5_pin_A": 0.49183968027136293
+    },
+    "pulse": {
+      "J530_V": 4.7625239405728665,
+      "J611_V": 4.756856679001779,
+      "CM5_V": 4.898204046632175,
+      "VCONN0_V": 4.705413445359822,
+      "VCONN1_V": 4.606077192221478,
+      "max_solved_positive_CM5_pin_A": 0.49183968027136293
+    },
+    "5A_CM5_pulse_stress_not_rating": {
+      "J530_V": 4.766159249982482,
+      "J611_V": 4.767914310536493,
+      "CM5_V": 4.861639313965896,
+      "VCONN0_V": 4.709048788292413,
+      "VCONN1_V": 4.618111795621276,
+      "max_solved_positive_CM5_pin_A": 0.8336085335413743
+    }
+  },
+  "pack_branch_only_W_.30": {
+    "run_steady": 1.992503415273501,
+    "run_1s": 2.735885436226377,
+    "charge_only": 0.7325272820286185
+  },
+  "pack_branch_only_W_.15": {
+    "run_steady": 2.00963017610719,
+    "run_1s": 2.7594676782158496,
+    "charge_only": 0.736944150766992
+  },
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "barrel_assumption_mm": 0.018,
+  "stack": "JLC06161H-3313",
+  "modeled_VBUS_below_4p75": false,
+  "release": false,
+  "notes": "Check mesh convergence and margins on each branch, each contact and both USB flips manually. Sink VA, plating, heatsink and contact budgets are not guaranteed. Excludes real FET/connector/converter/fuse/plug wire dissipation, airflow and cell temperatures; no claim of allowable current or thermal rating.",
+  "matched_18um_margin_delta_V": {
+    "J530_V": 0.00026452041559643646,
+    "J611_V": 0.0009997791004909828,
+    "CM5_V": -1.734234712102989e-05
+  },
+  "host_margin_regression_vs_exact95": false
+}

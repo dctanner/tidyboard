@@ -1,0 +1,176 @@
+{
+  "retained_Omron": {
+    "board": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+    "coil_nominal_15V_23C": {
+      "I_A": 0.033936651583710405,
+      "coil_V": 12.217194570135746,
+      "coil_W": 0.4146106754570954,
+      "ballast_W": 0.09443909829856062
+    },
+    "illustrations": [
+      {
+        "contact_mOhm": 0,
+        "run_9A": {
+          "positive_path_mV": 80.65707842287907,
+          "positive_path_W": 0.7259137058059116,
+          "contact_only_W": 0.0
+        },
+        "run_11A": {
+          "positive_path_mV": 98.5808736279633,
+          "positive_path_W": 1.0843896099075963,
+          "contact_only_W": 0.0
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 106.2798048361735,
+          "positive_path_W": 0.2550715316068164,
+          "contact_only_W": 0.0
+        },
+        "NC_contact_cycle_average_W": 0.0
+      },
+      {
+        "contact_mOhm": 10,
+        "run_9A": {
+          "positive_path_mV": 170.65707842287904,
+          "positive_path_W": 1.5359137058059114,
+          "contact_only_W": 0.81
+        },
+        "run_11A": {
+          "positive_path_mV": 208.58087362796329,
+          "positive_path_W": 2.2943896099075958,
+          "contact_only_W": 1.21
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 130.2798048361735,
+          "positive_path_W": 0.31267153160681643,
+          "contact_only_W": 0.05759999999999999
+        },
+        "NC_contact_cycle_average_W": 0.85
+      },
+      {
+        "contact_mOhm": 30,
+        "run_9A": {
+          "positive_path_mV": 350.65707842287907,
+          "positive_path_W": 3.1559137058059115,
+          "contact_only_W": 2.43
+        },
+        "run_11A": {
+          "positive_path_mV": 428.5808736279633,
+          "positive_path_W": 4.714389609907596,
+          "contact_only_W": 3.63
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 178.2798048361735,
+          "positive_path_W": 0.4278715316068164,
+          "contact_only_W": 0.17279999999999998
+        },
+        "NC_contact_cycle_average_W": 2.55
+      },
+      {
+        "contact_mOhm": 100,
+        "run_9A": {
+          "positive_path_mV": 980.6570784228791,
+          "positive_path_W": 8.825913705805911,
+          "contact_only_W": 8.1
+        },
+        "run_11A": {
+          "positive_path_mV": 1198.5808736279635,
+          "positive_path_W": 13.184389609907598,
+          "contact_only_W": 12.1
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 346.27980483617347,
+          "positive_path_W": 0.8310715316068163,
+          "contact_only_W": 0.576
+        },
+        "NC_contact_cycle_average_W": 8.5
+      }
+    ]
+  },
+  "quarantined_TE": {
+    "board": "53d6a03e4efee7a93f5da9067c3271925eff8fcc24d1da25c8d7d4e25617035d",
+    "coil_nominal_15V_23C": {
+      "I_A": 0.046583850931677016,
+      "coil_V": 11.832298136645962,
+      "coil_W": 0.5511940125766752,
+      "ballast_W": 0.14756375139847996
+    },
+    "illustrations": [
+      {
+        "contact_mOhm": 0,
+        "run_9A": {
+          "positive_path_mV": 85.3780402931007,
+          "positive_path_W": 0.7684023626379062,
+          "contact_only_W": 0.0
+        },
+        "run_11A": {
+          "positive_path_mV": 104.35093813601196,
+          "positive_path_W": 1.1478603194961314,
+          "contact_only_W": 0.0
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 123.90202051484985,
+          "positive_path_W": 0.29736484923563966,
+          "contact_only_W": 0.0
+        },
+        "NC_contact_cycle_average_W": 0.0
+      },
+      {
+        "contact_mOhm": 3,
+        "run_9A": {
+          "positive_path_mV": 112.3780402931007,
+          "positive_path_W": 1.0114023626379063,
+          "contact_only_W": 0.243
+        },
+        "run_11A": {
+          "positive_path_mV": 137.35093813601196,
+          "positive_path_W": 1.5108603194961314,
+          "contact_only_W": 0.363
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 131.10202051484984,
+          "positive_path_W": 0.3146448492356396,
+          "contact_only_W": 0.01728
+        },
+        "NC_contact_cycle_average_W": 0.255
+      },
+      {
+        "contact_mOhm": 10,
+        "run_9A": {
+          "positive_path_mV": 175.3780402931007,
+          "positive_path_W": 1.5784023626379062,
+          "contact_only_W": 0.81
+        },
+        "run_11A": {
+          "positive_path_mV": 214.35093813601196,
+          "positive_path_W": 2.3578603194961314,
+          "contact_only_W": 1.21
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 147.90202051484985,
+          "positive_path_W": 0.35496484923563965,
+          "contact_only_W": 0.05759999999999999
+        },
+        "NC_contact_cycle_average_W": 0.85
+      },
+      {
+        "contact_mOhm": 30,
+        "run_9A": {
+          "positive_path_mV": 355.3780402931007,
+          "positive_path_W": 3.198402362637906,
+          "contact_only_W": 2.43
+        },
+        "run_11A": {
+          "positive_path_mV": 434.35093813601196,
+          "positive_path_W": 4.777860319496131,
+          "contact_only_W": 3.63
+        },
+        "charge_2p4A": {
+          "positive_path_mV": 195.90202051484985,
+          "positive_path_W": 0.4701648492356396,
+          "contact_only_W": 0.17279999999999998
+        },
+        "NC_contact_cycle_average_W": 2.55
+      }
+    ]
+  }
+}
