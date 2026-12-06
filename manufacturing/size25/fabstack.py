@@ -38,6 +38,7 @@ def native(board):
     from sexpr import load,kid,kids,val
     d=load(board); layers=[val(v[1]) for v in kid(d,'layers')[1:] if val(v[1]).endswith('.Cu')]; n=len(layers);name,a=recipe(n); require(layers==names(n),'native enabled copper order')
     s=kid(kid(d,'setup'),'stackup'); rows=[v for v in kids(s,'layer') if val(v[1]).endswith('.Cu') or val(v[1]).startswith('dielectric ')];require(len(rows)==len(a) and kid(s,'dielectric_constraints')[1]=='yes' and float(kid(kid(d,'general'),'thickness')[1])==1.6,'missing controlled 1.6 mm stack')
+    masks=[(val(v[1]),float(kid(v,'thickness')[1])) for v in kids(s,'layer') if val(v[1]) in ('F.Mask','B.Mask')];require(masks==[('F.Mask',.01524),('B.Mask',.01524)],'outer mask geometry differs from reviewed field-model assumption')
     for i,(v,(kind,material,h)) in enumerate(zip(rows,a)):
         require(val(kid(v,'type')[1])==kind and abs(float(kid(v,'thickness')[1])-h)<1e-8,('stack kind/thickness',i,v,h))
         if kind=='copper':require(val(v[1])==layers[i//2],('stack layer order',i))
@@ -58,6 +59,7 @@ def files(cam,n=None):
     cam=Path(cam);jobfile=one(cam,'*.gbrjob');j=json.loads(jobfile.read_text());spec=j['GeneralSpecs'];m=spec['LayerNumber'];require(m in (6,8) and n in (None,m),'wrong gbrjob layer count');rec=recipe(m)[1];require(spec['BoardThickness']==1.6 and spec['ImpedanceControlled'] is True,'gbrjob stack spec')
     rows=[r for r in j['MaterialStackup'] if r['Type'] in ('Copper','Dielectric')];require(len(rows)==len(rec),'wrong gbrjob material count')
     for r,(t,mat,h) in zip(rows,rec):require(r['Type']==('Copper' if t=='copper' else 'Dielectric') and abs(r['Thickness']-h)<.000051 and (not mat or mat in r['Material']),'wrong gbrjob stack '+str(r))
+    masks=[v.get('Thickness') for v in j['MaterialStackup'] if v['Type']=='SolderMask'];require(len(masks)==2 and all(isinstance(v,(int,float)) and abs(v-.01524)<.000051 for v in masks),'gbrjob mask thickness')
     copper=exts(m); seen=set();attrs={p['Path']:p for p in j['FilesAttributes']}; require(len(attrs)==len(j['FilesAttributes']),'duplicate job path'); meta={'gtp':'SolderPaste,Top','gbp':'SolderPaste,Bot','gto':'Legend,Top','gbo':'Legend,Bot','gts':'SolderMask,Top','gbs':'SolderMask,Bot','gm1':'Profile'}
     for i,e in enumerate(copper):meta[e]=f'Copper,L{i+1},'+('Top' if i==0 else 'Bot' if i==m-1 else 'Inr')
     for e,kind in meta.items():

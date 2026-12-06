@@ -82,5 +82,11 @@
   "stack": "JLC06161H-3313",
   "modeled_VBUS_below_4p75": false,
   "release": false,
-  "notes": "Check mesh convergence and margins on each branch, each contact and both USB flips manually. Sink VA, plating, heatsink and contact budgets are not guaranteed. Excludes real FET/connector/converter/fuse/plug wire dissipation, airflow and cell temperatures; no claim of allowable current or thermal rating."
+  "notes": "Check mesh convergence and margins on each branch, each contact and both USB flips manually. Sink VA, plating, heatsink and contact budgets are not guaranteed. Excludes real FET/connector/converter/fuse/plug wire dissipation, airflow and cell temperatures; no claim of allowable current or thermal rating.",
+  "matched_18um_margin_delta_V": {
+    "J530_V": 0.0,
+    "J611_V": 0.0,
+    "CM5_V": 0.0
+  },
+  "host_margin_regression_vs_exact95": false
 }
