@@ -59,8 +59,8 @@ def charge(vbat=12.60, icharge=2.022, vad=15, efficiency=.90):
     """
     if not (0 < efficiency <= 1 and min(vbat, icharge, vad) > 0):
         raise ValueError('invalid charge corner')
-    charger = vbat*icharge/(vad*efficiency) + .010
-    return charger, charger + vad/(360+82)
+    charger = vbat*icharge/(vad*efficiency)  # R105 power-stage allocation
+    return charger, charger + .010 + vad/(360+82)  # upstream bias/status + relay
 
 
 def report():

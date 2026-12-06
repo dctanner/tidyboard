@@ -30,6 +30,8 @@ class Proof:
     signed_ok: bool = False  # independent V/I/regen/time envelope, including fast peaks
     run_isolated: bool = False  # safe mechanical support, OFF, de-energized, no backfeed
     charger_isolated: bool = False
+    discharged: bool = False  # independent physical rail discharge/reset window
+    local_arm: bool = False   # physical button level, not a host command
 
 
 class Contract:
@@ -37,9 +39,13 @@ class Contract:
     # electrical peaks. Fault response and safe mechanical stop are independent.
     max_gap = .025
     dwell = .50
-    def __init__(self):
+    def __init__(self, *, park_deadline=None):
+        # No default stopping time. Supplied value must be qualified for the
+        # actual mechanism/load/slope and includes observation, response and dwell.
+        self.park_deadline = park_deadline
         self.state = State.OFF
-        self.last = self.still_since = None
+        self.last = self.still_since = self.reset_since = self.park_start = None
+        self.arm_prev = True  # held high at boot is not a fresh edge
 
     def step(self, t, request, p):
         def fail():
@@ -50,20 +56,33 @@ class Contract:
                 or (self.last is not None and (t <= self.last or t-self.last > self.max_gap))):
             return fail()
         self.last = t
+        fresh_edge = p.local_arm and not self.arm_prev
+        self.arm_prev = p.local_arm
         s = self.state
         if s == State.CHARGE:
             if not p.run_isolated or request not in ('charge', 'off'):
                 return fail()
             if request == 'off' and p.charger_isolated:
+                self.reset_since = None
                 self.state = State.OFF
             return self.state
         if s == State.OFF:
             self.still_since = None
-            if request == 'charge' and p.run_isolated:
+            reset_ok = p.charger_isolated and p.run_isolated and p.discharged
+            if request == 'off':
+                if not reset_ok or p.local_arm:
+                    self.reset_since = None
+                elif self.reset_since is None:
+                    self.reset_since = t
+            elif request == 'charge' and p.run_isolated:
+                self.reset_since = None
                 self.state = State.CHARGE
-            elif request == 'start' and p.charger_isolated and p.run_isolated:
+            elif (request == 'start' and reset_ok and fresh_edge and self.reset_since is not None
+                  and t-self.reset_since >= 1 and self.park_deadline is not None
+                  and isfinite(self.park_deadline) and self.park_deadline > self.dwell):
+                self.reset_since = None
                 self.state = State.STARTUP
-            elif request != 'off':
+            else:
                 return fail()
             return self.state
         if not (p.charger_isolated and p.signed_ok):
@@ -77,6 +96,7 @@ class Contract:
                 return fail()
             if p.ready and p.arm_still and p.wheels_still:
                 self.state = State.PARK_ARM
+                self.park_start = t
         elif not p.ready:
             return fail()
         elif s in (State.DRIVE, State.ARM):
@@ -85,6 +105,7 @@ class Contract:
                 return fail()  # stationary group moved or lost hold proof
             if request == 'park':
                 self.state = State.PARK_DRIVE if drive else State.PARK_ARM
+                self.park_start = t
                 self.still_since = None
             elif request != ('drive' if drive else 'arm'):
                 return fail()
@@ -94,6 +115,10 @@ class Contract:
                 return fail()
             if request not in ('park','drive','arm'):
                 return fail()
+            if (t-self.park_start >= self.park_deadline
+                    and (not (p.arm_still and p.wheels_still) or self.still_since is None
+                         or self.still_since + self.dwell > self.park_start + self.park_deadline)):
+                return fail()  # fresh samples with overdue physical rest are not progress
             if p.arm_still and p.wheels_still:
                 if self.still_since is None:
                     self.still_since = t
@@ -123,8 +148,8 @@ def reverse_event(*, returned_J, reverse_peak_A, slew_A_per_us, duration_s,
             (reverse_peak_A <= .025 and duration_s <= 1 and returned_J <= .30))
 
 
-def allowed_bouts(bouts, continuous, peak):
-    """Candidate positive-port envelope: (start, end, level) for complete
+def pulse_only(bouts, continuous, peak):
+    """Pulse timing and amplitude ONLY, not RMS: (start, end, level) for complete
     piecewise-constant nonnegative segments incl startup, gap-free record.
     Use conservative upper current/time uncertainties before calling; reject
     undersampled captures upstream. No qualification of faults or regen here.
@@ -147,3 +172,24 @@ def allowed_bouts(bouts, continuous, peak):
             start = None
         last_end = end
     return True
+
+
+def pack_envelope(bouts, continuous, peak):
+    """Whole record + every sliding ten-second window for a gap-free upper trace.
+    Piecewise-constant upper levels incl ripple/intersample and timing uncertainty.
+    Max of a sliding square integral occurs with either endpoint on a breakpoint.
+    Negative/charge and fault survival are separate gates, not cancellation.
+    """
+    from bisect import bisect_right
+    if not pulse_only(bouts, continuous, peak): return False
+    t0, t1 = bouts[0][0], bouts[-1][1]
+    if t1-t0 < 10: return False  # require real guard history, never zero padding
+    edges, energy = [t0], [0.]
+    for t, end, i in bouts:
+        edges.append(end); energy.append(energy[-1]+(end-t)*i*i)
+    def integral(x):
+        j = min(bisect_right(edges,x)-1,len(bouts)-1)
+        return energy[j]+(x-edges[j])*bouts[j][2]**2
+    if energy[-1] > (t1-t0)*continuous**2: return False
+    starts={max(t0,min(t1-10,t-d)) for t in edges for d in (0,10)}
+    return all(integral(t+10)-integral(t) <= 10*continuous**2 for t in starts)
