@@ -3,8 +3,12 @@
 set -eu
 source exploration/eight-core/env.sh
 W=${1:?new output directory}; W=$(realpath -m "$W"); test ! -e "$W"; mkdir -p "$W/films" "$W/tmp";export TMPDIR=$W/tmp
-H=$(realpath "${CORE8_PROJECT:-$PWD/.git/core-work/project}"); B=$H/tidyboard.kicad_pcb;N=exploration/eight-core/unverified/tidyboard.kicad_pcb; A=exploration/eight-core/eightfilms.py
-if [[ ${CORE8_STACK:-retired-custom} != retired-custom ]]; then [[ $CORE8_STACK == JLC08161H-3313 ]]; N=exploration/eight-core/jlc08161h/tidyboard.kicad_pcb; A=exploration/eight-core/jlc08161h/audit.py; fi
+case ${CORE8_STACK:-JLC08161H-3313} in
+ JLC08161H-3313) h=$PWD/.git/jlc-core/project; N=exploration/eight-core/jlc08161h/tidyboard.kicad_pcb; A=exploration/eight-core/jlc08161h/audit.py;;
+ retired-custom) h=$PWD/.git/core-work/project; N=exploration/eight-core/unverified/tidyboard.kicad_pcb; A=exploration/eight-core/eightfilms.py;;
+ *) exit 64;;
+esac
+H=$(realpath "${CORE8_PROJECT:-$h}"); B=$H/tidyboard.kicad_pcb
 cmp "$B" "$N"; [[ $(kicad-cli version) == 10.0.8 ]];sha256sum "$B" > "$W/source.sha256"
 for phase in saved refill; do opts=(); [[ $phase == saved ]] || opts+=(--refill-zones); (rc=0; kicad-cli pcb drc "${opts[@]}" --severity-all --schematic-parity --format json --exit-code-violations -o "$W/$phase.json" "$B" || rc=$?; echo "$rc" >"$W/$phase.rc") & done
 (kicad-cli sch erc --severity-all --format json -o "$W/erc.json" "$H/tidyboard.kicad_sch" >"$W/erc.log") &

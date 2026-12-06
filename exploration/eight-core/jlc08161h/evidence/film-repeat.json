@@ -1,0 +1,27 @@
+{
+ "current_source_sha256": "5608ef7b35eeb219de75c3f9b0a71b5f2243fe4815954aba4dde191561374c63",
+ "method": "review/exact95/film_equivalence.py film_digests; ignore only creation timestamps",
+ "matching_normalized_digests_two_fresh_exports": {
+  "tidyboard-Bottom Layer.gbl": "d9b65715055e2a5a0fc0bb9f638423b1c642b63e3ceb49b817881f66c1ecd60b",
+  "tidyboard-Bottom Paste Mask Layer.gbp": "0d21ad8f0fedabcf6dc93ccdc92f62584701bb62898027d8b7391cc3c5870f18",
+  "tidyboard-Bottom Silkscreen Layer.gbo": "5debc55fd79919f8b63cbc779d2611b6c106d3221c033363d7398c1c91de6063",
+  "tidyboard-Bottom Solder Mask Layer.gbs": "4fe0cf220498adf6ad742162822659629b350f0445d8228897170a01140f9fa2",
+  "tidyboard-Bottom reference.g6": "dcdf00998978ce83e8a4993a30b5e35a11de37d8e97bf5595f56a6df8b4e5fbf",
+  "tidyboard-Inner1.g1": "9617c7e16bbab69d36369c524b264dcf4b4a3e9d2e42ebe902408e57ec404e3b",
+  "tidyboard-Inner2.g2": "9ba53538eea737b85bb9332ebb5310dfa3a5a81372fcfbe3db524e769bfa27e3",
+  "tidyboard-Inner3.g3": "1b04456af35b95d625f13fe18201070756b0d9121245a1f273b6fc67844e66be",
+  "tidyboard-Inner4.g4": "47894a025cb375560f8980c48bd1584ecb1a3746041a04450c5dd62da0c66886",
+  "tidyboard-Multi-Layer.gm1": "fb80d598866679747f4973cad8612556f648be538f1c073679e314f309ae6b85",
+  "tidyboard-NPTH.drl": "9e7b065ce72f8c05cd71ed4f1ed13044aa3949dd16444f8fc3561f81b1b46654",
+  "tidyboard-PTH.drl": "c01f85a97ef2380497bba203e82bf5157bb69eedd88a9a6972501c47058379ea",
+  "tidyboard-Power distribution.g5": "903b804d992698650d6b18d9f92de3050294d87bca11b5a19d6ab3e97cabdf0f",
+  "tidyboard-Top Layer.gtl": "364b2787d32f2c54631f0924c4348f24805f67415fc75bd799356c75c0def0ec",
+  "tidyboard-Top Paste Mask Layer.gtp": "eb2ce56065553749a92b07f0276f16978025caa1123f4171a9d7bd92c5beca07",
+  "tidyboard-Top Silkscreen Layer.gto": "10ad896e26c6fe09b6ead885087ced048c8c20dbb3e8d132b08c9716348d86f6",
+  "tidyboard-Top Solder Mask Layer.gts": "c82567c2990dd2152ade48112f9c6518b2cc237df00fc9d5b20f16eea488b74c",
+  "tidyboard-job.gbrjob": "4d9cb48fe3673eb5afa1a4cbb9acf79ddd398f4c2e3c22fe138308e1919b830a"
+ },
+ "prior_custom_vs_current_differing_files": [
+  "tidyboard-job.gbrjob"
+ ]
+}
