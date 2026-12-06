@@ -17,8 +17,8 @@
     {
       "ref": "J530",
       "image": "J530.png",
-      "sha256": "e0735522d7ca8bfd7911e1cb1e6efd02608fc590ee8e73c51d01679be73f3a44",
-      "description": "east superspeed host | J610 is the separate west service port",
+      "sha256": "40b37d5cb269cc2cbd863f5721b7b45caf48149ebf3dc3cda091fb78b66392a9",
+      "description": "USB 2.0 high-speed host | J611 is the SuperSpeed host; J610 is service",
       "side": "top",
       "center_mm": [
         184.925,
