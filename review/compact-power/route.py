@@ -58,6 +58,33 @@ for n,r,ri,lr,li in [(SP,'R506',2,'R500',1),(SN,'R507',2,'R501',2)]:
  if a and c:
   for lc in [L2,L3,k.In4_Cu,k.In1_Cu]:
    if wire(n,a,c,.20,lc,.38,7):break
+# Local SS bias booster. It does not drive VBUS, VCONN, or a CC contact directly.
+U=lambda i:loc('U508',i)
+wire(VF,U(6),loc('R508',2),.20,F,.07,4);wire(VF,loc('R508',2),loc('R509',1),.20,F,.10,4)
+for i in [1,3,4,8]:
+ if not wire(V,U(i),loc('C508',1),.20,F):escape(V,U(i),F)
+boost_in=escape(V,loc('C508',1),F);escape(G,loc('C508',2),F)
+if boost_in:
+ for Lc in [L3,L2,Bc,F,k.In4_Cu]:
+  if wire(V,boost_in,(120.584,117.56),.42,Lc,.30,8):break
+wire(G,U(2),loc('C508',2),.32,F);escape(G,U(2),F);escape(G,loc('C509',2),F);wire(G,loc('R509',2),U(2),.20,F);escape(G,loc('R509',2),F)
+wire(VC,U(7),loc('C509',1),.40,F);wire(VC,loc('C509',1),loc('R508',1),.28,F);# Feedback resistors and traces are local; only regulated output leaves this bank.
+v0=escape(VC,U(7),F,.60,.30,(1,0),.32);rdiv=escape(VC,loc('R508',1),F,.52,.25,(1,0));
+if rdiv:
+ for Lc in [L3,L2,F,Bc]:
+  if wire(VC,rdiv,v0,.24,Lc,.16,5):break
+r601=escape(VC,loc('R601',1),Bc,.52,.25,(1,0));
+if r601 is None:
+ for dest in [(115.784,116.18),(113.774,118.485),(118.184,115.8)]:
+  if wire(VC,loc('R601',1),dest,.20,Bc,.09,6):break
+targets=[q for q in [(115.784,116.18),(113.774,118.485),r601,(118.184,115.8)] if q];done=[v0]
+for j,q in enumerate(targets):
+ ok=False
+ for st0 in sorted(done,key=lambda p: math.dist(p,q)):
+  for Lc in [L2,L3,Bc,F,k.In4_Cu]:
+   if wire(VC,q,st0,.42 if j==0 else .24,Lc,.30,7):ok=True;break
+  if ok:break
+ if ok:done.append(q)
 # Ensure original high-current transfer pad group has direct physical launch into new output pour.
 for origin in [P(20),loc('C503',1)]:
  z=escape(V,origin,Bc,.60,.30,(0,1),.35)

@@ -28,10 +28,11 @@ add('U500','TPSM843A22RDGR','CompactPower:RDG0025A',[(str(i),n,net,'power_out' i
 def two(r,v,fp,p,n,x,y,rot=0,side='B',mpn=''):add(r,v,fp,[('1','1',p,'passive'),('2','2',n,'passive')],x,y,rot,side,mpn)
 for sign,i in [(-1,0),(1,1)]:
  two('C'+str(500+2*i),'22u 25V X5R',C,I,G,X+sign*5.80,Y-3.35,180 if sign<0 else 0,mpn='GRM31CR61E226KE15L');two('C'+str(504+i),'100n 25V X7R',B,I,G,X+sign*4.25,Y-.99,90,mpn='GRM155R71E104KE14D');two('C'+str(501+2*i),'100u 10V X5R',D,V,G,X+sign*2.8,Y+6.05,0 if i==0 else 180,mpn='GRM32ER61A107ME20L')
-# 91.3k/10.0k sets 5.065V at load, LOWER than old 5.068V nominal.
-for r,v,p,n,x,y,a,m in [('R500','91.3k 0.05%',SP,FB,-5.1,2.7,0,'RG1005P-9132-W-T5'),('R501','10.0k 0.05%',FB,SN,-5.1,1.55,180,'RG1005P-1002-W-T5'),('R502','11.8k 1%',S,G,5.4,1.6,0,'RC0402FR-0711K8L'),('R503','18.2k 1%',M,G,5.4,2.65,0,'RC0402FR-0718K2L'),('R504','47R',V,SP,-5.1,3.8,0,'RC0402FR-0747RL'),('R505','47R',SN,G,-6.95,1.95,90,'RC0402FR-0747RL')]:two(r,v,A,p,n,X+x,Y+y,a,mpn=m)
+# 13.7k/1.50k sets 5.06667V at load, LOWER than old 5.068V nominal.
+for r,v,p,n,x,y,a,m in [('R500','13.7k 0.05%',SP,FB,-5.1,2.7,0,'RG1005P-1372-W-T5'),('R501','1.50k 0.05%',FB,SN,-5.1,1.55,180,'RG1005P-1501-W-T5'),('R502','11.8k 1%',S,G,5.4,1.6,0,'RC0402FR-0711K8L'),('R503','18.2k 1%',M,G,5.4,2.65,0,'RC0402FR-0718K2L'),('R504','47R',V,SP,-5.1,3.8,0,'RC0402FR-0747RL'),('R505','47R',SN,G,-6.95,1.95,90,'RC0402FR-0747RL')]:two(r,v,A,p,n,X+x,Y+y,a,mpn=m)
 # Remote link lands attach through vias at the U22 supply/decoupler. 47 ohm local defaults constrain open sense.
 two('R506','0R sense',A,V,SP,129.25,116.90,0,'F','RC0402JR-070RL');two('R507','0R sense',A,G,SN,129.25,114.00,0,'F','RC0402JR-070RL')
+exec((Path(__file__).parent/'boost.py').read_text())
 for tp,name,uri in [('sym','CompactPower','CompactPower.kicad_sym'),('fp','CompactPower','CompactPower.pretty')]:
  f=tp+'-lib-table';(dst/f).write_text((base/f).read_text().rstrip()[:-1]+f'\n(lib (name "{name}") (type "KiCad") (uri "${{KIPRJMOD}}/{uri}") (options "") (descr "")))\n')
 old=(base/'rail5.kicad_sch').read_text().splitlines();out=old[:6];out[5]=out[5][:-1];syms=[]; links=[]; sl=[]
@@ -41,7 +42,7 @@ for i,p in enumerate(parts):
   a,b=x+dx,y+dy;e=a+sgn*2.54;t=p.ref+num
   if not net:links.append(f'(no_connect(at {dr.fmt(a)} {dr.fmt(b)})(uuid {uid(t+"nc")}))');continue
   links.append(f'(wire(pts(xy {dr.fmt(a)} {dr.fmt(b)})(xy {dr.fmt(e)} {dr.fmt(b)}))(stroke(width 0)(type default))(uuid {uid(t+"w")}))(global_label "{net}"(shape passive){dr.at(e,b,180 if sgn<0 else 0)}(effects(font(size .85 .85))(justify {"right" if sgn<0 else "left"}))(uuid {uid(t+"l")}))')
-out+=[')',old[6].replace('5.07 V common rail','5.065 V remote-sensed SYS; DO NOT BUILD'),old[7].replace('Positive-logic U500 runs with ON open.','Remote sense at SS host; local 47R open-sense defaults.')] + old[17:21]+old[33:39]+[s.rstrip() for s in old[39:] if s.startswith('(symbol (lib_id "rail5:F500"') or s.startswith('(symbol (lib_id "rail5:TP')];out[-1]=out[-1][:-1];out+=links+syms+[')'];(dst/'rail5.kicad_sch').write_text('\n'.join(out)+'\n');(dst/'CompactPower.kicad_sym').write_text('(kicad_symbol_lib(version 20241209)(generator kicad_symbol_editor)\n'+'\n'.join(sl)+')\n');
+out+=[')',old[6].replace('5.07 V common rail','5.067 V remote-sensed SYS; SS CC-only 5.322 V; DO NOT BUILD'),old[7].replace('Positive-logic U500 runs with ON open.','Remote sense at SS host; local 47R open-sense defaults.')] + old[17:21]+old[33:39]+[s.rstrip() for s in old[39:] if s.startswith('(symbol (lib_id "rail5:F500"') or s.startswith('(symbol (lib_id "rail5:TP')];out[-1]=out[-1][:-1];out+=links+syms+[')'];(dst/'rail5.kicad_sch').write_text('\n'.join(out)+'\n');(dst/'CompactPower.kicad_sym').write_text('(kicad_symbol_lib(version 20241209)(generator kicad_symbol_editor)\n'+'\n'.join(sl)+')\n');
 b=k.LoadBoard(str(base/'tidyboard.kicad_pcb'));xy=lambda p:(round(p.x/1e6,6),round(p.y/1e6,6)); m=k.FromMM; Bc=k.B_Cu;F=k.F_Cu
 removed=[]
 def rm(t):
@@ -53,6 +54,12 @@ for f in list(b.GetFootprints()):
 for t in list(b.GetTracks()):
  a,c=xy(t.GetStart()),xy(t.GetEnd());n=t.GetNetname()
  if n=='TRIM5' or (not isinstance(t,k.PCB_VIA) and t.GetLayer()==Bc and (n==I and max(a[1],c[1])>126.83 or n==V and (a[1]==134.225 or c[1]==134.225) or n==G and 143<min(a[0],c[0])<155.1 and min(a[1],c[1])>127 and max(a[1],c[1])<139.11 and max(a[0],c[0])<157.42)):rm(t)
+boostnet=k.NETINFO_ITEM(b,VC);b.Add(boostnet)
+for r,j in [('U22',30),('C602',1),('R48',1),('R601',1),('R602',1)]:b.FindFootprintByReference(r).FindPadByNumber(str(j)).SetNet(boostnet)
+oldvia={(115.784,116.18),(113.774,118.485),(116.384,120.95),(118.184,115.8)}
+for t in list(b.GetTracks()):
+ if t.GetNetname()==V and (116.384,120.95) in (xy(t.GetStart()),xy(t.GetEnd())):rm(t);continue
+ if t.GetNetname()==V and (isinstance(t,k.PCB_VIA) and xy(t.GetStart()) in oldvia or t.GetLayer()==Bc and 113<=xy(t.GetStart())[0]<116 and 115<xy(t.GetStart())[1]<=123.15):t.SetNet(boostnet)
 from clearance import box as tiles
 ix0=Index(b);existing=[f for f in b.GetFootprints() if f.GetReference()!='MODULE1']; positions={}
 for p in parts:
