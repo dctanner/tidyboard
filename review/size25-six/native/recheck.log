@@ -1,0 +1,51 @@
+10:27:50 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/saved.json
+10:27:59 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/refill.json
+Found 41 violations
+Saved ERC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/erc.json
+10:28:17 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Top Layer.gtl'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Inner1.g1'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Inner2.g2'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Inner3.g3'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Inner4.g4'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Bottom Layer.gbl'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Top Paste Mask Layer.gtp'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Bottom Paste Mask Layer.gbp'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Top Silkscreen Layer.gto'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Bottom Silkscreen Layer.gbo'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Top Solder Mask Layer.gts'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Bottom Solder Mask Layer.gbs'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-Multi-Layer.gm1'.
+10:28:22 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Created file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-PTH.drl'
+Created file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-NPTH.drl'
+Done.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+779 plated and 12 nonplated hits/slots; 322 distinct named nets. Geometric opens: {}; geometric shorts: {}
+CAM PASS: six Gerber images, 779 plated / 12 nonplated drill hits/slots. 1056 numbered pin identities, 322 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.
+  unlabelled area representative bounds (mm): (108.566, -105.92, 109.066, -105.22)
+  unlabelled area representative bounds (mm): (115.166, -105.92, 115.666, -105.22)
+  unlabelled area representative bounds (mm): (168.125, -189.525, 169.375, -187.175)
+  unlabelled area representative bounds (mm): (181.625, -189.525, 182.875, -187.175)
+10:28:34: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/.scratch/lastcam/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+10:28:48: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:50: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:50: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:28:51: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/tidyboard-sub7100-jPco4C/six/hardware/size25-six/tidyboard.kicad_pcb: OK
+Native, refilled, ERC, process flags and fit checks passed. Not a release.

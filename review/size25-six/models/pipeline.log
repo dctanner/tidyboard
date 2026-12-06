@@ -1,0 +1,46 @@
+10:27:50: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:27:51: Debug: Adding duplicate image handler for 'PNG file'
+10:27:51: Debug: Adding duplicate image handler for 'JPEG file'
+10:27:51: Debug: Adding duplicate image handler for 'TIFF file'
+10:27:51: Debug: Adding duplicate image handler for 'GIF file'
+10:27:51: Debug: Adding duplicate image handler for 'PNM file'
+10:27:51: Debug: Adding duplicate image handler for 'PCX file'
+10:27:51: Debug: Adding duplicate image handler for 'IFF file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows icon file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows cursor file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+10:27:51: Debug: Adding duplicate image handler for 'TGA file'
+10:27:51: Debug: Adding duplicate image handler for 'XPM file'
+10:27:51: Debug: Adding duplicate image handler for 'PNG file'
+10:27:51: Debug: Adding duplicate image handler for 'JPEG file'
+10:27:51: Debug: Adding duplicate image handler for 'TIFF file'
+10:27:51: Debug: Adding duplicate image handler for 'GIF file'
+10:27:51: Debug: Adding duplicate image handler for 'PNM file'
+10:27:51: Debug: Adding duplicate image handler for 'PCX file'
+10:27:51: Debug: Adding duplicate image handler for 'IFF file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows icon file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows cursor file'
+10:27:51: Debug: Adding duplicate image handler for 'Windows animated cursor file'
+10:27:51: Debug: Adding duplicate image handler for 'TGA file'
+10:27:51: Debug: Adding duplicate image handler for 'XPM file'
+{"count": 248, "faces": {"top": 171, "bottom": 77}, "classes": {"library": 218, "drawing": 8, "catalog": 21, "manufacturer": 1}, "unresolved": []}
+10:27:52: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Native pin-role witnesses: 35 (D301 bidirectional TVS; no artificial polarity asserted)
+catalog:C7469868 degenerate/unmeshed faces omitted from sample: 1
+Sampled 67 actual STEP shapes
+10:28:28: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+surface sampling: 1057 / 1057 pad instances; []
+{"board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af", "bom_sha256": "e4cf8dac07f0771674264fea4daa0f3d274a023da99f7ac83dcf7901073277cc", "assembled_sha256": "9d1fb952b7f725c8a180e3fc4acdcea76a9907b4bc257c0f054023d8552ab252", "occurrences": 248, "unresolved": [], "seating_planes_mm": {"bottom": -0.085, "top": 1.5534}, "source": "KiCad native STEP component-only export; independent OpenCascade read", "per_ref_sha256": "c4538865f57f513e8b3b85b332da9c0db65db06524d6801f71ab4486f47c3588"}
+10:29:42: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+top-angle
+bottom-angle
+module-installed
+module-lifted
+host-detail-J610
+host-detail-J611
+power-detail
+j401-detail
+j800-detail
+top-orthographic
+bottom-orthographic
+Private results: /var/tmp/tidy-six-bdc0f75fa9-private/images/images.json

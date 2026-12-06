@@ -1,0 +1,846 @@
+{
+ "board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+ "area_mm2": 0.15,
+ "model": "80 C, 90% finished sheet thickness, modelled 20um barrel copper; package pins ideal except FETs/fuse/contact/cable/converter losses ALL excluded. Source/sink excitation stress in separate run and charge modes; host/fan output return distribution separately solved by host model, not superposed on these GND voltages. No signoff. Numeric residual must pass 20uA.",
+ "governing_contract": {
+  "allocation_not_measurement": true,
+  "5V_rail_loads_A": {
+   "module_SOC_RAM_eMMC_5V_design": 2.5,
+   "CM5_sourced_3V3_1V8_reflected_reserve": 0.45,
+   "J530_VBUS": 1.5,
+   "J611_VBUS": 1.5,
+   "J530_VCONN_budget": 0.25,
+   "J611_VCONN_budget": 0.25,
+   "J102_fan_start_and_run": 0.35,
+   "J101_PCIe_5V": 1.0,
+   "HDMI1_5V_through_U11": 0.055,
+   "local_5V_switch_CC_LED_bias": 0.1
+  },
+  "unassigned_within_8p5A": 0.5450000000000008,
+  "CM5_feed_A": 2.95,
+  "V5_max_V": 5.25,
+  "I5_max_A": 8.5,
+  "converter_terminal_floor_V": 9.7,
+  "minimum_efficiency_each": 0.85,
+  "V12_max_V": 12.25,
+  "motor_bias_A": 0.045,
+  "hard_V": {
+   "fall": [
+    10.368451674962595,
+    10.742622351729318
+   ],
+   "rise": [
+    10.802666637556111,
+    11.208888517142855
+   ],
+   "same_unit_min_hysteresis_V": 0.37312967581047385
+  },
+  "warning_V": {
+   "fall": [
+    11.367147368783167,
+    11.782074576948093
+   ],
+   "rise": [
+    11.856293139897549,
+    12.30732622111876
+   ],
+   "same_unit_min_hysteresis_V": 0.42033282756963025
+  },
+  "hard_fall_min_minus_path_sag_V": 9.718451674962594,
+  "hot_path_drop_max_V": 0.55,
+  "additional_cut_delay_sag_max_V": 0.1,
+  "time_s": [
+   4.981737640818014,
+   14.075371408009872
+  ],
+  "warning_to_hard_min_s_at_40mV_s": 15.613125426346208,
+  "must_halt_in_s": 4,
+  "pack_steady_A": 8.47072771376592,
+  "pack_1s_A": 9.956476652516677,
+  "pack_repeating_rms_A": 8.63081965597108,
+  "output_headroom_to_9A_W": 4.363849999999999,
+  "branch5_input_A": 5.412371134020619,
+  "branch12_input_A": [
+   3.0383565797453005,
+   4.524105518496058
+  ],
+  "line_corner_sweep": [
+   {
+    "Vin_both": 9.7,
+    "motor_A": 2.0,
+    "min_A": 6.659561855670104,
+    "max_A": 8.47072771376592
+   },
+   {
+    "Vin_both": 9.7,
+    "motor_A": 3.0,
+    "min_A": 7.870902061855671,
+    "max_A": 9.956476652516676
+   },
+   {
+    "Vin_both": 12.66,
+    "motor_A": 2.0,
+    "min_A": 5.107184044233807,
+    "max_A": 6.4948861629960035
+   },
+   {
+    "Vin_both": 12.66,
+    "motor_A": 3.0,
+    "min_A": 6.0353041074249605,
+    "max_A": 7.633256202955114
+   }
+  ],
+  "legacy_rejected_at_9V_5p19V_A": 9.061339869281046,
+  "loss_W": {
+   "U500_worst": 7.875000000000002,
+   "U510_stage_steady": 4.420808823529413,
+   "U510_stage_pulse": 6.582573529411765,
+   "U510_stage_max_average_10pct": 4.636985294117649,
+   "Q900_resistive_at_18mR_steady": 1.2915581040137158,
+   "Q900_resistive_at_18mR_repeating": 1.3408388628101418,
+   "shunt_hot_at_2p06mR_repeating": 0.15345155874382735,
+   "U905_at_hot_45mR_steady": 0.18819112499999996
+  },
+  "CM5_positive_contact_A": {
+   "6_equal_2p5A": 0.4166666666666667,
+   "6_equal_max_load": 0.4916666666666667,
+   "5_equal_one_open": 0.5900000000000001,
+   "illustrative_2_to_1_6_healthy": 0.8428571428571429,
+   "illustrative_2_to_1_5_healthy": 0.9833333333333334,
+   "no_qualified_min_leg_R_one_leg_bound": 2.95
+  },
+  "CM5_return_contact_A": {
+   "pure_module_equal_51": 0.05784313725490196,
+   "illustrative_2_to_1_51_healthy": 0.11346153846153847,
+   "illustrative_2_to_1_50_healthy": 0.11568627450980393,
+   "no_minimum_R_pure_module": 2.95
+  },
+  "CM5_IO_supply_contacts_A": {
+   "3V3_external_max_A": 0.4,
+   "3V3_two_equal_A": 0.2,
+   "3V3_one_open_A": 0.4,
+   "3V3_2_to_1_A": 0.26666666666666666,
+   "1V8_external_max_A": 0.1
+  },
+  "series_test_limit_A": 0.3,
+  "negative_incremental_input_R_ohm_full_load_pulse": 0.9762011565279747,
+  "startup_150uF_at_12p66V_J": 0.012020669999999999
+ },
+ "case": {
+  "run_steady": [
+   {
+    "net": "+12V_SERVO",
+    "branches": [
+     [
+      "R510.2",
+      "U905.5",
+      2.045
+     ]
+    ],
+    "max_residual_A": 1.3102408047416247e-11,
+    "sheet_loss_W": 0.02065069892826245,
+    "actual_drop_mV": [
+     10.0981
+    ]
+   },
+   {
+    "net": "+PACK_PROTECTED",
+    "branches": [
+     [
+      "Q301.2",
+      "Q900.3",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 4.25472990173148e-11,
+    "sheet_loss_W": 0.26482181322315734,
+    "actual_drop_mV": [
+     31.2632
+    ]
+   },
+   {
+    "net": "+PACK_RUN",
+    "branches": [
+     [
+      "Q900.2",
+      "F500.1",
+      5.412371134020619
+     ],
+     [
+      "Q900.2",
+      "U510.7",
+      3.0383565797453005
+     ],
+     [
+      "Q900.2",
+      "TP902.1",
+      0.02
+     ]
+    ],
+    "max_residual_A": 8.799361239653081e-11,
+    "sheet_loss_W": 0.4574466271607273,
+    "actual_drop_mV": [
+     68.89,
+     27.7903,
+     7.5868
+    ]
+   },
+   {
+    "net": "/battery/FET_D",
+    "branches": [
+     [
+      "Q202.2",
+      "Q201.2",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 3.0539126782969106e-11,
+    "sheet_loss_W": 0.2167150743689521,
+    "actual_drop_mV": [
+     25.584
+    ]
+   },
+   {
+    "net": "/battery/FUSED_POS",
+    "branches": [
+     [
+      "F201.2",
+      "K301.11",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 1.9099388737231493e-11,
+    "sheet_loss_W": 0.11587141004381775,
+    "actual_drop_mV": [
+     13.679
+    ]
+   },
+   {
+    "net": "/battery/RAW_NEG",
+    "branches": [
+     [
+      "R201.1",
+      "J201.1",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 1.2278178473934531e-11,
+    "sheet_loss_W": 0.07595516349911596,
+    "actual_drop_mV": [
+     8.9668
+    ]
+   },
+   {
+    "net": "/battery/RAW_POS",
+    "branches": [
+     [
+      "J201.2",
+      "F201.1",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 1.1786127629420662e-11,
+    "sheet_loss_W": 0.10420094560499678,
+    "actual_drop_mV": [
+     12.3013
+    ]
+   },
+   {
+    "net": "/battery/RUN",
+    "branches": [
+     [
+      "K301.12",
+      "Q301.3",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 4.729372449219227e-11,
+    "sheet_loss_W": 0.5030672989921334,
+    "actual_drop_mV": [
+     59.3889
+    ]
+   },
+   {
+    "net": "/battery/SHUNT_LOW",
+    "branches": [
+     [
+      "Q201.3",
+      "R201.2",
+      8.47072771376592
+     ]
+    ],
+    "max_residual_A": 1.8030021919912542e-12,
+    "sheet_loss_W": 0.1325912797126997,
+    "actual_drop_mV": [
+     15.6529
+    ]
+   },
+   {
+    "net": "BUCK_VIN",
+    "branches": [
+     [
+      "F500.2",
+      "U500.2",
+      5.412371134020619
+     ]
+    ],
+    "max_residual_A": 9.094947017729282e-12,
+    "sheet_loss_W": 0.04695427059243526,
+    "actual_drop_mV": [
+     8.6754
+    ]
+   },
+   {
+    "net": "GND",
+    "branches": [
+     [
+      "J800.1",
+      "U510.9",
+      2.0
+     ],
+     [
+      "R921.2",
+      "U510.9",
+      0.045
+     ],
+     [
+      "U510.9",
+      "Q202.3",
+      3.0383565797453005
+     ],
+     [
+      "U500.3",
+      "Q202.3",
+      5.412371134020619
+     ],
+     [
+      "TP901.1",
+      "Q202.3",
+      0.02
+     ]
+    ],
+    "max_residual_A": 1.0692335905559958e-11,
+    "sheet_loss_W": 0.0638384982309221,
+    "actual_drop_mV": [
+     -4.2424,
+     -4.6823,
+     9.3036,
+     8.1617,
+     4.5975
+    ]
+   },
+   {
+    "net": "SERVO_12V_SW",
+    "branches": [
+     [
+      "U905.6",
+      "J800.2",
+      2.0
+     ],
+     [
+      "U905.6",
+      "R921.1",
+      0.045
+     ]
+    ],
+    "max_residual_A": 1.4551915228366852e-11,
+    "sheet_loss_W": 0.030661775697304362,
+    "actual_drop_mV": [
+     15.2362,
+     4.209
+    ]
+   },
+   {
+    "net": "S_PRE",
+    "branches": [
+     [
+      "U510.11",
+      "R510.1",
+      2.045
+     ]
+    ],
+    "max_residual_A": 2.418687472527381e-11,
+    "sheet_loss_W": 0.04138249661421654,
+    "actual_drop_mV": [
+     20.2359
+    ]
+   }
+  ],
+  "run_1s": [
+   {
+    "net": "+12V_SERVO",
+    "branches": [
+     [
+      "R510.2",
+      "U905.5",
+      3.045
+     ]
+    ],
+    "max_residual_A": 1.2164491636212915e-11,
+    "sheet_loss_W": 0.04578494789732791,
+    "actual_drop_mV": [
+     15.0361
+    ]
+   },
+   {
+    "net": "+PACK_PROTECTED",
+    "branches": [
+     [
+      "Q301.2",
+      "Q900.3",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 5.502442945726216e-11,
+    "sheet_loss_W": 0.36586736325242625,
+    "actual_drop_mV": [
+     36.7467
+    ]
+   },
+   {
+    "net": "+PACK_RUN",
+    "branches": [
+     [
+      "Q900.2",
+      "F500.1",
+      5.412371134020619
+     ],
+     [
+      "Q900.2",
+      "U510.7",
+      4.524105518496058
+     ],
+     [
+      "Q900.2",
+      "TP902.1",
+      0.02
+     ]
+    ],
+    "max_residual_A": 1.1931433618883602e-10,
+    "sheet_loss_W": 0.5566093781722012,
+    "actual_drop_mV": [
+     70.2475,
+     38.9523,
+     8.9534
+    ]
+   },
+   {
+    "net": "/battery/FET_D",
+    "branches": [
+     [
+      "Q202.2",
+      "Q201.2",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 2.4101609596982598e-11,
+    "sheet_loss_W": 0.29940499187509717,
+    "actual_drop_mV": [
+     30.0714
+    ]
+   },
+   {
+    "net": "/battery/FUSED_POS",
+    "branches": [
+     [
+      "F201.2",
+      "K301.11",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 1.4871659459458897e-11,
+    "sheet_loss_W": 0.16008336606829493,
+    "actual_drop_mV": [
+     16.0783
+    ]
+   },
+   {
+    "net": "/battery/RAW_NEG",
+    "branches": [
+     [
+      "R201.1",
+      "J201.1",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 1.0594192190183094e-11,
+    "sheet_loss_W": 0.10493665554434929,
+    "actual_drop_mV": [
+     10.5395
+    ]
+   },
+   {
+    "net": "/battery/RAW_POS",
+    "branches": [
+     [
+      "J201.2",
+      "F201.1",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 3.033306938959868e-11,
+    "sheet_loss_W": 0.1439599130936542,
+    "actual_drop_mV": [
+     14.4589
+    ]
+   },
+   {
+    "net": "/battery/RUN",
+    "branches": [
+     [
+      "K301.12",
+      "Q301.3",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 5.934452929068357e-11,
+    "sheet_loss_W": 0.6950179216002328,
+    "actual_drop_mV": [
+     69.8056
+    ]
+   },
+   {
+    "net": "/battery/SHUNT_LOW",
+    "branches": [
+     [
+      "Q201.3",
+      "R201.2",
+      9.956476652516677
+     ]
+    ],
+    "max_residual_A": 9.684697488410166e-12,
+    "sheet_loss_W": 0.18318287798245586,
+    "actual_drop_mV": [
+     18.3984
+    ]
+   },
+   {
+    "net": "BUCK_VIN",
+    "branches": [
+     [
+      "F500.2",
+      "U500.2",
+      5.412371134020619
+     ]
+    ],
+    "max_residual_A": 9.094947017729282e-12,
+    "sheet_loss_W": 0.04695427059243526,
+    "actual_drop_mV": [
+     8.6754
+    ]
+   },
+   {
+    "net": "GND",
+    "branches": [
+     [
+      "J800.1",
+      "U510.9",
+      3.0
+     ],
+     [
+      "R921.2",
+      "U510.9",
+      0.045
+     ],
+     [
+      "U510.9",
+      "Q202.3",
+      4.524105518496058
+     ],
+     [
+      "U500.3",
+      "Q202.3",
+      5.412371134020619
+     ],
+     [
+      "TP901.1",
+      "Q202.3",
+      0.02
+     ]
+    ],
+    "max_residual_A": 1.7005952201998298e-11,
+    "sheet_loss_W": 0.08552713091283148,
+    "actual_drop_mV": [
+     -5.9457,
+     -6.724,
+     12.1514,
+     8.9763,
+     5.4768
+    ]
+   },
+   {
+    "net": "SERVO_12V_SW",
+    "branches": [
+     [
+      "U905.6",
+      "J800.2",
+      3.0
+     ],
+     [
+      "U905.6",
+      "R921.1",
+      0.045
+     ]
+    ],
+    "max_residual_A": 3.014122285094345e-11,
+    "sheet_loss_W": 0.06870642504408384,
+    "actual_drop_mV": [
+     22.8085,
+     6.2451
+    ]
+   },
+   {
+    "net": "S_PRE",
+    "branches": [
+     [
+      "U510.11",
+      "R510.1",
+      3.045
+     ]
+    ],
+    "max_residual_A": 2.808064891723916e-11,
+    "sheet_loss_W": 0.09174970096291406,
+    "actual_drop_mV": [
+     30.1313
+    ]
+   }
+  ],
+  "charge_only": [
+   {
+    "net": "/battery/ACP",
+    "branches": [
+     [
+      "Q102.2",
+      "R105.1",
+      3
+     ]
+    ],
+    "max_residual_A": 5.093170329928398e-11,
+    "sheet_loss_W": 0.18251303918045042,
+    "actual_drop_mV": [
+     60.8377
+    ]
+   },
+   {
+    "net": "/battery/AC_SOURCE",
+    "branches": [
+     [
+      "Q101.3",
+      "Q102.3",
+      3
+     ]
+    ],
+    "max_residual_A": 2.091837814077735e-11,
+    "sheet_loss_W": 0.058495372404525486,
+    "actual_drop_mV": [
+     19.4985
+    ]
+   },
+   {
+    "net": "/battery/ADAPTER",
+    "branches": [
+     [
+      "J401.1",
+      "Q101.2",
+      3
+     ]
+    ],
+    "max_residual_A": 2.9103830456733704e-11,
+    "sheet_loss_W": 0.08997521336068465,
+    "actual_drop_mV": [
+     29.9917
+    ]
+   },
+   {
+    "net": "/battery/CHARGE_BAT",
+    "branches": [
+     [
+      "R116.2",
+      "K301.14",
+      2.4
+     ]
+    ],
+    "max_residual_A": 7.952394298627041e-11,
+    "sheet_loss_W": 0.24375816894453198,
+    "actual_drop_mV": [
+     101.5659
+    ]
+   },
+   {
+    "net": "/battery/FET_D",
+    "branches": [
+     [
+      "Q201.2",
+      "Q202.2",
+      2.4
+     ]
+    ],
+    "max_residual_A": 5.002220859751105e-12,
+    "sheet_loss_W": 0.01739683165691198,
+    "actual_drop_mV": [
+     7.2487
+    ]
+   },
+   {
+    "net": "/battery/FUSED_POS",
+    "branches": [
+     [
+      "K301.11",
+      "F201.2",
+      2.4
+     ]
+    ],
+    "max_residual_A": 3.319566843629218e-12,
+    "sheet_loss_W": 0.00930159297986214,
+    "actual_drop_mV": [
+     3.8757
+    ]
+   },
+   {
+    "net": "/battery/L_SENSE",
+    "branches": [
+     [
+      "L101.2",
+      "R116.1",
+      2.4
+     ]
+    ],
+    "max_residual_A": 1.000532989792191e-12,
+    "sheet_loss_W": 0.017809239627109355,
+    "actual_drop_mV": [
+     7.4205
+    ]
+   },
+   {
+    "net": "/battery/PVCC",
+    "branches": [
+     [
+      "R105.2",
+      "U101.2",
+      1.5
+     ],
+     [
+      "R105.2",
+      "U101.3",
+      1.5
+     ]
+    ],
+    "max_residual_A": 8.880007840161852e-12,
+    "sheet_loss_W": 0.054691464943047434,
+    "actual_drop_mV": [
+     17.8432,
+     18.6178
+    ]
+   },
+   {
+    "net": "/battery/RAW_NEG",
+    "branches": [
+     [
+      "J201.1",
+      "R201.1",
+      2.4
+     ]
+    ],
+    "max_residual_A": 7.73159314348959e-13,
+    "sheet_loss_W": 0.006097310935642964,
+    "actual_drop_mV": [
+     2.5405
+    ]
+   },
+   {
+    "net": "/battery/RAW_POS",
+    "branches": [
+     [
+      "F201.1",
+      "J201.2",
+      2.4
+     ]
+    ],
+    "max_residual_A": 2.5011104298755527e-12,
+    "sheet_loss_W": 0.008364744881993987,
+    "actual_drop_mV": [
+     3.4853
+    ]
+   },
+   {
+    "net": "/battery/SHUNT_LOW",
+    "branches": [
+     [
+      "R201.2",
+      "Q201.3",
+      2.4
+     ]
+    ],
+    "max_residual_A": 6.1732841061257204e-12,
+    "sheet_loss_W": 0.010643782759657805,
+    "actual_drop_mV": [
+     4.4349
+    ]
+   },
+   {
+    "net": "/battery/SW",
+    "branches": [
+     [
+      "U101.24",
+      "L101.1",
+      1.2
+     ],
+     [
+      "U101.1",
+      "L101.1",
+      1.2
+     ]
+    ],
+    "max_residual_A": 4.001687869958914e-12,
+    "sheet_loss_W": 0.030633702267730083,
+    "actual_drop_mV": [
+     11.7413,
+     13.7867
+    ]
+   },
+   {
+    "net": "GND",
+    "branches": [
+     [
+      "Q202.3",
+      "U101.25",
+      2.4
+     ],
+     [
+      "U101.25",
+      "J401.2",
+      3.0
+     ]
+    ],
+    "max_residual_A": 1.0433875985427221e-11,
+    "sheet_loss_W": 0.011289015291676406,
+    "actual_drop_mV": [
+     1.3393,
+     2.6916
+    ]
+   }
+  ]
+ },
+ "nodes_by_net": {
+  "+12V_SERVO": 7312,
+  "+PACK_PROTECTED": 5064,
+  "+PACK_RUN": 10587,
+  "/battery/ACP": 751,
+  "/battery/AC_SOURCE": 1772,
+  "/battery/ADAPTER": 1788,
+  "/battery/CHARGE_BAT": 2904,
+  "/battery/FET_D": 829,
+  "/battery/FUSED_POS": 2395,
+  "/battery/L_SENSE": 164,
+  "/battery/PVCC": 667,
+  "/battery/RAW_NEG": 2682,
+  "/battery/RAW_POS": 1560,
+  "/battery/RUN": 1870,
+  "/battery/SHUNT_LOW": 989,
+  "/battery/SW": 208,
+  "BUCK_VIN": 3720,
+  "GND": 271498,
+  "SERVO_12V_SW": 6244,
+  "S_PRE": 3288
+ }
+}

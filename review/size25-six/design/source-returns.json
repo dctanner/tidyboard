@@ -1,0 +1,1232 @@
+{
+  "board_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+  "copper_sha256": {
+    "gtl": "daca5f9803eca8d0d51f149230f19225027663a992a97b9643501aab1d997a5a",
+    "g1": "ee6a1d157c966aa75cfe643c19979a1fa5dd9f7c460d61f0be5878d48f02cf07",
+    "g2": "bc04db0272f08530cb42f02d018a6680add01272e91e7d7798fe3b8f4e10ea09",
+    "g3": "0f9b79309388d915ac7d8ce35a17f654a4697215e70a49f7fff2cc5075f5e0d3",
+    "g4": "9b2c6c15898583936ae702b5243cda84d7e0d587bcaeea31f6c483c394c6c3d6",
+    "gbl": "cef6a96564afed04ee9e6993d44bae8cae32935135035f46771d14ca12497c2a"
+  },
+  "reference_legs": [
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CRX2_N",
+      "mm": 4.61261,
+      "missing_mm": 0.51819,
+      "percent": 88.7658
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CRX2_P",
+      "mm": 4.611,
+      "missing_mm": 0.51694,
+      "percent": 88.789
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CTX1_N",
+      "mm": 3.16818,
+      "missing_mm": 0.51968,
+      "percent": 83.5968
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CTX1_P",
+      "mm": 3.16818,
+      "missing_mm": 0.51968,
+      "percent": 83.5968
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CTX2_N",
+      "mm": 2.36239,
+      "missing_mm": 0.82992,
+      "percent": 64.8694
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "CTX2_P",
+      "mm": 2.90269,
+      "missing_mm": 0.82101,
+      "percent": 71.7157
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_CLK_N",
+      "mm": 2.05905,
+      "missing_mm": 0.33028,
+      "percent": 83.9595
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_CLK_P",
+      "mm": 2.05887,
+      "missing_mm": 0.33028,
+      "percent": 83.9581
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX0_N",
+      "mm": 2.46602,
+      "missing_mm": 0.55866,
+      "percent": 77.3458
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX0_P",
+      "mm": 2.27325,
+      "missing_mm": 0.53395,
+      "percent": 76.5115
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX1_N",
+      "mm": 3.04043,
+      "missing_mm": 0.53839,
+      "percent": 82.2922
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX1_P",
+      "mm": 3.0408,
+      "missing_mm": 0.53844,
+      "percent": 82.2928
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX2_N",
+      "mm": 68.03504,
+      "missing_mm": 0.4118,
+      "percent": 99.3947
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "HDMI0_TX2_P",
+      "mm": 68.03513,
+      "missing_mm": 0.41178,
+      "percent": 99.3947
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "PCIE_CLK_N",
+      "mm": 14.7266,
+      "missing_mm": 0.81828,
+      "percent": 94.4435
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "PCIE_CLK_P",
+      "mm": 14.72837,
+      "missing_mm": 0.82203,
+      "percent": 94.4187
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB2_N",
+      "mm": 40.31302,
+      "missing_mm": 2.36586,
+      "percent": 94.1313
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB2_P",
+      "mm": 43.04071,
+      "missing_mm": 2.36714,
+      "percent": 94.5002
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB30_D_N",
+      "mm": 154.44774,
+      "missing_mm": 5.65816,
+      "percent": 96.3365
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB30_D_P",
+      "mm": 155.31881,
+      "missing_mm": 3.63701,
+      "percent": 97.6584
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB31_D_N",
+      "mm": 20.94778,
+      "missing_mm": 0.92083,
+      "percent": 95.6041
+    },
+    {
+      "layer": "gtl",
+      "nominal_reference": "g1",
+      "net": "USB31_D_P",
+      "mm": 20.42854,
+      "missing_mm": 0.91869,
+      "percent": 95.5029
+    },
+    {
+      "layer": "g2",
+      "nominal_reference": "g1",
+      "net": "CTX1_N",
+      "mm": 2.05656,
+      "missing_mm": 0.82485,
+      "percent": 59.8917
+    },
+    {
+      "layer": "g2",
+      "nominal_reference": "g1",
+      "net": "CTX1_P",
+      "mm": 1.6817,
+      "missing_mm": 0.82329,
+      "percent": 51.0444
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CRX1_N",
+      "mm": 19.7624,
+      "missing_mm": 0.42069,
+      "percent": 97.8712
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CRX1_P",
+      "mm": 19.76254,
+      "missing_mm": 0.42341,
+      "percent": 97.8575
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CRX2_N",
+      "mm": 3.70807,
+      "missing_mm": 1.18319,
+      "percent": 68.0915
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CRX2_P",
+      "mm": 3.70807,
+      "missing_mm": 0.53942,
+      "percent": 85.4527
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CTX1_N",
+      "mm": 4.91294,
+      "missing_mm": 1.41636,
+      "percent": 71.1708
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CTX1_P",
+      "mm": 5.26294,
+      "missing_mm": 1.67809,
+      "percent": 68.115
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CTX2_N",
+      "mm": 7.31279,
+      "missing_mm": 1.54725,
+      "percent": 78.8418
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "CTX2_P",
+      "mm": 6.79315,
+      "missing_mm": 1.28399,
+      "percent": 81.0987
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_CLK_N",
+      "mm": 62.79402,
+      "missing_mm": 0.95043,
+      "percent": 98.4864
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_CLK_P",
+      "mm": 62.79387,
+      "missing_mm": 0.56775,
+      "percent": 99.0959
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX0_N",
+      "mm": 64.28279,
+      "missing_mm": 0.54113,
+      "percent": 99.1582
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX0_P",
+      "mm": 64.47664,
+      "missing_mm": 0.54113,
+      "percent": 99.1607
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX1_N",
+      "mm": 72.88283,
+      "missing_mm": 0.53382,
+      "percent": 99.2676
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX1_P",
+      "mm": 72.89434,
+      "missing_mm": 0.53782,
+      "percent": 99.2622
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX2_N",
+      "mm": 1.62904,
+      "missing_mm": 0.53749,
+      "percent": 67.0057
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "HDMI0_TX2_P",
+      "mm": 1.62894,
+      "missing_mm": 0.53751,
+      "percent": 67.0026
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_CLK_N",
+      "mm": 2.02875,
+      "missing_mm": 0.84587,
+      "percent": 58.3062
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_CLK_P",
+      "mm": 2.02881,
+      "missing_mm": 0.84586,
+      "percent": 58.3076
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_RX_N",
+      "mm": 16.33272,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_RX_P",
+      "mm": 16.33288,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_TX_N",
+      "mm": 16.09906,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "PCIE_TX_P",
+      "mm": 16.10228,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB2_N",
+      "mm": 20.83509,
+      "missing_mm": 2.56588,
+      "percent": 87.6848
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB2_P",
+      "mm": 18.79706,
+      "missing_mm": 2.60534,
+      "percent": 86.1396
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB30_D_N",
+      "mm": 41.48631,
+      "missing_mm": 4.73758,
+      "percent": 88.5804
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB30_D_P",
+      "mm": 37.89526,
+      "missing_mm": 3.65171,
+      "percent": 90.3637
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_D_N",
+      "mm": 16.98783,
+      "missing_mm": 1.25701,
+      "percent": 92.6005
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_D_P",
+      "mm": 17.52816,
+      "missing_mm": 1.58942,
+      "percent": 90.9322
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_RX_N",
+      "mm": 19.39925,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_RX_P",
+      "mm": 19.39927,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_TX_N",
+      "mm": 22.85082,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    },
+    {
+      "layer": "gbl",
+      "nominal_reference": "g4",
+      "net": "USB31_TX_P",
+      "mm": 22.87158,
+      "missing_mm": 0.0,
+      "percent": 100.0
+    }
+  ],
+  "transitions": {
+    "USB2_P": [
+      {
+        "via": "0143e531-fe82-5abf-bbc7-9b8e6204b827",
+        "xy": [
+          111.29209,
+          137.042829
+        ],
+        "nearest_connected_in1_in4_GND_via": "4b8df1dd-f7a3-5697-8f09-19276424332d",
+        "mm": 0.868
+      },
+      {
+        "via": "3677be57-d60f-5105-a08d-1f5e9fef6529",
+        "xy": [
+          112.574,
+          122.06
+        ],
+        "nearest_connected_in1_in4_GND_via": "f8756ee2-cc9b-55ac-8759-0fe17ede5673",
+        "mm": 1.2857
+      },
+      {
+        "via": "80c44c7b-1343-4cb2-adbd-bafdb479217a",
+        "xy": [
+          106.67,
+          121.438
+        ],
+        "nearest_connected_in1_in4_GND_via": "9a7e4d12-55e3-459a-8fcb-6a2109299c78",
+        "mm": 0.9415
+      },
+      {
+        "via": "8c94175c-c6e3-520f-8c4f-46fe5db8e9f0",
+        "xy": [
+          114.324,
+          130.46
+        ],
+        "nearest_connected_in1_in4_GND_via": "317a9de6-f04c-54f7-ab5c-c50abc4eb9e3",
+        "mm": 0.7201
+      },
+      {
+        "via": "c5451b9a-e1c3-53ce-a944-9effe8cc2514",
+        "xy": [
+          108.946725,
+          142.554193
+        ],
+        "nearest_connected_in1_in4_GND_via": "5160669c-b804-4129-9121-0f56f467b70f",
+        "mm": 1.2922
+      }
+    ],
+    "USB2_N": [
+      {
+        "via": "2094b4a9-0ae9-445e-9a36-86947fe37a7e",
+        "xy": [
+          106.6685,
+          120.676
+        ],
+        "nearest_connected_in1_in4_GND_via": "f9e60696-82ef-5d0e-8604-b829fcf3d32a",
+        "mm": 0.8139
+      },
+      {
+        "via": "398cfb82-ba2a-55ba-96aa-8bfb2c90ac87",
+        "xy": [
+          112.574,
+          121.51
+        ],
+        "nearest_connected_in1_in4_GND_via": "f8756ee2-cc9b-55ac-8759-0fe17ede5673",
+        "mm": 1.6088
+      },
+      {
+        "via": "9f52f073-51ca-5b9e-909a-2f979ee195b8",
+        "xy": [
+          114.324,
+          131.08
+        ],
+        "nearest_connected_in1_in4_GND_via": "317a9de6-f04c-54f7-ab5c-c50abc4eb9e3",
+        "mm": 0.7201
+      },
+      {
+        "via": "a53adf7e-d6f9-5463-97d4-0edc12a5a8fb",
+        "xy": [
+          108.053275,
+          142.445807
+        ],
+        "nearest_connected_in1_in4_GND_via": "6ece3529-259b-5f94-bbc3-9345fc99441f",
+        "mm": 0.877
+      },
+      {
+        "via": "aa044f32-9bcf-5d9b-b051-fd9da8fd10c9",
+        "xy": [
+          110.95791,
+          136.207171
+        ],
+        "nearest_connected_in1_in4_GND_via": "44f6d936-2f45-4d01-bf7f-fef88d0e93b0",
+        "mm": 1.188
+      }
+    ],
+    "USB30_D_P": [
+      {
+        "via": "2b7ccc68-4e7f-534c-8e91-069ae588a824",
+        "xy": [
+          174.68005,
+          146.882502
+        ],
+        "nearest_connected_in1_in4_GND_via": "b57bec07-14a4-5655-ba9c-64e54b1e178c",
+        "mm": 0.8414
+      },
+      {
+        "via": "3c180922-63c9-56ad-8d79-4c39fa5451ac",
+        "xy": [
+          140.967499,
+          129.9409
+        ],
+        "nearest_connected_in1_in4_GND_via": "ed487bfd-f9e9-575c-a7c0-c20074bc7a10",
+        "mm": 1.2243
+      },
+      {
+        "via": "5960f460-94cd-5db0-9f5a-1c4454b1e2c2",
+        "xy": [
+          169.071053,
+          126.309471
+        ],
+        "nearest_connected_in1_in4_GND_via": "813f0c0b-db1d-5196-b4b6-60bd689dd607",
+        "mm": 1.5314
+      },
+      {
+        "via": "6147e418-4f3d-5e76-bde2-ad61e58098da",
+        "xy": [
+          171.708848,
+          132.851399
+        ],
+        "nearest_connected_in1_in4_GND_via": "3ebf9cf8-65db-54a5-b59b-a70037ce6667",
+        "mm": 0.84
+      },
+      {
+        "via": "80182a3d-e797-5a74-98ac-cd8d8965ab29",
+        "xy": [
+          138.196277,
+          119.136736
+        ],
+        "nearest_connected_in1_in4_GND_via": "c68e1741-4bf3-5034-93cc-e8642c2bfa59",
+        "mm": 1.531
+      },
+      {
+        "via": "af71179a-3b81-5512-a227-74e597ad0b7c",
+        "xy": [
+          169.132474,
+          158.199938
+        ],
+        "nearest_connected_in1_in4_GND_via": "65f12e42-0196-5bdf-8188-d00235cb2b28",
+        "mm": 0.8622
+      },
+      {
+        "via": "f059fc1b-bf51-5bef-bc1e-2def6f47657e",
+        "xy": [
+          99.32193,
+          124.177473
+        ],
+        "nearest_connected_in1_in4_GND_via": "716633cc-dab7-5b28-82d4-67c17a030b2f",
+        "mm": 1.1725
+      }
+    ],
+    "USB30_D_N": [
+      {
+        "via": "0159ce20-3619-5f67-8e9a-7c9045fb057c",
+        "xy": [
+          168.178947,
+          126.190529
+        ],
+        "nearest_connected_in1_in4_GND_via": "813f0c0b-db1d-5196-b4b6-60bd689dd607",
+        "mm": 0.8396
+      },
+      {
+        "via": "1239ed39-e2ac-4e34-ac73-45d8cdc271f5",
+        "xy": [
+          183.895,
+          116.305
+        ],
+        "nearest_connected_in1_in4_GND_via": "17524046-5097-4034-8b1f-8d6d6c824ab1",
+        "mm": 4.8329
+      },
+      {
+        "via": "24e3e46f-9d41-45eb-ab89-b103bdebfe21",
+        "xy": [
+          181.475,
+          114.845
+        ],
+        "nearest_connected_in1_in4_GND_via": "17524046-5097-4034-8b1f-8d6d6c824ab1",
+        "mm": 2.3618
+      },
+      {
+        "via": "537eb1cb-fa54-53b5-a7be-da81c7a1fdf3",
+        "xy": [
+          141.782501,
+          129.5591
+        ],
+        "nearest_connected_in1_in4_GND_via": "dd136290-5b7b-5c25-ba69-05d54e05abef",
+        "mm": 0.8563
+      },
+      {
+        "via": "6d15da9b-6751-59d0-8871-dd90c2f31f78",
+        "xy": [
+          169.117526,
+          157.300062
+        ],
+        "nearest_connected_in1_in4_GND_via": "65f12e42-0196-5bdf-8188-d00235cb2b28",
+        "mm": 1.5188
+      },
+      {
+        "via": "75b022bc-6fa3-503c-8443-140661bba964",
+        "xy": [
+          171.291152,
+          133.648601
+        ],
+        "nearest_connected_in1_in4_GND_via": "3ebf9cf8-65db-54a5-b59b-a70037ce6667",
+        "mm": 1.5312
+      },
+      {
+        "via": "a58980b7-e8cb-52a4-9e34-75cea0c336c2",
+        "xy": [
+          98.42807,
+          124.072527
+        ],
+        "nearest_connected_in1_in4_GND_via": "ebb8b092-3ebb-5ef5-8701-8b82344d4544",
+        "mm": 0.8443
+      },
+      {
+        "via": "ab56438b-1244-5e6e-8399-c1390a69b14c",
+        "xy": [
+          173.81995,
+          146.617498
+        ],
+        "nearest_connected_in1_in4_GND_via": "b57bec07-14a4-5655-ba9c-64e54b1e178c",
+        "mm": 1.5304
+      },
+      {
+        "via": "d7099469-6632-50ab-824b-213e7ab17044",
+        "xy": [
+          139.053723,
+          118.863264
+        ],
+        "nearest_connected_in1_in4_GND_via": "c68e1741-4bf3-5034-93cc-e8642c2bfa59",
+        "mm": 0.8402
+      }
+    ],
+    "HDMI0_TX2_P": [
+      {
+        "via": "30afde28-946a-4aa2-a82b-07ed941a3746",
+        "xy": [
+          102.7545,
+          134.477
+        ],
+        "nearest_connected_in1_in4_GND_via": "367a08cb-d671-5f72-9fa3-845eaf686857",
+        "mm": 1.3
+      }
+    ],
+    "HDMI0_TX2_N": [
+      {
+        "via": "d0d41ab7-95f5-4408-be81-a95520035d07",
+        "xy": [
+          102.7545,
+          135.385
+        ],
+        "nearest_connected_in1_in4_GND_via": "ef0c1e70-2df9-5cc1-be52-427888bea92d",
+        "mm": 0.9
+      }
+    ],
+    "HDMI0_TX1_P": [
+      {
+        "via": "91fe6516-c318-47ec-a925-58f132b88a4d",
+        "xy": [
+          106.919,
+          196.7445
+        ],
+        "nearest_connected_in1_in4_GND_via": "ef099bb8-d68e-5862-998f-c60b0571f80e",
+        "mm": 0.9
+      }
+    ],
+    "HDMI0_TX1_N": [
+      {
+        "via": "bfb0b4d2-bce8-40a9-b946-727baea6c7bc",
+        "xy": [
+          106.011,
+          196.7445
+        ],
+        "nearest_connected_in1_in4_GND_via": "ef099bb8-d68e-5862-998f-c60b0571f80e",
+        "mm": 1.5658
+      }
+    ],
+    "HDMI0_TX0_P": [
+      {
+        "via": "21e274ba-d8f8-48b6-b871-ed803a560aa8",
+        "xy": [
+          105.38,
+          190.514
+        ],
+        "nearest_connected_in1_in4_GND_via": "e02eec7a-590d-5983-8611-2c98c76e48fa",
+        "mm": 0.8418
+      }
+    ],
+    "HDMI0_TX0_N": [
+      {
+        "via": "ef560c7c-5e98-4623-8030-965fd7aecb3a",
+        "xy": [
+          104.611,
+          190.514
+        ],
+        "nearest_connected_in1_in4_GND_via": "609f351a-99a3-5723-9d5d-e69db6632955",
+        "mm": 0.9
+      }
+    ],
+    "HDMI0_CLK_P": [
+      {
+        "via": "5572eb26-bfa2-4d9b-a4e5-5405477be542",
+        "xy": [
+          105.354,
+          196.08
+        ],
+        "nearest_connected_in1_in4_GND_via": "b827738e-dadf-5871-bae8-bae2a6712622",
+        "mm": 0.9277
+      }
+    ],
+    "HDMI0_CLK_N": [
+      {
+        "via": "c0839e09-c84c-44a3-91b6-a497f6dab538",
+        "xy": [
+          104.446,
+          196.08
+        ],
+        "nearest_connected_in1_in4_GND_via": "8d6b6653-3295-53c6-9c07-7696e56ad41b",
+        "mm": 0.9
+      }
+    ],
+    "CTX1_P": [
+      {
+        "via": "401832ae-de46-420d-93e2-580e8840100b",
+        "xy": [
+          114.287,
+          109.899
+        ],
+        "nearest_connected_in1_in4_GND_via": "78a36621-b61f-4c82-bc12-467d076ad79b",
+        "mm": 0.7939
+      },
+      {
+        "via": "50d1c179-b5c5-4459-a45a-ef4b1fd75a17",
+        "xy": [
+          111.984,
+          112.32
+        ],
+        "nearest_connected_in1_in4_GND_via": "8c7270f9-9d86-5155-9caa-a78d21a176b7",
+        "mm": 2.5014
+      },
+      {
+        "via": "bd5b1510-d9ba-46f0-914b-31832ce351af",
+        "xy": [
+          110.469,
+          113.05
+        ],
+        "nearest_connected_in1_in4_GND_via": "98bd060d-d16c-54d7-9d06-c8631ff78ad4",
+        "mm": 1.2712
+      }
+    ],
+    "CTX1_N": [
+      {
+        "via": "1e9b237e-b4d2-478e-8002-b77ada8fc41b",
+        "xy": [
+          109.904,
+          112.875
+        ],
+        "nearest_connected_in1_in4_GND_via": "98bd060d-d16c-54d7-9d06-c8631ff78ad4",
+        "mm": 0.7616
+      },
+      {
+        "via": "2ab07171-34a0-4f1b-8810-25408353608f",
+        "xy": [
+          113.485,
+          109.899
+        ],
+        "nearest_connected_in1_in4_GND_via": "78a36621-b61f-4c82-bc12-467d076ad79b",
+        "mm": 1.4097
+      },
+      {
+        "via": "8d23d479-d8a0-46b2-9205-390ad0eeb49f",
+        "xy": [
+          111.619,
+          111.74
+        ],
+        "nearest_connected_in1_in4_GND_via": "8c7270f9-9d86-5155-9caa-a78d21a176b7",
+        "mm": 2.1916
+      }
+    ],
+    "USB31_D_P": [
+      {
+        "via": "033875bf-f35c-53f7-8c91-1df699943177",
+        "xy": [
+          111.866,
+          105.57
+        ],
+        "nearest_connected_in1_in4_GND_via": "d20762df-555b-5242-9b94-3a73403ce062",
+        "mm": 0.8154
+      },
+      {
+        "via": "47c7ac59-ed3d-565a-958c-c6249a0c7891",
+        "xy": [
+          112.616,
+          106.73
+        ],
+        "nearest_connected_in1_in4_GND_via": "d20762df-555b-5242-9b94-3a73403ce062",
+        "mm": 1.2256
+      },
+      {
+        "via": "a7311d87-1a62-4753-9296-a6173475d73d",
+        "xy": [
+          110.362,
+          121.329
+        ],
+        "nearest_connected_in1_in4_GND_via": "acac0ba5-a7f8-4a19-b832-12f7f2117cc0",
+        "mm": 2.0599
+      }
+    ],
+    "USB31_D_N": [
+      {
+        "via": "537c0ab2-b73a-5b1a-ba25-0b31e5811a78",
+        "xy": [
+          112.366,
+          105.57
+        ],
+        "nearest_connected_in1_in4_GND_via": "d20762df-555b-5242-9b94-3a73403ce062",
+        "mm": 1.1432
+      },
+      {
+        "via": "b09ae721-c5c1-5502-856f-7e40f6ae818b",
+        "xy": [
+          112.564,
+          106.2
+        ],
+        "nearest_connected_in1_in4_GND_via": "d20762df-555b-5242-9b94-3a73403ce062",
+        "mm": 1.0933
+      },
+      {
+        "via": "bd89e2f8-7ec3-4557-95be-e8a7d1ac3fb2",
+        "xy": [
+          111.164,
+          121.329
+        ],
+        "nearest_connected_in1_in4_GND_via": "acac0ba5-a7f8-4a19-b832-12f7f2117cc0",
+        "mm": 2.2246
+      }
+    ],
+    "CRX2_N": [
+      {
+        "via": "da8c0a43-8835-4c6a-88b5-7837eaa38cb8",
+        "xy": [
+          111.487,
+          110.534
+        ],
+        "nearest_connected_in1_in4_GND_via": "70c0745d-bf0c-4153-823c-d82598faed26",
+        "mm": 2.3126
+      }
+    ],
+    "CRX2_P": [
+      {
+        "via": "0b2dd867-7de0-4588-a86a-903e74a912ad",
+        "xy": [
+          110.685,
+          110.534
+        ],
+        "nearest_connected_in1_in4_GND_via": "70c0745d-bf0c-4153-823c-d82598faed26",
+        "mm": 1.5296
+      }
+    ],
+    "CTX2_P": [
+      {
+        "via": "3c1d9717-3225-475f-86de-5790b9ce2d44",
+        "xy": [
+          111.644,
+          113.495
+        ],
+        "nearest_connected_in1_in4_GND_via": "81f7b644-c874-4af5-a9f2-15c8c08393e6",
+        "mm": 1.8806
+      },
+      {
+        "via": "48999c82-16fc-53e9-a796-2ace7ed51bc7",
+        "xy": [
+          109.866,
+          105.57
+        ],
+        "nearest_connected_in1_in4_GND_via": "f8da6a7a-4c6b-5ef0-bc60-ba786d4e23ad",
+        "mm": 1.65
+      },
+      {
+        "via": "bfd8c313-3ea8-47d7-a266-927fb2f4b2ba",
+        "xy": [
+          109.584,
+          111.45
+        ],
+        "nearest_connected_in1_in4_GND_via": "8c7270f9-9d86-5155-9caa-a78d21a176b7",
+        "mm": 0.7913
+      }
+    ],
+    "CTX2_N": [
+      {
+        "via": "3df0c97b-98ba-53e7-8c5e-5f6689aef17b",
+        "xy": [
+          110.366,
+          105.44625
+        ],
+        "nearest_connected_in1_in4_GND_via": "d20762df-555b-5242-9b94-3a73403ce062",
+        "mm": 1.3897
+      },
+      {
+        "via": "445a23d6-8e85-4bb7-8b7e-59e500177703",
+        "xy": [
+          110.184,
+          111.385
+        ],
+        "nearest_connected_in1_in4_GND_via": "8c7270f9-9d86-5155-9caa-a78d21a176b7",
+        "mm": 1.1011
+      },
+      {
+        "via": "e05725a2-b694-48d8-b405-36fccc36fd0e",
+        "xy": [
+          111.984,
+          112.915
+        ],
+        "nearest_connected_in1_in4_GND_via": "81f7b644-c874-4af5-a9f2-15c8c08393e6",
+        "mm": 2.447
+      }
+    ],
+    "CRX1_N": [
+      {
+        "via": "c7d5c539-8a46-561b-90ec-8087b459974a",
+        "xy": [
+          113.866,
+          105.6865
+        ],
+        "nearest_connected_in1_in4_GND_via": "96cf5658-dd73-5374-92fb-37a2962ce956",
+        "mm": 1.1647
+      }
+    ],
+    "CRX1_P": [
+      {
+        "via": "b782b0c7-5708-5cb1-ba90-3ef56ba4695b",
+        "xy": [
+          114.366,
+          105.57
+        ],
+        "nearest_connected_in1_in4_GND_via": "96cf5658-dd73-5374-92fb-37a2962ce956",
+        "mm": 0.8631
+      }
+    ],
+    "PCIE_CLK_P": [
+      {
+        "via": "6003369e-344c-4eee-beb4-51dfefc2c923",
+        "xy": [
+          104.546,
+          109.997
+        ],
+        "nearest_connected_in1_in4_GND_via": "7f3d6abb-aa3d-4e1e-94a4-a1a46e1bf8a3",
+        "mm": 2.6688
+      },
+      {
+        "via": "e0de3614-d339-4a84-848e-8f1aa081da2a",
+        "xy": [
+          102.1195,
+          122.477
+        ],
+        "nearest_connected_in1_in4_GND_via": "0a3f3101-abbc-56d8-a514-0bac5dab7bab",
+        "mm": 1.8946
+      }
+    ],
+    "PCIE_CLK_N": [
+      {
+        "via": "0196ef55-77ce-4b78-8a83-23f0882e2876",
+        "xy": [
+          102.1195,
+          123.385
+        ],
+        "nearest_connected_in1_in4_GND_via": "17d6f81c-f9d7-5c21-8b0a-4c7573ebc0e9",
+        "mm": 1.77
+      },
+      {
+        "via": "f4e8149c-f335-4b49-9eb4-9838f19f015c",
+        "xy": [
+          104.546,
+          111.005
+        ],
+        "nearest_connected_in1_in4_GND_via": "aeda657e-960e-4e3e-9f88-f86c34cffccd",
+        "mm": 1.7669
+      }
+    ]
+  },
+  "local_crossings": {
+    "west_service": {
+      "gtl": {
+        "nets": {
+          "GND": 24.9493,
+          "SERVICE_VBUS_ISO": 1.2,
+          "Net-(J610-CC1)": 0.3,
+          "USB2_P": 0.6,
+          "USB2_N": 0.6,
+          "unconnected-(J610-SBU1-PadA8)": 0.3,
+          "Net-(J610-CC2)": 0.3,
+          "unconnected-(J610-SBU2-PadB8)": 0.3
+        },
+        "foreign_to_ground_count": 7
+      },
+      "g1": {
+        "nets": {
+          "GND": 32.9294
+        },
+        "foreign_to_ground_count": 0
+      },
+      "g2": {
+        "nets": {
+          "GND": 0.9154,
+          "+3V3": 4.5786,
+          "HDMI0_SDA": 0.2806
+        },
+        "foreign_to_ground_count": 2
+      },
+      "g3": {
+        "nets": {
+          "GND": 0.9154,
+          "+5V": 10.6169
+        },
+        "foreign_to_ground_count": 1
+      },
+      "g4": {
+        "nets": {
+          "GND": 32.9294
+        },
+        "foreign_to_ground_count": 0
+      },
+      "gbl": {
+        "nets": {
+          "GND": 15.1672,
+          "HDMI0_TX1_P": 0.2841,
+          "HDMI0_TX1_N": 0.4009,
+          "HDMI0_CLK_P": 2.2362,
+          "HDMI0_CLK_N": 0.5388,
+          "Net-(HDMI1-+5V)": 1.6943
+        },
+        "foreign_to_ground_count": 5
+      }
+    },
+    "east_power_dock": {
+      "gtl": {
+        "nets": {
+          "GND": 17.0544,
+          "SERVO_12V_SW": 5.2202,
+          "+12V_SERVO": 5.9167,
+          "+5V": 1.125,
+          "P0_BULK": 2.6425,
+          "USB30_D_P": 0.1754,
+          "USB30_D_N": 0.32,
+          "VBUS_EN": 0.2087,
+          "G9_EN12": 0.2828,
+          "G9_ILM": 0.4683,
+          "G9_OV12": 0.5011
+        },
+        "foreign_to_ground_count": 10
+      },
+      "g1": {
+        "nets": {
+          "GND": 33.7056,
+          "SERVO_12V_SW": 2.0,
+          "+12V_SERVO": 0.8338,
+          "USB30_D_N": 0.1446,
+          "G9_ILM": 0.4683,
+          "G9_OV12": 0.5011
+        },
+        "foreign_to_ground_count": 5
+      },
+      "g2": {
+        "nets": {
+          "GND": 3.7462,
+          "SERVO_12V_SW": 10.9987,
+          "+5V": 1.8496,
+          "+12V_SERVO": 5.7721,
+          "USB30_D_N": 0.1446,
+          "G9_ILM": 0.4683,
+          "G9_OV12": 0.5011
+        },
+        "foreign_to_ground_count": 6
+      },
+      "g3": {
+        "nets": {
+          "GND": 4.1462,
+          "SERVO_12V_SW": 4.9211,
+          "+PACK_RUN": 7.7039,
+          "+12V_SERVO": 10.282,
+          "USB30_D_N": 0.1446,
+          "G9_ILM": 0.7512,
+          "G9_OV12": 0.5011
+        },
+        "foreign_to_ground_count": 6
+      },
+      "g4": {
+        "nets": {
+          "GND": 33.7056,
+          "SERVO_12V_SW": 2.0,
+          "+12V_SERVO": 0.8338,
+          "USB30_D_N": 0.1446,
+          "G9_ILM": 0.4683,
+          "G9_OV12": 0.5011
+        },
+        "foreign_to_ground_count": 5
+      },
+      "gbl": {
+        "nets": {
+          "GND": 12.5486,
+          "SERVO_12V_SW": 10.1109,
+          "/servo/SERVO_DATA": 0.2152,
+          "+12V_SERVO": 6.4034,
+          "G9_ILM": 1.212,
+          "G9_OV12": 0.5011,
+          "USB30_D_P": 0.1825,
+          "USB30_D_N": 0.3583,
+          "VBUS_EN": 0.2
+        },
+        "foreign_to_ground_count": 8
+      }
+    },
+    "south_XT_fuse": {
+      "gtl": {
+        "nets": {
+          "GND": 22.6413,
+          "/battery/RAW_NEG": 4.8076,
+          "+PACK_PROTECTED": 0.8613,
+          "/battery/RAW_POS": 6.3363
+        },
+        "foreign_to_ground_count": 3
+      },
+      "g1": {
+        "nets": {
+          "GND": 37.0
+        },
+        "foreign_to_ground_count": 0
+      },
+      "g2": {
+        "nets": {
+          "/battery/COIL": 0.2319,
+          "FAN_PWM": 0.2062,
+          "TACHO": 0.2006
+        },
+        "foreign_to_ground_count": 3
+      },
+      "g3": {
+        "nets": {
+          "/battery/FUSED_POS": 0.6235,
+          "/battery/BMS_SRP": 0.7135,
+          "/battery/BMS_SRN": 1.1574,
+          "/battery/DSG": 0.305
+        },
+        "foreign_to_ground_count": 4
+      },
+      "g4": {
+        "nets": {
+          "GND": 37.0
+        },
+        "foreign_to_ground_count": 0
+      },
+      "gbl": {
+        "nets": {
+          "GND": 35.1023,
+          "+5V": 1.4431
+        },
+        "foreign_to_ground_count": 1
+      }
+    }
+  },
+  "notes": "Foil centreline projection onto adjacent exposed GND net, minus both Excellon hit lists. Missing regions include launches; single proxy for continuity only. Interior g2/g3 use nearest nominal GND foil. Return-via nearest distance in plane, not loop inductance."
+}

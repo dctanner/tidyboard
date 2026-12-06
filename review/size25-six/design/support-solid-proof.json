@@ -1,0 +1,11 @@
+{
+  "native_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "overlay_sha256": "9d1fb952b7f725c8a180e3fc4acdcea76a9907b4bc257c0f054023d8552ab252",
+  "support_step_sha256": "5755630531cc98c5dd15801b40235bcb77ec7ca26e90c998ebb00a9a6f6ccefb",
+  "nominal_occurrence_pairs": 2976,
+  "aabb_overlap_pairs": 0,
+  "boolean_test_failures": 0,
+  "common_volumes": [],
+  "case_features": 12,
+  "limitations": "Not a housing model. Axial/racking retention relies on an opposed perimeter chassis plus M3 posts. No guarantee under insertion force, heating, tolerance, gasket wear or screw preload."
+}

@@ -1,0 +1,90 @@
+{
+  "board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "overlay_sha256": "9d1fb952b7f725c8a180e3fc4acdcea76a9907b4bc257c0f054023d8552ab252",
+  "source": "Littelfuse MINI blade 0297015.WXNV drawing C151095 PDF sha256 cfd43f753274bc97a027685b0a8a2867969272113cc8d41980242a1a949c2e9f: 10.9 long x 3.8 thick x 8.8 body + 7.5 blade (16.3 overall). Keystone 3568 fitted-source holder; actual insertion engagement/stack not measured.",
+  "centre_xy_mm": [
+    169.75,
+    170.95
+  ],
+  "service_envelope": "12 x 18 mm straight tool from holder rim outward ; explore a slim 8 x 17 tool separately; no assumed human finger or unlimited cable space. 25 mm free stroke after conservative blade outer end.",
+  "holder_height_mm": 7.37,
+  "conservative_insert_height_above_holder_mm": 16.3,
+  "tests": [
+    {
+      "face": "top",
+      "tool_xy": [
+        12,
+        18
+      ],
+      "holder_rim_z": 8.9234,
+      "conservative_blade_top_z": 25.2234,
+      "tool_outer_z": 50.2234,
+      "other_aabb_candidates": 3,
+      "intersections": [
+        {
+          "catalog_occurrence": "TO-220-render-trim",
+          "placement_xyz_mm": [
+            181.82,
+            -160.4,
+            1.5534
+          ],
+          "common_mm3": 26.01242
+        },
+        {
+          "catalog_occurrence": "TO-220-render-trim",
+          "placement_xyz_mm": [
+            181.82,
+            -168.07,
+            1.5534
+          ],
+          "common_mm3": 50.19537
+        },
+        {
+          "catalog_occurrence": "01b8c0fcef8c491fbeef6716ef863f8d",
+          "placement_xyz_mm": [
+            159.1,
+            -174.35,
+            1.5534
+          ],
+          "common_mm3": 254.898
+        }
+      ]
+    },
+    {
+      "face": "top",
+      "tool_xy": [
+        8,
+        17
+      ],
+      "holder_rim_z": 8.9234,
+      "conservative_blade_top_z": 25.2234,
+      "tool_outer_z": 50.2234,
+      "other_aabb_candidates": 0,
+      "intersections": []
+    },
+    {
+      "face": "bottom",
+      "tool_xy": [
+        12,
+        18
+      ],
+      "holder_rim_z": -7.455,
+      "conservative_blade_top_z": -23.755000000000003,
+      "tool_outer_z": -48.755,
+      "other_aabb_candidates": 0,
+      "intersections": []
+    },
+    {
+      "face": "bottom",
+      "tool_xy": [
+        8,
+        17
+      ],
+      "holder_rim_z": -7.455,
+      "conservative_blade_top_z": -23.755000000000003,
+      "tool_outer_z": -48.755,
+      "other_aabb_candidates": 0,
+      "intersections": []
+    }
+  ]
+}
