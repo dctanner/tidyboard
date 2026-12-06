@@ -87,7 +87,10 @@ class Ledger(unittest.TestCase):
             # Clean aligned buckets and low whole-run RMS; nonaligned window fails.
             self.assertFalse(pack_envelope([(0,5,1),(5,9.5,c),(9.5,10.5,h),(10.5,15,c),(15,40,1)],c,h))
             # Each 10 s window passes but a short excess at each end fails whole-run RMS.
-            self.assertFalse(pack_envelope([(0,.5,h),(.5,10,( (10*c*c-.5*h*h)/9.5 )**.5),(10,10.5,h)],c,h))
+            base=((10*c*c-.5*h*h-.1)/9.5)**.5
+            self.assertLess(.5*h*h+9.5*base*base,10*c*c)
+            self.assertGreater(h*h+9.5*base*base,10.5*c*c)
+            self.assertFalse(pack_envelope([(0,.5,h),(.5,10,base),(10,10.5,h)],c,h))
             self.assertFalse(pack_envelope([(0,9,c)],c,h))
 
 

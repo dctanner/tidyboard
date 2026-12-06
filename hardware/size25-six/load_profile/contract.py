@@ -154,7 +154,7 @@ def pulse_only(bouts, continuous, peak):
     Use conservative upper current/time uncertainties before calling; reject
     undersampled captures upstream. No qualification of faults or regen here.
     """
-    if not bouts or not 0 < continuous < peak:
+    if not bouts or not all(isfinite(i) for i in (continuous, peak)) or not 0 < continuous < peak:
         return False
     start = last_start = last_end = None
     for t, end, i in bouts:
