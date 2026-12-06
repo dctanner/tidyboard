@@ -1,0 +1,277 @@
+{
+  "board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "stack": "JLC06161H-3313",
+  "copper_layers": 6,
+  "pure_named_islands": 322,
+  "numbered_identities": 1056,
+  "native_pcb_and_xml_pin_agreement": true,
+  "drills": {
+    "PTH": 779,
+    "NPTH": 12
+  },
+  "outline": {
+    "bounds_mm": [
+      96.9,
+      100.0,
+      188.6,
+      198.7
+    ],
+    "bbox_mm2": 9050.789999999997,
+    "dielectric_mm2": 9045.41271430582,
+    "exact_CAM_arc_integral_mm2": 9045.424954084938,
+    "cam_chordized_area_mm2": 9045.424693414796,
+    "perimeter_xy_mm": [
+      [
+        186.263683,
+        100.002676
+      ],
+      [
+        186.588249,
+        100.045406
+      ],
+      [
+        186.904461,
+        100.130135
+      ],
+      [
+        187.206908,
+        100.255413
+      ],
+      [
+        187.490416,
+        100.419096
+      ],
+      [
+        187.750133,
+        100.618384
+      ],
+      [
+        187.981616,
+        100.849867
+      ],
+      [
+        188.180904,
+        101.109584
+      ],
+      [
+        188.344587,
+        101.393092
+      ],
+      [
+        188.469865,
+        101.695539
+      ],
+      [
+        188.554594,
+        102.011751
+      ],
+      [
+        188.597324,
+        102.336317
+      ],
+      [
+        188.6,
+        102.5
+      ],
+      [
+        188.6,
+        196.2
+      ],
+      [
+        188.597324,
+        196.363683
+      ],
+      [
+        188.554594,
+        196.688249
+      ],
+      [
+        188.469865,
+        197.004461
+      ],
+      [
+        188.344587,
+        197.306908
+      ],
+      [
+        188.180904,
+        197.590416
+      ],
+      [
+        187.981616,
+        197.850133
+      ],
+      [
+        187.750133,
+        198.081616
+      ],
+      [
+        187.490416,
+        198.280904
+      ],
+      [
+        187.206908,
+        198.444587
+      ],
+      [
+        186.904461,
+        198.569865
+      ],
+      [
+        186.588249,
+        198.654594
+      ],
+      [
+        186.263683,
+        198.697324
+      ],
+      [
+        186.1,
+        198.7
+      ],
+      [
+        99.4,
+        198.7
+      ],
+      [
+        99.236317,
+        198.697324
+      ],
+      [
+        98.911751,
+        198.654594
+      ],
+      [
+        98.595539,
+        198.569865
+      ],
+      [
+        98.293092,
+        198.444587
+      ],
+      [
+        98.009584,
+        198.280904
+      ],
+      [
+        97.749867,
+        198.081616
+      ],
+      [
+        97.518384,
+        197.850133
+      ],
+      [
+        97.319096,
+        197.590416
+      ],
+      [
+        97.155413,
+        197.306908
+      ],
+      [
+        97.030135,
+        197.004461
+      ],
+      [
+        96.945406,
+        196.688249
+      ],
+      [
+        96.902676,
+        196.363683
+      ],
+      [
+        96.9,
+        196.2
+      ],
+      [
+        96.9,
+        102.5
+      ],
+      [
+        96.902676,
+        102.336317
+      ],
+      [
+        96.945406,
+        102.011751
+      ],
+      [
+        97.030135,
+        101.695539
+      ],
+      [
+        97.155413,
+        101.393092
+      ],
+      [
+        97.319096,
+        101.109584
+      ],
+      [
+        97.518384,
+        100.849867
+      ],
+      [
+        97.749867,
+        100.618384
+      ],
+      [
+        98.009584,
+        100.419096
+      ],
+      [
+        98.293092,
+        100.255413
+      ],
+      [
+        98.595539,
+        100.130135
+      ],
+      [
+        98.911751,
+        100.045406
+      ],
+      [
+        99.236317,
+        100.002676
+      ],
+      [
+        99.4,
+        100.0
+      ],
+      [
+        186.1,
+        100.0
+      ],
+      [
+        186.263683,
+        100.002676
+      ]
+    ]
+  },
+  "size_eligible_8L": false,
+  "erc_warning_identities": 41,
+  "registered_plot_set": {
+    "tidyboard-Bottom Layer.gbl": "c23e79e9801945a55363497f03f9e4d706853d912731166496d9a59e4cd5468a",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "632eca1a8358e668a914ba5c14843e831be3837c38bfc24f4ba9efa21ef12bfb",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "af3c3e9a2b8afbf992a21478585159daf1164429980e535f0214e7448d03196e",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "ecbb5e4ecb11dca29fd3b5a5cd8997943a13578890aca188ff6cde46ac498e6b",
+    "tidyboard-Inner1.g1": "2a88957012cdd0f737894a07d562603924749aa6684a849e5ba4252b60e476ba",
+    "tidyboard-Inner2.g2": "3443493954587bc0f529c4c68c446c5e10a6f9e807ec0428f1a5b8e0a401efd1",
+    "tidyboard-Inner3.g3": "e44b77bf3245b0ac91c9192d61522f6ad6915ee3b980d4f19b4b075c3b5f4046",
+    "tidyboard-Inner4.g4": "f5874ec8da261656f5f73dd195e97a699da9892484b4ccb5dc4bd9aa0cd65889",
+    "tidyboard-Multi-Layer.gm1": "0964698298e7e635def38d4d3fdfc82878d748f2dd17771a251ce77f734042c6",
+    "tidyboard-NPTH.drl": "a593d87fdf3c546ccff5ccac707e29f11639029f7703fa9bd56bb2e19b2b1536",
+    "tidyboard-PTH.drl": "8f86c90d66ce526757cbc849a32e7865226b08b5f659ed60b277ef36ca294adb",
+    "tidyboard-Top Layer.gtl": "b9c3b4aed5fe3de7269e4992342abaf449f04f80472efb0d3ea32f865cdef9d0",
+    "tidyboard-Top Paste Mask Layer.gtp": "6600e084602cb681ffb4216d4b223a877307edacd2b3da3fbd94b320330d9b9f",
+    "tidyboard-Top Silkscreen Layer.gto": "320f709fa5c739163c50c04b9f2c92b0a4e1b20c7134287f4925001368b9c31f",
+    "tidyboard-Top Solder Mask Layer.gts": "e7e592e0a5ed1a56d0cd3ac0234e68efb4788f74dc4ce7954574126f6fe4172d",
+    "tidyboard-job.gbrjob": "0efaf6d8deaed79ff98a84dc8db0845d94f62ec59dfc8364a916aa4d24cdc815"
+  },
+  "inspection_only": true,
+  "release": false,
+  "holds": "Requires real fitted collision/support & service review; no load/SI/thermal/cost/vendor or safety qualification from gate."
+}

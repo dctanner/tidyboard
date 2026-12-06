@@ -1,5 +1,7 @@
 # 91.7 × 98.7 mm six-layer engineering alternative — DO NOT BUILD
 
+> **Frozen pre-harness revision `bdc0f75f`.** The links, old BOM/renders, body/insert and service-hatch requirements below apply only in a checkout of commit `2272dff`. They do not describe the current board. [Active harness-fuse ECO](../harness-fuse/README.md).
+
 [Native KiCad project](../../hardware/size25-six/tidyboard.kicad_pro), board commit `6fc0cedd1ddf0c7458fe0ffa1cf42df73d2e8b66`, PCB SHA-256 **`bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af`**. Source: `hardware/exact95` at `d82bc9a28b29715ef8f76731d7ad35d242a8390b`, PCB `02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7`; [fresh original toolchain evidence](native/source-recheck.log). No pilot board used as source. Stack, circuits, 275 native footprints, CM5 mate, 247 fitted BOM and 15A insert requirement unchanged. Independent host outputs and isolated service VBUS retained; not a safety or manufacturer release.
 
 | Same measurement policy | Proven 95 | Selected six |

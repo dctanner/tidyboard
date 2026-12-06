@@ -10,11 +10,12 @@ from OCP.BRepGProp import BRepGProp
 from OCP.GProp import GProp_GProps
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'review/render-assets'))
 from verify_native import rz, flip
-work=Path(sys.argv[1]); lock=json.loads((ROOT/'review/render-assets/asset-lock.json').read_text());cov=json.loads((work/'coverage.json').read_text());native=json.loads((work/'native-proof.json').read_text());assert native['board_sha256']==cov['board_sha256'];parts=list(import_step(str(work/'native-all.step')).children);bodies={};boxes={}
+from revision import work_lock,count as expected_count
+work=Path(sys.argv[1]); lock=json.loads(work_lock(work).read_text());cov=json.loads((work/'coverage.json').read_text());native=json.loads((work/'native-proof.json').read_text());assert native['board_sha256']==cov['board_sha256'];parts=list(import_step(str(work/'native-all.step')).children);bodies={};boxes={}
 for r in csv.DictReader((work/'per-ref.csv').open()):
  ref=r['ref'];rec=lock['placements'][ref];back=r['side']=='bottom';dx,dy,dz=rz(flip(rec['offset'],back),float(r['angle_deg']));xy=(float(r['x_mm'])+dx,-float(r['y_mm'])+dy);a=lock['assets'][rec['asset']];label=Path(a['file']).stem.replace('.','_');label='CM5R5-display-soldermask' if ref=='MODULE1' else 'TO-220-render-trim' if rec['asset']=='library:TO-220-3_Vertical' else 'JST-VH-display-tin' if ref=='J401' else label
  p,=[p for p in parts if p.label==label and math.dist(tuple(p.location.position)[:2],xy)<.005 and abs(p.location.position.Z-dz-(0 if back else 1.6))<.15];parts.remove(p);bodies[ref]=p;bb=p.bounding_box();boxes[ref]=(list(bb.min),list(bb.max))
-assert not parts and len(bodies)==248
+n=expected_count(cov['board_sha256']);assert not parts and len(bodies)==n and set(bodies)==set(lock['placements'])
 hits=[];fail=[];count=0;individual={};solid_pairs=0
 def candidates(ref):
  if ref not in individual:
@@ -36,4 +37,4 @@ for a,b in itertools.combinations(sorted(bodies),2):
  except Exception as e:fail.append({'refs':[a,b],'exception':str(e)})
 # World-coordinate AABBs conservatively enclose signed/rotated CAD. Keep per occurrence:
 # moving a body through a notch cannot be hidden by a favorable carrier bounding box.
-print(json.dumps(dict(occurrence_boxes_xyz_y_up_mm=boxes,board_sha256=cov['board_sha256'],overlay_sha256=cov['assembled_sha256'],native_assembly_sha256=hashlib.sha256((work/'native-all.step').read_bytes()).hexdigest(),occurrences=248,total_pairs=248*247//2,overlapping_aabb_pairs=count,solid_box_pairs_tested=solid_pairs,volume_method='Sum of intersections of registered closed solid pairs; not a union if the source uses overlapping solids.',positive_common_volumes=hits,boolean_failures=fail,limitations='Nominal private component BReps only. Not a contact, tolerance, guaranteed non-interference or release test. Open/degenerated surfaces and omitted mating/case/harness parts limit completeness.'),indent=2))
+print(json.dumps(dict(occurrence_boxes_xyz_y_up_mm=boxes,board_sha256=cov['board_sha256'],overlay_sha256=cov['assembled_sha256'],native_assembly_sha256=hashlib.sha256((work/'native-all.step').read_bytes()).hexdigest(),occurrences=n,total_pairs=n*(n-1)//2,overlapping_aabb_pairs=count,solid_box_pairs_tested=solid_pairs,volume_method='Sum of intersections of registered closed solid pairs; not a union if the source uses overlapping solids.',positive_common_volumes=hits,boolean_failures=fail,limitations='Nominal private component BReps only. Not a contact, tolerance, guaranteed non-interference or release test. Open/degenerated surfaces and omitted mating/case/harness parts limit completeness.'),indent=2))

@@ -1,25 +1,25 @@
 # What occupies the 91.7 × 98.7 mm carrier?
 
-**Reference:** [selected six-layer KiCad design](../../hardware/size25-six/tidyboard.kicad_pro), physical PCB `bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af`, before the requested F201 harness change. The [two-face map](baseline/section-map.png) and tables below describe this exact reference, not a claim that an ECO has been routed. **Only moving F201 to the harness has been requested; none of the optional features below has been removed.**
+**Active [harness-fused engineering board](../../hardware/size25-six/tidyboard.kicad_pro):** PCB `fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a`, unchanged outline. Only F201 was removed from the PCB; all builds now require the [pack-side harness fuse and covered holder](../harness-fuse/HARNESS.md). None of the optional features below has been removed. Compare the [before map](baseline/section-map.png) with the [current map](current/section-map.png).
 
-![Top and underside placement budgets by circuit](baseline/section-map.png)
+![Current top and underside placement budgets by circuit](current/section-map.png)
 
 ## What the colors measure
 
 The reference has 9,045.4 mm² of laminate and two placement faces. For every fitted reference we take its native courtyard **union** the XY bounding box of its registered fitted STEP body, clipped to the PCB. This includes lands/courtyard clearance where available, rather than just shading an IC body. Axis-aligned model boxes conservatively bound nonrectangular and rotated parts. We count each site on its component face; a through-hole part's opposite-face leads, soldering and tool access are real constraints, but not charged a second site. Bottom view is mirrored so you are looking at that face. Large boxes here are measured placement envelopes; these colors do **not** represent copper pours or exact silhouettes. The fitted render uses actual library/catalog or drawing-derived solids plus the official CM5R5, not colored boxes.
 
-- **Top:** 3,071.8 mm² of placed envelopes / 9,045.4 = **34.0%**. **Bottom:** 3,310.4 mm² / 9,045.4 = **36.6%**. Union across the two separate faces: 6,382.2 mm² / 18,090.8 = **35.3%**. Neither this nor the uncolored fraction says how much FR-4 can be cut away.
+- **Top:** 3,071.8 mm² of placed envelopes / 9,045.4 = **34.0%**. **Bottom:** 3,191.2 mm² / 9,045.4 = **35.3%**. Union across the two separate faces: 6,263.0 mm² / 18,090.8 = **34.6%**. Neither this nor the uncolored fraction says how much FR-4 can be cut away.
 - Within a section and face, overlap is counted once. Between sections there is 238.4 mm² of overlap, mostly low parts beneath the CM5. Do not sum the section values as if they partitioned the dielectric. Zero fit/DNP parts, service test lands and non-fitted holes are not counted; chassis/CM5 bores are marked for orientation.
 - Uncolored material carries signal escape/return paths, heavy positive **and return** copper, heat spreaders, isolation, mounting loads and plug/tool access. **Neither extra layers nor deleting passives automatically frees board area.**
 
 ## Section budget, largest first
 
-All figures are mm² of **component placement**, rounded to nearest mm². They are not percent-of-cost or potential board-area reductions. [Exact figures](baseline/sections.csv) · [every reference and its electrical section](baseline/parts.csv).
+All figures are mm² of **component placement**, rounded to nearest mm². They are not percent-of-cost or potential board-area reductions. [Exact figures](current/sections.csv) · [every fitted reference and its electrical section](current/parts.csv).
 
 | Section | Top | Bottom | Combined | What drives it |
 |---|---:|---:|---:|---|
 | A · CM5 and sockets | 0 | 2,200 | **2,200** | The installed 40 × 55 mm module covers 24.3% of one face. CN1/CN2, ~99 each, sit *inside* that projection; they are not another 198 on top. Some other low parts fit beneath the module. |
-| C · Pack input, BMS, taps | 777 | 119 | **896** | XT60 J201 **312**, main fuseholder F201 **119**, balance plug J202 **90**, protector U201 **63**, dual-temperature plug J203 **60**, plus shunt and two protection FETs. |
+| C · Pack input, BMS, taps | 777 | 0 | **777** | XT60 J201 **312**, balance plug J202 **90**, protector U201 **63**, dual-temperature plug J203 **60**, plus shunt and two protection FETs. Former bottom-side F201 **119** is no longer fitted. |
 | B · 3S charger + adapter | 514 | 15 | **529** | J401 adapter connector **84**, two TO-220 input FETs Q101/Q102 **~51 each**, L101 **37**, U101 **32**, input/bias/filter and current-sense components. |
 | K · Video, expansion, sensors, local controls | 304 | 208 | **513** | microSD J104 **94**, PCIe flex J101 **84**, micro-HDMI **64**, keyed I²C J103 **55**. The FPC and card reader overlap the CM5 in plan; insertion and service still take space. |
 | D · Charge/run transfer + reverse blocking | 502 | 0 | **502** | K301 alone is **380**, the largest discrete part; the rest includes its coil suppression/drive and Q301/U301 reverse-current block. K301 selects charge *or* run; not a removable convenience switch. |
@@ -30,9 +30,9 @@ All figures are mm² of **component placement**, rounded to nearest mm². They a
 | E · Regulated 5 V system rail | 0 | 187 | **187** | U500 converter module **98**, C500 **44**, separate branch fuse F500 **27**. The component metric excludes the wide 5 V/ground distribution area. |
 | J · USB service/flashing | 85 | 8 | **93** | J610 **85** plus two CC resistors; this is the service port, not either powered host. |
 
-## First next cut: F201 in the harness (approved)
+## Implemented: F201 moved to the required harness
 
-F201's input-board site measures **7.23 × 16.49 mm model/courtyard bounding span** (**119.22 mm²** placement envelope). Its location is on the underside, just inboard of the south-facing pack connector. Moving the holder **and its required protective element** to a pack-positive inline harness removes a board mount and the under-board fuse-puller stroke. The bare-board area saving is **0 mm² until re-layout**; 119.22 mm² is the recovered underside site. The harness gains its own holder, insulation and service volume. J201, K301, and the return/shunt network still constrain the same region. Keep F500 on the 5 V branch and keep the BMS, tap protection, temperature sensing and motor guard. Do not infer a safe fuse rating from the word ‘smaller’: size the DC-rated harness fuse/holder and wire against the actual continuous/peak loads, inrush, least-rated conductor/termination, fault interruption and coordination. Put it at the battery end, before the accessible pack lead; no unfused harness option.
+F201's input-board site measures **7.23 × 16.49 mm model/courtyard bounding span** (**119.22 mm²** placement envelope). Its location is on the underside, just inboard of the south-facing pack connector. Moving the holder **and its required protective element** to a pack-positive inline harness removes a board mount and the under-board fuse-puller stroke. The bare-board area saving is **0 mm² until re-layout**; 119.22 mm² is the retired underside site. The [local geometric audit](../harness-fuse/proof/local-area.json) finds only **66.29 mm²** of it clear of explicit bottom metal and neighboring component courtyards; even that is not guaranteed usable without thermal and routing checks. The harness gains its own holder, insulation and service volume. J201, K301, and the return/shunt network still constrain the same region. Keep F500 on the 5 V branch and keep the BMS, tap protection, temperature sensing and motor guard. Do not infer a safe fuse rating from the word ‘smaller’: size the DC-rated harness fuse/holder and wire against the actual continuous/peak loads, inrush, least-rated conductor/termination, fault interruption and coordination. Put it at the battery end, before the accessible pack lead; no unfused harness option.
 
 ## Keep the features, simplify the hardware first
 
@@ -43,7 +43,7 @@ F201's input-board site measures **7.23 × 16.49 mm model/courtyard bounding spa
 
 ## Feature-removal menu, ranked by gross candidate site area
 
-These are **alternatives for a product decision**, not implemented cuts. Gross = union of that option’s component sites on each face. The second number discounts area **still covered by other fitted components on the same face**, including the overlying CM5. No number includes added replacement circuitry, off-board parts or a reroute, and none promises the outline shrinks by that amount. Rows overlap where noted. F201 is already addressed above and is excluded from the options below. [Exact reference lists and calculations](baseline/options.csv).
+These are **alternatives for a product decision**, not implemented cuts. Gross = union of that option’s component sites on each face. The second number discounts area **still covered by other fitted components on the same face**, including the overlying CM5. No number includes added replacement circuitry, off-board parts or a reroute, and none promises the outline shrinks by that amount. Rows overlap where noted. F201 is already addressed above and is excluded from the options below. [Exact reference lists and calculations](current/options.csv).
 
 | Rank | Option | Gross / not shadowed (mm²) | Consequence / replacement required |
 |---:|---|---:|---|
@@ -66,4 +66,4 @@ These are **alternatives for a product decision**, not implemented cuts. Gross =
 
 ## Reproduce
 
-Source the KiCad 10 environment and make Shapely 2 and Pillow available on Python’s path. Run `python3 review/space-budget/area.py`, then `python3 review/space-budget/draw.py review/space-budget/baseline/map.json review/space-budget/baseline/section-map.png`. The default input is this pre-ECO copper/BOM/solid-fit/pose set. For a changed layout supply `--board`, `--bom`, `--boxes`, `--poses`, and `--out` for **the same exact design**. `area.py` rejects stale model hashes, population mismatches and misplaced model refs. Private fitted render images are optional inputs to `draw.py --photos DIR --private-out FILE` and are not redistributed here.
+Source the KiCad 10 environment and make Shapely 2 and Pillow available on Python’s path. Run `python3 review/space-budget/area.py`, then `python3 review/space-budget/draw.py review/space-budget/current/map.json review/space-budget/current/section-map.png`. The default input is the active harness-fused copper/BOM/solid-fit/pose set. The frozen pre-ECO evidence remains in `baseline/`. For a changed layout supply `--board`, `--bom`, `--boxes`, `--poses`, and `--out` for **the same exact design**. `area.py` rejects stale model hashes, population mismatches and misplaced model refs. Private fitted render images are optional inputs to `draw.py --photos DIR --private-out FILE` and are not redistributed here.

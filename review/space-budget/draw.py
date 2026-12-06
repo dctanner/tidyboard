@@ -48,7 +48,7 @@ g.line((38,1163,W-38,1163),fill='#becac4',width=2);txt(42,1180,'Measurement: fit
 args.out.parent.mkdir(parents=True,exist_ok=True);im.save(args.out)
 if args.photos:
  if not args.private_out:raise SystemExit('Specify a private output for vendor-model images')
- bw,bh=1840,1420;pic=Image.new('RGB',(bw,bh),'#182d3a');dg=ImageDraw.Draw(pic);dg.text((36,18),'TIDYBOARD   /   FITTED ASSEMBLY + FUNCTION MAP',font=font(38,True),fill=white);dg.text((38,75),'Top at left   •   Underside at right   •   247 board parts plus installed CM5R5   •   Pre-harness-fuse reference',font=font(23),fill='#c0dde0')
+ bw,bh=1840,1420;pic=Image.new('RGB',(bw,bh),'#182d3a');dg=ImageDraw.Draw(pic);dg.text((36,18),'TIDYBOARD   /   FITTED ASSEMBLY + FUNCTION MAP',font=font(38,True),fill=white);dg.text((38,75),f"Top at left   •   Underside at right   •   {s['fitted']-1} board parts plus installed CM5R5   •   {'Pre-ECO reference' if 'F201' in data['parts'] else 'Harness-fused variant'}",font=font(23),fill='#c0dde0')
  for i,(side,cap) in enumerate([('top','TOP'),('bottom','UNDERSIDE WITH CM5')]):
   raw=Image.open(args.photos/(side+'-angle.png')).convert('RGB');raw=raw.crop((0,max(48,raw.width//31),raw.width,raw.height));raw.thumbnail((887,585));x=25+i*910;pic.paste(raw,(x+(887-raw.width)//2,130));dg.text((x+8,146+raw.height),cap,font=font(21,True),fill='#e0eeed')
  scaled=im.copy();scaled.thumbnail((1300,710));pic.paste(scaled,((bw-scaled.width)//2,695));args.private_out.parent.mkdir(parents=True,exist_ok=True);pic.save(args.private_out,quality=94)

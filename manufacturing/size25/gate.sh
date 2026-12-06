@@ -14,7 +14,8 @@ kicad-cli sch export netlist --format kicadxml -o "$W/pins.xml" "${B%.*}.kicad_s
 kicad-cli pcb export gerbers --check-zones -l "$L,Edge.Cuts,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste" -o "$W/films" "$B"
 kicad-cli pcb export drill --excellon-separate-th -o "$W/films" "$B"
 python3 "$A/register.py" "$B" "$W/films" > "$W/register.json"
-python3 "$A/cam_audit.py" "$W/films" hardware/tidyboard/checks/all-pins.csv "$W/partitions.json" | tee "$W/film.log"
+python3 "$A/population.py" "$B" > "$W/expected.csv"
+python3 "$A/cam_audit.py" "$W/films" "$W/expected.csv" "$W/partitions.json" | tee "$W/film.log"
 python3 hardware/tidyboard/tools/process_holes.py "$B" > "$W/holes.json"; python3 "$A/process_cam.py" "$W/films" "$W/holes.json" > "$W/features.json"
 python3 review/exact95/process_screen.py "$B" "$W" > "$W/process.json"
 bounds=${CM5_BOUNDS:-/var/tmp/fit-close/cm5bounds.json}; [[ $(sha256sum "$bounds" | cut -d' ' -f1) == 345cff9ebe01c9bf778234ca0ff8c0e0393abf292c1c7974a1dbd810b9327cd8 ]]

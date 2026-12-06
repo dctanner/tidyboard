@@ -1,0 +1,74 @@
+{
+  "assembled_sha256": "9376c14ce4a2b027847892dab78d317afda0adc54632011babf2ae4d4777c8ac",
+  "lifted_sha256": "52b5a7c3b408e2aa2d23f66dfa513c1d639570e2d78bf868e73c69daf65bc129",
+  "fab_gate_sha256": "6f0f20980e0a4691d8e0cbb323d38b74301eee5207a99416bc1b64810db9a92c",
+  "fab_stack": "JLC06161H-3313",
+  "copper_layers": 6,
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+  "lock_sha256": "8c34d2a8384e6eecfd9885b53df11a95ad75fe2ee2e826210aa76e85070031df",
+  "model_stripped_pcb_sha256": "aa5bc16fb1ea57e4d539fd193af3422f46c8e5a643424c8b900b5c463526b43c",
+  "overlay_edit": "only model clauses differ (verified byte-for-byte after stripping)",
+  "fitted_bom": 246,
+  "board_only_fitted": [
+    "MODULE1"
+  ],
+  "excluded": {
+    "J301": "DNP",
+    "TP500": "copper only",
+    "TP501": "copper only",
+    "TP502": "copper only",
+    "TP510": "copper only",
+    "TP511": "copper only",
+    "TP512": "copper only",
+    "TP553": "copper only",
+    "TP554": "copper only",
+    "TP601": "copper only",
+    "TP800": "copper only",
+    "TP801": "copper only",
+    "TP802": "copper only",
+    "TP803": "copper only",
+    "TP804": "copper only",
+    "TP900": "copper only",
+    "TP901": "copper only",
+    "TP902": "copper only",
+    "TP903": "copper only",
+    "TP904": "copper only",
+    "TP905": "copper only",
+    "TP906": "copper only",
+    "TP907": "copper only",
+    "H1": "mount hole only",
+    "H2": "mount hole only",
+    "H3": "mount hole only",
+    "H4": "mount hole only"
+  },
+  "count": 247,
+  "classes": {
+    "library": 217,
+    "drawing": 8,
+    "catalog": 21,
+    "manufacturer": 1
+  },
+  "faces": {
+    "top": 171,
+    "bottom": 76
+  },
+  "CM5_stack_mm": 4,
+  "trimmed_to220_display_sha256": "4fe1c1d68ccc3a26920aa9a38d89defb22ed85ac8d32697fd51ee1782b78549f",
+  "tin_vh_display_sha256": "623e037fb90427ea3582ddd7ad4653aa09078902be95bd76bee3535c6486cc66",
+  "cm5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+  "cm5_display_change": "one substrate COLOUR_RGB; no geometry, placement or other materials changed",
+  "lifted_diagnostic_extra_mm": 24,
+  "socket_registration_center_pin1_error_mm": {
+    "CN1": [
+      0.0007,
+      0.0007
+    ],
+    "CN2": [
+      0.013,
+      0.013
+    ]
+  },
+  "unresolved": [],
+  "per_ref_sha256": "9fb0781cea10b6ef798c97bba4057d444c1e95a463c119b702dd3f0e6b672f35"
+}

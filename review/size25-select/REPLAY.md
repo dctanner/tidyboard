@@ -1,5 +1,7 @@
 # Local recheck
 
+> **Frozen pre-harness revision `bdc0f75f`.** The links, old BOM/renders, body/insert and service-hatch requirements below apply only in a checkout of commit `2272dff`. They do not describe the current board. [Active harness-fuse ECO](../harness-fuse/README.md).
+
 Start in this checkout at the project root. Use a new, private, disk-backed working directory. Do **not** use production outputs, a mixed-version STEP exporter, or `python -O`. No geometry leaves this machine. Verify hardware files by SHA before doing comparisons. The committed [scalar/identity verifier](verify.py) also works without KiCad/STEP assets.
 
 ```bash

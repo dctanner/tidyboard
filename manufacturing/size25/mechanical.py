@@ -8,11 +8,12 @@ import pcbnew as k
 from shapely import box,Polygon,union_all
 from shapely.affinity import translate,rotate
 from fabstack import require,sha
+sys.path.append(str(Path(__file__).resolve().parents[2]/'review/render-assets'));from revision import count as expected_count
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'manufacturing/minsize/selected'));from panel import envelope,near0,dims
 BASE='02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7'; R=Path(__file__).resolve().parent
 
 def analyse(board,gate,bodies,installed,calibrate=False):
-    g=json.loads(gate.read_text());h=json.loads(bodies.read_text());ins=json.loads(installed.read_text());want=sha(board);require(ins['native_sha256']==h['board_sha256']==g['board_sha256']==want and ins['model_overlay_sha256']==h['overlay_sha256'],'model/board/outline mismatch');require(h['occurrences']==248 and len(h['occurrence_boxes_xyz_y_up_mm'])==248 and not h['boolean_failures'] and {tuple(x['refs']) for x in h['positive_common_volumes']}=={('CN1','MODULE1'),('CN2','MODULE1')},'fitted interference or missing mate')
+    g=json.loads(gate.read_text());h=json.loads(bodies.read_text());ins=json.loads(installed.read_text());want=sha(board);require(ins['native_sha256']==h['board_sha256']==g['board_sha256']==want and ins['model_overlay_sha256']==h['overlay_sha256'],'model/board/outline mismatch');require(h['occurrences']==len(h['occurrence_boxes_xyz_y_up_mm'])==expected_count(want) and not h['boolean_failures'] and {tuple(x['refs']) for x in h['positive_common_volumes']}=={('CN1','MODULE1'),('CN2','MODULE1')},'fitted interference or missing mate')
     if calibrate:require(want==BASE and h['native_assembly_sha256']==json.loads((ROOT/'review/exact95/models/interference.json').read_text())['native_assembly_sha256'],'calibration only permitted on exact95 inspected STEP')
     b=k.LoadBoard(str(board));pcb,proxy=envelope(b); a=g['outline'];require(abs(pcb.area-a['dielectric_mm2'])<1e-7,'native profile drift');bb={r:box(m[0],-M[1],M[0],-m[1]) for r,(m,M) in h['occurrence_boxes_xyz_y_up_mm'].items()};actual=union_all([pcb,*bb.values()]);fab=union_all([actual,proxy]);over={r:v.difference(pcb).area for r,v in bb.items()};pkg=box(*actual.bounds);outside=actual.difference(pcb).area;area=pkg.area
     xyz=ins['installed_nominal_xyz_mm'];require(max(abs(e-f) for e,f in zip(xyz,dims(actual)))<.001,'installed XYZ/electrical frame differ')

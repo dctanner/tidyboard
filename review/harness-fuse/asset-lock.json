@@ -1,0 +1,7038 @@
+{
+  "assets": {
+    "catalog:C160315": {
+      "bounds_mm": [
+        -1.98,
+        -0.75,
+        -6.45,
+        5.94,
+        7.95,
+        7.35
+      ],
+      "catalog_title": "B2P-VH (LF)(SN)",
+      "faces": 424,
+      "file": "0122b456e2ab45a9ad6da6f6a6ef2c44.step",
+      "kind": "catalog",
+      "model_title": "VH3.96-2A",
+      "sha256": "fa59a8b1dd55770cd95a85e74e79c9d0a305052975802ad9590a0bd80df576db",
+      "solids": 1,
+      "source": "https://easyeda.com/api/products/C160315/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/0122b456e2ab45a9ad6da6f6a6ef2c44"
+    },
+    "catalog:C165155": {
+      "bounds_mm": [
+        -2.251,
+        -1.251,
+        -0.025,
+        2.251,
+        1.251,
+        0.731
+      ],
+      "catalog_title": "HD3SS3220RNHR",
+      "faces": 470,
+      "file": "db8cca3278554dd79dd0e7b7f825ecec.step",
+      "kind": "catalog",
+      "model_title": "WQFN-30_L4.5-W2.5-P0.4-BL-EP",
+      "sha256": "a301493220f788f0a62bd40219c75ce57edd82db9fa5f83db33fd09f733a79fa",
+      "solids": 14,
+      "source": "https://easyeda.com/api/products/C165155/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/db8cca3278554dd79dd0e7b7f825ecec"
+    },
+    "catalog:C19171390": {
+      "bounds_mm": [
+        -0.801,
+        -0.401,
+        -0.001,
+        0.801,
+        0.401,
+        0.6
+      ],
+      "catalog_title": "YLED0603R",
+      "faces": 92,
+      "file": "360da66ef6f244ab93e657a2a335fe09.step",
+      "kind": "catalog",
+      "model_title": "LED0603_Inf",
+      "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+      "solids": 4,
+      "source": "https://easyeda.com/api/products/C19171390/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/360da66ef6f244ab93e657a2a335fe09"
+    },
+    "catalog:C19270551": {
+      "bounds_mm": [
+        -5.79,
+        -2.45,
+        -0.02,
+        5.79,
+        3.45,
+        2.0
+      ],
+      "catalog_title": "HC-FPC-05-20-16RLTAG",
+      "faces": 1237,
+      "file": "f9331a6cb062454db225042d1559f175.step",
+      "kind": "catalog",
+      "model_title": "FPC-SMD_16P-P0.50_HC-FPC-05-20-16RLTAG",
+      "sha256": "995539117e4ee5b8e389ee490d3335c14112e0173e010416c564ca2f1be715fa",
+      "solids": 35,
+      "source": "https://easyeda.com/api/products/C19270551/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/f9331a6cb062454db225042d1559f175"
+    },
+    "catalog:C19273151": {
+      "bounds_mm": [
+        -0.801,
+        -0.401,
+        -0.001,
+        0.801,
+        0.401,
+        0.6
+      ],
+      "catalog_title": "YLED0603G",
+      "faces": 92,
+      "file": "360da66ef6f244ab93e657a2a335fe09.step",
+      "kind": "catalog",
+      "model_title": "LED0603_Inf",
+      "sha256": "d1ef92827339f84a33147fcad829031dc66ebb4fe0152b3b382cb44121a556b0",
+      "solids": 4,
+      "source": "https://easyeda.com/api/products/C19273151/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/360da66ef6f244ab93e657a2a335fe09"
+    },
+    "catalog:C2835315": {
+      "bounds_mm": [
+        -4.47,
+        -3.675,
+        -3.58,
+        4.47,
+        4.175,
+        1.581
+      ],
+      "catalog_title": "TYPEC-304J-BCP16",
+      "faces": 540,
+      "file": "940ff860f93e40919354956f39674985.step",
+      "kind": "catalog",
+      "model_title": "USB-C-SMD_TYPEC-304J-BCP16",
+      "sha256": "9381c38f6dba4855346bca9dcf748053ccf714e19b95814c52b261daa2ca2d38",
+      "solids": 15,
+      "source": "https://easyeda.com/api/products/C2835315/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/940ff860f93e40919354956f39674985"
+    },
+    "catalog:C2864845": {
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        -0.05,
+        1.01,
+        1.0,
+        0.95
+      ],
+      "catalog_title": "TPS259474LRPWR",
+      "faces": 373,
+      "file": "262834a5342148ebb2da8f3848ec58ce.step",
+      "kind": "catalog",
+      "model_title": "VQFN-10_L2.0-W2.0-P0.45-TL",
+      "sha256": "d7a805b97e8c24cc388b72ed83b5ae958a63b7f9920c710381bf13da05fc5dd2",
+      "solids": 11,
+      "source": "https://easyeda.com/api/products/C2864845/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/262834a5342148ebb2da8f3848ec58ce"
+    },
+    "catalog:C2982547": {
+      "bounds_mm": [
+        -5.7109,
+        -3.6065,
+        -0.1334,
+        5.5391,
+        3.3935,
+        1.5809
+      ],
+      "catalog_title": "TF-123-ARP9H15",
+      "faces": 714,
+      "file": "007dbba047754cac9da90cd1932acd70.step",
+      "kind": "catalog",
+      "model_title": "TF-SMD_TF-123-ARP9H15",
+      "sha256": "189db0e3213e6ef3667ce46e3df79307aeb0000bab8b151a3f4d0705c72ca749",
+      "solids": 0,
+      "source": "https://easyeda.com/api/products/C2982547/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/007dbba047754cac9da90cd1932acd70"
+    },
+    "catalog:C3008688": {
+      "bounds_mm": [
+        -5.09,
+        -0.885,
+        -0.1,
+        5.09,
+        0.975,
+        2.75
+      ],
+      "catalog_title": "HDGC0802WV-S-10P",
+      "faces": 647,
+      "file": "e666c00194a94807bbb009ad63cd29a8.step",
+      "kind": "catalog",
+      "model_title": "CONN-SMD_10P-P0.80_HDGC0802WV-S-10P",
+      "sha256": "e50206197ab439993d4001bb6aa6c5f0769de5f3d665849e09b43af5e83c821c",
+      "solids": 3,
+      "source": "https://easyeda.com/api/products/C3008688/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/e666c00194a94807bbb009ad63cd29a8"
+    },
+    "catalog:C39832523": {
+      "bounds_mm": [
+        -2.225,
+        -2.45,
+        -2.175,
+        2.225,
+        2.65,
+        1.625
+      ],
+      "catalog_title": "TS35CA 250GF 031",
+      "faces": 455,
+      "file": "462182912da14b2d8a3400f197936563.step",
+      "kind": "catalog",
+      "model_title": "KEY-SMD_TS35CA-250GF-031",
+      "sha256": "48417cc67b87678aacedf1d62311181b7abb02d0767222607b972d96af8de96d",
+      "solids": 5,
+      "source": "https://easyeda.com/api/products/C39832523/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/462182912da14b2d8a3400f197936563"
+    },
+    "catalog:C44479": {
+      "bounds_mm": [
+        -3.05,
+        -1.35,
+        -1.35,
+        3.05,
+        1.35,
+        1.35
+      ],
+      "catalog_title": "0451010.MRL",
+      "faces": 345,
+      "file": "7fd7f90ca3ad4eb69fac3d6fa5526814.step",
+      "kind": "catalog",
+      "model_title": "FUSE-SMD_L6.1-W2.7-H2.7",
+      "sha256": "80e41a34764cae48e12d5599ab86b7cf89dfcf1ef554308be31b702be97cda7a",
+      "solids": 1,
+      "source": "https://easyeda.com/api/products/C44479/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/7fd7f90ca3ad4eb69fac3d6fa5526814"
+    },
+    "catalog:C45581067": {
+      "bounds_mm": [
+        -4.95,
+        -3.101,
+        -3.5,
+        4.95,
+        1.8,
+        5.9
+      ],
+      "catalog_title": "0022035035",
+      "faces": 368,
+      "file": "1b3115a220b94a7dbba9a80e5491ce2a.step",
+      "kind": "catalog",
+      "model_title": "CONN-TH_22035035",
+      "sha256": "144bf8244e1db46c7aaab4a12f84b6798654a2a306f59204e90657c5b79268b4",
+      "solids": 14,
+      "source": "https://easyeda.com/api/products/C45581067/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/1b3115a220b94a7dbba9a80e5491ce2a"
+    },
+    "catalog:C473913": {
+      "bounds_mm": [
+        -2.01,
+        -1.51,
+        -0.0,
+        2.01,
+        1.51,
+        0.811
+      ],
+      "catalog_title": "TPS25810RVCR",
+      "faces": 522,
+      "file": "b92c5708b0b84dc4a412331b9c6217c9.step",
+      "kind": "catalog",
+      "model_title": "WQFN-20_L4.0-W3.0-H0.8-P0.50",
+      "sha256": "7ae6a7890730e3759f02306265c2ac7389be7fe8e882e36802e198a91659b349",
+      "solids": 14,
+      "source": "https://easyeda.com/api/products/C473913/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/b92c5708b0b84dc4a412331b9c6217c9"
+    },
+    "catalog:C478483": {
+      "bounds_mm": [
+        -1.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.021
+      ],
+      "catalog_title": "LIS3MDLTR",
+      "faces": 424,
+      "file": "83ec6157b4954879af30009d604f164f.step",
+      "kind": "catalog",
+      "model_title": "LGA-12_L2.0-W2.0-H1.0-P0.50",
+      "sha256": "8f144c4a436f87effdb4b8c5b6af86837c7c5ebeb277b9dec62cf7b867d140e1",
+      "solids": 13,
+      "source": "https://easyeda.com/api/products/C478483/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/83ec6157b4954879af30009d604f164f"
+    },
+    "catalog:C5267406": {
+      "bounds_mm": [
+        -1.5,
+        -1.25,
+        -0.21,
+        1.5,
+        1.25,
+        0.661
+      ],
+      "catalog_title": "LSM6DSV16XTR",
+      "faces": 369,
+      "file": "1e27b85210a0453eb361fa5def23f788.step",
+      "kind": "catalog",
+      "model_title": "LGA-14_L3.0-W2.5-P0.50-BR",
+      "sha256": "d3fe1fdbb4892058ee0c127242297d38d1cf24a405634b2196f446cd75e86831",
+      "solids": 2,
+      "source": "https://easyeda.com/api/products/C5267406/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/1e27b85210a0453eb361fa5def23f788"
+    },
+    "catalog:C58243": {
+      "bounds_mm": [
+        -14.5,
+        -6.35,
+        -3.5,
+        14.5,
+        6.36,
+        15.7
+      ],
+      "catalog_title": "G2RL-1-E-12V",
+      "faces": 358,
+      "file": "01b8c0fcef8c491fbeef6716ef863f8d.step",
+      "kind": "catalog",
+      "model_title": "RELAY-TH_G2RL-1-E-12V",
+      "sha256": "3567829b94fe95c4bcd9ae48bdfbd529d3353a6f5b9836632ead5b8bad318091",
+      "solids": 9,
+      "source": "https://easyeda.com/api/products/C58243/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/01b8c0fcef8c491fbeef6716ef863f8d"
+    },
+    "catalog:C67531": {
+      "bounds_mm": [
+        -1.0,
+        -1.05,
+        0.0,
+        1.0,
+        1.05,
+        1.0
+      ],
+      "catalog_title": "74LVC1G07SE-7",
+      "faces": 523,
+      "file": "14b0731a8b3a44979ce09f6307b39ccd.step",
+      "kind": "catalog",
+      "model_title": "SC-88A_L2.0-W1.3-H1.0-LS22.1-P0.65",
+      "sha256": "3d0db90d420fea5be9fabed5426fa2b1be12d0ef537f3596b5f1dc8435942609",
+      "solids": 1,
+      "source": "https://easyeda.com/api/products/C67531/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/14b0731a8b3a44979ce09f6307b39ccd"
+    },
+    "catalog:C720619": {
+      "bounds_mm": [
+        -3.25,
+        -0.0,
+        -2.98,
+        3.25,
+        7.5,
+        0.0
+      ],
+      "catalog_title": "HDMI-101W",
+      "faces": 1604,
+      "file": "03d0a7eca75b4768824b5c0eb4613873.step",
+      "kind": "catalog",
+      "model_title": "HDMI-SMD_HDMI-101W",
+      "sha256": "92fc7f73c92d091ab1e40fb5aee45ccc6482772ce82a007311a6845c64ee0d77",
+      "solids": 1,
+      "source": "https://easyeda.com/api/products/C720619/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/03d0a7eca75b4768824b5c0eb4613873"
+    },
+    "catalog:C7469868": {
+      "bounds_mm": [
+        -4.4703,
+        -0.0,
+        -1.5999,
+        4.4703,
+        7.8051,
+        3.2701
+      ],
+      "catalog_title": "USB4081-03-A",
+      "faces": 1373,
+      "file": "a7829fa02b834b5b9c99d6b1ea7dddc1.step",
+      "kind": "catalog",
+      "model_title": "USB-SMD_USB4081-03-A",
+      "sha256": "99915bd86f02d44481ba36bf62c37f7c743ca1ca56b625151fdd564d252c4270",
+      "solids": 2,
+      "source": "https://easyeda.com/api/products/C7469868/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/a7829fa02b834b5b9c99d6b1ea7dddc1"
+    },
+    "catalog:C962580": {
+      "bounds_mm": [
+        -2.55,
+        -1.35,
+        -1.2,
+        2.55,
+        1.35,
+        1.05
+      ],
+      "catalog_title": "SMAJ15CA-E3/61",
+      "faces": 330,
+      "file": "8d14ac3e48bd482c825c185be51a1996.step",
+      "kind": "catalog",
+      "model_title": "SMA_L4.3-W2.7-LS5.1-BI",
+      "sha256": "41e036c000797f93803ae08c35ff7056bbb0a94d53a0b3c637761ef45ba7ceaa",
+      "solids": 14,
+      "source": "https://easyeda.com/api/products/C962580/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/8d14ac3e48bd482c825c185be51a1996"
+    },
+    "catalog:C98732": {
+      "bounds_mm": [
+        -9.05,
+        -7.75,
+        -3.0,
+        9.05,
+        7.75,
+        8.1001
+      ],
+      "catalog_title": "XT60PW-M",
+      "faces": 498,
+      "file": "d22c67b9ac914fc88e11c9408076081e.step",
+      "kind": "catalog",
+      "model_title": "CONN-TH_XT60PW-M",
+      "sha256": "3b036d033f3037f3bb025b765d33774d9f1a53459046d49200378027d424d01a",
+      "solids": 1,
+      "source": "https://easyeda.com/api/products/C98732/components?version=6.4.19.5",
+      "url": "https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/d22c67b9ac914fc88e11c9408076081e"
+    },
+    "draw:10164227-1004A1RLF": {
+      "file": "10164227-1004A1RLF.step",
+      "kind": "drawing",
+      "sha256": "ced086828c9be06f6bd07a544059009673ced8e99b50b3328c56947b2cc5cdbb",
+      "source": "https://www.amphenol-cs.cn/media/wysiwyg/files/drawing/10164227.pdf"
+    },
+    "draw:OKR-T10-W12-C": {
+      "file": "OKR-T10-W12-C.step",
+      "kind": "drawing",
+      "sha256": "ac065914a58030da6202a573757fe5f691013605ded6bd6e61c725f123e982e2",
+      "source": "https://www.murata.com/-/media/webrenewal/products/power/datasheet/okr-t10-w12.ashx"
+    },
+    "draw:Panasonic-10TPB220ML": {
+      "file": "Panasonic-10TPB220ML.step",
+      "kind": "drawing",
+      "sha256": "eb0e1612657b0b50596a50b6fa8e04bd53dee9c91adbbc30e1948938548c223a",
+      "source": "https://industrial.panasonic.com/ww/products/pt/poscap/models/10TPB220ML"
+    },
+    "draw:Panasonic-EEU-FR1E102": {
+      "file": "Panasonic-EEU-FR1E102.step",
+      "kind": "drawing",
+      "sha256": "4bd4c2d87b92939691a13bc1eb15a9d603566eb9608e43cffa59207f19122792",
+      "source": "https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1E102"
+    },
+    "draw:TPS552892-RYQ0021A": {
+      "file": "TPS552892-RYQ0021A.step",
+      "kind": "drawing",
+      "sha256": "59932d068bfd76c0841c644ff6f9ebd5049b5371dfdccc30ba8c808f61213c64",
+      "source": "https://www.ti.com/lit/ds/symlink/tps552892.pdf"
+    },
+    "draw:TS-1928-B": {
+      "file": "TS-1928-B.step",
+      "kind": "drawing",
+      "sha256": "161496bebd772deac5f1377781439aba55942d9f9ab2163ada274e40ca909af1",
+      "source": "https://datasheet.lcsc.com/datasheet/pdf/4c8de406243f641830c186df4cc4c3a0.pdf"
+    },
+    "library:CP_Elec_6.3x7.7": {
+      "bounds_mm": [
+        -3.9,
+        -3.3,
+        0.0,
+        3.9,
+        3.3,
+        7.7
+      ],
+      "faces": 41,
+      "file": "Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step",
+      "kind": "library",
+      "sha256": "c2a2efc3a0562b25c21f2b732dd2d6f0c3ff67148e12d40edff0e8fbdf71989b",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+    },
+    "library:CP_Elec_8x10.5": {
+      "bounds_mm": [
+        -4.75,
+        -4.15,
+        0.0,
+        4.75,
+        4.15,
+        10.5
+      ],
+      "faces": 41,
+      "file": "Capacitor_SMD.3dshapes/CP_Elec_8x10.5.step",
+      "kind": "library",
+      "sha256": "ae35c4f1043bc64d44be9822563a47867ce2b6bed1663a1144d81c9b58368562",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/CP_Elec_8x10.5.step"
+    },
+    "library:C_0402_1005Metric": {
+      "bounds_mm": [
+        -0.5,
+        -0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+      "kind": "library",
+      "sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+    },
+    "library:C_0603_1608Metric": {
+      "bounds_mm": [
+        -0.8,
+        -0.4,
+        0.0,
+        0.8,
+        0.4,
+        0.8
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "kind": "library",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+    },
+    "library:C_0805_2012Metric": {
+      "bounds_mm": [
+        -1.0,
+        -0.625,
+        0.0,
+        1.0,
+        0.625,
+        1.25
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "kind": "library",
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+    },
+    "library:C_1206_3216Metric": {
+      "bounds_mm": [
+        -1.6,
+        -0.8,
+        0.0,
+        1.6,
+        0.8,
+        1.6
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "kind": "library",
+      "sha256": "11e948c72c90e2b6322436b72745f40ff4e8ba0da64fb2a0df943dfa61e89c1a",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+    },
+    "library:C_1210_3225Metric": {
+      "bounds_mm": [
+        -1.6,
+        -1.25,
+        0.0,
+        1.6,
+        1.25,
+        2.5
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_1210_3225Metric.step",
+      "kind": "library",
+      "sha256": "f8510481c5044113cf49b0fa6dd54ddab9224508bd6808e1afab8ef0cefdefc9",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+    },
+    "library:C_2220_5750Metric": {
+      "bounds_mm": [
+        -2.85,
+        -2.5,
+        0.0,
+        2.85,
+        2.5,
+        2.9
+      ],
+      "faces": 28,
+      "file": "Capacitor_SMD.3dshapes/C_2220_5750Metric.step",
+      "kind": "library",
+      "sha256": "1a60085b73865333329ed5d226bf83cf3c9cc17629a75c881068a7d923308f08",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Capacitor_SMD.3dshapes/C_2220_5750Metric.step"
+    },
+    "library:D_SMA": {
+      "bounds_mm": [
+        -2.5,
+        -1.35,
+        -0.0,
+        2.5,
+        1.35,
+        2.22
+      ],
+      "faces": 41,
+      "file": "Diode_SMD.3dshapes/D_SMA.step",
+      "kind": "library",
+      "sha256": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Diode_SMD.3dshapes/D_SMA.step"
+    },
+    "library:D_SMC": {
+      "bounds_mm": [
+        -4.0,
+        -2.95,
+        -0.0,
+        4.0,
+        2.95,
+        2.31
+      ],
+      "faces": 41,
+      "file": "Diode_SMD.3dshapes/D_SMC.step",
+      "kind": "library",
+      "sha256": "30dab4c2e22239b7e3694a4d45304e04255c6b70a79d28e9c34c6072ba647991",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Diode_SMD.3dshapes/D_SMC.step"
+    },
+    "library:D_SOD-123": {
+      "bounds_mm": [
+        -1.9,
+        -0.8,
+        -0.0,
+        1.9,
+        0.8,
+        1.26
+      ],
+      "faces": 59,
+      "file": "Diode_SMD.3dshapes/D_SOD-123.step",
+      "kind": "library",
+      "sha256": "b3dc4065573abc72e3d5b4cca0e908f72a24205a41b6284b1f75ccacbe99adf8",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Diode_SMD.3dshapes/D_SOD-123.step"
+    },
+    "library:D_SOD-323": {
+      "bounds_mm": [
+        -1.25,
+        -0.625,
+        -0.0,
+        1.25,
+        0.625,
+        1.11
+      ],
+      "faces": 59,
+      "file": "Diode_SMD.3dshapes/D_SOD-323.step",
+      "kind": "library",
+      "sha256": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Diode_SMD.3dshapes/D_SOD-323.step"
+    },
+    "library:D_SOD-523": {
+      "bounds_mm": [
+        -0.8,
+        -0.4,
+        -0.0,
+        0.8,
+        0.4,
+        0.63
+      ],
+      "faces": 27,
+      "file": "Diode_SMD.3dshapes/D_SOD-523.step",
+      "kind": "library",
+      "sha256": "b525222377930c32abea58606bffba3aaf171cc66ac292b82d28a82d646d995d",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Diode_SMD.3dshapes/D_SOD-523.step"
+    },
+    "library:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal": {
+      "bounds_mm": [
+        -4.125,
+        -2.475,
+        -0.005,
+        4.125,
+        2.4754,
+        4.245
+      ],
+      "faces": 203,
+      "file": "Connector_JST.3dshapes/JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step",
+      "kind": "library",
+      "sha256": "aacba39c0ebf407941d81e202e5fc85121532adadfd38f26725330dea8815ac7",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Connector_JST.3dshapes/JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal.step"
+    },
+    "library:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical": {
+      "bounds_mm": [
+        -1.95,
+        -2.8,
+        -3.4,
+        7.95,
+        1.75,
+        6.0
+      ],
+      "faces": 149,
+      "file": "Connector_JST.3dshapes/JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.step",
+      "kind": "library",
+      "sha256": "0703774983dd0bf32b5175315a63ebb9c9439b35cb491768770aaa13ded27934",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Connector_JST.3dshapes/JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.step"
+    },
+    "library:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal": {
+      "bounds_mm": [
+        -3.0,
+        -2.475,
+        0.0,
+        3.0,
+        2.475,
+        2.96
+      ],
+      "faces": 91,
+      "file": "Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step",
+      "kind": "library",
+      "sha256": "4b0f89a75d3758add0041ca9e5ded3a780c23ef4e3e99bcc398b41177dff5d0f",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Connector_JST.3dshapes/JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal.step"
+    },
+    "library:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical": {
+      "bounds_mm": [
+        -2.45,
+        -3.4,
+        -3.4,
+        9.95,
+        2.35,
+        7.0
+      ],
+      "faces": 141,
+      "file": "Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "kind": "library",
+      "sha256": "7eb17ded8ec4a3216753a234254e22a2d8e07826f0816045bfb803a19cac75ea",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step"
+    },
+    "library:LED_0805_2012Metric": {
+      "bounds_mm": [
+        -1.0,
+        -0.625,
+        -0.0,
+        1.0,
+        0.625,
+        1.1
+      ],
+      "faces": 50,
+      "file": "LED_SMD.3dshapes/LED_0805_2012Metric.step",
+      "kind": "library",
+      "sha256": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / LED_SMD.3dshapes/LED_0805_2012Metric.step"
+    },
+    "library:L_Coilcraft_XAL7070-XXX": {
+      "bounds_mm": [
+        -3.85,
+        -4.0,
+        0.0,
+        3.85,
+        4.0,
+        7.0
+      ],
+      "faces": 20,
+      "file": "Inductor_SMD.3dshapes/L_Coilcraft_XAL7070-XXX.step",
+      "kind": "library",
+      "sha256": "5e7dc37afe061c360cdf2609f506edb1b16befaa5bfbcd9b75b26649c42d1df4",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Inductor_SMD.3dshapes/L_Coilcraft_XAL7070-XXX.step"
+    },
+    "library:L_Vishay_IHLP-2020": {
+      "bounds_mm": [
+        -2.745,
+        -2.59,
+        0.0,
+        2.745,
+        2.59,
+        3.0
+      ],
+      "faces": 28,
+      "file": "Inductor_SMD.3dshapes/L_Vishay_IHLP-2020.step",
+      "kind": "library",
+      "sha256": "b264b23efd4841783ff1203e2279140ec56057368848fe974a0026ba1f60966e",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Inductor_SMD.3dshapes/L_Vishay_IHLP-2020.step"
+    },
+    "library:R_0201_0603Metric": {
+      "bounds_mm": [
+        -0.3,
+        -0.15,
+        -0.0,
+        0.3,
+        0.15,
+        0.23
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_0201_0603Metric.step",
+      "kind": "library",
+      "sha256": "33893da67f0e1d523ba6096fc78c9fb67e7770efb072fcf51f480f9365706a1d",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+    },
+    "library:R_0402_1005Metric": {
+      "bounds_mm": [
+        -0.5,
+        -0.25,
+        -0.0,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+      "kind": "library",
+      "sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_0402_1005Metric.step"
+    },
+    "library:R_0603_1608Metric": {
+      "bounds_mm": [
+        -0.8,
+        -0.4,
+        -0.0,
+        0.8,
+        0.4,
+        0.45
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "kind": "library",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    },
+    "library:R_1206_3216Metric": {
+      "bounds_mm": [
+        -1.6,
+        -0.8,
+        0.0,
+        1.6,
+        0.8,
+        0.55
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "kind": "library",
+      "sha256": "f5d1ea5c47935091292bd1c6c698e0df88d3d4bbf92bf66b4c97e49df5be9ebc",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_1206_3216Metric.step"
+    },
+    "library:R_2010_5025Metric": {
+      "bounds_mm": [
+        -2.5,
+        -1.25,
+        0.0,
+        2.5,
+        1.25,
+        0.6
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_2010_5025Metric.step",
+      "kind": "library",
+      "sha256": "6f990878f55f2458c0263e55075c72360fd33db78dbf5aa5c5ba731c9bca560b",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_2010_5025Metric.step"
+    },
+    "library:R_2512_6332Metric": {
+      "bounds_mm": [
+        -3.15,
+        -1.6,
+        0.0,
+        3.15,
+        1.6,
+        0.6
+      ],
+      "faces": 26,
+      "file": "Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "kind": "library",
+      "sha256": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Resistor_SMD.3dshapes/R_2512_6332Metric.step"
+    },
+    "library:SOT-223": {
+      "bounds_mm": [
+        -3.5,
+        -3.25,
+        -0.0,
+        3.5,
+        3.25,
+        1.7
+      ],
+      "faces": 75,
+      "file": "Package_TO_SOT_SMD.3dshapes/SOT-223.step",
+      "kind": "library",
+      "sha256": "77ad6dbacc493cb619c728f26d2ddcf461eb0feb6b977b47d01d51e67016f654",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/SOT-223.step"
+    },
+    "library:SOT-23": {
+      "bounds_mm": [
+        -1.25,
+        -1.5,
+        0.0,
+        1.25,
+        1.5,
+        1.2
+      ],
+      "faces": 69,
+      "file": "Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "kind": "library",
+      "sha256": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+    },
+    "library:SOT-23-5": {
+      "bounds_mm": [
+        -1.4,
+        -1.45,
+        0.0,
+        1.4,
+        1.45,
+        1.55
+      ],
+      "faces": 102,
+      "file": "Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "kind": "library",
+      "sha256": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+    },
+    "library:SOT-23-6": {
+      "bounds_mm": [
+        -1.4,
+        -1.45,
+        0.0,
+        1.4,
+        1.45,
+        1.55
+      ],
+      "faces": 117,
+      "file": "Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "kind": "library",
+      "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+    },
+    "library:SW_TH_Tactile_Omron_B3F-100x": {
+      "bounds_mm": [
+        -0.587,
+        -5.25,
+        -3.5,
+        7.087,
+        0.75,
+        4.3
+      ],
+      "faces": 149,
+      "file": "Button_Switch_THT.3dshapes/SW_TH_Tactile_Omron_B3F-100x.step",
+      "kind": "library",
+      "sha256": "af86e67d5eb9f32dd54dbebfbba107aa3ca7fce4201554c4f4f51ff06827f84f",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Button_Switch_THT.3dshapes/SW_TH_Tactile_Omron_B3F-100x.step"
+    },
+    "library:TO-220-3_Vertical": {
+      "bounds_mm": [
+        -2.585,
+        -1.295,
+        -9.75,
+        7.665,
+        3.16,
+        18.775
+      ],
+      "faces": 48,
+      "file": "Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step",
+      "kind": "library",
+      "sha256": "7cb065d935df5771f0ba6e48ddd180863a121af76483dad7f18e667a7b68204a",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+    },
+    "library:TO-252-2": {
+      "bounds_mm": [
+        -5.79,
+        -3.25,
+        -0.0,
+        4.11,
+        3.25,
+        2.32
+      ],
+      "faces": 83,
+      "file": "Package_TO_SOT_SMD.3dshapes/TO-252-2.step",
+      "kind": "library",
+      "sha256": "3eb4c99603a4fe837c2fe9308bc174769ded87a785a0df48d2dc441432ee8b4c",
+      "solids": 5,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/TO-252-2.step"
+    },
+    "library:TSOT-23-5": {
+      "bounds_mm": [
+        -1.4,
+        -1.45,
+        0.0,
+        1.4,
+        1.45,
+        0.95
+      ],
+      "faces": 102,
+      "file": "Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step",
+      "kind": "library",
+      "sha256": "5120f0cee43ef7743cc08408d2c12f234fcac7355386e330a3a16f336e23da8d",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/TSOT-23-5.step"
+    },
+    "library:TSOT-23-6": {
+      "bounds_mm": [
+        -1.4,
+        -1.45,
+        0.0,
+        1.4,
+        1.45,
+        0.95
+      ],
+      "faces": 117,
+      "file": "Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step",
+      "kind": "library",
+      "sha256": "1007b8f67a3e81e2c5182bfd1fd27afe4d8d3710e0bfa1a14b8a91db8b595eb5",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step"
+    },
+    "library:TSSOP-14_4.4x5mm_P0.65mm": {
+      "bounds_mm": [
+        -3.2,
+        -2.5,
+        -0.0,
+        3.2,
+        2.5,
+        1.0
+      ],
+      "faces": 237,
+      "file": "Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step",
+      "kind": "library",
+      "sha256": "3ee5786aae56190997aa793ba3cfc003fd616782770e29719b4562f012982245",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step"
+    },
+    "library:TSSOP-24_4.4x7.8mm_P0.65mm": {
+      "bounds_mm": [
+        -3.2,
+        -3.9,
+        0.0,
+        3.2,
+        3.9,
+        0.97
+      ],
+      "faces": 387,
+      "file": "Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step",
+      "kind": "library",
+      "sha256": "706322f42d9793ebf28d5b80100a68bfa8769998a00b78acadf7af937fc1454f",
+      "solids": 1,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step"
+    },
+    "library:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm": {
+      "bounds_mm": [
+        -1.75,
+        -2.75,
+        0.0,
+        1.75,
+        2.75,
+        0.92
+      ],
+      "faces": 262,
+      "file": "Package_DFN_QFN.3dshapes/Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm.step",
+      "kind": "library",
+      "sha256": "0ec267e666eae1fdb199d704ee3f551d1158df162777bed43f7d13a5405138a7",
+      "solids": 27,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Package_DFN_QFN.3dshapes/Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm.step"
+    },
+    "library:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal": {
+      "bounds_mm": [
+        -4.47,
+        -3.675,
+        -0.95,
+        4.47,
+        4.105,
+        3.31
+      ],
+      "faces": 646,
+      "file": "Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step",
+      "kind": "library",
+      "sha256": "6338ce740fa231c2d3dcc6384e0576994a47240a312a21413cb85d76990a69a0",
+      "solids": 36,
+      "source": "KiCad kicad-packages3d Debian 9.0.7-1 / Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+    },
+    "official-CM5R5": {
+      "file": "CM5R5-3dsteps.step",
+      "kind": "manufacturer",
+      "sha256": "6adc64e5f69b2799b65d56c94b3543bad136fa4191cadaba0aa0e49fa345598f",
+      "source": "RPi RP-007222-DD issue 2; https://pip-assets.raspberrypi.com/categories/1096-design-files/documents/RP-007222-DD-2-rpi-cm5%203D_STEP.zip"
+    }
+  },
+  "baseline": "2272dff minus only F201 holder; harness fuse and holder mandatory system items",
+  "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+  "placements": {
+    "C101": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C102": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C103": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C104": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C105": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C106": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C107": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C108": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C109": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C110": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C111": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C112": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C113": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C114": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C115": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C116": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C117": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C201": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C202": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C203": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C204": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C205": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C206": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C207": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C30": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4626a7c12cf30325666f6d698990620307f1c94e6f636b6071e21665e1d80323",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C301": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C302": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C303": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C40": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C41": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C500": {
+      "asset": "library:C_2220_5750Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Matched TDK termination code M250 thickness (not default 2.9). Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "7cb0e27b2f7dc0fa699f4046f3e222280d64774867b93c15152adbc45b26a0c2",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        0.86206897
+      ]
+    },
+    "C501": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C51": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4626a7c12cf30325666f6d698990620307f1c94e6f636b6071e21665e1d80323",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C510": {
+      "asset": "library:CP_Elec_8x10.5",
+      "height_mm": 10.5,
+      "landmarks": [],
+      "notes": "Correct 10.5-mm hybrid can, not 10.0. Polarized can: anode pad 1, sleeve termination and insulating base. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "db6c4305e4bd047a004753e9365f23aaa15598f35fe1f0fc0aa2d7c07439bcac",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C511": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C512": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C513": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C514": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C515": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C516": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C517": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C518": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C519": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C52": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4626a7c12cf30325666f6d698990620307f1c94e6f636b6071e21665e1d80323",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C520": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C521": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C522": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C523": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C524": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C525": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C526": {
+      "asset": "library:CP_Elec_6.3x7.7",
+      "height_mm": 7.7,
+      "landmarks": [],
+      "notes": "Polarized can: anode pad 1, sleeve termination and insulating base. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "912577902ac9e7012c78bbafbdba47baf1cd5068eb208ef771f96834165f499e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C527": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C528": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C529": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C53": {
+      "asset": "draw:Panasonic-10TPB220ML",
+      "height_mm": 2.808,
+      "landmarks": [
+        [
+          "1",
+          -2.97,
+          0,
+          0.16
+        ],
+        [
+          "2",
+          2.97,
+          0,
+          0.16
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. 7.30x4.30x2.80 POSCAP per maker table; anode band above native pad 1. Catalog CASE-E H4.1 rejected.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "82492bb3a828a957a0cba657654da7e2f18347efc12ded78793584feb7ffd710",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C530": {
+      "asset": "draw:Panasonic-10TPB220ML",
+      "height_mm": 2.808,
+      "landmarks": [
+        [
+          "1",
+          -2.97,
+          0,
+          0.16
+        ],
+        [
+          "2",
+          2.97,
+          0,
+          0.16
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. 7.30x4.30x2.80 POSCAP per maker table; anode band above native pad 1. Catalog CASE-E H4.1 rejected.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "82492bb3a828a957a0cba657654da7e2f18347efc12ded78793584feb7ffd710",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C531": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C532": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C533": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C601": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C602": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C603": {
+      "asset": "library:C_1210_3225Metric",
+      "height_mm": 2.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "048c8df63537ad55cc4932854a3519aad0f762a0d9bab8488a921efc82b42e6a",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C630": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C631": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "b35ec9d34ef2e83c67a7588eb40fa2c3778b1f7d2a457d284d2962e60f507158",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C77": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C78": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C800": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C801": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C802": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C803": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C81": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C82": {
+      "asset": "library:C_0402_1005Metric",
+      "height_mm": 0.5,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "04cd52c64851163a159b7f9887d042fc6c755382cb40cdde05c90d10feb4b2cd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C900": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C901": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C902": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C903": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C904": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C905": {
+      "asset": "library:C_2220_5750Metric",
+      "height_mm": 2.3,
+      "landmarks": [],
+      "notes": "Matched TDK termination code M230 thickness (not default 2.9). Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "7cb0e27b2f7dc0fa699f4046f3e222280d64774867b93c15152adbc45b26a0c2",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        0.79310345
+      ]
+    },
+    "C906": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C907": {
+      "asset": "library:C_0603_1608Metric",
+      "height_mm": 0.8,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f2fb103a24bab9559797243bc4d6dd83fe429d6481b4197a10a85eb71ae5f7f1",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C908": {
+      "asset": "library:C_1206_3216Metric",
+      "height_mm": 1.6,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C909": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C910": {
+      "asset": "library:C_0805_2012Metric",
+      "height_mm": 1.25,
+      "landmarks": [],
+      "notes": "Unpolarized ceramic/two wrap terminals. Murata/Taiyo/TDK nominal case dimensions; ceramic hue varies with dielectric/lot. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "940ebe983d880f41c3b5ab0198e898092b7a59baef6c95dc0f90c43d31f0c88c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "C911": {
+      "asset": "draw:Panasonic-EEU-FR1E102",
+      "height_mm": 20.018,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.01
+        ],
+        [
+          "2",
+          5,
+          0,
+          0.01
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. 10x20 FR can, 5 mm positive-to-negative pitch, negative sleeve dashes, scored vent; trimmed leads illustrative.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "04ba222cf23a36d9416998744249909b074c5eb33562fe75206573adfc0a6dd8",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "CN1": {
+      "asset": "draw:10164227-1004A1RLF",
+      "height_mm": 3.926,
+      "landmarks": [
+        [
+          "1",
+          9.8,
+          -1.49,
+          0.06
+        ],
+        [
+          "50",
+          -9.8,
+          -1.49,
+          0.06
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. Amphenol 10164227 rev C sheet 4; 2x50 0.40 pitch, black GF-LCP + gold spring contacts; 3.90 unmated / 4.00 installed stack",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "360f948691a1488bd51db8e4d2d806c3c08ec1e76578c19f81676a93cc484df6",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "CN2": {
+      "asset": "draw:10164227-1004A1RLF",
+      "height_mm": 3.926,
+      "landmarks": [
+        [
+          "1",
+          9.8,
+          -1.49,
+          0.06
+        ],
+        [
+          "50",
+          -9.8,
+          -1.49,
+          0.06
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. Amphenol 10164227 rev C sheet 4; 2x50 0.40 pitch, black GF-LCP + gold spring contacts; 3.90 unmated / 4.00 installed stack",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "360f948691a1488bd51db8e4d2d806c3c08ec1e76578c19f81676a93cc484df6",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D101": {
+      "asset": "library:D_SMA",
+      "height_mm": 2.22,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "706c52cd50e7b45778b2c97423150e45c68b3f794f3a3c37800cd3986e74ea58",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D102": {
+      "asset": "library:LED_0805_2012Metric",
+      "height_mm": 1.1,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "58764f8a510884d64b99a8676ae0d1a87ad2976c92cea21a6b9097079f72a4cb",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D301": {
+      "asset": "catalog:C962580",
+      "height_mm": 2.25,
+      "landmarks": [],
+      "notes": "Bidirectional SMAJ15CA: no electrically implied cathode orientation. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        1.2
+      ],
+      "pad_sha256": "706c52cd50e7b45778b2c97423150e45c68b3f794f3a3c37800cd3986e74ea58",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D530": {
+      "asset": "library:SOT-23-6",
+      "height_mm": 1.55,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "36f648fb460cf01cd1f8c1696e63d61d8164ee5949320bdef4305476a72407d0",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D800": {
+      "asset": "library:D_SOD-323",
+      "height_mm": 1.11,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "0d03bce196905ef9569148ce936558d4f81591bf8d8912c771c06c14c54f94e7",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D801": {
+      "asset": "library:D_SOD-523",
+      "height_mm": 0.63,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f178e5ee3bd2b44012d7f2a0180e95538a0bb84162852821d7ec63076b86c0dc",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D900": {
+      "asset": "library:D_SOD-123",
+      "height_mm": 1.26,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "09801159e2a005889ffd65ff7c3ede1ac88bfb6994cd68a7d529df9dd4f4fbc6",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D901": {
+      "asset": "library:D_SMA",
+      "height_mm": 2.22,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "706c52cd50e7b45778b2c97423150e45c68b3f794f3a3c37800cd3986e74ea58",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "D902": {
+      "asset": "library:D_SMC",
+      "height_mm": 2.31,
+      "landmarks": [],
+      "notes": "Two-terminal molded diode, cathode band at pad 1. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "783c5af7bf1488ba19914af029593fadcff087bd40339267c630ecc96a2ee8ed",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "F500": {
+      "asset": "catalog:C44479",
+      "height_mm": 2.7,
+      "landmarks": [
+        [
+          "1",
+          -2.46,
+          0,
+          0.03
+        ],
+        [
+          "2",
+          2.46,
+          0,
+          0.03
+        ]
+      ],
+      "notes": "Nonpolar 2410 fuse; catalog family 6.1x2.7x2.7. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        1.35
+      ],
+      "pad_sha256": "09365f239e273e55dd8e12270964e2da97e84651875c241d7811b5731ed87312",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "HDMI1": {
+      "asset": "catalog:C720619",
+      "height_mm": 2.98,
+      "landmarks": [
+        [
+          "1",
+          1.8,
+          7.32,
+          0.12
+        ],
+        [
+          "2",
+          1.6,
+          6.13,
+          0.12
+        ],
+        [
+          "19",
+          -1.8,
+          7.32,
+          0.12
+        ]
+      ],
+      "notes": "Micro-D 19-way spring shell; CAD seating re-zeroed, alternating 0.20mm staggered tips. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        -4.9,
+        2.98
+      ],
+      "pad_sha256": "cb0685b510abea7985ec2bd90afcdfa2aa071911118ff6f78ab8933633d5487d",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J101": {
+      "asset": "catalog:C19270551",
+      "height_mm": 2.02,
+      "landmarks": [
+        [
+          "1",
+          3.75,
+          2.46,
+          0.16
+        ],
+        [
+          "16",
+          -3.75,
+          2.46,
+          0.16
+        ]
+      ],
+      "notes": "16 contacts on .50 pitch, actuator CLOSED, not latched cable; solder toe witness tolerates pad elongation. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        -1.05,
+        0.02
+      ],
+      "pad_sha256": "d8e8af9327c38b22c51a7d98e2c7743067d88892e69610611a4bf217d1717867",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J102": {
+      "asset": "library:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
+      "height_mm": 2.96,
+      "landmarks": [],
+      "notes": "Matching series + row count, side/vertical mouth, pitch and key. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "5ee31ff12fcde756c8d55784f028c163db5c7c0ddb416f6b84e8054c53b212f3",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J103": {
+      "asset": "library:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+      "height_mm": 4.245,
+      "landmarks": [],
+      "notes": "Matching series + row count, side/vertical mouth, pitch and key. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "00e51d9d29c76324e54d4a30224393d5af3e4e5cbcdffa72fb99c76b7cff26c8",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J104": {
+      "asset": "catalog:C2982547",
+      "height_mm": 1.5,
+      "landmarks": [
+        [
+          "10",
+          -5.18,
+          -1.66,
+          0.06
+        ],
+        [
+          "11",
+          -5.18,
+          2.79,
+          0.06
+        ]
+      ],
+      "notes": "C2982547 is H15 but underlying native STEP title is TF-123-ARP9H17: family CAD, not exact manufacturer geometry. Drawing-corrected Z to actual H15 nominal 1.50; XY of all contacts/stakes unchanged. 714 faces in 10 closed + 1 open shell, not a watertight mechanical model. Open card slot, gold fingers, 4 solder tabs.",
+      "offset": [
+        0.0859,
+        0.3064,
+        0.11675247
+      ],
+      "pad_sha256": "1346e865e7b3ddcabfbf518062b36c5a1013aa2116df01db6be8958ec4d64a41",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        0.87495398
+      ]
+    },
+    "J105": {
+      "asset": "catalog:C3008688",
+      "height_mm": 2.85,
+      "landmarks": [
+        [
+          "1",
+          -3.6,
+          0.97,
+          0.1
+        ],
+        [
+          "10",
+          3.6,
+          0.97,
+          0.1
+        ]
+      ],
+      "notes": "10-way vertical, supplied catalog uncapped; drawing 2.75 body, 3.15 with handling cap; 1.75 is housing DEPTH. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        -0.025,
+        -0.299,
+        0.1
+      ],
+      "pad_sha256": "19349bf82276d8d4bf5074737d1c0ab3a06dddef122436d6a70de0b4f909d760",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J201": {
+      "asset": "catalog:C98732",
+      "height_mm": 8.1001,
+      "landmarks": [
+        [
+          "1",
+          7.1,
+          -3.6,
+          0.02
+        ],
+        [
+          "2",
+          7.1,
+          3.6,
+          0.02
+        ],
+        [
+          "",
+          1.1,
+          -6.75,
+          0.02
+        ],
+        [
+          "",
+          1.1,
+          6.75,
+          0.02
+        ]
+      ],
+      "notes": "XT60PW-M horizontal; yellow keyed mouth, twin power terminals and side stakes. Nominal purchased suffix not released. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        3.6,
+        7.1,
+        0
+      ],
+      "pad_sha256": "cb8126c55ea6a3005c5cd10883915d7f7549123113c197ca232306c9455da0ad",
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J202": {
+      "asset": "library:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+      "height_mm": 7.0,
+      "landmarks": [],
+      "notes": "Matching series + row count, side/vertical mouth, pitch and key. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "faab2fd2dcccd83538a2bb43c0359aa4cdd90a03ac04e755d06d0a8ff2051dfd",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J203": {
+      "asset": "library:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+      "height_mm": 6.0,
+      "landmarks": [],
+      "notes": "Matching series + row count, side/vertical mouth, pitch and key. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "c0c83418051f0a51bcc5d828f8c013669361add399966c3cadce40bef56b6c23",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J401": {
+      "asset": "catalog:C160315",
+      "height_mm": 10.9,
+      "landmarks": [
+        [
+          "1",
+          0,
+          4.05,
+          0.01
+        ],
+        [
+          "2",
+          3.96,
+          4.05,
+          0.01
+        ]
+      ],
+      "notes": "VH family catalog STEP (not authenticated maker geometry). JST VH sheet p3 top entry: 3.96 pitch, main pin 7.7 + wafer 3.2 to seating face = 10.9 high; 14.6 overall = 3.7 tail. Corrected Z only; original key and true XY pin pitch unchanged. Local RGB correction from gold to tin finish per (LF)(SN). Wafer contour/tolerances nominal, not clearance CAD. https://datasheet.lcsc.com/datasheet/pdf/f2527f0a1a0b17e099f1e5ddd7cdf9f3.pdf",
+      "offset": [
+        0,
+        -4.05,
+        3.12392627
+      ],
+      "pad_sha256": "f42d54377d6a679f7ec62199a4dccab500862e6fb77a9723a24a0f9fdb86ba96",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1.05797101
+      ]
+    },
+    "J530": {
+      "asset": "library:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "height_mm": 3.31,
+      "landmarks": [],
+      "notes": "Matching series + row count, side/vertical mouth, pitch and key. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f5c1cbfab52f25371a7c0aad12098092f2e513a21d6822421d98d0c6b2aa99d0",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J610": {
+      "asset": "catalog:C2835315",
+      "height_mm": 3.161,
+      "landmarks": [
+        [
+          "13",
+          -4.32,
+          3.125,
+          0.01
+        ],
+        [
+          "14",
+          4.32,
+          3.125,
+          0.01
+        ],
+        [
+          "15",
+          -4.32,
+          -1.075,
+          0.01
+        ]
+      ],
+      "notes": "16P TYPEC-304J CAD installed on actual 12 distinct signal tails plus 4 shell tabs; rear/front tab row 4.20 apart. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        -1.4065,
+        1.58
+      ],
+      "pad_sha256": "7d54405f0395bc2e1f6d306cd4cfe839bd274f5e2e6f050232dfb32ef2b053e4",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J611": {
+      "asset": "catalog:C7469868",
+      "height_mm": 3.2701,
+      "landmarks": [
+        [
+          "1",
+          -4.32,
+          7.107,
+          0.01
+        ],
+        [
+          "2",
+          -4.32,
+          3.107,
+          0.01
+        ],
+        [
+          "3",
+          4.32,
+          3.107,
+          0.01
+        ]
+      ],
+      "notes": "USB4081-03-A hybrid: front/back stakes, two contact rows. Not the superseded mid-mount C24. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        -5.362,
+        0
+      ],
+      "pad_sha256": "6a8bdecfadbab42de3543b147699f8e4de7712970be9b897fd21884e2b45db1e",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "J800": {
+      "asset": "catalog:C45581067",
+      "height_mm": 5.9,
+      "landmarks": [
+        [
+          "1",
+          2.5,
+          0,
+          0.01
+        ],
+        [
+          "2",
+          0,
+          0,
+          0.01
+        ],
+        [
+          "3",
+          -2.5,
+          0,
+          0.01
+        ]
+      ],
+      "notes": "5267-03A, keyed wall; 180 degree CAD registration; three 2.50-mm pitched tails. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        2.5,
+        0,
+        0
+      ],
+      "pad_sha256": "372d86f3e45fb396c327f5cec6c03ff2b54c6a6a1811dec7e6488a5105d4b41a",
+      "rotate": [
+        0,
+        0,
+        180
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "K301": {
+      "asset": "catalog:C58243",
+      "height_mm": 15.7,
+      "landmarks": [
+        [
+          "A1",
+          -12.2,
+          -3.65,
+          0.01
+        ],
+        [
+          "A2",
+          -12.2,
+          3.85,
+          0.01
+        ],
+        [
+          "12",
+          2.8,
+          -3.65,
+          0.01
+        ],
+        [
+          "11",
+          7.8,
+          -3.65,
+          0.01
+        ],
+        [
+          "14",
+          12.8,
+          3.85,
+          0.01
+        ]
+      ],
+      "notes": "8 native terminal blades, 0/15/20/25 row stations registered to actual STEP, not less accurate catalog LAND pitch. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        3.65,
+        -12.2,
+        0
+      ],
+      "pad_sha256": "6489d80252f1076cd5f7af2c3d8b07c46d35172a9fd7e03ecd0563b6c9fa9c70",
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "L101": {
+      "asset": "library:L_Vishay_IHLP-2020",
+      "height_mm": 3.0,
+      "landmarks": [],
+      "notes": "Matching shielded inductor series, two nonpolar terminations. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "e8b9b43d6b60ec2c13f648e7c231c5c2e32bb0a29a16960cb7227aa75bd73b30",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "L510": {
+      "asset": "library:L_Coilcraft_XAL7070-XXX",
+      "height_mm": 7.0,
+      "landmarks": [],
+      "notes": "Matching shielded inductor series, two nonpolar terminations. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f86e65f7907947516f28797faebf1249383750d800572573d63a96957efd5aab",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "LED1": {
+      "asset": "catalog:C19171390",
+      "height_mm": 0.601,
+      "landmarks": [],
+      "notes": "Unpowered LED; catalog package clear lens, not an emitted red light. YLED0603R LCSC symbol 1=+ (anode to +3V3), 2=- (cathode), unlike KiCad D102. Native/catalog footprint registration; lens is not a polarity certification. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0.001
+      ],
+      "pad_sha256": "cbf113c87861cb7283bc0f6e54ca69e96a7f3a42b6b484625c373fee533aa082",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "MODULE1": {
+      "asset": "official-CM5R5",
+      "height_mm": 7.511,
+      "landmarks": [
+        [
+          "",
+          3.5,
+          3.5,
+          0.015
+        ],
+        [
+          "",
+          51.5,
+          3.5,
+          0.015
+        ],
+        [
+          "",
+          3.5,
+          36.5,
+          0.015
+        ],
+        [
+          "",
+          51.5,
+          36.5,
+          0.015
+        ]
+      ],
+      "notes": "Actual 1076-solid CM5R5 eMMC, 55x40, no cooler, fasteners, or choice of RAM SKU implied; green solder-mask material substituted ONLY on the dielectric for display; official geometry unchanged.",
+      "offset": [
+        36.5,
+        -3.5,
+        4
+      ],
+      "pad_sha256": "d433ed78e76029a626546962529747d9a74bdac0f06ce52ec8e99ca9ef35777d",
+      "rotate": [
+        0,
+        0,
+        -90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q101": {
+      "asset": "library:TO-220-3_Vertical",
+      "height_mm": 18.775,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.02
+        ],
+        [
+          "2",
+          2.54,
+          0,
+          0.02
+        ],
+        [
+          "3",
+          5.08,
+          0,
+          0.02
+        ]
+      ],
+      "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98aceb94030886be917ee1ab48c4e96891ca9db978f281ea7e9ee24f95a07472",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q102": {
+      "asset": "library:TO-220-3_Vertical",
+      "height_mm": 18.775,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.02
+        ],
+        [
+          "2",
+          2.54,
+          0,
+          0.02
+        ],
+        [
+          "3",
+          5.08,
+          0,
+          0.02
+        ]
+      ],
+      "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98aceb94030886be917ee1ab48c4e96891ca9db978f281ea7e9ee24f95a07472",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q201": {
+      "asset": "library:TO-220-3_Vertical",
+      "height_mm": 18.775,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.02
+        ],
+        [
+          "2",
+          2.54,
+          0,
+          0.02
+        ],
+        [
+          "3",
+          5.08,
+          0,
+          0.02
+        ]
+      ],
+      "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98aceb94030886be917ee1ab48c4e96891ca9db978f281ea7e9ee24f95a07472",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q202": {
+      "asset": "library:TO-220-3_Vertical",
+      "height_mm": 18.775,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.02
+        ],
+        [
+          "2",
+          2.54,
+          0,
+          0.02
+        ],
+        [
+          "3",
+          5.08,
+          0,
+          0.02
+        ]
+      ],
+      "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98aceb94030886be917ee1ab48c4e96891ca9db978f281ea7e9ee24f95a07472",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q301": {
+      "asset": "library:TO-220-3_Vertical",
+      "height_mm": 18.775,
+      "landmarks": [
+        [
+          "1",
+          0,
+          0,
+          0.02
+        ],
+        [
+          "2",
+          2.54,
+          0,
+          0.02
+        ],
+        [
+          "3",
+          5.08,
+          0,
+          0.02
+        ]
+      ],
+      "notes": "Nominal KCS TO-220AB: three leads 2.54 pitch, pin 1 at anchor, gate/drain/source; tab hole retained. Free leads illustrated trimmed at 2.50 mm below seating face, not as-delivered 9.75 mm; solder/actual trim unspecified.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98aceb94030886be917ee1ab48c4e96891ca9db978f281ea7e9ee24f95a07472",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q601": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q602": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q900": {
+      "asset": "library:TO-252-2",
+      "height_mm": 2.32,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f751adb8bdbb8ec0b1960ddcf55d419a9eeadaf0e9bbce70485b220553dc02f2",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q901": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q902": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q903": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "Q904": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R101": {
+      "asset": "library:R_2010_5025Metric",
+      "height_mm": 0.6,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "8c44e3dfdda5280e07a68292aad74b0936714284a68853d8bdc604e98d1d426d",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R102": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R103": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R104": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R105": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R106": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R107": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R108": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R109": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R110": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R111": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R112": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R113": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R114": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R115": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R116": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R117": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R118": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R119": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R12": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "df5747fa1738c3fcbf5cb36a61a9c5d1b9107fbdc86175d051fbbb203a464e93",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R120": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R201": {
+      "asset": "library:R_2512_6332Metric",
+      "height_mm": 0.6,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "59126f3abd96709a142f006ddbf558eac539b9c23561f17475342ccb7ad3470c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R202": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R203": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R204": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R205": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R206": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R207": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R208": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R209": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R210": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R211": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R212": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R213": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R214": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R215": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R216": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R29": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4ecf939a469b2d20dead71608dba5bf1d1f009e02c7c9fd5339e066456444d4e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R301": {
+      "asset": "library:R_2010_5025Metric",
+      "height_mm": 0.6,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "8c44e3dfdda5280e07a68292aad74b0936714284a68853d8bdc604e98d1d426d",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R34": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4ecf939a469b2d20dead71608dba5bf1d1f009e02c7c9fd5339e066456444d4e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R46": {
+      "asset": "library:R_0201_0603Metric",
+      "height_mm": 0.23,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "edae466a23c12eb5cbeafc69191b39a1c1f276552baf56acf8ff298c328465bc",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R47": {
+      "asset": "library:R_0201_0603Metric",
+      "height_mm": 0.23,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "edae466a23c12eb5cbeafc69191b39a1c1f276552baf56acf8ff298c328465bc",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R48": {
+      "asset": "library:R_0201_0603Metric",
+      "height_mm": 0.23,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "edae466a23c12eb5cbeafc69191b39a1c1f276552baf56acf8ff298c328465bc",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R500": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R51": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "4ecf939a469b2d20dead71608dba5bf1d1f009e02c7c9fd5339e066456444d4e",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R510": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R511": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R512": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R513": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R514": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R515": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R516": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R517": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R518": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R519": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R53": {
+      "asset": "library:R_0201_0603Metric",
+      "height_mm": 0.23,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "edae466a23c12eb5cbeafc69191b39a1c1f276552baf56acf8ff298c328465bc",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R530": {
+      "asset": "library:R_1206_3216Metric",
+      "height_mm": 0.55,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "ee16826e489e4df45cf8dd84adc6b670e0f033b23f4982fb6447da30a5a6cbfa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R531": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R552": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R6": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "df5747fa1738c3fcbf5cb36a61a9c5d1b9107fbdc86175d051fbbb203a464e93",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R601": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R602": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R603": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R604": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R605": {
+      "asset": "library:R_0402_1005Metric",
+      "height_mm": 0.35,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "71fff026aa1a58edd0fe3c4cc0173bce8f17f032c4de36bbfb1d28125427a32b",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R7": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "df5747fa1738c3fcbf5cb36a61a9c5d1b9107fbdc86175d051fbbb203a464e93",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R800": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R801": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R802": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R803": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R804": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R900": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R901": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R902": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R903": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R904": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R905": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R906": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R907": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R908": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R909": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R910": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R911": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R912": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R913": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R914": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R915": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R916": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R917": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R918": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R919": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R920": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R921": {
+      "asset": "library:R_2512_6332Metric",
+      "height_mm": 0.6,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "59126f3abd96709a142f006ddbf558eac539b9c23561f17475342ccb7ad3470c",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "R922": {
+      "asset": "library:R_0603_1608Metric",
+      "height_mm": 0.45,
+      "landmarks": [],
+      "notes": "Unpolarized two wrap terminals; nominal chip/package finish, no claimed value printing. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "48405cfc48a0e7d811c4f7e5fee54d87205ac2a960005d52479113b50e704562",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "SW2": {
+      "asset": "draw:TS-1928-B",
+      "height_mm": 0.6,
+      "landmarks": [
+        [
+          "1",
+          -1.36,
+          0.6,
+          0.06
+        ],
+        [
+          "4",
+          1.36,
+          -0.6,
+          0.06
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. XKB drawing A1: black PPA/PI, white cover, four Ag plated tabs and 0.6 mm actuator.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "f20dded5c15c8fe68aa039628f9210a68a9bea1cd647b155762271cf06d222f1",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "SW3": {
+      "asset": "catalog:C39832523",
+      "height_mm": 3.3,
+      "landmarks": [
+        [
+          "1",
+          1.27,
+          2.08,
+          0.12
+        ],
+        [
+          "3",
+          -1.27,
+          2.08,
+          0.12
+        ]
+      ],
+      "notes": "Side actuator, three signal leads plus two short mounting stakes. Catalog lists TS35CA-250GF-031, STEP header says 100GF-031: use only as matching TS35CA external housing/pins. Actuation force/internal spring not modeled. Not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        -1.185,
+        1.675
+      ],
+      "pad_sha256": "053dd0fcbcc49dbbcafe2b040151f179b4764dbeb70ab803d0bc28bff9f8a0d1",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "SW900": {
+      "asset": "library:SW_TH_Tactile_Omron_B3F-100x",
+      "height_mm": 4.3,
+      "landmarks": [],
+      "notes": "Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "07af7e16b84fc178d3a3a25e271dbc89ec17ed9b49b93cbda59fedf7d4ca30fa",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U101": {
+      "asset": "library:Texas_RGY_R-PVQFN-N24_EP2.05x3.1mm",
+      "height_mm": 0.92,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "a3e40e75991635368187cfbefbd868e8b70e38111948ef448d565ca7b9a295c2",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U11": {
+      "asset": "library:TSOT-23-5",
+      "height_mm": 0.95,
+      "landmarks": [
+        [
+          "1",
+          -1.3,
+          0.95,
+          0.1
+        ],
+        [
+          "3",
+          -1.3,
+          -0.95,
+          0.1
+        ]
+      ],
+      "notes": "Thin 2.90x1.60 body, .95 pitch, .95 profile, canonical pin 1 upper-left rotated to bottom-right. Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "a3c2b1dd42ce8879bb6f439343ddf1da8cdffae68299c8201a5559c3ea58b964",
+      "rotate": [
+        0,
+        0,
+        180
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U12": {
+      "asset": "library:TSOT-23-6",
+      "height_mm": 0.95,
+      "landmarks": [
+        [
+          "1",
+          -1.3,
+          0.95,
+          0.1
+        ],
+        [
+          "3",
+          -1.3,
+          -0.95,
+          0.1
+        ]
+      ],
+      "notes": "Thin 2.90x1.60 body, .95 pitch, .95 profile, canonical pin 1 upper-left rotated to bottom-right. Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "fe67324eb8019aa86cca17c0c8fb420ede4f521ceb856ac5b35f01753b8fd190",
+      "rotate": [
+        0,
+        0,
+        180
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U14": {
+      "asset": "catalog:C19273151",
+      "height_mm": 0.601,
+      "landmarks": [],
+      "notes": "Unpowered LED; catalog package clear lens, not an emitted green light. YLED0603G LCSC symbol 1=+ (anode to +3V3), 2=- (cathode), unlike KiCad D102. Native/catalog footprint registration; lens is not a polarity certification. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0.001
+      ],
+      "pad_sha256": "cbf113c87861cb7283bc0f6e54ca69e96a7f3a42b6b484625c373fee533aa082",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U16": {
+      "asset": "catalog:C67531",
+      "height_mm": 1.0,
+      "landmarks": [
+        [
+          "1",
+          -0.65,
+          -1.05,
+          0.04
+        ],
+        [
+          "3",
+          0.65,
+          -1.05,
+          0.04
+        ]
+      ],
+      "notes": "SC-88A five leads, lower 3 / upper 2 oriented by pin 1; 1 mm profile. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "3e4eaf69467b3cb7ffa19375aa4fc44acb796684d35e48ed0cccf536a8251480",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U201": {
+      "asset": "library:TSSOP-24_4.4x7.8mm_P0.65mm",
+      "height_mm": 0.97,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "f35ba384a13c089532a6a8da9cdd04d4241302095ed7f54a60e5a5989008d56d",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U22": {
+      "asset": "catalog:C165155",
+      "height_mm": 0.756,
+      "landmarks": [
+        [
+          "1",
+          -1.8,
+          -1.2,
+          0.08
+        ],
+        [
+          "16",
+          1.8,
+          1.2,
+          0.08
+        ]
+      ],
+      "notes": "RNH 4.5x2.5, 30 peripheral terminals + EP, pin 1 lower left in footprint local top view. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0.025
+      ],
+      "pad_sha256": "61eb29ec9ba569e163a9a5c4693d41f82d41c7469cf22bf0aec232495e353ec2",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U23": {
+      "asset": "catalog:C5267406",
+      "height_mm": 0.871,
+      "landmarks": [],
+      "notes": "14-LGA, 3x2.5, pad 1 lower right, native/catalog SVGNODE orientation. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0.21
+      ],
+      "pad_sha256": "6f6b7a1c6c71349bddf3765e809085788ca11f3c354ff022534465d75c253bec",
+      "rotate": [
+        0,
+        0,
+        -180
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U24": {
+      "asset": "catalog:C478483",
+      "height_mm": 1.021,
+      "landmarks": [],
+      "notes": "12-LGA 2x2, pad 1 lower left, native/catalog SVGNODE orientation. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "962f6309879a96ced12392ac16c49bb3aaae15153ba1e9a5d1cdaae0eff8217a",
+      "rotate": [
+        0,
+        0,
+        -90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U301": {
+      "asset": "library:SOT-23-6",
+      "height_mm": 1.55,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "36f648fb460cf01cd1f8c1696e63d61d8164ee5949320bdef4305476a72407d0",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U500": {
+      "asset": "draw:OKR-T10-W12-C",
+      "height_mm": 16.5,
+      "landmarks": [
+        [
+          "1",
+          -3.4,
+          0,
+          0.01
+        ],
+        [
+          "5",
+          3.4,
+          0,
+          0.01
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. Case C90, 10.4x16.5 upright board, choke, matte tin 5 leads .81 on 1.70 mm pitch, pictured passives/backside illustrative.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "5c415f522574df21405dd04e475a1337caca3a43fe4c278cef239c2eb12f9dac",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U510": {
+      "asset": "draw:TPS552892-RYQ0021A",
+      "height_mm": 0.968,
+      "landmarks": [
+        [
+          "1",
+          -2.31,
+          0.75,
+          0.1
+        ],
+        [
+          "5",
+          -2.04,
+          -1.3,
+          0.1
+        ],
+        [
+          "9",
+          0,
+          0,
+          0.01
+        ]
+      ],
+      "notes": "Drawing illustration, not manufacturer CAD. TI RYQ0021A outline: 21 terminals incl internal power rails, pin-1 dimple; no fictitious central EP.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "71e34f526b1c3e82a911354b3d1f999a463e0765da3cfbda931e68b9e13b8102",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U530": {
+      "asset": "catalog:C473913",
+      "height_mm": 0.811,
+      "landmarks": [
+        [
+          "1",
+          -1.25,
+          -1.4,
+          0.03
+        ],
+        [
+          "6",
+          1.25,
+          -1.4,
+          0.03
+        ]
+      ],
+      "notes": "RVC 20 terminals plus EP, 4x3 catalog rotated 90 deg to 3x4; pin 1 upper left. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pad_sha256": "81a833eac55b1e1e3538628f3338c08c9a36382d246778c033fb6d92f6835286",
+      "rotate": [
+        0,
+        0,
+        90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U7": {
+      "asset": "library:TSOT-23-5",
+      "height_mm": 0.95,
+      "landmarks": [
+        [
+          "1",
+          -1.3,
+          0.95,
+          0.1
+        ],
+        [
+          "3",
+          -1.3,
+          -0.95,
+          0.1
+        ]
+      ],
+      "notes": "Thin 2.90x1.60 body, .95 pitch, .95 profile, canonical pin 1 upper-left rotated to bottom-right. Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "a3c2b1dd42ce8879bb6f439343ddf1da8cdffae68299c8201a5559c3ea58b964",
+      "rotate": [
+        0,
+        0,
+        180
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U800": {
+      "asset": "library:SOT-23-5",
+      "height_mm": 1.55,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "e1b1ba7ff9f161d99c7f8cbe44d216c13986148eff96fdfb597fdfd8d34f42b4",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U801": {
+      "asset": "library:SOT-23-5",
+      "height_mm": 1.55,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "e1b1ba7ff9f161d99c7f8cbe44d216c13986148eff96fdfb597fdfd8d34f42b4",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U802": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U900": {
+      "asset": "library:SOT-223",
+      "height_mm": 1.7,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "1e1fa13accd8208f54ff94579ebc863d696badc8b146eca14d7a89a6c93bf8ee",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U901": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U902": {
+      "asset": "library:TSSOP-14_4.4x5mm_P0.65mm",
+      "height_mm": 1.0,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98fd11fded467807418b46f77b981387f6f19f2f4dc7a0f3029d9c4fea451dfb",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U903": {
+      "asset": "library:TSSOP-14_4.4x5mm_P0.65mm",
+      "height_mm": 1.0,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "98fd11fded467807418b46f77b981387f6f19f2f4dc7a0f3029d9c4fea451dfb",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U904": {
+      "asset": "library:SOT-23",
+      "height_mm": 1.2,
+      "landmarks": [],
+      "notes": "Package pin 1 / terminal pattern matched to native library footprint; molding/mark code is not supplier-specific. Nominal library solid, not serial/lot-specific.",
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pad_sha256": "824074c7162d3641d1d31b4e4ccb447f3da0df9a4ac7b2051500bcfea9acc3e5",
+      "rotate": [
+        0,
+        0,
+        0.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "U905": {
+      "asset": "catalog:C2864845",
+      "height_mm": 1.0,
+      "landmarks": [
+        [
+          "2",
+          -0.84,
+          0.225,
+          0.1
+        ],
+        [
+          "8",
+          0.84,
+          -0.225,
+          0.1
+        ]
+      ],
+      "notes": "RPW special 10-pin power package; split full-width thermal rails and outer terminals, pin 1 upper left. Catalog CAD, not independently authenticated manufacturer STEP.",
+      "offset": [
+        0,
+        0,
+        0.05
+      ],
+      "pad_sha256": "1b1b7e1dca36a9ae099fae340f4719b0353aa5531f736ba9a13b9f867ad2d18f",
+      "rotate": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

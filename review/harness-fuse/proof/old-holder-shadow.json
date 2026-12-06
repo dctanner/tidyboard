@@ -1,0 +1,19 @@
+{
+  "source_board_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "removed": "F201",
+  "source_step_sha256": "66c17becb36ef719e1405e13451a402856396164745f07c43c94a6823390a019",
+  "nominal_box_mm2": 107.68,
+  "results": [
+    {
+      "tolerance_mm": 0.02,
+      "triangles": 5684,
+      "projected_mm2": 107.64559283044657
+    },
+    {
+      "tolerance_mm": 0.005,
+      "triangles": 5684,
+      "projected_mm2": 107.64559283044657
+    }
+  ],
+  "notes": "Estimates from the nominal retired part. Body material shadow, courtyard, metal, access clearance and savings in actual outline are different quantities."
+}

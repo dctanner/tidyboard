@@ -36,7 +36,7 @@ def mm(x): return f'{x/1000000:.6f}'
 def display_nets(x):
     return {n.get('name'): sorted(p.get('ref')+'.'+p.get('pin') for p in n.findall('node')) for n in x.findall('.//nets/net') if n.get('name').startswith(('HDMI0_','HDMI1_'))}
 
-def run(board, sch, out):
+def run(board, sch, out, selections_file=None):
     require(subprocess.check_output(['kicad-cli','version'],text=True).strip()=='10.0.8' and K.GetBuildVersion().startswith('10.0.8'),'KiCad version must be 10.0.8')
     out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=os.environ.get('TMPDIR','/var/tmp')) as d:
@@ -44,7 +44,7 @@ def run(board, sch, out):
     b=K.LoadBoard(str(board)); fplist=list(b.GetFootprints()); fps={f.GetReference():f for f in fplist}; require(len(fps)==len(fplist),'duplicate pcb ref')
     comps={c.get('ref'):c for c in x.findall('.//components/comp')}; mechanical={'H1','H2','H3','H4','MODULE1'}
     require(set(fps)==set(comps)|mechanical,'unexpected schematic/board-only refs')
-    nets=xmlpins(x); landmap={}; pads=[]; poses=[]; bom=[]; group=collections.defaultdict(list); selections=indexed(readcsv(HERE/'selections.csv'),'ref'); catalog=indexed(readcsv(HERE/'catalog.csv'),'LCSC Part')
+    nets=xmlpins(x); landmap={}; pads=[]; poses=[]; bom=[]; group=collections.defaultdict(list); selections_file=selections_file or HERE/'selections.csv'; selections=indexed(readcsv(selections_file),'ref'); catalog=indexed(readcsv(HERE/'catalog.csv'),'LCSC Part')
     for ref,fp in sorted(fps.items()):
         c=comps.get(ref); fpname=fp.GetFPIDAsString(); pos=fp.GetPosition(); numbered=[p for p in fp.Pads() if p.GetNumber()]; found=collections.defaultdict(list)
         for p in numbered:
@@ -84,8 +84,8 @@ def run(board, sch, out):
     require(len(hdmi)==24,'HDMI source coverage')
     writecsv(out/'bom-per-ref.csv',bom);writecsv(out/'placement-review.csv',poses);writecsv(out/'lands.csv',pads);writecsv(out/'hdmi.csv',hdmi)
     writecsv(out/'grouped-materials.csv',[dict(manufacturer=m,candidate_mpn=p,lcsc=l,catalog_package=cp,footprint=f,qty_per_pcb=len(refs),refs=' '.join(refs)) for (m,p,l,cp,f),refs in sorted(group.items())]);
-    stats=dict(board_sha256=sha(board),sheet_sha256={p.name:sha(p) for p in sorted(sch.parent.glob('*.kicad_sch'))},selections_sha256=sha(HERE/'selections.csv'),catalog_sha256=sha(HERE/'catalog.csv'),schematic_refs=len(comps),board_only=len(mechanical),numbered_land_instances=len(pads),distinct_ref_pads=len(nets),named_nets=len(set(nets.values())),population=dict(collections.Counter(r['population'] for r in bom)),assembly=dict(collections.Counter(r['method'] for r in poses)),side=dict(collections.Counter(r['side'] for r in poses if r['method']!='NO PLACE')),lcsc_matched=sum(bool(r['lcsc']) for r in bom),result='engineering reconciliation only; NOT RELEASED')
+    stats=dict(board_sha256=sha(board),sheet_sha256={p.name:sha(p) for p in sorted(sch.parent.glob('*.kicad_sch'))},selections_sha256=sha(selections_file),catalog_sha256=sha(HERE/'catalog.csv'),schematic_refs=len(comps),board_only=len(mechanical),numbered_land_instances=len(pads),distinct_ref_pads=len(nets),named_nets=len(set(nets.values())),population=dict(collections.Counter(r['population'] for r in bom)),assembly=dict(collections.Counter(r['method'] for r in poses)),side=dict(collections.Counter(r['side'] for r in poses if r['method']!='NO PLACE')),lcsc_matched=sum(bool(r['lcsc']) for r in bom),result='engineering reconciliation only; NOT RELEASED')
     (out/'summary.json').write_text(json.dumps(stats,indent=2)+'\n'); print(json.dumps(stats,indent=2));return stats
 
 if __name__=='__main__':
-    a=argparse.ArgumentParser();a.add_argument('--board',type=Path,default=ROOT/'hardware/tidyboard/tidyboard.kicad_pcb');a.add_argument('--sch',type=Path,default=ROOT/'hardware/tidyboard/tidyboard.kicad_sch');a.add_argument('--out',type=Path,default=HERE/'data');args=a.parse_args();run(args.board,args.sch,args.out)
+    a=argparse.ArgumentParser();a.add_argument('--board',type=Path,default=ROOT/'hardware/tidyboard/tidyboard.kicad_pcb');a.add_argument('--sch',type=Path,default=ROOT/'hardware/tidyboard/tidyboard.kicad_sch');a.add_argument('--out',type=Path,default=HERE/'data');a.add_argument('--selections',type=Path,default=HERE/'selections.csv');args=a.parse_args();run(args.board,args.sch,args.out,args.selections)

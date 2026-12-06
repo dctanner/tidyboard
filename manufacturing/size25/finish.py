@@ -12,15 +12,17 @@ require(a['board']['design_settings']==h['board']['design_settings'] and B.with_
 for r in ('saved','refill'):
     d=get(r+'.json');ref=json.loads((ROOT/'review/exact95/native/saved.json').read_text());require(d['ignored_checks']==ref['ignored_checks'] and d['included_severities']==ref['included_severities'] and not any(d[key] for key in ('violations','schematic_parity','unconnected_items')) and d['kicad_version']=='10.0.8','DRC/parity '+r)
 e=erc(get('erc.json'));require(e==erc(json.load(gzip.open(ROOT/'review/exact95/native/erc.json.gz'))) and sum(e.values())==41,'ERC warning identity drift')
-with (ROOT/'hardware/tidyboard/checks/all-pins.csv').open() as f:exp={(r['assembled_ref'],r['pad']):r['assembled_pcb_net'] for r in csv.DictReader(f)}
+from population import pins,partitions,HARNESS
+harness=sha(B)==HARNESS
+exp={(r['assembled_ref'],r['pad']):r['assembled_pcb_net'] for r in pins(B)}
 xml=ET.parse(W/'pins.xml');desired={(d.get('ref'),d.get('pin')):n.get('name').replace('/','{slash}') if n.get('name').startswith('unconnected-') else n.get('name') for n in xml.findall('.//nets/net') for d in n.findall('node')};require(desired==exp,'fresh schematic pin map differs from exact95')
 b=k.LoadBoard(str(B));b.BuildConnectivity();conn=b.GetConnectivity();netpads=collections.defaultdict(set);reps={};actual={}
 for p in b.GetPads():
     if not p.GetNumber():continue
     key=p.GetParentFootprint().GetReference(),p.GetNumber();n=p.GetNetname();require(exp[key]==n,('native pad differs',key,n));actual[key]=n;netpads[n].add(p.m_Uuid.AsString());reps[n]=p
-require(actual==exp and len(exp)==1056 and len(netpads)==322,'native identity count')
+require(actual==exp and len(exp)==(1054 if harness else 1056) and len(netpads)==(321 if harness else 322),'native identity count')
 for n,p in reps.items():require(netpads[n]=={q.m_Uuid.AsString() for q in conn.GetConnectedItems(p) if q.GetClass()=='PAD' and q.GetNumber()},('native physical island split/short',n))
-r=get('register.json');par=get('partitions.json');require(r['board_sha256']==sha(B) and par['film_sha256']==r['films_sha256']=={p.name:sha(p) for p in (W/'films').iterdir()},'fresh plot identity');require(par['components']==json.load(gzip.open(ROOT/'review/exact95/native/partitions.json.gz'))['components'],'fresh all-pin plotted partitions differ');n=len(files(W/'films',len(r['stack']['layers'])))
+r=get('register.json');par=get('partitions.json');require(r['board_sha256']==sha(B) and par['film_sha256']==r['films_sha256']=={p.name:sha(p) for p in (W/'films').iterdir()},'fresh plot identity');require(par['components']==(partitions(exp) if harness else json.load(gzip.open(ROOT/'review/exact95/native/partitions.json.gz'))['components']),'fresh all-pin plotted partitions differ');n=len(files(W/'films',len(r['stack']['layers'])))
 if n==8:require(r['size_eligible_8L'],'eight layers not eligible: must satisfy BOTH unrounded board area limits')
 f=get('features.json');p=get('process.json');require(not f['issues'] and not p['mismatches'] and p['board_sha256']==sha(B) and all(s['below_0p66']==0 for s in p['stencil'].values()) and p['registered_drills']==sum(r['drills'].values()),'hole/paste/POFV registration')
 fit=get('fit.json');require(not fit['objections'] and fit['underside']['cm5_bounds_loaded'] and fit['underside']['stack_nominal_mm']==4,'fit obstructions / incorrect module model')

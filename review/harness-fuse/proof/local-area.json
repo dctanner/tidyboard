@@ -1,0 +1,20 @@
+{
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "baseline_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "retired_courtyard_bounds_mm": [
+    166.135,
+    162.705,
+    173.365,
+    179.195
+  ],
+  "courtyard_mm2": 119.22270000000016,
+  "bounding_rectangle_mm2": 119.22270000000016,
+  "old_four_pad_discs_gross_mm2": 24.179763675623985,
+  "old_four_finished_holes_mm2": 9.953822163633902,
+  "old_four_annuli_one_face_mm2": 14.225941511990083,
+  "remaining_neighbor_bottom_courtyards_in_window_mm2": 0.0,
+  "remaining_bottom_tracks_vias_pads_gross_in_window_mm2": 52.93537451167289,
+  "new_via_centres_in_window": 8,
+  "window_outside_other_courtyards_and_explicit_bottom_metal_mm2": 66.28732548832726,
+  "notes": "Unbuffered projected inventory within prior B.CrtYd, not a guaranteed placeable rectangle. Cu includes gross flash silhouettes; does not remove GND fill or reserve clearances, test access, top-side shafts and inner routing."
+}

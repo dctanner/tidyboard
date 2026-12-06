@@ -10,6 +10,8 @@ import pcbnew as K
 ADAPT=Path(__file__).resolve().parent
 HERE=ADAPT.parents[1]/'review/render-assets'
 ROOT=HERE.parents[1]
+import sys
+sys.path.append(str(HERE));from revision import ECO,lock_for
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def require(ok,msg):
     if not ok:raise ValueError(msg)
@@ -68,13 +70,13 @@ MODEL=re.compile(r'^\t\t\(model .*?^\t\t\)\n',re.M|re.S)
 
 def run(board,bom,cm5,work,cache,lib,fetch=False):
     for p in (work,cache):require(not p.resolve().is_relative_to(ROOT),'private path inside repo: '+str(p));p.mkdir(parents=True,exist_ok=True)
-    lock=json.loads((HERE/'asset-lock.json').read_bytes());require(sha(bom)==lock['bom_sha256'],'BOM changed: re-audit fitted selections, then rebuild lock'); board=board.resolve();before=sha(board)
+    lockpath=lock_for(sha(board));lock=json.loads(lockpath.read_bytes());require(sha(bom)==lock['bom_sha256'],'BOM changed: re-audit fitted selections, then rebuild lock'); board=board.resolve();before=sha(board)
     b=K.LoadBoard(str(board));require(b.GetCopperLayerCount() in (6,8) and b.GetDesignSettings().GetBoardThickness()==1600000,'unexpected carrier layer count/thickness');from fabstack import native
     stack=native(board)
     # No opt-out, metadata token, borrowed report, archived Gerbers, or skip flag. Both six and eight
     # models use a NEW same-revision compilation for this run before applying any asset clauses.
     subprocess.run(['bash',str(ADAPT/'gate.sh'),str(board),str(work/'fresh-fab')],cwd=ROOT,check=True)
-    proof=json.loads((work/'fresh-fab/gate.json').read_text());require(proof['board_sha256']==before and proof['stack']==stack['name'] and proof['copper_layers']==b.GetCopperLayerCount() and proof['pure_named_islands']==322,'fresh CAM gate mismatch')
+    proof=json.loads((work/'fresh-fab/gate.json').read_text());require(proof['board_sha256']==before and proof['stack']==stack['name'] and proof['copper_layers']==b.GetCopperLayerCount() and proof['pure_named_islands']==(321 if before==ECO else 322),'fresh CAM gate mismatch')
     fplist=list(b.GetFootprints());fps={f.GetReference():f for f in fplist};rows=csvrows(bom);fitted={r['ref']:r for r in rows if r['population']=='fit'};require(len(rows)==len({r['ref'] for r in rows}) and len(fps)==len(fplist),'duplicate ref');require(set(fps)=={r['ref'] for r in rows}|{'H1','H2','H3','H4','MODULE1'},'board/BOM references changed');require(set(fitted)|{'MODULE1'}==set(lock['placements']),'fitted/lock coverage differs');require(all(fps[h].GetAttributes()&K.FP_BOARD_ONLY and not any(p.GetNumber() for p in fps[h].Pads()) for h in ['H1','H2','H3','H4','MODULE1']),'unexpected electrical board-only');
     for r in rows:
         f=fps[r['ref']];require(f.GetFPIDAsString()==r['footprint'] and f.GetValue()==r['value'],r['ref']+' footprint/value changed');require(f.IsDNP()==(r['population']=='DNP') and f.GetFPIDAsString().startswith('TestPoint:')==(r['population']=='copper only'),r['ref']+' population changed')
@@ -102,7 +104,7 @@ def run(board,bom,cm5,work,cache,lib,fetch=False):
     summary.sort(key=lambda r:r['ref']);
     with (work/'per-ref.csv').open('w',newline='') as out:
         w=csv.DictWriter(out,list(summary[0]),lineterminator='\n');w.writeheader();w.writerows(summary)
-    manifest.update(fab_gate_sha256=sha(work/'fresh-fab/gate.json'),fab_stack=stack['name'],copper_layers=b.GetCopperLayerCount(),board_sha256=before,bom_sha256=sha(bom),lock_sha256=sha(HERE/'asset-lock.json'),model_stripped_pcb_sha256=hashlib.sha256(MODEL.sub('',txt).encode()).hexdigest(),overlay_edit='only model clauses differ (verified byte-for-byte after stripping)',fitted_bom=len(fitted),board_only_fitted=['MODULE1'],excluded={r['ref']:r['population'] for r in rows if r['population']!='fit'}|{r:'mount hole only' for r in ['H1','H2','H3','H4']},count=len(summary),classes=dict(Counter(r['kind'] for r in summary)),faces=dict(Counter(r['side'] for r in summary)),CM5_stack_mm=4,trimmed_to220_display_sha256=sha(work/'TO-220-render-trim.step'),tin_vh_display_sha256=sha(work/'JST-VH-display-tin.step'),cm5_display_sha256=sha(work/'CM5R5-display-soldermask.step'),cm5_display_change='one substrate COLOUR_RGB; no geometry, placement or other materials changed',lifted_diagnostic_extra_mm=24,socket_registration_center_pin1_error_mm=relative,unresolved=[],per_ref_sha256=sha(work/'per-ref.csv'));require(before==sha(board),'input changed');(work/'coverage.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps({k:manifest[k] for k in ['count','faces','classes','unresolved']}));return poses,b
+    manifest.update(fab_gate_sha256=sha(work/'fresh-fab/gate.json'),fab_stack=stack['name'],copper_layers=b.GetCopperLayerCount(),board_sha256=before,bom_sha256=sha(bom),lock_sha256=sha(lockpath),model_stripped_pcb_sha256=hashlib.sha256(MODEL.sub('',txt).encode()).hexdigest(),overlay_edit='only model clauses differ (verified byte-for-byte after stripping)',fitted_bom=len(fitted),board_only_fitted=['MODULE1'],excluded={r['ref']:r['population'] for r in rows if r['population']!='fit'}|{r:'mount hole only' for r in ['H1','H2','H3','H4']},count=len(summary),classes=dict(Counter(r['kind'] for r in summary)),faces=dict(Counter(r['side'] for r in summary)),CM5_stack_mm=4,trimmed_to220_display_sha256=sha(work/'TO-220-render-trim.step'),tin_vh_display_sha256=sha(work/'JST-VH-display-tin.step'),cm5_display_sha256=sha(work/'CM5R5-display-soldermask.step'),cm5_display_change='one substrate COLOUR_RGB; no geometry, placement or other materials changed',lifted_diagnostic_extra_mm=24,socket_registration_center_pin1_error_mm=relative,unresolved=[],per_ref_sha256=sha(work/'per-ref.csv'));require(before==sha(board),'input changed');(work/'coverage.json').write_text(json.dumps(manifest,indent=2)+'\n');print(json.dumps({k:manifest[k] for k in ['count','faces','classes','unresolved']}));return poses,b
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--board',type=Path,required=True);ap.add_argument('--bom',type=Path,required=True);ap.add_argument('--cm5',type=Path,required=True);ap.add_argument('--work',type=Path,required=True);ap.add_argument('--cache',type=Path,required=True);ap.add_argument('--lib',type=Path,default=Path(os.environ.get('KICAD10_3DMODEL_DIR','/usr/share/kicad/3dmodels')));ap.add_argument('--fetch',action='store_true');run(**vars(ap.parse_args()))

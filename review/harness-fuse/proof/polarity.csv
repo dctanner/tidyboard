@@ -1,0 +1,36 @@
+ref,pad,role,net,face,x_mm,y_mm
+C510,1,positive,+PACK_RUN,top,159.35,134.8
+C510,2,negative,GND,top,152.85,134.8
+C526,1,positive,S_PRE,top,156.3,104.5
+C526,2,negative,GND,top,150.9,104.5
+C53,1,positive,H1_VBUS,top,123.034,121.18
+C53,2,negative,GND,top,123.034,114.94
+C530,1,positive,P0_BULK,top,175.745,109.275
+C530,2,negative,GND,top,169.505,109.275
+C911,1,positive,SERVO_12V_SW,bottom,170.52,125.675
+C911,2,negative,GND,bottom,170.52,130.675
+D101,1,cathode,/battery/VBIAS,top,125.5,160.0
+D101,2,anode,/battery/ADAPTER,top,125.5,156.0
+D102,1,cathode,/battery/STAT,top,124.5,150.9375
+D102,2,anode,/battery/LED_A,top,124.5,149.0625
+D800,1,cathode,/servo/BIAS_K,top,127.876,137.075
+D800,2,anode,/servo/BIAS_3V3,top,129.976,137.075
+D801,1,data/IO,/servo/SERVO_DATA,top,177.35,140.65
+D801,2,ground,GND,top,175.95,140.65
+D900,1,cathode,G9_DISCH,bottom,135.949,191.315
+D900,2,anode,G9_DELAY,bottom,132.649,191.315
+D901,1,cathode,+12V_SERVO,bottom,169.786,102.925
+D901,2,anode,GND,bottom,169.786,106.925
+D902,1,cathode,SERVO_12V_SW,bottom,180.06,125.275
+D902,2,anode,GND,bottom,180.06,132.075
+J201,1,pack negative,/battery/RAW_NEG,top,179.1,182.35
+J201,2,pack positive,/battery/HARNESS_FUSED_POS,top,171.9,182.35
+J401,1,adapter positive,/battery/ADAPTER,top,108.23,175.3
+J401,2,ground,GND,top,104.27,175.3
+J800,1,ground,GND,top,171.75,135.75
+J800,2,switched positive,SERVO_12V_SW,top,174.25,135.75
+J800,3,data,/servo/SERVO_DATA,top,176.75,135.75
+LED1,1,anode,+3V3,top,120.395,148.038
+LED1,2,cathode,Net-(LED1--),top,120.395,149.738
+U14,1,anode,+3V3,top,138.7175,128.9485
+U14,2,cathode,Net-(U14--),top,138.7175,127.2485
