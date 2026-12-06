@@ -1,0 +1,75 @@
+{
+  "H1": {
+    "port": "J201",
+    "old": [
+      163.249,
+      195.0
+    ],
+    "new": [
+      163.35,
+      194.75
+    ],
+    "bearing_radius_mm": 3.2,
+    "mouth": [
+      175.5,
+      198.7
+    ],
+    "old_distance_mm": 12.797538864953685,
+    "distance_mm": 12.775953976122489,
+    "remark": "native M3 courtyard clearance correction; rechecked DRC"
+  },
+  "H2": {
+    "port": "J610",
+    "old": [
+      143.5,
+      150.5
+    ],
+    "new": [
+      143.5,
+      150.5
+    ],
+    "bearing_radius_mm": 3.2,
+    "mouth": [
+      96.89999999999999,
+      161.5
+    ],
+    "old_distance_mm": 47.88068504104761,
+    "distance_mm": 47.88068504104761
+  },
+  "H3": {
+    "port": "J530",
+    "old": [
+      184.925,
+      141.0
+    ],
+    "new": [
+      184.925,
+      141.0
+    ],
+    "bearing_radius_mm": 3.2,
+    "mouth": [
+      188.60000000000002,
+      115.325
+    ],
+    "old_distance_mm": 25.93667769780856,
+    "distance_mm": 25.93667769780856
+  },
+  "H4": {
+    "port": "J611",
+    "old": [
+      145.0,
+      105.0
+    ],
+    "new": [
+      145.0,
+      105.0
+    ],
+    "bearing_radius_mm": 3.2,
+    "mouth": [
+      112.116,
+      100.0
+    ],
+    "old_distance_mm": 33.26195207741121,
+    "distance_mm": 33.26195207741121
+  }
+}
