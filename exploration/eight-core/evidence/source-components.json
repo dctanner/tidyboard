@@ -1,0 +1,10 @@
+{
+ "native_sha256": "c45a1850d0a81539c24c7e18650016687fb571990ae53f0b409db8d4dd24b701",
+ "native_physical_pin_instances": 1085,
+ "unique_identities": 1056,
+ "labels": 322,
+ "native_named_components": 709,
+ "film_named_components": 709,
+ "native_only": [],
+ "film_only": []
+}

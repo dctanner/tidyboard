@@ -1,0 +1,95 @@
+{
+ "board_sha256": "5608ef7b35eeb219de75c3f9b0a71b5f2243fe4815954aba4dde191561374c63",
+ "lamination": {
+  "name": "JLC08161H-3313",
+  "layers": [
+   "F.Cu",
+   "In1.Cu",
+   "In2.Cu",
+   "In3.Cu",
+   "In4.Cu",
+   "In5.Cu",
+   "In6.Cu",
+   "B.Cu"
+  ],
+  "mm_center_depths_from_L1": [
+   0.0,
+   0.1245,
+   0.2397,
+   0.6117,
+   0.9269,
+   1.2989,
+   1.4141,
+   1.5386
+  ],
+  "copper_mm": [
+   0.035,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.035
+  ],
+  "dielectric_mm": [
+   0.0994,
+   0.1,
+   0.3568,
+   0.3,
+   0.3568,
+   0.1,
+   0.0994
+  ]
+ },
+ "net": "USB31_TX_P",
+ "mate": "USB31_TX_N",
+ "layer": "L8",
+ "reference": "L7 GND",
+ "film_sha256": "2400e1ba65564e074b163d967fba0c240b18a30dfb49b5cbee230f236fbe3700",
+ "reference_film_sha256": "2381089f5b02086f8fd1c20481b827d69cb37b0709e9971fd8c75dec450e44fd",
+ "width_mm": 0.142,
+ "mode_center_pitch_mm": 0.294,
+ "mode_edge_gap_mm": 0.152,
+ "eligible_length_mm": 17.03418156703056,
+ "total_positive_mm": 22.871579648554356,
+ "corners": [
+  {
+   "etch_mm": 0,
+   "taper_mm": 0.016,
+   "hscale": 1,
+   "Dkscale": 1,
+   "mesh_mm": 0.005,
+   "assumed_sym_side_gap_mm": 0.5,
+   "Zdiff_ohm": 88.34614729500333
+  },
+  {
+   "etch_mm": 0,
+   "taper_mm": 0.016,
+   "hscale": 1,
+   "Dkscale": 1,
+   "mesh_mm": 0.0025,
+   "assumed_sym_side_gap_mm": 0.5,
+   "Zdiff_ohm": 88.59213478993847
+  },
+  {
+   "etch_mm": -0.015,
+   "taper_mm": 0.024,
+   "hscale": 1.05,
+   "Dkscale": 0.97,
+   "mesh_mm": 0.005,
+   "assumed_sym_side_gap_mm": 0.5,
+   "Zdiff_ohm": 96.14022989889817
+  },
+  {
+   "etch_mm": 0.015,
+   "taper_mm": 0.008,
+   "hscale": 0.95,
+   "Dkscale": 1.03,
+   "mesh_mm": 0.005,
+   "assumed_sym_side_gap_mm": 0.5,
+   "Zdiff_ohm": 80.92594967612246
+  }
+ ],
+ "limit": "Symmetric nominal local 2D sections, not measured impedance or a complete 90 ohm link. Nearest mate, >=0.50 mm foreign copper clearance and projected named GND do not prove a contiguous driven return. Etch / Dk / h corners illustrative, loss/launch/lot unknown. No inaccessible routes credited."
+}
