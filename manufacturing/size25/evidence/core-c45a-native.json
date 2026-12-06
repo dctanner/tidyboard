@@ -1,0 +1,46 @@
+{
+  "board_sha256": "c45a1850d0a81539c24c7e18650016687fb571990ae53f0b409db8d4dd24b701",
+  "native_edges": 8,
+  "round_arcs": 4,
+  "bounds_mm": [
+    100.0,
+    100.0,
+    182.0,
+    186.0
+  ],
+  "thickness_mm": 1.6,
+  "stack_signature": "f6c3668d3371668b43d4472aa701bae714841d9be88bd11b1adb568ea277cf70",
+  "layers": 8,
+  "footprints": 275,
+  "via_count": 332,
+  "mounts_mm": {
+    "H1": [
+      105.0,
+      160.9
+    ],
+    "H2": [
+      145.0,
+      181.0
+    ],
+    "H3": [
+      177.0,
+      180.0
+    ],
+    "H4": [
+      110.0,
+      105.5
+    ]
+  },
+  "support_hull_mm2": 2383.75,
+  "connector_axis_to_support_hull_mm": {
+    "J201": 0.23,
+    "J401": 20.56,
+    "HDMI1": 10.85,
+    "J530": 5.67,
+    "J610": 7.72,
+    "J611": 1.75,
+    "J800": 10.44
+  },
+  "outline_area": 7046.622714305821,
+  "box_area": 7052.0
+}

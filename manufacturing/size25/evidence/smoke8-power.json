@@ -1,0 +1,20 @@
+{
+  "nonproduct": true,
+  "all_eight_sheets_connected_Ohm": 0.09931455730801943,
+  "deleted_L6_or_L7": "open",
+  "port_source_layers": [
+    0,
+    7
+  ],
+  "foil_mm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "scaled_through_barrel_stack_mm": 1.6
+}

@@ -1,0 +1,123 @@
+{
+  "name": "JLC08161H-3313",
+  "enabled": true,
+  "template_code": "202604290503317156",
+  "nominal_board_mm": 1.6,
+  "outer_oz": 1.0,
+  "inner_oz": 0.5,
+  "copper_L1_to_L8_mm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "dielectrics_L1_to_L8": [
+    {
+      "span": "L1-L2",
+      "construction": "prepreg",
+      "material": "3313",
+      "plies_mm": [
+        0.0994
+      ],
+      "pressed_mm": 0.0994,
+      "nominal_Dk": 4.1
+    },
+    {
+      "span": "L2-L3",
+      "construction": "core",
+      "material": "FR-4",
+      "plies_mm": [
+        0.1
+      ],
+      "pressed_mm": 0.1,
+      "nominal_Dk": 4.6
+    },
+    {
+      "span": "L3-L4",
+      "construction": "prepreg",
+      "material": "2116",
+      "plies_mm": [
+        0.1164,
+        0.124,
+        0.1164
+      ],
+      "pressed_mm": 0.3568,
+      "nominal_Dk": 4.16
+    },
+    {
+      "span": "L4-L5",
+      "construction": "core",
+      "material": "FR-4",
+      "plies_mm": [
+        0.3
+      ],
+      "pressed_mm": 0.3,
+      "nominal_Dk": 4.6
+    },
+    {
+      "span": "L5-L6",
+      "construction": "prepreg",
+      "material": "2116",
+      "plies_mm": [
+        0.1164,
+        0.124,
+        0.1164
+      ],
+      "pressed_mm": 0.3568,
+      "nominal_Dk": 4.16
+    },
+    {
+      "span": "L6-L7",
+      "construction": "core",
+      "material": "FR-4",
+      "plies_mm": [
+        0.1
+      ],
+      "pressed_mm": 0.1,
+      "nominal_Dk": 4.6
+    },
+    {
+      "span": "L7-L8",
+      "construction": "prepreg",
+      "material": "3313",
+      "plies_mm": [
+        0.0994
+      ],
+      "pressed_mm": 0.0994,
+      "nominal_Dk": 4.1
+    }
+  ],
+  "nominal_Cu_plus_dielectric_mm": 1.5736,
+  "soldermask_model": {
+    "Coating Above Substrate C1": "1.2mil",
+    "Coating Above Trace C2": "0.6mil",
+    "Coating Between Traces C3": "1.2mil",
+    "Coating Dielectric CEr": "3.8"
+  },
+  "sources": {
+    "construction": {
+      "method": "read-only catalogue query POST",
+      "url": "https://jlcpcb.com/api/overseas-core-platform/shoppingCart/getImpedanceTemplateSettings",
+      "filter": {
+        "stencilLayer": 8,
+        "stencilPly": 1.6,
+        "cuprumThickness": 1,
+        "insideCuprumThickness": 0.5
+      },
+      "raw_response_sha256": "4c0550442b46070e8386fef0e249cde01cdd5ce97329e881d6780230166dbafd",
+      "selected_local_row": "JLC08161H-3313.json",
+      "selected_local_row_sha256": "b7dbfb8ef0690856b6e62f69cbf194bf570184a43a362e28011203870dc2c629"
+    },
+    "Dk": {
+      "method": "public GET",
+      "url": "https://jlcpcb.com/impedance",
+      "raw_response_sha256": "bcaa89a08f9528a689184f61ff7e29ac8f6a7f29648a1fec115086020962f141",
+      "location": "Controlled Impedance PCB Parameters and Stackup, sections 1–3: Prepreg dielectric constant / Solder mask Parameters / Core dielectric constant"
+    }
+  },
+  "scope": "Published nominal reference parameters, not measured per-lot Dk, coupon TDR, a procurement commitment, or a production-safe board."
+}
