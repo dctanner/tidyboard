@@ -28,6 +28,7 @@ def main():
   assert all(v['KCL_max_residual_A']<2e-5 for v in h['rows']);rows=[v for v in h['rows'] if v['mode']=='usb7' and v['phase']=='host_only'];assert len(rows)==4 and all(max(v[k] for k in ('J530_V','J611_V','VCONN0_V','VCONN1_V','CM5_V'))<4.75 for v in rows)
  for mesh in ('.30','.15'):
   h=read('paths'+mesh+'.json');assert h['board_sha256']==C and all(z['kcl_A']<2e-5 for z in h['case'].values())
+ trade=json.loads((D/'shared-trade.json').read_text());u=trade['paired_minimum_across_12_same_load_and_return_cases']['.075']['usb7'];assert 572<u['lost_mV']['J530_V']<574 and 620<u['lost_mV']['J611_V']<622 and u['uncut']['VCONN1_V']<4.75;assert trade['shared_architecture_unrouted']['total_fit']==311
  m=json.loads((D/'views/manifest.json').read_text());assert m['board_sha256']==C and len(m['models'])==339 and 'MODULE1' in m['models'] and 'J301' not in m['models']
  if a.private_views:
   for v in m['views']:assert sha(a.private_views/v['image'])==v['sha256']

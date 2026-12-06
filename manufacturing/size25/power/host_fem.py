@@ -65,13 +65,17 @@ def assemble(d,area):
         if (net,i,tuple(xy)) in nd:term[pin]=nd[net,i,tuple(xy)]
     return sp.coo_matrix((vals,(rows,cols)),shape=(base,base)).tocsr(),term
 
-def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=False,extra_ground_pairs=(),contact_stats=False,*,mobile=None):
+def solve(K,p,d,temp,orientation,source,port_mohm,thickness_factor,distributed=False,extra_ground_pairs=(),contact_stats=False,*,mobile=None,uncut_control=False):
     # Measurements in the hot mated configuration: common plug and CM5 electrode nodes let current redistribute.
-    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-']+(['IS+','IS-'] if mobile else []);N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
+    if uncut_control:
+        assert mobile and 'U941.18' not in p and d['sha256']=='fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a', 'do not bypass the sensor on a cut board'
+    sensor=mobile and not uncut_control
+    other=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-']+(['IS+','IS-'] if sensor else []);N=K.shape[0];idx={**p,**{r:N+i for i,r in enumerate(other)}};n=N+len(other);I=np.zeros(n); rows=[];cols=[];data=[]
     def R(a,b,r):
         a,b=idx[a],idx[b];g=1/r;rows.extend([a,b,a,b]);cols.extend([a,b,b,a]);data.extend([g,g,-g,-g]);
     if mobile:
         assert (mobile in ('usb7','mobile4.5','full8.5') and distributed) or (mobile=='stress5cm' and not distributed)
+    if sensor:
         # INA253 package model: 2mΩ internal shunt, 2.5mΩ remaining typical burden;
         # three fingers per side. No Kelvin sense pins used as parallel current leads.
         for pin in (18,19,20):R('U941.'+str(pin),'IS+',.00375)
