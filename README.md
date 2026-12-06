@@ -4,6 +4,8 @@
 
 **K301 decision: retain the Omron G2RL-1-E-DC12.** The smaller TE transfer relay fits but does not qualify both the hot RUN and low-current charge contacts. No screened solid-state circuit preserved the same default and isolation in less verified space. **No K301 area or outline saving was implemented.** [Selection, matched fitted views, refreshed map and reopening criteria](review/k301-selection/README.md). Keep the harness-fuse BOM above; candidate BOMs are not substitutes.
 
+**New mobile-robot design target:** [7 A continuous / 8 A brief at the 3S pack](hardware/size25-six/MOBILE-7A.md), with a 2.5 A continuous / 3 A brief shared motor rail and hardware load shedding for high USB demand. These are calculated redesign inputs, **not capabilities already enforced or qualified by the current hardware**.
+
 ### Prior 95 mm engineering fallback — separate, unchanged
 
 [95 × 100 mm native KiCad project](hardware/exact95/tidyboard.kicad_pro). [Decision, blockers and reproduction](review/exact95/README.md) · [fresh inspection films and validation](review/exact95/native/) · [BOM/placement](review/exact95/bom/) · [local model views and digests](review/exact95/models/README.md). Board commit `0fd8a43`; PCB SHA-256 `02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7`. [Independent Astra 6.2 extra-high review](review/exact95/ASTRA-XHIGH.md): accepted for layout selection only. Nominal seated assembly 95.000 × 100.647 × 40.431 mm; 25.0% less laminate than consolidated. Loaded VCONN still fails. Four M3 holes are **not** a demonstrated four-corner load-bearing fixture. No hardware was built or tested.
