@@ -1,0 +1,424 @@
+{
+ "routes": [
+  {
+   "net": "GPIO14",
+   "layer": "In3.Cu",
+   "width_mm": 0.2,
+   "mm": 11.079080829108468,
+   "paths": [
+    [
+     150.379498,
+     133.309334
+    ],
+    [
+     142.5,
+     136.0
+    ],
+    [
+     140.644456,
+     133.9665
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "GPIO15",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "mm": 4.4960272463587225,
+   "paths": [
+    [
+     145.873498,
+     125.874334
+    ],
+    [
+     141.379498,
+     126.009334
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "GPIO21",
+   "layer": "In3.Cu",
+   "width_mm": 0.2,
+   "mm": 7.934324135784708,
+   "paths": [
+    [
+     126.134956,
+     126.288
+    ],
+    [
+     129.5,
+     127.0
+    ],
+    [
+     133.174956,
+     129.588
+    ]
+   ],
+   "terminal_vias_new": [
+    false,
+    false
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "GPIO22",
+   "layer": "In4.Cu",
+   "width_mm": 0.2,
+   "mm": 31.171601858351593,
+   "paths": [
+    [
+     123.730385,
+     160.833903
+    ],
+    [
+     134.5,
+     164.5
+    ],
+    [
+     151.5,
+     168.5
+    ],
+    [
+     153.038684,
+     170.2508
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "HDMI0_CEC",
+   "layer": "In3.Cu",
+   "width_mm": 0.2,
+   "mm": 13.708384177280816,
+   "paths": [
+    [
+     110.103933,
+     141.320296
+    ],
+    [
+     104.0,
+     139.0
+    ],
+    [
+     104.5,
+     133.5
+    ],
+    [
+     102.995456,
+     132.809
+    ]
+   ],
+   "terminal_vias_new": [
+    false,
+    false
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "HDMI0_SCL",
+   "layer": "In3.Cu",
+   "width_mm": 0.2,
+   "mm": 18.50630487238013,
+   "paths": [
+    [
+     109.569425,
+     140.052309
+    ],
+    [
+     111.0,
+     141.0
+    ],
+    [
+     111.0,
+     146.0
+    ],
+    [
+     109.0,
+     147.0
+    ],
+    [
+     103.0,
+     146.5
+    ],
+    [
+     102.333456,
+     143.03
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "LED_NPWR",
+   "layer": "B.Cu",
+   "width_mm": 0.2,
+   "mm": 24.16524824294561,
+   "paths": [
+    [
+     137.144456,
+     143.2635
+    ],
+    [
+     123.5,
+     152.5
+    ],
+    [
+     119.0,
+     152.0
+    ],
+    [
+     116.613956,
+     149.927
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "VBUS_EN",
+   "layer": "F.Cu",
+   "width_mm": 0.2,
+   "mm": 3.643576751932932,
+   "paths": [
+    [
+     133.534855,
+     121.053101
+    ],
+    [
+     137.175,
+     120.895
+    ]
+   ],
+   "terminal_vias_new": [
+    true,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  },
+  {
+   "net": "VBUS_EN",
+   "layer": "In3.Cu",
+   "width_mm": 0.2,
+   "mm": 28.855293265816375,
+   "paths": [
+    [
+     155.465,
+     112.1855
+    ],
+    [
+     152.5,
+     105.0
+    ],
+    [
+     141.5,
+     106.0
+    ],
+    [
+     140.5,
+     113.5
+    ],
+    [
+     138.615,
+     115.0967
+    ]
+   ],
+   "terminal_vias_new": [
+    false,
+    true
+   ],
+   "same_anchors_old_route_found": true,
+   "return_vias": []
+  }
+ ],
+ "unclosed": [
+  [
+   "FAN_PWM",
+   2,
+   2,
+   [
+    1,
+    3
+   ]
+  ],
+  [
+   "GPIO15",
+   2,
+   3,
+   [
+    0,
+    5,
+    1
+   ]
+  ],
+  [
+   "GPIO18",
+   2,
+   2,
+   [
+    0,
+    4
+   ]
+  ],
+  [
+   "GPIO2",
+   3,
+   3,
+   [
+    8,
+    0,
+    6
+   ]
+  ],
+  [
+   "GPIO20",
+   2,
+   2,
+   [
+    6,
+    5
+   ]
+  ],
+  [
+   "GPIO22",
+   2,
+   3,
+   [
+    3,
+    2,
+    2
+   ]
+  ],
+  [
+   "GPIO23",
+   2,
+   2,
+   [
+    0,
+    7
+   ]
+  ],
+  [
+   "GPIO24",
+   2,
+   2,
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   "GPIO3",
+   3,
+   3,
+   [
+    0,
+    8,
+    8
+   ]
+  ],
+  [
+   "HDMI0_HOTPLUG",
+   2,
+   2,
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   "HDMI0_SDA",
+   2,
+   2,
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   "NRPIBOOT",
+   2,
+   2,
+   [
+    4,
+    0
+   ]
+  ],
+  [
+   "PCIE_NWAKE",
+   2,
+   2,
+   [
+    3,
+    0
+   ]
+  ],
+  [
+   "PCIE_PWR_EN",
+   2,
+   2,
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   "PWR_BUTTON",
+   2,
+   2,
+   [
+    4,
+    1
+   ]
+  ],
+  [
+   "SD_PWR_ON",
+   2,
+   2,
+   [
+    6,
+    7
+   ]
+  ],
+  [
+   "TACHO",
+   2,
+   2,
+   [
+    0,
+    2
+   ]
+  ]
+ ],
+ "allowed_new_layers": false,
+ "source": "tidyboard.kicad_pcb",
+ "board_sha256": "31098e77b13a9bfa02fd7e9a8c2160b35208e01ddc1c8f7346321929833e8907"
+}

@@ -1,0 +1,316 @@
+{
+ "status": "REJECT \u2014 incomplete and electrically open; do not build",
+ "board_sha256": "d6cb9b1ad75e908d3204f9018c82996615df63f669dcb6cbdd8caa9e25bc3aa9",
+ "source_sha256": "02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7",
+ "stack": {
+  "name": "JLC08161H-3313",
+  "layers": [
+   "F.Cu",
+   "In1.Cu",
+   "In2.Cu",
+   "In3.Cu",
+   "In4.Cu",
+   "In5.Cu",
+   "In6.Cu",
+   "B.Cu"
+  ],
+  "mm_center_depths_from_L1": [
+   0.0,
+   0.1245,
+   0.2397,
+   0.6117,
+   0.9269,
+   1.2989,
+   1.4141,
+   1.5386
+  ],
+  "copper_mm": [
+   0.035,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.0152,
+   0.035
+  ],
+  "dielectric_mm": [
+   0.0994,
+   0.1,
+   0.3568,
+   0.3,
+   0.3568,
+   0.1,
+   0.0994
+  ]
+ },
+ "area": {
+  "bounds_mm": [
+   100.0,
+   100.0,
+   180.0,
+   188.0
+  ],
+  "bbox_mm2": 7040.0,
+  "dielectric_mm2": 7034.622714305822,
+  "cam_chordized_area_mm2": 7034.634693414771
+ },
+ "native": {
+  "saved": {
+   "violations": 375,
+   "unconnected_items": 410,
+   "schematic_parity": 0,
+   "violation_types": {
+    "solder_mask_bridge": 4,
+    "copper_edge_clearance": 19,
+    "npth_inside_courtyard": 5,
+    "hole_clearance": 12,
+    "clearance": 9,
+    "silk_overlap": 23,
+    "silk_over_copper": 28,
+    "hole_to_hole": 3,
+    "track_dangling": 199,
+    "via_dangling": 73
+   }
+  },
+  "refill": {
+   "violations": 375,
+   "unconnected_items": 410,
+   "schematic_parity": 0,
+   "violation_types": {
+    "solder_mask_bridge": 4,
+    "copper_edge_clearance": 19,
+    "npth_inside_courtyard": 5,
+    "hole_clearance": 12,
+    "clearance": 9,
+    "silk_overlap": 23,
+    "silk_over_copper": 28,
+    "hole_to_hole": 3,
+    "track_dangling": 199,
+    "via_dangling": 73
+   }
+  }
+ },
+ "erc_legacy_warnings_same_identity": 41,
+ "xml_native_source_pin_ids": 1056,
+ "parts": 275,
+ "CM5_exact_socket_and_pin1_centers_in_module_frame": {
+  "CN1": [
+   [
+    -0.5195,
+    21.5005
+   ],
+   [
+    1.0205,
+    31.3005
+   ]
+  ],
+  "CN2": [
+   [
+    33.4795,
+    21.513
+   ],
+   [
+    35.0195,
+    31.313
+   ]
+  ]
+ },
+ "cam": {
+  "films": [
+   "gtl",
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5",
+   "g6",
+   "gbl"
+  ],
+  "drills": {
+   "PTH": 668,
+   "NPTH": 12
+  },
+  "pins": 1056,
+  "nets": 322,
+  "pin_islands": 549,
+  "pure_pin_islands": 549,
+  "split_nets": 128,
+  "shorts": {},
+  "split_flashes": [],
+  "orphan_or_nonpure_routed_label_entries": 92
+ },
+ "native_positive_and_return_pin_witnesses": {
+  "U500->U12:+5V": true,
+  "U500->U530:+5V": true,
+  "U500->CN1:+5V": true,
+  "U500->CN1:GND": false,
+  "U500->J530:GND": true,
+  "U500->J611:GND": true,
+  "U530->J530:P0_VBUS": true,
+  "U12->J611:H1_VBUS": true,
+  "C527->U905:+12V_SERVO": true,
+  "U905->J800:SERVO_12V_SW": false,
+  "Q900->U510:+PACK_RUN": true,
+  "Q900->F500:+PACK_RUN": true,
+  "F500->U500:BUCK_VIN": true,
+  "J201->F201:/battery/RAW_POS": false,
+  "J201->R201:/battery/RAW_NEG": false,
+  "F201->K301:/battery/FUSED_POS": false,
+  "Q301->Q900:+PACK_PROTECTED": false,
+  "Q202->U510:GND": true,
+  "K301->C115:/battery/CHARGE_BAT": false
+ },
+ "new_corridor_mm_length_and_adjacent_ground_projection": {
+  "g2": {
+   "GPIO2": [
+    10.29773145196447,
+    9.39030048479921
+   ],
+   "GPIO3": [
+    6.485966099973068,
+    5.579959544449541
+   ],
+   "GPIO20": [
+    23.799999999999983,
+    22.774
+   ],
+   "FAN_PWM": [
+    37.785528945328494,
+    36.7343108897431
+   ],
+   "GPIO22": [
+    44.217051564097446,
+    43.17053454253675
+   ]
+  },
+  "g5": {
+   "PWR_BUTTON": [
+    38.317491381852385,
+    37.22084459253932
+   ],
+   "SD_PWR_ON": [
+    15.460194000000016,
+    14.394193999999999
+   ]
+  }
+ },
+ "actual_outer_section_samples": {
+  "sample": [
+   {
+    "layer": "gtl",
+    "net": "USB30_D_P",
+    "width_mm": 0.16,
+    "tested_pitch_mm": 0.325,
+    "total_mm": 83.2378,
+    "near_pitch_mm": 72.9674,
+    "near_pitch_close_side_mm": 0.0,
+    "near_pitch_open_side_mm": 22.2533
+   },
+   {
+    "layer": "gtl",
+    "net": "USB2_P",
+    "width_mm": 0.138,
+    "tested_pitch_mm": 0.294,
+    "total_mm": 17.1969,
+    "near_pitch_mm": 10.0019,
+    "near_pitch_close_side_mm": 0.0,
+    "near_pitch_open_side_mm": 6.237
+   },
+   {
+    "layer": "gtl",
+    "net": "HDMI0_TX0_P",
+    "width_mm": 0.109,
+    "tested_pitch_mm": 0.261,
+    "total_mm": 2.2733,
+    "near_pitch_mm": 1.1541,
+    "near_pitch_close_side_mm": 0.0,
+    "near_pitch_open_side_mm": 0.0
+   },
+   {
+    "layer": "gbl",
+    "net": "USB30_D_P",
+    "width_mm": 0.16,
+    "tested_pitch_mm": 0.325,
+    "total_mm": 25.5754,
+    "near_pitch_mm": 16.1812,
+    "near_pitch_close_side_mm": 0.0,
+    "near_pitch_open_side_mm": 4.1908
+   },
+   {
+    "layer": "gbl",
+    "net": "USB2_P",
+    "width_mm": 0.138,
+    "tested_pitch_mm": 0.294,
+    "total_mm": 16.0782,
+    "near_pitch_mm": 8.7706,
+    "near_pitch_close_side_mm": 0.0,
+    "near_pitch_open_side_mm": 8.4613
+   },
+   {
+    "layer": "gbl",
+    "net": "HDMI0_TX0_P",
+    "width_mm": 0.109,
+    "tested_pitch_mm": 0.261,
+    "total_mm": 13.1117,
+    "near_pitch_mm": 9.454,
+    "near_pitch_close_side_mm": 1.8868,
+    "near_pitch_open_side_mm": 0.3973
+   }
+  ],
+  "copper_film_sha256": {
+   "tidyboard-Top Layer.gtl": "d79e904b1a5623bc2e64af7d58e0551dceac29d0fa7f992c19d84423dced0bcc",
+   "tidyboard-Bottom Layer.gbl": "8aba88da8bb6459388501376ff4f994d32065618b97d848faea321dfcbd7e562"
+  }
+ },
+ "actual_panel_screen": [
+  {
+   "panel": "[250.0, 250.0]",
+   "units_8L": 4,
+   "units_6L": 4,
+   "break_even_8L_to_6L_panel_cost_ratio_at_full_utilization": 1.0,
+   "lot25_panels_8L": 7,
+   "lot25_panels_6L": 7
+  },
+  {
+   "panel": "[350.0, 450.0]",
+   "units_8L": 16,
+   "units_6L": 12,
+   "break_even_8L_to_6L_panel_cost_ratio_at_full_utilization": 1.3333333333333333,
+   "lot25_panels_8L": 2,
+   "lot25_panels_6L": 3
+  },
+  {
+   "panel": "[460.0, 610.0]",
+   "units_8L": 30,
+   "units_6L": 24,
+   "break_even_8L_to_6L_panel_cost_ratio_at_full_utilization": 1.25,
+   "lot25_panels_8L": 1,
+   "lot25_panels_6L": 2
+  }
+ ],
+ "thermal_barrel_first_order": {
+  "finished_bore_mm": 0.3,
+  "pad_mm": 0.65,
+  "assumed_wall_mm": 0.025,
+  "R20_milliohm_per_barrel": 1.1257756569082982,
+  "barrel_vertical_conductance_W_per_K": 0.006125554374606382,
+  "ideal_six_parallel_R20_milliohm": 0.18762927615138303,
+  "wall_um_sensitivities": {
+   "18": {
+    "ideal_six_parallel_R20_milliohm": 0.26059621687692086,
+    "six_K_W_per_K": 0.026462394898299567
+   },
+   "20": {
+    "ideal_six_parallel_R20_milliohm": 0.23453659518922879,
+    "six_K_W_per_K": 0.02940266099811063
+   },
+   "25": {
+    "ideal_six_parallel_R20_milliohm": 0.18762927615138303,
+    "six_K_W_per_K": 0.03675332624763829
+   }
+  },
+  "limitations": "No guarantee of wall thickness, thermal spreading, equal sharing, temperature or rating. POFV still requires vendor cap/fill."
+ },
+ "release": false
+}

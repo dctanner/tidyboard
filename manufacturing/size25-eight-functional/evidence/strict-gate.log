@@ -1,0 +1,49 @@
+10:26:02 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 375 violations
+Found 410 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/saved.json
+10:26:06 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 375 violations
+Found 410 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/refill.json
+Found 41 violations
+Saved ERC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/erc.json
+10:26:18 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Top Layer.gtl'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner1.g1'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner2.g2'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner3.g3'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner4.g4'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner5.g5'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Inner6.g6'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Bottom Layer.gbl'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Top Paste Mask Layer.gtp'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Bottom Paste Mask Layer.gbp'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Top Silkscreen Layer.gto'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Bottom Silkscreen Layer.gbo'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Top Solder Mask Layer.gts'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Bottom Solder Mask Layer.gbs'.
+Plotted to '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-Multi-Layer.gm1'.
+10:26:23 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Created file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-PTH.drl'
+Created file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-NPTH.drl'
+Done.
+10:26:24: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-PTH.drl:48 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/home/dctanner/.cache/uv/archive-v0/rqckZUsgivgPX9ah/lib/python3.14/site-packages/gerbonara/excellon.py:576: SyntaxWarning: /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/.scratch/result/films/tidyboard-NPTH.drl:16 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+Traceback (most recent call last):
+  File "/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/manufacturing/size25/cam_audit.py", line 95, in <module>
+    if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-functional/manufacturing/size25/cam_audit.py", line 79, in main
+    for n,ids in groups.items():assert all(tags.get(root(i))=={n} for i in ids),('routed copper not on its named island',l,n)
+                                       ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('routed copper not on its named island', 'gtl', '/battery/ACP')
