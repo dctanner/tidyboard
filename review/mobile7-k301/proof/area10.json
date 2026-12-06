@@ -1,0 +1,38 @@
+{
+  "board": [
+    "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+    "26e0b237c94a510824aec4cd85d04e3454a66fe6a4d10c6ee76743cb7499fa39"
+  ],
+  "scope": "Old registered courtyards + fitted model; G6RN datasheet tolerance envelope within native trial courtyard, NO registered model. Same laminate. Halo 0.25 mm.",
+  "relay_mm2": [
+    380.4771000000002,
+    344.58510000000007
+  ],
+  "transfer_mm2": [
+    424.87470000000036,
+    388.98270000000025
+  ],
+  "old_only_mm2": 43.93499999999999,
+  "new_only_mm2": 8.042999999999875,
+  "fixed_window_mm2": 432.91770000000025,
+  "selected_gain_mm2": 0,
+  "outline_gain_mm2": 0,
+  "top": {
+    "newly_clear_mm2": 0.0,
+    "newly_blocked_mm2": 0.0,
+    "net_clear_delta_mm2": 0.0,
+    "largest_newly_clear_grid_rectangle": {
+      "mm2": 0,
+      "XYXY_KiCad_mm": null
+    }
+  },
+  "through": {
+    "newly_clear_mm2": 0.0,
+    "newly_blocked_mm2": 0.0,
+    "net_clear_delta_mm2": 0.0,
+    "largest_newly_clear_grid_rectangle": {
+      "mm2": 0,
+      "XYXY_KiCad_mm": null
+    }
+  }
+}

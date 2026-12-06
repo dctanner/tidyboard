@@ -1,0 +1,53 @@
+{
+  "board": "26e0b237c94a510824aec4cd85d04e3454a66fe6a4d10c6ee76743cb7499fa39",
+  "source_board": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "stack_Cu": 6,
+  "DRC_saved_refill": [
+    0,
+    0
+  ],
+  "opens_parity": [
+    0,
+    0
+  ],
+  "ERC_inherited_warnings": 41,
+  "film_islands": 321,
+  "numbered_pins": 1054,
+  "drills": {
+    "PTH": 781,
+    "NPTH": 12
+  },
+  "native_registered_pads": {
+    "1": [
+      "/battery/COIL",
+      163.09,
+      187.45
+    ],
+    "5": [
+      "GND",
+      155.47,
+      187.45
+    ],
+    "2": [
+      "/battery/HARNESS_FUSED_POS",
+      163.09,
+      165.25
+    ],
+    "4": [
+      "/battery/RUN",
+      155.47,
+      168.45
+    ],
+    "3": [
+      "/battery/CHARGE_BAT",
+      155.47,
+      162.05
+    ]
+  },
+  "process_issues": 0,
+  "bom_changes": [
+    "K301",
+    "R301"
+  ],
+  "release": false
+}
