@@ -1,0 +1,149 @@
+{
+  "board_sha": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "six_copper_cam": {
+    "stack": "JLC06161H-3313",
+    "numbered_identities": 1054,
+    "native_pcb_and_xml_pin_agreement": true,
+    "pure_named_islands": 321,
+    "drills": {
+      "PTH": 783,
+      "NPTH": 12
+    },
+    "release": false
+  },
+  "film_groups": [
+    {
+      "pins": [
+        [
+          "C115",
+          "1"
+        ],
+        [
+          "C116",
+          "1"
+        ],
+        [
+          "K301",
+          "14"
+        ],
+        [
+          "R116",
+          "2"
+        ],
+        [
+          "R120",
+          "1"
+        ]
+      ],
+      "labels": [
+        "/battery/CHARGE_BAT"
+      ]
+    },
+    {
+      "pins": [
+        [
+          "C301",
+          "2"
+        ],
+        [
+          "C302",
+          "1"
+        ],
+        [
+          "K301",
+          "12"
+        ],
+        [
+          "Q301",
+          "3"
+        ],
+        [
+          "U301",
+          "3"
+        ],
+        [
+          "U301",
+          "6"
+        ]
+      ],
+      "labels": [
+        "/battery/RUN"
+      ]
+    },
+    {
+      "pins": [
+        [
+          "J201",
+          "2"
+        ],
+        [
+          "K301",
+          "11"
+        ],
+        [
+          "R209",
+          "1"
+        ],
+        [
+          "R210",
+          "1"
+        ]
+      ],
+      "labels": [
+        "/battery/HARNESS_FUSED_POS"
+      ]
+    },
+    {
+      "pins": [
+        [
+          "U101",
+          "19"
+        ]
+      ],
+      "labels": [
+        "unconnected-(U101-BATDRV-Pad19)"
+      ]
+    }
+  ],
+  "front_film_sha256": "dfdf1915bd698ff7fa8acb3635498bc63685b72a8244f98079802dc091450267",
+  "k301_region_sites_mm2": {
+    "D301": 24.3951,
+    "K301": 380.4771,
+    "R301": 20.0025
+  },
+  "current_same_face_union_mm2": 424.8747,
+  "after_same_face_union_mm2": 424.8747,
+  "actual_reclaimed_usable_mm2": 0,
+  "outline_change_mm2": 0,
+  "clearance_screen_mm": 0.25,
+  "lattice_mm": 0.2,
+  "hypothetical_delete_only_not_usable_credit": {
+    "keep_pours": {
+      "outside_obstacles_mm2": 12.8582,
+      "largest_connected_mm2": 3.9145,
+      "largest_contained_grid_rect": {
+        "mm2": 3.24,
+        "xyxy_mm": [
+          161.8,
+          185.6,
+          163.6,
+          187.4
+        ]
+      }
+    },
+    "allow_repour_only": {
+      "outside_obstacles_mm2": 264.5845,
+      "largest_connected_mm2": 104.5429,
+      "largest_contained_grid_rect": {
+        "mm2": 43.52,
+        "xyxy_mm": [
+          152.6,
+          174.6,
+          165.4,
+          178.0
+        ]
+      }
+    }
+  },
+  "notes": "Board XY mm. Same top-face fitted-box \u222a courtyard windows. Hypothetical subtraction discards ONLY retired land flashes, holes and own fitted envelopes; keeps old tracks, other vias, pads, neighbors, drills. Allow-repour screen excludes GND/zone artwork only. Neither screen validates landing/spreading/reroutes, internal drill access, DRC, thermal copper or case. No variant and no free pocket on fitted board."
+}
