@@ -27,12 +27,13 @@ def shape(p):
         return LineString(xy).buffer(p.width/2,quad_segs=48)
     poly=p.to_arc_poly();outline=poly.approximate_arcs(.001).outline if any(poly.arc_centers) else poly.outline
     return Polygon(outline).buffer(0)
-def main(cam,source,partitions=None):
+def main(cam,source,partitions=None,*,copper_images=('gtl','g1','g2','g3','g4','gbl')):
+    assert copper_images in [('gtl','g1','g2','g3','g4','gbl'), ('gtl','g1','g2','g3','g4','g5','g6','gbl')], 'unsupported artwork stack'
     bypin={(r['assembled_ref'],r['pad']):r['assembled_pcb_net'] for r in csv.DictReader(source.open())};island=[];parents={};pin_islands=collections.defaultdict(set);drilled=[]
     for kind in ('PTH','NPTH'):
         file=next(cam.glob('*-'+kind+'.drl'));drilled.append([shape(p) for o in ExcellonFile.open(file).objects for p in o.to_primitives(MM)])
     holes=union_all(drilled[0]+drilled[1]);barrels=[[] for _ in drilled[0]]
-    for l in ('gtl','g1','g2','g3','g4','gbl'):
+    for l in copper_images:
         g=GerberFile.open(next(cam.glob('*.'+l)));copper=[];pads=[]
         for obj in g.objects:
             shapes=[shape(p) for p in obj.to_primitives(MM)];copper.extend(shapes)
@@ -74,6 +75,7 @@ def main(cam,source,partitions=None):
     orphans={root(i) for i in range(len(island))}-set(tags)
     # Some mechanically drilled, unnumbered battery connector pegs have isolated plated pads by design.
     # Report all; never group an unlabelled island as ground or bridge it to a named net.
-    print(f'CAM PASS: six Gerber images, {len(drilled[0])} plated / {len(drilled[1])} nonplated drill hits/slots. {len(bypin)} numbered pin identities, {len(nets)} distinct nets. Zero geometric open or short on named nets. Unlabelled islands: {len(orphans)}.')
+    count_word={6:'six',8:'eight'}[len(copper_images)]
+    print(f'CAM PASS: {count_word} Gerber images, {len(drilled[0])} plated / {len(drilled[1])} nonplated drill hits/slots. {len(bypin)} numbered pin identities, {len(nets)} distinct nets. Zero geometric open or short on named nets. Unlabelled islands: {len(orphans)}.')
     for i in sorted(orphans):print('  unlabelled area representative bounds (mm):',tuple(round(v,3) for v in island[i].bounds))
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]) if len(sys.argv)>3 else None)
