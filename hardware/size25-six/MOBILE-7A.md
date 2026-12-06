@@ -1,4 +1,6 @@
-# Mobile robot design input: 7 A continuous, 8 A for one second at the 3S input
+# Mobile load-planning reference: 7 A continuous, 8 A for one second at the 3S input
+
+**Status: mission-budget reference; the dedicated hard-cap implementation is not the compact product direction.** The calculations below remain useful when sizing power and wiring. Select hardware for compactness, usable load performance and fault protection; extra current capacity is acceptable when it costs less board area. The trial requirements below describe the precision-limited variant only, not a mandate to integrate it or a rating of the active PCB.
 
 **Design for a five-joint TidyBot plus two powered wheels, not fourteen stalled motors.** The 7/8 A figures are the proposed **whole-robot RUN input** service rating at J201/K301, not normal consumption, not the motor-rail current, not a fuse selection, and not a tested rating of the present PCB. They require load sharing as specified below. The retained high-current board and its historical 9/11 A stress tests do not implement this new limiter. No live pack or actuator operation is authorized.
 
