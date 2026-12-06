@@ -1,0 +1,105 @@
+{
+  "templateName": "JLC08161H-3313",
+  "showName": "JLC08161H-3313",
+  "stencilLayer": 8,
+  "stencilPly": 1.6,
+  "cuprumThickness": 1.0,
+  "insideCuprumThickness": 0.5,
+  "defaultFlag": false,
+  "expeditedFlag": true,
+  "enableFlag": true,
+  "sort": 2,
+  "fixedFee": 0.0,
+  "coefficient": 0.0,
+  "iaminationList": [
+    {
+      "iaminationType": 1,
+      "content": "{\"LineThickness\":\"0.035mm\",\"LineLayer\":\"Top Layer\",\"lineMaterialType\":\"Copper\"}",
+      "contentKey": "impedanceContent_befc09c496d04edc98b1141a704938d7",
+      "sort": 1
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"3313*1\",\"preThickness\":\"0.09940mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_5fc3d31daada485bb1d963236d994bc9",
+      "sort": 2
+    },
+    {
+      "iaminationType": 3,
+      "content": "{\"coreBoardThickness3\":\"0.0152mm\",\"coreBoardThickness2\":\"0.1mm\",\"coreBoardLayer1\":\"Inner Layer L2\",\"coreBoardThickness1\":\"0.0152mm\",\"coreBoardRemark\":\"0.10mm H/HOZ without copper\",\"coreBoardMaterialType1\":\"Copper\",\"coreBoardMaterialType2\":\"Core\",\"coreBoardMaterialType3\":\"Copper\",\"coreBoardLayer2\":\"Core\",\"coreBoardLayer3\":\"Inner Layer L3\"}",
+      "contentKey": "impedanceContent_24a949c9d37f41c3946ef0880ddfc642",
+      "sort": 3
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.11640mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_135eecfa07cd4628b99fe846737f6d6e",
+      "sort": 4
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.124mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_9ae5b7752ccc4a9d8443b359963d3a3e",
+      "sort": 5
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.11640mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_6dd86bd9bb8c4e9ba1a1c073aa13fbb5",
+      "sort": 6
+    },
+    {
+      "iaminationType": 3,
+      "content": "{\"coreBoardThickness3\":\"0.0152mm\",\"coreBoardThickness2\":\"0.3mm\",\"coreBoardLayer1\":\"Inner Layer L4\",\"coreBoardThickness1\":\"0.0152mm\",\"coreBoardRemark\":\"0.3mm H/HOZ without copper\",\"coreBoardMaterialType1\":\"Copper\",\"coreBoardMaterialType2\":\"Core\",\"coreBoardMaterialType3\":\"Copper\",\"coreBoardLayer2\":\"Core\",\"coreBoardLayer3\":\"Inner Layer L5\"}",
+      "contentKey": "impedanceContent_a12ea639884d4a9fa3c6809df57d6201",
+      "sort": 7
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.11640mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_5efd84287202415d96b4336b1f994c6c",
+      "sort": 8
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.124mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_617ad525b5c4428bb0637f9c1bb9b7d9",
+      "sort": 9
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"2116*1\",\"preThickness\":\"0.11640mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_2537c09caaa94c18a0db92063fe154f0",
+      "sort": 10
+    },
+    {
+      "iaminationType": 3,
+      "content": "{\"coreBoardThickness3\":\"0.0152mm\",\"coreBoardThickness2\":\"0.1mm\",\"coreBoardLayer1\":\"Inner Layer L6\",\"coreBoardThickness1\":\"0.0152mm\",\"coreBoardRemark\":\"0.10mm H/HOZ without copper\",\"coreBoardMaterialType1\":\"Copper\",\"coreBoardMaterialType2\":\"Core\",\"coreBoardMaterialType3\":\"Copper\",\"coreBoardLayer2\":\"Core\",\"coreBoardLayer3\":\"Inner Layer L7\"}",
+      "contentKey": "impedanceContent_f0f85246a926447da7827ffcae3a6437",
+      "sort": 11
+    },
+    {
+      "iaminationType": 2,
+      "content": "{\"preMaterialType\":\"3313*1\",\"preThickness\":\"0.09940mm\",\"preLayer\":\"Prepreg\"}",
+      "contentKey": "impedanceContent_80ab2feecc084c02a7a82a6b756ebe9b",
+      "sort": 12
+    },
+    {
+      "iaminationType": 1,
+      "content": "{\"LineThickness\":\"0.035mm\",\"LineLayer\":\"Bottom Layer\",\"lineMaterialType\":\"Copper\"}",
+      "contentKey": "impedanceContent_7567b154ba2b496394adefb2f2e85295",
+      "sort": 13
+    }
+  ],
+  "impedanceTemplateCode": "202604290503317156",
+  "laminationType": 2,
+  "compressionThickness": 1.5736,
+  "plateType": 1,
+  "delamination": false,
+  "innerLayerCoverlay": false,
+  "pricePanelFixedFeeVO": {
+    "fixedFeeFlag": true,
+    "fixedFeeFlagBatch": null
+  },
+  "unsupportedPlateBrandTagList": []
+}
