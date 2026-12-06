@@ -19,7 +19,7 @@ def make(addr,actual,sign=0):
  # Convert source voltage R*I to register bits, with INDEPENDENT sign corners; include quantization in offset allowance.
  indicated=actual+sign*(G*abs(actual)+A-LSB/(2*R));return Frame(addr,(max(-524288,min(524287,round(indicated*R/LSB)))&0xfffff)<<4)
 def decode(f):
- if not isinstance(f,Frame) or not (0<=f.raw<=0xffffff) or f.raw&15 or not(f.fresh and f.diag and f.cfg_ok and f.cal_ok and 0<=f.age_us<=1500 and 4.70<=f.bus<=5.55):raise ValueError('invalid channel/state')
+ if not isinstance(f,Frame) or not (0<=f.raw<=0xffffff) or f.raw&15 or not(f.fresh and f.diag and f.cfg_ok and f.cal_ok and 0<=f.age_us<=4272 and 4.70<=f.bus<=5.55):raise ValueError('invalid channel/state')
  u=f.raw>>4;v=u-(1<<20) if u&(1<<19) else u
  if abs(v)>=524286:raise ValueError('saturated')
  return v*LSB/R
@@ -38,7 +38,7 @@ def cases():
  for mode,split,tag in [('mobile',(3.65,.85),'requested'),('mobile',(3.71,.85),'over4.56'),('mobile',(3.59,.85),'guarded'),('usb',(3.439,3.561),'requested'),('usb',(3.519,3.561),'over7.08'),('usb',(3.359,3.561),'guarded'),('usb',(-1.,7.5),'cancel')]:
   for i,j in [(-1,-1),(-1,1),(1,-1),(1,1)]:
    f=[make(0x40,split[0],i),make(0x41,split[1],j)];strict=observe(f,mode,'strict');sep=observe(f,mode,'separated');rows.append(dict(mode=mode,case=tag,actual_A=split,actual_shunt_mV=[x*R*1000 for x in split],register_hex=[f'{x.raw:06x}' for x in f],corner=[i,j],strict=strict,separated=sep));assert (tag not in ('over4.56','over7.08','cancel') or not(strict['grant'] or sep['grant']));assert tag!='guarded' or strict['grant'];assert tag!='requested' or sep['grant']
- for bad in [None,Frame(0x41,0,bus=0),Frame(0x41,0,age_us=1501),Frame(0x41,0,diag=False),Frame(0x41,0,cfg_ok=False),Frame(0x41,0x7ffff0),Frame(0x41,0x800000),Frame(0x41,0,cal_ok=False),Frame(0x41,0,fresh=False),Frame(0x41,1),Frame(0x40,0)]:assert not observe([make(0x40,3.4),bad],'usb','strict')['grant']
+ for bad in [None,Frame(0x41,0,bus=0),Frame(0x41,0,age_us=4273),Frame(0x41,0,diag=False),Frame(0x41,0,cfg_ok=False),Frame(0x41,0x7ffff0),Frame(0x41,0x800000),Frame(0x41,0,cal_ok=False),Frame(0x41,0,fresh=False),Frame(0x41,1),Frame(0x40,0)]:assert not observe([make(0x40,3.4),bad],'usb','strict')['grant']
  return rows
 if __name__=='__main__':
  bp=Path(__file__).resolve().parents[2]/'hardware/mobileclose-monitor/tidyboard.kicad_pcb';print(json.dumps(dict(board_sha256=hashlib.sha256(bp.read_bytes()).hexdigest(),adc='INA228AIDGSR, ±40.96 mV',reference_ohm=R,gain_budget=G_TERMS,offset_budget_uV=A_TERMS_UV,results=cases()),indent=1))

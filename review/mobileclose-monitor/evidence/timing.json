@@ -1,0 +1,83 @@
+{
+  "contract": "strict only; lower full-service band is not nominal cap",
+  "bounds": {
+    "SCL_kHz_unstretched_at_MCU_divider": [
+      379.04761904761904,
+      382.85714285714283
+    ],
+    "qualified_clock_error": 0.005,
+    "I2C_pulses": 738,
+    "time_if_only_SCL_us_at_slowest_clock": 1946.9849246231156,
+    "weighted_RC_ns_2k2p1pct_130pF": 244.75107800000004,
+    "min_ideal_half_period_us": 1.3059701492537314,
+    "trigger_pair_max_us": 281.4070351758794,
+    "INA_2x540us_at_osc_extremes_us": [
+      1069.3069306930693,
+      1090.909090909091
+    ],
+    "earliest_ready_check_after_trigger2_STOP_min_us": 1194.0298507462687,
+    "both_ready_seen_by_us_from_frame": 2286.43216080402,
+    "readout_by_us": 4090.452261306533,
+    "commit_by_us": 4271.356783919598,
+    "period_us": [
+      4975.124378109454,
+      5025.125628140703
+    ],
+    "max_age_through_next_frame_commit_us": 9296.4824120603,
+    "conditional_gate_charge_100pF_R47k1pct_AON4p75minus0p1_to4V_us": 9.34043519412859,
+    "R921_hot330p1pct_C1p3mF_to1V_from12p25_s": 1.085619333238716
+  },
+  "example_conditional_slope_A_s": 1,
+  "example_conditional_WDT_off_us": 40000,
+  "example_conditional_gate_us": 500,
+  "guaranteed_static_load_floor_A_in_example": {
+    "4.5": 4.402366437531111,
+    "7.0": 6.879967233947238
+  },
+  "strict_tests": [
+    {
+      "grant": true,
+      "actual_A": [
+        3.54,
+        0.85
+      ],
+      "mode": "mobile",
+      "horizon_us": 49796.4824120603,
+      "trajectory_guard_A": 0.049797,
+      "upper_A": 4.487501043194374
+    },
+    {
+      "grant": false,
+      "actual_A": [
+        3.71,
+        0.85
+      ],
+      "mode": "mobile",
+      "horizon_us": 49796.4824120603,
+      "trajectory_guard_A": 0.049797,
+      "upper_A": 4.659038587142139
+    },
+    {
+      "grant": true,
+      "actual_A": [
+        3.309,
+        3.561
+      ],
+      "mode": "usb",
+      "horizon_us": 49796.4824120603,
+      "trajectory_guard_A": 0.049797,
+      "upper_A": 6.989918170266197
+    },
+    {
+      "grant": false,
+      "actual_A": [
+        3.519,
+        3.561
+      ],
+      "mode": "usb",
+      "horizon_us": 49796.4824120603,
+      "trajectory_guard_A": 0.049797,
+      "upper_A": 7.201824875439477
+    }
+  ]
+}

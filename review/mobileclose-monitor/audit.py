@@ -3,7 +3,8 @@ import hashlib,json,gzip,csv,io,tarfile,sys
 from pathlib import Path
 from collections import Counter
 from metrology import cases
-D=Path(__file__).resolve().parent;R=D.parents[1];E=D/'evidence';H=R/'hardware/mobileclose-monitor';sha=lambda blob:hashlib.sha256(blob).hexdigest();B=sha((H/'tidyboard.kicad_pcb').read_bytes());load=lambda p:json.load(gzip.open(p) if str(p).endswith('.gz') else open(p));d=load(E/'transfer.json');assert d['board_sha256']==B and d['results']==json.loads(json.dumps(cases()));g=load(E/'geom.json');assert g['native']==B and g['population']==sha((H/'population.csv').read_bytes()) and g['fitted']==[281,287];r=load(E/'register.json.gz');assert r['board_sha256']==B and len(r['stack']['layers'])==6 and abs(r['outline']['exact_CAM_arc_integral_mm2']-9729.335)<.001
+from timing import result as timing_cases
+D=Path(__file__).resolve().parent;R=D.parents[1];E=D/'evidence';H=R/'hardware/mobileclose-monitor';sha=lambda blob:hashlib.sha256(blob).hexdigest();B=sha((H/'tidyboard.kicad_pcb').read_bytes());load=lambda p:json.load(gzip.open(p) if str(p).endswith('.gz') else open(p));assert load(E/'timing.json')==timing_cases();d=load(E/'transfer.json');assert d['board_sha256']==B and d['results']==json.loads(json.dumps(cases()));g=load(E/'geom.json');assert g['native']==B and g['population']==sha((H/'population.csv').read_bytes()) and g['fitted']==[281,287];r=load(E/'register.json.gz');assert r['board_sha256']==B and len(r['stack']['layers'])==6 and abs(r['outline']['exact_CAM_arc_integral_mm2']-9729.335)<.001
 with tarfile.open(E/'INSPECTION-ONLY.tgz') as f:
  files={Path(m.name).name:sha(f.extractfile(m).read()) for m in f.getmembers() if m.isfile()};assert all(files[k]==v for k,v in r['films_sha256'].items())
 for n in ('saved','refill'):

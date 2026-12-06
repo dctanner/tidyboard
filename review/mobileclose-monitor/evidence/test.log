@@ -7,3 +7,4 @@ Fresh physical cut/thermal-DC/transient/receipt/measurement tests pass OFFLINE. 
 REFUSED: no independent full-window board grant, demonstrated metrology drift/open-wire control, coordinated fault/ticket nor qualified thermal/mechanical/pack/harness evidence.
 Expected nonzero release refusal
 signed raw 20-bit paired transfer; endpoint, overload, cancellation, saturation, reset/stale/config negative controls passed
+paired frozen shunt+VBUS epoch, NACK, stale/stuck ready, bad config, late/skew, timer wrap/generation rollover, disconnected VBUS: passed
