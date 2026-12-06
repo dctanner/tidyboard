@@ -1,0 +1,14 @@
+10:18:14: Warning: Invalid lock file '/home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/core-work/verify-fresh/tmp/org.kicad.kicad/instances/kicad-cli-10.0'.
+10:18:14 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:18:14 AM: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:18:14: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+10:18:15: Font 'Nasalization Regular' not found; substituting 'Noto Sans Regular'.
+Found 0 violations
+Found 388 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/core-work/verify-fresh/saved.json
+Found 0 violations
+Found 388 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /home/dctanner/.cache/tidyboard-sub7100-jPco4C/eight-core/.git/core-work/verify-fresh/refill.json
+[(0, 388, 0), (0, 388, 0)]

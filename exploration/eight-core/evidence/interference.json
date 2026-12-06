@@ -1,0 +1,30 @@
+{
+  "board_sha256": "c45a1850d0a81539c24c7e18650016687fb571990ae53f0b409db8d4dd24b701",
+  "overlay_sha256": "6c0e8d3eb5a5a1ce794bd3a968201d8fdcc733eb917887f24fec7ada7f28f6ce",
+  "native_assembly_sha256": "b5342839aca900dac4935f038d73bda2b182a2e7fd1ba1fa7078429fb80f5f9f",
+  "occurrences": 248,
+  "total_pairs": 30628,
+  "overlapping_aabb_pairs": 31,
+  "solid_box_pairs_tested": 426,
+  "volume_method": "Sum of intersections of registered closed solid pairs; not a union if the source uses overlapping solids.",
+  "positive_common_volumes": [
+    {
+      "refs": [
+        "CN1",
+        "MODULE1"
+      ],
+      "common_mm3": 2.47587,
+      "mating_interfaces": true
+    },
+    {
+      "refs": [
+        "CN2",
+        "MODULE1"
+      ],
+      "common_mm3": 2.473338,
+      "mating_interfaces": true
+    }
+  ],
+  "boolean_failures": [],
+  "limitations": "Nominal private component BReps only. Not a contact, tolerance, guaranteed non-interference or release test. Open/degenerated surfaces and omitted mating/case/harness parts limit completeness."
+}

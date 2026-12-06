@@ -10,7 +10,7 @@ sys.excepthook=fail
 import numpy as np
 import pcbnew as k
 from shapely.geometry import Polygon,box
-R=Path.cwd(); D=R/'exploration/eight-core'; trial=os.environ.get('CORE_TRIAL','core-work');assert re.fullmatch('core-work(?:-75x94|-84x84)?',trial);O=R/'.git'/trial; O.mkdir(exist_ok=True)
+R=Path.cwd(); D=R/'exploration/eight-core'; trial=os.environ.get('CORE_TRIAL','core-work');assert re.fullmatch('core-work(?:-75x94|-84x84|-rebuild)?',trial);O=R/'.git'/trial; O.mkdir(exist_ok=True)
 A=R/'hardware/exact95'; S=A/'tidyboard.kicad_pcb'; assert hashlib.sha256(S.read_bytes()).hexdigest()=='02330efa21136f02870e7faeba9f40fe3d5c5bf420d3c9717f33f4469f8579d7'
 sys.path.insert(0,str(R/'hardware/tidyboard/tools')); from fit_paths import project,BODIES,NAMES
 V=lambda x,y:k.VECTOR2I(round(x*1e6),round(y*1e6)); mm=lambda p:np.array([p.x,p.y])/1e6
@@ -24,7 +24,7 @@ for i,l in enumerate(ls):
  spans.append(f'\t\t\t(layer "{l}" (type "copper") (thickness {spec["copper_mm"][i]}))')
  if i<7:spans.append(f'\t\t\t(layer "dielectric {i+1}" (type "'+('prepreg' if i%2==0 else 'core')+f'") (thickness {spec["dielectric_mm"][i]}) (material "FR4") (epsilon_r {spec["dk"][i]}) (loss_tangent 0.02))')
 src=re.sub(r'(?ms)^\t\t\t\(layer "F.Cu".*?(?=^\t\t\t\(layer "B.Mask")','\n'.join(spans)+'\n',src,count=1); pr=O/'project'; shutil.copytree(A,pr,dirs_exist_ok=True); P=pr/S.name
-for dep in ('carrier','outputs','usb-argo','guard'):
+for dep in ('carrier','outputs','usb-argo','guard','battery','servo'):
  if not (O/dep).exists():(O/dep).symlink_to(R/'hardware'/dep,target_is_directory=True)
 P.write_text(src); b=k.LoadBoard(str(P));assert b.GetCopperLayerCount()==8
 F={f.GetReference():f for f in b.GetFootprints()}; old={r:mm(f.GetPosition()) for r,f in F.items()}; ang={r:f.GetOrientationDegrees() for r,f in F.items()}; nd=len(F);pos={};bands={}; occ={0:[],1:[]};core=set();issues=[]
