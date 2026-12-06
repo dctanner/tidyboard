@@ -1,0 +1,106 @@
+{
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "source_sha256": "bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af",
+  "sole_removed_ref": "F201",
+  "unchanged_surviving_poses_and_padstacks": 274,
+  "removed_legacy_segments": 6,
+  "new_traces": [
+    {
+      "layer": "F.Cu",
+      "width_mm": 4,
+      "points": [
+        [
+          171.9,
+          182.35
+        ],
+        [
+          171.9,
+          173.15
+        ],
+        [
+          165.3,
+          166.55
+        ],
+        [
+          162.75,
+          166.55
+        ]
+      ]
+    },
+    {
+      "layer": "B.Cu",
+      "width_mm": 4,
+      "points": [
+        [
+          171.9,
+          182.35
+        ],
+        [
+          171.9,
+          173.15
+        ],
+        [
+          165.3,
+          166.55
+        ],
+        [
+          162.75,
+          166.55
+        ]
+      ]
+    },
+    {
+      "layer": "In2.Cu",
+      "width_mm": 4,
+      "points": [
+        [
+          171.9,
+          182.35
+        ],
+        [
+          171.9,
+          173.15
+        ],
+        [
+          169.9,
+          171.15
+        ]
+      ]
+    }
+  ],
+  "new_900um_450um_through_vias_mm": [
+    [
+      169.9,
+      171.15
+    ],
+    [
+      169.0,
+      171.4
+    ],
+    [
+      170.1,
+      172.3
+    ],
+    [
+      172.8,
+      176.8
+    ],
+    [
+      171.0,
+      176.8
+    ],
+    [
+      170.8,
+      170.9
+    ],
+    [
+      171.0,
+      174.9
+    ],
+    [
+      172.8,
+      174.9
+    ]
+  ],
+  "notes": "Every other track and via retains its UUID, endpoints, layer, width/drill and reviewed net equivalence; input-sense branches remain downstream of harness fuse."
+}

@@ -1,5 +1,7 @@
 # Selection: smaller six-layer carrier. Eight-layer footprint target not achieved by a connected design.
 
+> **Frozen pre-harness revision `bdc0f75f`.** The links, old BOM/renders, body/insert and service-hatch requirements below apply only in a checkout of commit `2272dff`. They do not describe the current board. [Active harness-fuse ECO](../harness-fuse/README.md).
+
 **Open [`hardware/size25-six/tidyboard.kicad_pro`](../../hardware/size25-six/tidyboard.kicad_pro).** The [PCB](../../hardware/size25-six/tidyboard.kicad_pcb) is `bdc0f75fa925b3d7b47888159d302c8653aaaf6d8ecff21a1de598cf059ae4af`, board commit `6fc0cedd1ddf0c7458fe0ffa1cf42df73d2e8b66`. [Root schematic/sheets](../../hardware/size25-six/tidyboard.kicad_sch), [DRU](../../hardware/size25-six/tidyboard.kicad_dru), [fitted BOM, placement and lands](../size25-six/bom/), [separate system materials](../../manufacturing/final/system-materials.csv), [native moves, service fixture and SI study](../size25-six/README.md). Retain the full checkout: project libraries include paths to sibling hardware directories. No changes to the known 95 mm project. **Engineering selection only; not a build, operation or purchase approval.**
 
 ## Same definitions, final revisions

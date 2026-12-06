@@ -4,7 +4,7 @@ import argparse,json,math,os,subprocess
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 import pcbnew as K
-from revision import work_lock
+from revision import ECO,work_lock
 from overlay import require,sha,vec,HERE
 
 def render(work,label,width=1800,plane_only=False):
@@ -28,6 +28,9 @@ def render(work,label,width=1800,plane_only=False):
         if name in ('host-detail','power-detail') and (len(set(map(side,refs)))>1 or math.dist(*[vec(fps[r].GetPosition()) for r in refs])>36):
             revised.extend((name+'-'+r,which,side(r),ang,zoom,[r]) for r in refs)
         else:revised.append((name,which,face,ang,zoom,refs))
+    if m['board_sha256']==ECO:
+        captions={'host-detail-J610':'service-detail-J610','host-detail-J611':'superspeed-host-J611'}
+        revised=[(captions.get(name,name),*args) for name,*args in revised]+[('high-speed-host-J530','assembled',side('J530'),'24,0,6',2.45,['J530'])]
     views=[] if plane_only else revised
     views += [(face+'-orthographic','assembled',face,'0,0,0',.95,[]) for face in ('top','bottom')]
     for name,which,face,ang,zoom,refs in views:

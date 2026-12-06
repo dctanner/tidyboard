@@ -1,0 +1,135 @@
+{
+  "label": "fc8a07c5 | mandatory fused harness | INSPECTION ONLY / DO NOT BUILD",
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+  "overlay_sha256": "9376c14ce4a2b027847892dab78d317afda0adc54632011babf2ae4d4777c8ac",
+  "views": [
+    {
+      "image": "top-angle.png",
+      "sha256": "f73413befe6c43603627669f10409f9113f3a0a840836cbc5505bf7630e86aa0",
+      "refs": [],
+      "side": "top",
+      "rotate": "32,0,22",
+      "zoom": 0.84,
+      "pivot_cm": "0.0000,0.0000,0"
+    },
+    {
+      "image": "bottom-angle.png",
+      "sha256": "5b202c47ee185582f5c6d9f79aa9f0e57a02b1d82657b0e05b6803c54f266e8a",
+      "refs": [],
+      "side": "bottom",
+      "rotate": "32,0,-22",
+      "zoom": 0.84,
+      "pivot_cm": "0.0000,0.0000,0"
+    },
+    {
+      "image": "module-installed.png",
+      "sha256": "5332e449047c86d0f5a1a5d2fe41310ce765e383b4c117c407868b3a42bbaadd",
+      "refs": [
+        "CN1",
+        "CN2"
+      ],
+      "side": "bottom",
+      "rotate": "19,0,-10",
+      "zoom": 2.05,
+      "pivot_cm": "-2.2980,1.8413,0"
+    },
+    {
+      "image": "module-lifted.png",
+      "sha256": "3da9d491ab4163492c8a9cb7c4223fee23e023b427c63dd797fd65ce8c2ca5db",
+      "refs": [
+        "CN1",
+        "CN2"
+      ],
+      "side": "bottom",
+      "rotate": "57,0,-21",
+      "zoom": 1.24,
+      "pivot_cm": "-2.2980,1.8413,0"
+    },
+    {
+      "image": "service-detail-J610.png",
+      "sha256": "7a719ac25aec3b46b0d65c006e2e45f3098aa9a8500e6ea9916a6bfe981ca2e7",
+      "refs": [
+        "J610"
+      ],
+      "side": "top",
+      "rotate": "24,0,6",
+      "zoom": 2.45,
+      "pivot_cm": "-4.0769,-1.2150,0"
+    },
+    {
+      "image": "superspeed-host-J611.png",
+      "sha256": "cd2071fd1091481474cf3de6e8b2cb0e04e7c18db08da0c723205751e1f73e0f",
+      "refs": [
+        "J611"
+      ],
+      "side": "top",
+      "rotate": "24,0,6",
+      "zoom": 2.45,
+      "pivot_cm": "-3.0634,4.4635,0"
+    },
+    {
+      "image": "power-detail.png",
+      "sha256": "500e89c081856aae5bab22c4a0731bffa4098b23fc57d5347a668b2bff2210fe",
+      "refs": [
+        "J201",
+        "K301"
+      ],
+      "side": "top",
+      "rotate": "31,0,-16",
+      "zoom": 2.5,
+      "pivot_cm": "2.8175,-3.5100,0"
+    },
+    {
+      "image": "j401-detail.png",
+      "sha256": "6e2a36830c7df80a11306974d0e6e71a11d1f38a25a3c66476b3be7e9b4e7b00",
+      "refs": [
+        "J401"
+      ],
+      "side": "top",
+      "rotate": "32,0,12",
+      "zoom": 3.1,
+      "pivot_cm": "-3.4520,-2.5950,0"
+    },
+    {
+      "image": "j800-detail.png",
+      "sha256": "faf99dd944c7e72ea3bf8909ebc0f04691da226ce3fb51030c7f4e4cb9b7dc18",
+      "refs": [
+        "J800"
+      ],
+      "side": "top",
+      "rotate": "32,0,-12",
+      "zoom": 3.1,
+      "pivot_cm": "2.9000,1.3600,0"
+    },
+    {
+      "image": "high-speed-host-J530.png",
+      "sha256": "f15c22f349f45b627824b7922b1497c5e71a6528f9104993e1d76288f67abe3f",
+      "refs": [
+        "J530"
+      ],
+      "side": "top",
+      "rotate": "24,0,6",
+      "zoom": 2.45,
+      "pivot_cm": "4.2175,3.4025,0"
+    },
+    {
+      "image": "top-orthographic.png",
+      "sha256": "435ceb6b2a0bc043a4bece8d6dcc16e265d178a48ccf0845e1d41fa1ca706123",
+      "refs": [],
+      "side": "top",
+      "rotate": "0,0,0",
+      "zoom": 0.95,
+      "pivot_cm": "0.0000,0.0000,0"
+    },
+    {
+      "image": "bottom-orthographic.png",
+      "sha256": "2e0ccb87b4e1e1c85981c576aa38aec97b18da700027240fdad24f8a4e08ec87",
+      "refs": [],
+      "side": "bottom",
+      "rotate": "0,0,0",
+      "zoom": 0.95,
+      "pivot_cm": "0.0000,0.0000,0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "stack": "JLC06161H-3313",
+  "bbox_mm2": 9050.789999999997,
+  "dielectric_mm2": 9045.41271430582,
+  "installed_xyz_mm": [
+    91.7,
+    99.347,
+    40.4314
+  ],
+  "service_xyz_mm": [
+    161.852,
+    178.7,
+    62.556
+  ],
+  "counts": [
+    4,
+    12,
+    24
+  ],
+  "panels": {
+    "5": [
+      2,
+      1,
+      1
+    ],
+    "25": [
+      7,
+      3,
+      2
+    ],
+    "100": [
+      25,
+      9,
+      5
+    ]
+  },
+  "hot_minima": {
+    "J530_V": 4.758793920628042,
+    "J611_V": 4.753719877463723,
+    "CM5_V": 4.895004821753297,
+    "VCONN0_V": 4.7016834254149975,
+    "VCONN1_V": 4.602940390683422,
+    "max_solved_positive_CM5_pin_A": 0.49183968027136293
+  },
+  "pack_copper_W": {
+    "run_steady": 2.00963017610719,
+    "run_1s": 2.7594676782158496,
+    "charge_only": 0.736944150766992
+  },
+  "delta_price": null,
+  "known_good_functional_units": null,
+  "release": false,
+  "disposition": "Matched nominal evidence only; manual support, SI/coupon, VCONN, CM contact, actual thermal, manufacturing, rights and safety gates remain."
+}

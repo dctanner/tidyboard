@@ -1,3 +1,5 @@
-# Six-layer compact engineering checkpoint — INSPECTION ONLY
+# Active harness-fuse ECO — engineering inspection only
 
-Start with `tidyboard.kicad_pro` in **this** directory. This is a derivative of `hardware/exact95` at `d82bc9a`; no schematic or stack change. Not a release, not order data. Measured gates, process-traveler changes, assembly/access risks, host margins and optional enclosure support fixtures are under `review/size25-six` when available. Do not use old BOM placement coordinates, old CAM, or old manufacturing/support proofs for this revision.
+Open `tidyboard.kicad_pro` here. Native PCB at `e87ac1a`: `fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a`. 91.7 × 98.7 mm, six copper layers. **Never connect an unfused pack lead.** J201.2 requires the positive feed already fused at the battery; J201.1 is insulated RAW_NEG, not system GND. [Mandatory pin-numbered external assembly](../../review/harness-fuse/HARNESS.md) · [active BOM/positions](../../review/harness-fuse/bom/) · [inspection and fit](../../review/harness-fuse/README.md). Do not order, fabricate, assemble or energize. F500 remains fitted. No board fuse or board service hatch. Local process, thermal, SI, protection and enclosure sign-offs remain open.
+
+The earlier board `bdc0f75f`, its move log, BOM, films, renders and underside-fuse service analysis are historical, not manufacturing data for this project. Other feed/timing/support ledgers describe inherited unchanged geometry; none is the active electrical acceptance report.
