@@ -2,6 +2,8 @@
 
 `hardware/compact-power` is routed CAD, not a proposal to hand-wire the selected carrier. Control: `b07472d:hardware/size25-six`, native `fc8a07c5…`. Final hardware: **`598f4b0`, PCB `a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd`**. The shared +5 V nominal was not raised. Both 1.5 A ports and both cable supplies pass the *conditional DC screen*. The design buys 25.50 mm² of summed power/host courtyards and removes a through-hole module; **no laminate, panel-count, total-height or demonstrated dollar saving**, 16 more placements, and insufficient evidence to raise any operating rating. Keep the incumbent under its existing holds; neither board is a qualified robot distribution system.
 
+**Recipient check:** the [final four-board evaluation](../compact-first/README.md) confirmed the conditional DC gains and found **54 in-land vias without required fill/cap flags**, despite clean DRC and net partitions. See the [coordinate ledger](../compact-first/evidence/power-process.json). This inspection article is **not eligible for manufacture**.
+
 ## Exactly what was compared
 
 | Alternative | Evidence and disposition |

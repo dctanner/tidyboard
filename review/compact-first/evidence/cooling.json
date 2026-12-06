@@ -1,0 +1,245 @@
+{
+  "source_sha256": "f5445201cdba04d7546f38b97e9104c16778ff5fc1eb8cdeb196c4ce7a7e381d",
+  "baseline_assembly_sha256": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+  "module_bores": 4,
+  "raw_sink_to_installed_pretranslate_deg_Z": 0,
+  "pocket_to_lid_XY_centroid_error_mm": 0.004078526239874857,
+  "cases": [
+    {
+      "assumed_lid_to_pocket_mm": 0.0,
+      "overlap_CM5_mm3": 65.880164,
+      "CM5_solids_intersected": 3,
+      "boards": {
+        "base": {
+          "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+          "assembly_step": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.564131517999982,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay": {
+          "native": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+          "assembly_step": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay-increment": {
+          "native": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+          "assembly_step": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.060791518000002,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "power": {
+          "native": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+          "assembly_step": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            25.794131518,
+            "C911"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.25,
+      "overlap_CM5_mm3": 11.784894,
+      "CM5_solids_intersected": 1,
+      "boards": {
+        "base": {
+          "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+          "assembly_step": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.564131517999982,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay": {
+          "native": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+          "assembly_step": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay-increment": {
+          "native": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+          "assembly_step": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.060791518000002,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "power": {
+          "native": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+          "assembly_step": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            25.794131518,
+            "C911"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.5,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "base": {
+          "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+          "assembly_step": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.564131517999982,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay": {
+          "native": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+          "assembly_step": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay-increment": {
+          "native": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+          "assembly_step": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.060791518000002,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "power": {
+          "native": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+          "assembly_step": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            25.794131518,
+            "C911"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.75,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "base": {
+          "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+          "assembly_step": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.564131517999982,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay": {
+          "native": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+          "assembly_step": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay-increment": {
+          "native": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+          "assembly_step": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.060791518000002,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "power": {
+          "native": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+          "assembly_step": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            25.794131518,
+            "C911"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 1.0,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "base": {
+          "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+          "assembly_step": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.564131517999982,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay": {
+          "native": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+          "assembly_step": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "bay-increment": {
+          "native": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+          "assembly_step": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.060791518000002,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        },
+        "power": {
+          "native": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+          "assembly_step": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            25.794131518,
+            "C911"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    }
+  ],
+  "limits": "Registration sensitivity only; private real solids. AABB clear of other bodies is conservative; overlap is not proof of collision. No TIM/contact/pressure/fastener/assembled stack tolerance, fan, airflow or cooling performance qualification."
+}

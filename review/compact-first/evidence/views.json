@@ -1,0 +1,239 @@
+{
+  "inspection_only": true,
+  "private_work": "/var/tmp/compact-first-selected/fitted",
+  "plate_sha256": "18cabc67453c34bd27179cef660586fe39b4c29efd555185dbe5f2df5fdffa2f",
+  "boards": {
+    "base": {
+      "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "overlay_sha256": "9376c14ce4a2b027847892dab78d317afda0adc54632011babf2ae4d4777c8ac",
+      "step_sha256": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+      "CM5R5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+      "fitted": 247,
+      "views": [
+        {
+          "file": "base/top.png",
+          "sha256": "44de4163895c1c8c0deb6f5be2e22ebe982b3d34f858efc2bc512e3a31146848",
+          "side": "top",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "base/bottom.png",
+          "sha256": "61f08a6bfcb3d7be9bcd05a2a838aaf67e4e0391b3ca58cc067ca5571dfaff1a",
+          "side": "bottom",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "base/angled.png",
+          "sha256": "16f95f6b30ebd546b90a80bfc1d45f025e8bc804f3960733c8ebed5e84e389fd",
+          "side": "bottom",
+          "rotate": "32,0,-22",
+          "zoom": 0.84,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "base/relay-and-pack.png",
+          "sha256": "25b340903722dbb484e1616ae1c57cd4c6159b86a678d61afb332537448173cc",
+          "side": "top",
+          "rotate": "31,0,-16",
+          "zoom": 2.4,
+          "pivot_cm": "2.8175,-3.5100,0"
+        },
+        {
+          "file": "base/fuse-bay.png",
+          "sha256": "1ffb9253eeed7fcad57deae0f68db2b57b6fff6a54e558b0ecb18818bc75ff99",
+          "side": "bottom",
+          "rotate": "20,0,-10",
+          "zoom": 2.35,
+          "pivot_cm": "2.6250,-2.0650,0"
+        },
+        {
+          "file": "base/5V-converter.png",
+          "sha256": "930725949410f8c176ab0bfe74521dfe16e760409c08310c04ce88613fdc43ab",
+          "side": "bottom",
+          "rotate": "25,0,-10",
+          "zoom": 2.5,
+          "pivot_cm": "0.4665,1.6825,0"
+        }
+      ]
+    },
+    "bay": {
+      "board_sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "overlay_sha256": "00999a6803de822a6913f1b47b6c33a63748931b224800024a735a71c1b4d4ff",
+      "step_sha256": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+      "CM5R5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+      "fitted": 247,
+      "views": [
+        {
+          "file": "bay/top.png",
+          "sha256": "16adf241607e7ce5035d8e083d8c5e1056eea584adf86715e2550b8599f50dde",
+          "side": "top",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay/bottom.png",
+          "sha256": "80cf1a8fcd0e72bf7ea4c456e86bc4ae56960c9f79eae24f7dae2d92a343c160",
+          "side": "bottom",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay/angled.png",
+          "sha256": "a705cb65d7517eb2f5de5e6aa8fccbea55d26db393bdb397df9ba6adee720b6d",
+          "side": "bottom",
+          "rotate": "32,0,-22",
+          "zoom": 0.84,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay/relay-and-pack.png",
+          "sha256": "bc6671cb479390809cf44ef86c1235bf90b2577214ec91a78b248c6b78161517",
+          "side": "top",
+          "rotate": "31,0,-16",
+          "zoom": 2.4,
+          "pivot_cm": "2.7615,-3.3710,0"
+        },
+        {
+          "file": "bay/fuse-bay.png",
+          "sha256": "0f508a6ff884b294b5edb5ae086b27df2123f7a37f292350d56d48a363cefe2e",
+          "side": "bottom",
+          "rotate": "20,0,-10",
+          "zoom": 2.35,
+          "pivot_cm": "2.7190,-2.3025,0"
+        },
+        {
+          "file": "bay/5V-converter.png",
+          "sha256": "675693eb8fe82b398c6ac1a9a1631422ebee6b401ca60c9698417832546003b0",
+          "side": "bottom",
+          "rotate": "25,0,-10",
+          "zoom": 2.5,
+          "pivot_cm": "0.5285,1.6538,0"
+        }
+      ]
+    },
+    "bay-increment": {
+      "board_sha256": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "overlay_sha256": "a5972345fc9d83418e27728dd8f0a20c69f03a689d040ba7a0558dec04978902",
+      "step_sha256": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+      "CM5R5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+      "fitted": 247,
+      "views": [
+        {
+          "file": "bay-increment/top.png",
+          "sha256": "6b3e2ba6ae1eebdd4514c345cecd84a87c0a8ce86826891d14fe0039d21e99da",
+          "side": "top",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay-increment/bottom.png",
+          "sha256": "f4437fb079a33d0f4de19d8b1f41c507deee7d73a34d3d56dcce701a0655e7da",
+          "side": "bottom",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay-increment/angled.png",
+          "sha256": "ad487b0774195f32b5e851043a6f924c31bb8c4baa4bc285aadc335db68cc840",
+          "side": "bottom",
+          "rotate": "32,0,-22",
+          "zoom": 0.84,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "bay-increment/relay-and-pack.png",
+          "sha256": "f1fa9b54ebfd8c80c0d6cb5c5e34a9b2af5a32e446dc27f8940e6cfa5e83c648",
+          "side": "top",
+          "rotate": "31,0,-16",
+          "zoom": 2.4,
+          "pivot_cm": "2.7734,-3.4805,0"
+        },
+        {
+          "file": "bay-increment/fuse-bay.png",
+          "sha256": "d4ca15e390ff72e2588b11bae9398b7943c1b36dc5927819e40eb00e6630f8e2",
+          "side": "bottom",
+          "rotate": "20,0,-10",
+          "zoom": 2.35,
+          "pivot_cm": "2.7150,-2.1550,0"
+        },
+        {
+          "file": "bay-increment/5V-converter.png",
+          "sha256": "ec086e4ece74c4fe8b69236a41540b4f90bca8565e34320e6bd1795d0dc76486",
+          "side": "bottom",
+          "rotate": "25,0,-10",
+          "zoom": 2.5,
+          "pivot_cm": "0.5062,1.6018,0"
+        }
+      ]
+    },
+    "power": {
+      "board_sha256": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+      "bom_sha256": "8fc85e64098f1102dbe1d45cd8f437fbf5af079ad0c2630fa23b5facdb4be97c",
+      "overlay_sha256": "f9554171041628094fa94ebc4a973d29644f9c0b9a07f39ee409f2cc4e8a816b",
+      "step_sha256": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+      "CM5R5_display_sha256": "568a8b72d13dbda830b550e8f5bc16cbb9a78e659d8f761360bb6075290d2678",
+      "fitted": 263,
+      "views": [
+        {
+          "file": "power/top.png",
+          "sha256": "f634b8031d17900d34b3e9f17706fb088bd0269bdf0e12a79a028f4db41672a5",
+          "side": "top",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "power/bottom.png",
+          "sha256": "a72a8fc9bfee34a93a60ebb24606939c1e01254e185273167691da8948a06fd6",
+          "side": "bottom",
+          "rotate": "0,0,0",
+          "zoom": 0.95,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "power/angled.png",
+          "sha256": "0a47b6bce93336e076e82fe84f9897639d45c8c115f0059bd3b2eb5fe63903a0",
+          "side": "bottom",
+          "rotate": "32,0,-22",
+          "zoom": 0.84,
+          "pivot_cm": "0.0000,0.0000,0"
+        },
+        {
+          "file": "power/relay-and-pack.png",
+          "sha256": "e6f5f73dbafc6d9c818a4c04e5b68ecfa25019c394fbb6609c87fcf5816065dd",
+          "side": "top",
+          "rotate": "31,0,-16",
+          "zoom": 2.4,
+          "pivot_cm": "2.8175,-3.5100,0"
+        },
+        {
+          "file": "power/fuse-bay.png",
+          "sha256": "3d83b0f1a3b03860518cbd14b4dfada469931c50d46c409df4a25847300b3e82",
+          "side": "bottom",
+          "rotate": "20,0,-10",
+          "zoom": 2.35,
+          "pivot_cm": "2.6250,-2.0650,0"
+        },
+        {
+          "file": "power/5V-converter.png",
+          "sha256": "0399bcdb8439f5f7eab2f032d3353216340dd9409141b4ef3852b37935fecdea",
+          "side": "bottom",
+          "rotate": "25,0,-10",
+          "zoom": 2.5,
+          "pivot_cm": "0.5900,1.7750,0"
+        }
+      ]
+    }
+  }
+}

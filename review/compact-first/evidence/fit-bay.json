@@ -1,0 +1,26 @@
+{
+  "board_sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+  "step_sha256": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+  "occurrences": 247,
+  "all_component_pairs": 30381,
+  "overlapping_AABB_pairs": 14,
+  "solid_pairs_tested": 422,
+  "boolean_failures": 0,
+  "unintended_collisions": 0,
+  "only_mating_overlaps": [
+    {
+      "refs": [
+        "CN1",
+        "MODULE1"
+      ],
+      "volume_mm3": 2.47587
+    },
+    {
+      "refs": [
+        "CN2",
+        "MODULE1"
+      ],
+      "volume_mm3": 2.473338
+    }
+  ]
+}

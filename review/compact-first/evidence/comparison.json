@@ -1,0 +1,682 @@
+{
+  "active": "base",
+  "qualification": false,
+  "cases": {
+    "base": {
+      "board": "hardware/size25-six/tidyboard.kicad_pcb",
+      "sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+      "native_checks": {
+        "saved": 0,
+        "refill": 0,
+        "opens": 0,
+        "parity": 0,
+        "erc": {
+          "warning": 41
+        },
+        "ids": 1054,
+        "named_islands": 321,
+        "drills": {
+          "PTH": 783,
+          "NPTH": 12
+        },
+        "in_land_process_mismatch": 0,
+        "process_issues": [],
+        "registered_films": {
+          "tidyboard-Inner1.g1": "752573363e13ed96b8816094326f4ec1d64061e6c2c9fb4ce626a362877090d5",
+          "tidyboard-Multi-Layer.gm1": "6187f92e9cac0981e44cf26a43db86be5c6c9092dd80ecb3f7aade00a7c41f5f",
+          "tidyboard-Bottom Paste Mask Layer.gbp": "fbd1f6bf409c0df9a2f38b68c2a58b05f56bf2fa0d18250fe74f706da619ca70",
+          "tidyboard-Top Silkscreen Layer.gto": "1f463b7070733358a31bb8f324967396369023de2e84805fd83906c9bb19e0bd",
+          "tidyboard-Bottom Silkscreen Layer.gbo": "80d2b4ae8576f0c61f7487890a95522130dc854dd4f7f2f061d841f4403c0d51",
+          "tidyboard-Inner4.g4": "4b04d5d3df8910ac13c6a7ae016e84b8a151db875342a136389f509736e3818b",
+          "tidyboard-Top Paste Mask Layer.gtp": "dc199b72639700bf19c602f042caac71fcfcd2aea257b9210b546a53122cab78",
+          "tidyboard-Inner2.g2": "042b933734508e1a1dcb6afcdc501d356f068a9935f412c7af8709a1e6594a60",
+          "tidyboard-Bottom Layer.gbl": "16e7e7d508af29f3787068fb617b263c80c08919ca29bf34a42f7541f888d0ac",
+          "tidyboard-Top Layer.gtl": "22b45d598e7a53d7678c368e69d81aec9ab7836cce153b428d6ca13aa7ba776c",
+          "tidyboard-NPTH.drl": "e54ddadc63c4d51914cf34f8419adb3da468adcc944b3380fa9b6701b6b3c0df",
+          "tidyboard-Inner3.g3": "2bf0242d37a21d9432d533283e94a680c28551a247e7931d4eeb727604989609",
+          "tidyboard-job.gbrjob": "b47fbe2abe8b985a9eee98bce12ba2a4ecd754a1406dbd86cd59c6e32bae5de2",
+          "tidyboard-PTH.drl": "375794c7bc25ae852ad6f2ccde1d080e29a14bd89bde7ac34336a09d9124e6a6",
+          "tidyboard-Top Solder Mask Layer.gts": "6ea4efd7809321ae72c3550033614fbebe708159cad09ae9f91dccfa76563ca2",
+          "tidyboard-Bottom Solder Mask Layer.gbs": "eb4ec65bcfaa019e4799847625683a8fef922dded740d37af81a50ce83937d21"
+        }
+      },
+      "bare_wh_mm": [
+        91.69999999999999,
+        98.69999999999999
+      ],
+      "native_dielectric_mm2": 9045.41271430582,
+      "arc_dielectric_mm2": 9045.424954084938,
+      "mounted_xyz_mm": [
+        91.7000002,
+        99.34700000003377,
+        40.4314
+      ],
+      "supported_straight_boot_xy_mm": [
+        161.85200000000003,
+        178.7
+      ],
+      "service_xyz_mm": [
+        161.85200000000003,
+        178.7,
+        62.556400025363004
+      ],
+      "panels": [
+        {
+          "panel": [
+            250.0,
+            250.0
+          ],
+          "up": 4,
+          "cell_area": 9667.2
+        },
+        {
+          "panel": [
+            350.0,
+            450.0
+          ],
+          "up": 12,
+          "cell_area": 9667.2
+        },
+        {
+          "panel": [
+            460.0,
+            610.0
+          ],
+          "up": 24,
+          "cell_area": 9667.2
+        }
+      ],
+      "fitted": 246,
+      "mpns": 151,
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "assembly_step_sha256": "03260cc269dae589a7e9ac23166f458a762d7590305cf3aae4d3da3033526ed2",
+      "pack_feed_W_by_mesh": {
+        ".15": {
+          "run_steady": 2.00963017610719,
+          "run_1s": 2.7594676782158496,
+          "mobile_steady": 1.2592961472274968,
+          "mobile_1s": 1.5785017634474687,
+          "usb_priority_steady": 1.2372507275921236,
+          "usb_priority_1s": 1.5727629517854218,
+          "charge_only": 0.736944150766992
+        },
+        ".30": {
+          "run_steady": 1.992503415273501,
+          "run_1s": 2.735885436226377,
+          "mobile_steady": 1.24860197947398,
+          "mobile_1s": 1.565168694217614,
+          "usb_priority_steady": 1.226735082080245,
+          "usb_priority_1s": 1.5593264908795077,
+          "charge_only": 0.7325272820286185
+        }
+      },
+      "contact_min_V_by_west_CC_A": {
+        "0.2": {
+          "j530": 4.7587939,
+          "j611": 4.7537199,
+          "cc530": 4.7016834,
+          "cc611": 4.6029404,
+          "cm5": 4.8950048
+        },
+        "0.211": {
+          "j530": 4.7588254,
+          "j611": 4.7534606,
+          "cc530": 4.7017149,
+          "cc611": 4.5866762,
+          "cm5": 4.8950031
+        },
+        "0.25": {
+          "j530": 4.7589368,
+          "j611": 4.7525415,
+          "cc530": 4.7018263,
+          "cc611": 4.5290124,
+          "cm5": 4.8949968
+        }
+      },
+      "contact_max_V_including_idle": {
+        "j530": 5.2299936,
+        "j611": 5.2300529,
+        "cc530": 5.2299929,
+        "cc611": 5.2300927,
+        "cm5": 5.2301916
+      },
+      "max_mesh_drift_V": 0.000633099999999942,
+      "max_positive_CM5_contact_A": 0.4918397279131167,
+      "assigned_mounted_face_mm2": {
+        "U101": 37.70498,
+        "U201": 25.42689,
+        "Q101": 6.53196,
+        "Q102": 13.1549,
+        "L101": 15.86148,
+        "R105": 7.56822,
+        "R116": 9.1758,
+        "K301": 415.91667,
+        "R301": 7.31829,
+        "D301": 29.85394,
+        "Q201": 27.80211,
+        "Q202": 83.01361,
+        "R201": 31.49455,
+        "Q301": 23.12041,
+        "Q900": 71.00065,
+        "F500": 23.87945,
+        "U500": 124.38781,
+        "U510": 28.94536,
+        "L510": 30.60475,
+        "R510": 17.51254,
+        "U905": 18.25007,
+        "R921": 44.63886,
+        "D902": 79.22371,
+        "U530": 26.00261,
+        "U12": 23.28525
+      },
+      "fitted_view_count": 6
+    },
+    "bay": {
+      "board": "hardware/compact-first-bay/tidyboard.kicad_pcb",
+      "sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+      "native_checks": {
+        "saved": 0,
+        "refill": 0,
+        "opens": 0,
+        "parity": 0,
+        "erc": {
+          "warning": 41
+        },
+        "ids": 1054,
+        "named_islands": 321,
+        "drills": {
+          "PTH": 788,
+          "NPTH": 12
+        },
+        "in_land_process_mismatch": 0,
+        "process_issues": [],
+        "registered_films": {
+          "tidyboard-Inner1.g1": "eedb756ab7562658364c5e57c0beef7f3eee1c72f3a470fc4d7c26552246bddb",
+          "tidyboard-Multi-Layer.gm1": "35555d456683d1f8070b1768a65f95ed54871a31d64a9db600dc69da2a44f936",
+          "tidyboard-Bottom Paste Mask Layer.gbp": "0d721d3909575de0cf65f77a34478c6ebdd7cfbacd0b8e6db74b4b440e70be94",
+          "tidyboard-Top Silkscreen Layer.gto": "f9388832d349cdc74996c8e5efe7e790fa20f56d9909b7ae800c8d756a453435",
+          "tidyboard-Bottom Silkscreen Layer.gbo": "93a768b3a8048197a011beef70be3edcfc0c1511519d55260f1e3e4498668fae",
+          "tidyboard-Inner4.g4": "6f3447d2da0f8199e1251523bb1aca6bfc0cc51de645e78d2855cb5c813c7cf2",
+          "tidyboard-Top Paste Mask Layer.gtp": "84115f53d25eae6347321687bb3bcbd690b2bf2d2e546212659d1f45465a7741",
+          "tidyboard-Inner2.g2": "a18e466b73dd34430151ef864c0f2ebeba268e205655550c389784e261e5d204",
+          "tidyboard-Bottom Layer.gbl": "f365f088547c1977bc95b16c91f793935ee0926c95cb92320ad47aca0a0d8d0c",
+          "tidyboard-Top Layer.gtl": "c55b5223e9aefd87c6f21dece78e610dd04ddb3167671cfc631d46429524077b",
+          "tidyboard-NPTH.drl": "067127a394e80f867789827fa3953c3d6ae4263dd2adfa1ce364dfff18781a2f",
+          "tidyboard-Inner3.g3": "7c23e3942d40492b3864355c4ecab3d70f900e40d62a7afab81122e238907c13",
+          "tidyboard-job.gbrjob": "65f8f8315b6be74861c44bca8eb447e2a026a424994cc177e8c0cfdbfe8659e5",
+          "tidyboard-PTH.drl": "d6e89ad1ad60f1be1fd85964f0ffe6200d66d56ddac44592b6a8c928ddfd8920",
+          "tidyboard-Top Solder Mask Layer.gts": "2370f1626d3b02ae44896225f3dfea3811d20ea6c5191d0b7bff8fae4add8aef",
+          "tidyboard-Bottom Solder Mask Layer.gbs": "07b3d07ab7aa61ec4573e04c1a54be614ae66ee6835acfcf346054d20ad6deaa"
+        }
+      },
+      "bare_wh_mm": [
+        89.82,
+        93.94999999999999
+      ],
+      "native_dielectric_mm2": 8433.21171430582,
+      "arc_dielectric_mm2": 8433.223954084931,
+      "mounted_xyz_mm": [
+        89.82000009999999,
+        94.59700000003377,
+        40.4314
+      ],
+      "supported_straight_boot_xy_mm": [
+        159.964,
+        173.95
+      ],
+      "service_xyz_mm": [
+        159.964,
+        173.95,
+        62.556400025363004
+      ],
+      "panels": [
+        {
+          "panel": [
+            250.0,
+            250.0
+          ],
+          "up": 4,
+          "cell_area": 9033.42
+        },
+        {
+          "panel": [
+            350.0,
+            450.0
+          ],
+          "up": 12,
+          "cell_area": 9033.42
+        },
+        {
+          "panel": [
+            460.0,
+            610.0
+          ],
+          "up": 24,
+          "cell_area": 9033.42
+        }
+      ],
+      "fitted": 246,
+      "mpns": 151,
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "assembly_step_sha256": "3fd6f18bc4d9ab13b828ebf4958c276184b2ffa3c0c762ed1e4f72feb854c4c3",
+      "pack_feed_W_by_mesh": {
+        ".15": {
+          "run_steady": 1.9347659665995665,
+          "run_1s": 2.6638891103318434,
+          "mobile_steady": 1.221651076358353,
+          "mobile_1s": 1.5348406914800696,
+          "usb_priority_steady": 1.190413487965122,
+          "usb_priority_1s": 1.515834496718121,
+          "charge_only": 0.677489032009287
+        },
+        ".30": {
+          "run_steady": 1.9204819718678692,
+          "run_1s": 2.644181314890455,
+          "mobile_steady": 1.2126579575254937,
+          "mobile_1s": 1.523589668030644,
+          "usb_priority_steady": 1.181643249094196,
+          "usb_priority_1s": 1.5046221236703783,
+          "charge_only": 0.673603455996109
+        }
+      },
+      "contact_min_V_by_west_CC_A": {
+        "0.2": {
+          "j530": 4.7682815,
+          "j611": 4.7513507,
+          "cc530": 4.7110651,
+          "cc611": 4.5999621,
+          "cm5": 4.8922876
+        },
+        "0.211": {
+          "j530": 4.7683091,
+          "j611": 4.7510918,
+          "cc530": 4.7110928,
+          "cc611": 4.583698,
+          "cm5": 4.892286
+        },
+        "0.25": {
+          "j530": 4.7684072,
+          "j611": 4.7501736,
+          "cc530": 4.7111909,
+          "cc611": 4.5260342,
+          "cm5": 4.8922804
+        }
+      },
+      "contact_max_V_including_idle": {
+        "j530": 5.2300629,
+        "j611": 5.2300455,
+        "cc530": 5.2300625,
+        "cc611": 5.2300853,
+        "cm5": 5.2301808
+      },
+      "max_mesh_drift_V": 0.0006766000000002492,
+      "max_positive_CM5_contact_A": 0.49182826352805237,
+      "assigned_mounted_face_mm2": {
+        "U101": 37.18885,
+        "U201": 25.69771,
+        "Q101": 6.53196,
+        "Q102": 13.18886,
+        "L101": 17.5164,
+        "R105": 8.54616,
+        "R116": 9.18531,
+        "K301": 387.59124,
+        "R301": 6.39942,
+        "D301": 36.79739,
+        "Q201": 24.28602,
+        "Q202": 83.01077,
+        "R201": 36.37221,
+        "Q301": 22.58205,
+        "Q900": 75.02243,
+        "F500": 22.93972,
+        "U500": 121.49056,
+        "U510": 29.62102,
+        "L510": 30.54143,
+        "R510": 15.12868,
+        "U905": 18.39256,
+        "R921": 42.22736,
+        "D902": 74.54239,
+        "U530": 21.61819,
+        "U12": 22.90439
+      },
+      "fitted_view_count": 6
+    },
+    "inc": {
+      "board": "hardware/compact-first-bay-increment/tidyboard.kicad_pcb",
+      "sha256": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+      "native_checks": {
+        "saved": 0,
+        "refill": 0,
+        "opens": 0,
+        "parity": 0,
+        "erc": {
+          "warning": 41
+        },
+        "ids": 1054,
+        "named_islands": 321,
+        "drills": {
+          "PTH": 787,
+          "NPTH": 12
+        },
+        "in_land_process_mismatch": 0,
+        "process_issues": [],
+        "registered_films": {
+          "tidyboard-Inner1.g1": "5ddbaac344f7e0c6f2eaa59df4b6a3f28386e0155cc79a0ffa9f45249b89a706",
+          "tidyboard-Multi-Layer.gm1": "5873f3cb5baed6dd8062a334291d295495b71713e92be62a34cca1d819545b22",
+          "tidyboard-Bottom Paste Mask Layer.gbp": "ab8211309b1fdb2d66379c1030ebf4e7a53b4dd0646fda3a17f11064f644ada9",
+          "tidyboard-Top Silkscreen Layer.gto": "34335e30541690b4cfec55a97242e91a4ca56a3be953b175064823642a17956f",
+          "tidyboard-Bottom Silkscreen Layer.gbo": "c537c156d894e979850a242fd16bbfa38778b3115c6a93683ad246cf2e9fadad",
+          "tidyboard-Inner4.g4": "1170729b0ace4bae227e46745e8e36795f0f7f9b206ef7b9a4a67f282d33ee81",
+          "tidyboard-Top Paste Mask Layer.gtp": "ddfcaa026a97d311218e69039f6ff4c62a83d7b472feee3c5b67bf256f1032a8",
+          "tidyboard-Inner2.g2": "3bea334db1ba95a5027398c8d8a2edaed198f80fac9ccdb5a3be87bd962a364b",
+          "tidyboard-Bottom Layer.gbl": "d554251e69524a361f5ab09ca84ebd5292c17ed1dc496271c616172a0e63c07e",
+          "tidyboard-Top Layer.gtl": "089c992f6bd1fe9791ed43b4b50cd0b669788faf2a5e4f77e5d643a92e287204",
+          "tidyboard-NPTH.drl": "3a0a420118147ab84807351d6848d9128ad6e553ae17f86a57dcf83ce737df43",
+          "tidyboard-Inner3.g3": "105388cf35d680763b2df86c89e37dc1e5d5fb927dc9fa02de436ec1d3e67594",
+          "tidyboard-job.gbrjob": "e08f16af039d2225d2adc529db8d024570706f3d226d572360863120bf39c0db",
+          "tidyboard-PTH.drl": "d875a95f3f68286c33aa53091b35ba8d22f9960b6cc258ac461717532e27bffb",
+          "tidyboard-Top Solder Mask Layer.gts": "25517b51fc939602418131132eeb646cc53d0dbf531a3b214a00b9d2514b91b1",
+          "tidyboard-Bottom Solder Mask Layer.gbs": "b3a3dfb879865f5d2b1026dfdcf30553dcc05e2ae6b95c8a6c0414e8091f60f3"
+        }
+      },
+      "bare_wh_mm": [
+        89.9,
+        96.9
+      ],
+      "native_dielectric_mm2": 8705.932714305824,
+      "arc_dielectric_mm2": 8705.944954084942,
+      "mounted_xyz_mm": [
+        89.9000002,
+        97.54700000003379,
+        40.4314
+      ],
+      "supported_straight_boot_xy_mm": [
+        160.05200000000002,
+        176.9
+      ],
+      "service_xyz_mm": [
+        160.05200000000002,
+        176.9,
+        62.556400025363004
+      ],
+      "panels": [
+        {
+          "panel": [
+            250.0,
+            250.0
+          ],
+          "up": 4,
+          "cell_area": 9316.24
+        },
+        {
+          "panel": [
+            350.0,
+            450.0
+          ],
+          "up": 12,
+          "cell_area": 9316.24
+        },
+        {
+          "panel": [
+            460.0,
+            610.0
+          ],
+          "up": 24,
+          "cell_area": 9316.24
+        }
+      ],
+      "fitted": 246,
+      "mpns": 151,
+      "bom_sha256": "4cc70aed08e399b1e1b17b67b7c4e1f748e93a7f28e8bd3699f8f4206e3c539f",
+      "assembly_step_sha256": "1b3cbc5d5214689827b930cccaf256ec836cc4c84007208563dd0e17005d71c2",
+      "pack_feed_W_by_mesh": {
+        ".15": {
+          "run_steady": 1.9175149861485734,
+          "run_1s": 2.635126740287143,
+          "mobile_steady": 1.2046828838661787,
+          "mobile_1s": 1.5114026489918895,
+          "usb_priority_steady": 1.180381198353305,
+          "usb_priority_1s": 1.5011104080786337,
+          "charge_only": 0.7184979197828795
+        },
+        ".30": {
+          "run_steady": 1.90236675038392,
+          "run_1s": 2.614280744388123,
+          "mobile_steady": 1.1952079506942757,
+          "mobile_1s": 1.499568943130364,
+          "usb_priority_steady": 1.1710734149294633,
+          "usb_priority_1s": 1.4892333375808218,
+          "charge_only": 0.7140606608498234
+        }
+      },
+      "contact_min_V_by_west_CC_A": {
+        "0.2": {
+          "j530": 4.7671812,
+          "j611": 4.7542793,
+          "cc530": 4.7099044,
+          "cc611": 4.6028901,
+          "cm5": 4.8950848
+        },
+        "0.211": {
+          "j530": 4.7672096,
+          "j611": 4.7540207,
+          "cc530": 4.7099328,
+          "cc611": 4.5866264,
+          "cm5": 4.8950832
+        },
+        "0.25": {
+          "j530": 4.7673101,
+          "j611": 4.753104,
+          "cc530": 4.7100333,
+          "cc611": 4.5289641,
+          "cm5": 4.8950772
+        }
+      },
+      "contact_max_V_including_idle": {
+        "j530": 5.230023,
+        "j611": 5.2300483,
+        "cc530": 5.2300226,
+        "cc611": 5.2300881,
+        "cm5": 5.2301852
+      },
+      "max_mesh_drift_V": 0.0006380999999997528,
+      "max_positive_CM5_contact_A": 0.4918474055643792,
+      "assigned_mounted_face_mm2": {
+        "U101": 37.65298,
+        "U201": 25.54224,
+        "Q101": 6.53196,
+        "Q102": 13.22095,
+        "L101": 16.60067,
+        "R105": 7.60087,
+        "R116": 9.30159,
+        "K301": 397.77803,
+        "R301": 6.96093,
+        "D301": 34.06963,
+        "Q201": 24.28602,
+        "Q202": 83.01076,
+        "R201": 36.37221,
+        "Q301": 23.13424,
+        "Q900": 73.73889,
+        "F500": 23.91202,
+        "U500": 122.32298,
+        "U510": 28.99598,
+        "L510": 30.71698,
+        "R510": 16.56678,
+        "U905": 18.04735,
+        "R921": 43.84599,
+        "D902": 78.31615,
+        "U530": 22.6736,
+        "U12": 22.90471
+      },
+      "fitted_view_count": 6
+    },
+    "power": {
+      "board": "hardware/compact-power/tidyboard.kicad_pcb",
+      "sha256": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+      "native_checks": {
+        "saved": 0,
+        "refill": 0,
+        "opens": 0,
+        "parity": 0,
+        "erc": {
+          "warning": 41
+        },
+        "ids": 1113,
+        "named_islands": 333,
+        "drills": {
+          "PTH": 831,
+          "NPTH": 12
+        },
+        "in_land_process_mismatch": 54,
+        "process_issues": [],
+        "registered_films": {
+          "tidyboard-Inner1.g1": "381675d7a87cd3d294599b50eeb7050f8b44e7bf5719ad9c001bd8c7c1958c4d",
+          "tidyboard-Multi-Layer.gm1": "6187f92e9cac0981e44cf26a43db86be5c6c9092dd80ecb3f7aade00a7c41f5f",
+          "tidyboard-Bottom Paste Mask Layer.gbp": "0352d4f3bcacf7ec197dec40aec48fd20e50772ed43c3335ff980071f16cb72d",
+          "tidyboard-Top Silkscreen Layer.gto": "841ed349e534728fb8b8b94fab748f1d8dbd9958dd2874d7ac917a8aa2a5b8d4",
+          "tidyboard-Bottom Silkscreen Layer.gbo": "104908b84ca4bfa5f942f9e9c7587e0655ea0c77f78fc8fcd13d7cf44655a85a",
+          "tidyboard-Inner4.g4": "257c3ae6fe42cd6efb96d37a9fabef746b9f1f7a977c3e72132098d2da844b1b",
+          "tidyboard-Top Paste Mask Layer.gtp": "0f5a2d20a786cfd423fc6124ebed61c5a5e4f8d24c6072e247bc255ef509f714",
+          "tidyboard-Inner2.g2": "d6e5910c5be4f99f656321dcfcaa2892e84573e6739cb957d02a27aa75e347ee",
+          "tidyboard-Bottom Layer.gbl": "74972801c00eae19da7840fbebf421b7f785dddb9f7b398041164d16f69b2cd4",
+          "tidyboard-Top Layer.gtl": "10e6f8d9f7154d1443637c22f47cf6b85c03f29c298c5b7e4df0f82c12fd8f23",
+          "tidyboard-NPTH.drl": "e54ddadc63c4d51914cf34f8419adb3da468adcc944b3380fa9b6701b6b3c0df",
+          "tidyboard-Inner3.g3": "9719a05d2f4312feafe02010bf76d634c0e19a02e9881bfb1d2280ea93b24fdb",
+          "tidyboard-job.gbrjob": "b47fbe2abe8b985a9eee98bce12ba2a4ecd754a1406dbd86cd59c6e32bae5de2",
+          "tidyboard-PTH.drl": "ff779ec48bb3dc059719d4c3dcb9e6d9587913792a0606484a80f714b2edf379",
+          "tidyboard-Top Solder Mask Layer.gts": "1875aaf4200e3b22bcd5a215182c6028ad12ed787c0f5dc78b8dd3e5505e5683",
+          "tidyboard-Bottom Solder Mask Layer.gbs": "d70f33cd5beddfc4050123175efd0d37294792c6b7c342b0b6766b68da4e18a4"
+        }
+      },
+      "bare_wh_mm": [
+        91.69999999999999,
+        98.69999999999999
+      ],
+      "native_dielectric_mm2": 9045.41271430582,
+      "arc_dielectric_mm2": 9045.424954084938,
+      "mounted_xyz_mm": [
+        91.7000002,
+        99.34700000003377,
+        40.4314
+      ],
+      "supported_straight_boot_xy_mm": [
+        161.85200000000003,
+        178.7
+      ],
+      "service_xyz_mm": [
+        161.85200000000003,
+        178.7,
+        62.556400025363004
+      ],
+      "panels": [
+        {
+          "panel": [
+            250.0,
+            250.0
+          ],
+          "up": 4,
+          "cell_area": 9667.2
+        },
+        {
+          "panel": [
+            350.0,
+            450.0
+          ],
+          "up": 12,
+          "cell_area": 9667.2
+        },
+        {
+          "panel": [
+            460.0,
+            610.0
+          ],
+          "up": 24,
+          "cell_area": 9667.2
+        }
+      ],
+      "fitted": 262,
+      "mpns": 161,
+      "bom_sha256": "8fc85e64098f1102dbe1d45cd8f437fbf5af079ad0c2630fa23b5facdb4be97c",
+      "assembly_step_sha256": "4b4142e50d7b8ffce1f14d32565571b683f8dcf962e7894be282cc2ebc7f0840",
+      "pack_feed_W_by_mesh": {
+        ".15": {
+          "run_steady": 2.0942583463509314,
+          "run_1s": 2.8426580813829276,
+          "mobile_steady": 1.2815094250336467,
+          "mobile_1s": 1.5999169985551367,
+          "usb_priority_steady": 1.294855748783388,
+          "usb_priority_1s": 1.6297789656676371,
+          "charge_only": 0.736936127801948
+        },
+        ".30": {
+          "run_steady": 2.075934100992518,
+          "run_1s": 2.8178261328152354,
+          "mobile_steady": 1.270423324351667,
+          "mobile_1s": 1.5861612709740678,
+          "usb_priority_steady": 1.2835353090584645,
+          "usb_priority_1s": 1.6155168258040071,
+          "charge_only": 0.7325198582394797
+        }
+      },
+      "contact_min_V_by_west_CC_A": {
+        "0.2": {
+          "j530": 4.8558703,
+          "j611": 4.8422496,
+          "cc530": 4.7987598,
+          "cc611": 4.8662713,
+          "cm5": 4.9912156
+        },
+        "0.211": {
+          "j530": 4.8561558,
+          "j611": 4.8421315,
+          "cc530": 4.7990453,
+          "cc611": 4.8488031,
+          "cm5": 4.9914568
+        },
+        "0.25": {
+          "j530": 4.8571681,
+          "j611": 4.8417128,
+          "cc530": 4.8000576,
+          "cc611": 4.7868703,
+          "cm5": 4.9923122
+        }
+      },
+      "contact_max_V_including_idle": {
+        "j530": 5.1378755,
+        "j611": 5.1283437,
+        "cc530": 5.1378747,
+        "cc611": 5.4268691,
+        "cm5": 5.1569285
+      },
+      "max_mesh_drift_V": 0.0002898000000000067,
+      "max_positive_CM5_contact_A": 0.4918272834308026,
+      "assigned_mounted_face_mm2": {
+        "U101": 37.70498,
+        "U201": 25.42689,
+        "Q101": 6.53196,
+        "Q102": 13.1549,
+        "L101": 15.86148,
+        "R105": 7.56822,
+        "R116": 9.1758,
+        "K301": 415.91667,
+        "R301": 7.31829,
+        "D301": 29.85394,
+        "Q201": 27.80211,
+        "Q202": 83.01361,
+        "R201": 31.49455,
+        "Q301": 23.12041,
+        "Q900": 71.00065,
+        "F500": 22.48768,
+        "U500": 75.10691,
+        "U510": 28.94536,
+        "L510": 30.60475,
+        "R510": 17.51254,
+        "U905": 18.25007,
+        "R921": 44.63886,
+        "D902": 79.22371,
+        "U530": 26.00261,
+        "U12": 23.40893
+      },
+      "fitted_view_count": 6
+    }
+  }
+}

@@ -5,7 +5,7 @@ R=Path(__file__).resolve().parents[2];sys.path.insert(0,str(R/'manufacturing/siz
 if mode=='export':
  import host_copper as hc;hc.export(src,out,nets=hc.NETS|{'SS_CABLE_SUPPLY'},terminal_refs=refs);sys.exit()
 import host_fem as h,numpy as np,scipy.sparse as sp,scipy.sparse.linalg as spl
-area=float(sys.argv[4]);d=json.load(gzip.open(src));orig=h.triangle.triangulate;h.triangle.triangulate=lambda inp,opts:orig(inp,opts+'q8');K,p=h.assemble(d,area);K*=1000*.9/(.01724*(1+.00393*60));N=K.shape[0];ids={**p,**{r:N+i for i,r in enumerate(['J0+','J1+','J0-','J1-','C0','C1','CM+','CM-'])}};base=d['sha256'].startswith('fc8a07c5');fixed=[ids[n] for n in (['U500.3','U500.4'] if base else ['U500.'+str(i) for i in [1,20,8,9,12,13,21,22,24,25]])];rows=[];boost='U508.7' in p
+area=float(sys.argv[4]);d=json.load(gzip.open(src));orig=h.triangle.triangulate;h.triangle.triangulate=lambda inp,opts:orig(inp,opts+'q8');K,p=h.assemble(d,area);K*=1000*.9/(.01724*(1+.00393*60));N=K.shape[0];ids={**p,**{r:N+i for i,r in enumerate(['J0+','J1+','J0-','J1-','C0','C1','CM+','CM-'])}};base=d['sha256'] in {'fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a','495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d','c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c'};assert base==('U500.24' not in p), 'unrecognized native module topology';fixed=[ids[n] for n in (['U500.3','U500.4'] if base else ['U500.'+str(i) for i in [1,20,8,9,12,13,21,22,24,25]])];rows=[];boost='U508.7' in p
 for flips in itertools.product(range(2),repeat=2):
  cov=[]
  def resistor(a,b,r):cov.append((ids[a],ids[b],r,a,b))
