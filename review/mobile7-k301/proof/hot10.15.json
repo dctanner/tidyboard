@@ -1,0 +1,39 @@
+{
+  "board": "26e0b237c94a510824aec4cd85d04e3454a66fe6a4d10c6ee76743cb7499fa39",
+  "mesh_triangle_area_mm2": 0.15,
+  "barrel_mm": ".018",
+  "copper_C": 80,
+  "foil_factor": 0.9,
+  "legs": [
+    {
+      "net": "/battery/HARNESS_FUSED_POS",
+      "ends": [
+        "J201.2",
+        "K301.2"
+      ],
+      "hot_mOhm": 1.946615944294021,
+      "unit_residual_A": 1.8189894035458565e-12,
+      "nodes": 4690
+    },
+    {
+      "net": "/battery/RUN",
+      "ends": [
+        "K301.4",
+        "Q301.3"
+      ],
+      "hot_mOhm": 6.717955599310253,
+      "unit_residual_A": 5.201172825763933e-12,
+      "nodes": 1169
+    },
+    {
+      "net": "/battery/CHARGE_BAT",
+      "ends": [
+        "R116.2",
+        "K301.3"
+      ],
+      "hot_mOhm": 39.906042267698005,
+      "unit_residual_A": 1.8189894035458565e-11,
+      "nodes": 2395
+    }
+  ]
+}

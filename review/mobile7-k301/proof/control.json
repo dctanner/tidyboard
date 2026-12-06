@@ -1,0 +1,60 @@
+{
+  "mode": "control",
+  "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+  "named_islands": 321,
+  "unique_pins": 1054,
+  "registered_films": 16,
+  "actual_plot_hashes_rechecked": true,
+  "pads": [
+    [
+      "11",
+      "/battery/HARNESS_FUSED_POS",
+      162.75,
+      166.55
+    ],
+    [
+      "11",
+      "/battery/HARNESS_FUSED_POS",
+      155.25,
+      166.55
+    ],
+    [
+      "12",
+      "/battery/RUN",
+      162.75,
+      171.55
+    ],
+    [
+      "12",
+      "/battery/RUN",
+      155.25,
+      171.55
+    ],
+    [
+      "14",
+      "/battery/CHARGE_BAT",
+      162.75,
+      161.55
+    ],
+    [
+      "14",
+      "/battery/CHARGE_BAT",
+      155.25,
+      161.55
+    ],
+    [
+      "A1",
+      "/battery/COIL",
+      162.75,
+      186.55
+    ],
+    [
+      "A2",
+      "GND",
+      155.25,
+      186.55
+    ]
+  ],
+  "TE_finished_drill_nominals_mm": {},
+  "release": false
+}
