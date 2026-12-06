@@ -51588,7 +51588,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1.30k 0.1%"
+		(property "Value" "750R 0.1%"
 			(at 0 -1.43 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -54664,7 +54664,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "3.3u 25V X7R"
+		(property "Value" "1n C0G 5%"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(hide yes)
