@@ -13,6 +13,14 @@ def solve(loc,fn,tt,cons,rigid,D,F,tracks):
   return i
  def eq(i,j):p[find(i)]=find(j)
  for i,j in rigid:eq(i,j)
+ # If seeking the stage after wide, bind sensitive clearances to their actual
+ # input board coordinates (never waive DRC/process/model constraints).
+ import os
+ if os.environ.get('COMPACT_STABLE')=='1':
+  ts={t.m_Uuid.AsString():t for t in tracks}
+  for u,r in [('35eb43ac-4d2d-5f58-b433-e92d7e7e66bd','H2'),('427eafa9-951a-5089-9005-3a4906202b79','R109'),('60f14d31-cd0e-57ec-b1e6-865478d23899','J102')]:eq(tt[u][0],fn[r])
+  for i,(x,y) in enumerate(loc):
+   if 137.0<x<152.8 and 126.0<y<138.0:eq(i,fn['MODULE1'])
  # Group an actual power bay and its through-face routes, not just footprint
  # anchors. The entire shunt / gate transition and XT60 launch stay together.
  for i,(x,y) in enumerate(loc):
@@ -39,6 +47,8 @@ def solve(loc,fn,tt,cons,rigid,D,F,tracks):
   for i,w in coeffs:
    if abs(w)>1e-10:row.append(j);col.append(i);val.append(w)
  def tied(a,b):le([(a,1),(b,-1)],0.);le([(a,-1),(b,1)],0.)
+ if os.environ.get('COMPACT_FIT')=='1':
+  ub[2*ix[fn['U500']]]=.32
  for r in ('J610',):k=2*ix[fn[r]];lb[k]=ub[k]=0.
  for r in ('J611',):k=2*ix[fn[r]]+1;lb[k]=ub[k]=0.
  for r in ('J530','H3'):tied(2*ix[fn[r]],dx)
