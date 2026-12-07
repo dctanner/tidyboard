@@ -1,0 +1,442 @@
+{
+  "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+  "plug": "USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step",
+  "plug_sha256": "eb4e8e0c9e3186e3cbb5889d350087ce722e7cfab168b9f3dbc75b14cbcbf541",
+  "all_3_plug_pairs_disjoint": true,
+  "rows": [
+    {
+      "ref": "J530",
+      "depth_mm": 0,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          186.7120001,
+          -119.4500001,
+          1.8334001000000009
+        ],
+        [
+          193.9120002,
+          -111.19999990000001,
+          4.713400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J530",
+      "depth_mm": 3,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          183.7120001,
+          -119.4500001,
+          1.8334001000000009
+        ],
+        [
+          190.9120002,
+          -111.19999990000001,
+          4.713400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.444452,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J530",
+      "depth_mm": 6.2,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          180.51200010000002,
+          -119.4500001,
+          1.8334001000000009
+        ],
+        [
+          187.7120002,
+          -111.19999990000001,
+          4.713400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 25.74562,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J530",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          180.11200010000002,
+          -119.4500001,
+          1.8334001000000009
+        ],
+        [
+          187.3120002,
+          -111.19999990000001,
+          4.713400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 32.337605,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J530",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": -0.1,
+      "plug_bounds": [
+        [
+          180.11200010000002,
+          -119.4500001,
+          1.7334001000000008
+        ],
+        [
+          187.3120002,
+          -111.19999990000001,
+          4.613400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 33.450014,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J530",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0.1,
+      "plug_bounds": [
+        [
+          180.11200010000002,
+          -119.4500001,
+          1.933400100000001
+        ],
+        [
+          187.3120002,
+          -111.19999990000001,
+          4.813400100000001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 32.720153,
+      "registration_mouth": [
+        186.7120001,
+        -115.325,
+        3.273400100000001
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 0,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -99.35299999996622,
+          1.7934664856870013
+        ],
+        [
+          116.24100371403091,
+          -92.15299989996622,
+          4.673466485687002
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 3,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -102.35299999996622,
+          1.7934664856870013
+        ],
+        [
+          116.24100371403091,
+          -95.15299989996622,
+          4.673466485687002
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.291557,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 6.2,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -105.55299999996622,
+          1.7934664856870013
+        ],
+        [
+          116.24100371403091,
+          -98.35299989996622,
+          4.673466485687002
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.406506,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -105.95299999996622,
+          1.7934664856870013
+        ],
+        [
+          116.24100371403091,
+          -98.75299989996623,
+          4.673466485687002
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.406506,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": -0.1,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -105.95299999996622,
+          1.6934664856870014
+        ],
+        [
+          116.24100371403091,
+          -98.75299989996623,
+          4.573466485687002
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.782798,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J611",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0.1,
+      "plug_bounds": [
+        [
+          107.99100351403092,
+          -105.95299999996622,
+          1.8934664856870016
+        ],
+        [
+          116.24100371403091,
+          -98.75299989996623,
+          4.773466485687003
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 36.543621,
+      "registration_mouth": [
+        112.11600361403092,
+        -99.35299999996622,
+        3.2334664856870017
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 0,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          89.69999980000001,
+          -165.6250001,
+          1.6844001
+        ],
+        [
+          96.89999990000001,
+          -157.3749999,
+          4.5644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 3,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          92.69999980000001,
+          -165.6250001,
+          1.6844001
+        ],
+        [
+          99.89999990000001,
+          -157.3749999,
+          4.5644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 0.427956,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 6.2,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          95.89999980000002,
+          -165.6250001,
+          1.6844001
+        ],
+        [
+          103.09999990000001,
+          -157.3749999,
+          4.5644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 21.035304,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0,
+      "plug_bounds": [
+        [
+          96.29999980000002,
+          -165.6250001,
+          1.6844001
+        ],
+        [
+          103.49999990000002,
+          -157.3749999,
+          4.5644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 27.906795,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": -0.1,
+      "plug_bounds": [
+        [
+          96.29999980000002,
+          -165.6250001,
+          1.5844000999999999
+        ],
+        [
+          103.49999990000002,
+          -157.3749999,
+          4.4644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 29.292577,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    },
+    {
+      "ref": "J610",
+      "depth_mm": 6.6,
+      "vertical_sensitivity_mm": 0.1,
+      "plug_bounds": [
+        [
+          96.29999980000002,
+          -165.6250001,
+          1.7844001
+        ],
+        [
+          103.49999990000002,
+          -157.3749999,
+          4.6644001
+        ]
+      ],
+      "other_fitted_body_AABB_overlaps": [],
+      "nominal_mate_common_mm3": 28.642832,
+      "registration_mouth": [
+        96.89999990000001,
+        -161.5,
+        3.1244001
+      ]
+    }
+  ],
+  "limits": "JingTuoJin vertical bare PCB plug only: not a cable boot. Mated source power/blade contacts intentionally touch; simplified rigid models can overlap at compliant terminals or shell, so nonzero mating volumes are not seating/force certification. XY boot/grip checked separately. Actual cable/boot, Z throat, strain, latch, insertion stop and cycles need physical review."
+}

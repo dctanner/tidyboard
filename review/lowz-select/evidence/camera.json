@@ -1,0 +1,24 @@
+{
+  "frame_px": [
+    1280,
+    640
+  ],
+  "pixels_per_mm": 12,
+  "projection": "orthographic XZ looking along board Y; silhouettes of triangulated STEP, 0.04 mm deflection",
+  "xy_pixel_at_x92_z24": [
+    50,
+    35
+  ],
+  "board_x_mm": [
+    96.9,
+    186.72
+  ],
+  "seating_planes_z_mm": [
+    -0.085,
+    1.5534
+  ],
+  "source_sha256": [
+    "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+    "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd"
+  ]
+}

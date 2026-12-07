@@ -1,0 +1,95 @@
+{
+  "source_sha256": "f5445201cdba04d7546f38b97e9104c16778ff5fc1eb8cdeb196c4ce7a7e381d",
+  "baseline_assembly_sha256": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+  "module_bores": 4,
+  "raw_sink_to_installed_pretranslate_deg_Z": 0,
+  "pocket_to_lid_XY_centroid_error_mm": 0.004078526239874857,
+  "cases": [
+    {
+      "assumed_lid_to_pocket_mm": 0.0,
+      "overlap_CM5_mm3": 65.880164,
+      "CM5_solids_intersected": 3,
+      "boards": {
+        "lowz-select": {
+          "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+          "assembly_step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 33.8384001
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.25,
+      "overlap_CM5_mm3": 11.784894,
+      "CM5_solids_intersected": 1,
+      "boards": {
+        "lowz-select": {
+          "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+          "assembly_step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 33.8384001
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.5,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "lowz-select": {
+          "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+          "assembly_step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 33.8384001
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.75,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "lowz-select": {
+          "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+          "assembly_step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 33.8384001
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 1.0,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "lowz-select": {
+          "native": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+          "assembly_step": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 33.8384001
+        }
+      }
+    }
+  ],
+  "limits": "Registration sensitivity only; private real solids. AABB clear of other bodies is conservative; overlap is not proof of collision. No TIM/contact/pressure/fastener/assembled stack tolerance, fan, airflow or cooling performance qualification."
+}

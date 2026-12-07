@@ -1,0 +1,265 @@
+{
+  "native_sha256": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "source_CAD": "741ddc4",
+  "production_release": false,
+  "private_root": "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz",
+  "private_step_sha256": "c145942f8e6242d8be548b54279334742d01c67bc49f33b535666b8abe0fa2fd",
+  "overlay_sha256": "5433816a0ca14c40b468ea1bfbfcb949df0f2c453ce2c629f62d72de137d2297",
+  "files": {
+    ".gitignore": "79537ce34d896cc83687ea965c036a54cf5f993453635248a430fc71194df143",
+    "AssembledPower.kicad_sym": "d355bad530ea5192956dc6ed749f20eefcb9a6151f92159a2eecfa6122dec7e7",
+    "Bias.kicad_sym": "0acd9a8ba5ec3cb5cea7f1c2c88e689772903c09eda510555cc0cccb4fcc4ac5",
+    "Bias.pretty/RYHT_D10_L12_P5.kicad_mod": "631c0d77d88fd1fa9f1d4bdb34a7d782ed476b801ac61f194f9b12e22c29fdf1",
+    "Bias.pretty/VCD0009A.kicad_mod": "ceb7c72ebb32bd4a8c3a552d8f7b27a89bafa166c496640d4ad42df4e63db986",
+    "GuardSymbols.kicad_sym": "bcc9c5879c1d53a901603403ec70909baee0fd1f4e7f917950fdc1ef7393203b",
+    "KeyedEco.kicad_sym": "37cae51a4e288e6b35d19392455bfb9ef5a3997b1ee795e1f84c6e24e8e7a288",
+    "PackCM5.kicad_sym": "ea515217265df71b43dbdc99caafb3e106c4aa54c0e4f816e1805c3d46e2b7a5",
+    "README.md": "00e302c2a93e6edb4422b51719630e25be76a58e0be38d5aed5a88bdb6b64f98",
+    "TidyJoined.pretty/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod": "a2706abb5441894a3c9676584cb2cc74605e7da442dbcc2f058d846620daf23b",
+    "TidyJoined.pretty/Amphenol_10164227-1004A1RLF.kicad_mod": "8154589323d683bba449acad01a4f5dd86d3361047b743b640ff62c2af7bc30b",
+    "TidyJoined.pretty/CP_Elec_6.3x5.8.kicad_mod": "274dab134b6968554373cdaf3eb71cf7bfaf57c8c1e4389dffe340bb0bf1696f",
+    "TidyJoined.pretty/GH4-SIDE.kicad_mod": "3aec2307a5f09408f90ecad5324754ac8259efb52a3bc9e2f23f65cb689a49ba",
+    "TidyJoined.pretty/HDMI-SMD_HDMI-101W.kicad_mod": "8888a9034dbf05f17a335304527031638376dedaa77c8e4c9952c89d710926ab",
+    "TidyJoined.pretty/TI_Q5B_GDS.kicad_mod": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+    "TidyJoined.pretty/TO-220-3_Vertical.kicad_mod": "37559bf0ceec34fc224946e7e9ebda79ad2fe7d9061562c8c3395e59792af231",
+    "TidyJoined.pretty/TYPEC-304J-NPTH.kicad_mod": "d545e50b63cd1e905c7b1ae36cdaf23219e8fd74ca0e7f2354f1b37e45b4c8d2",
+    "TidyJoined.pretty/USB4081-03-A.kicad_mod": "9ca1d2968d76425ee7592551cda1ef41f9119ce14aa0954dc24d90552cff5f18",
+    "TidyProcess.pretty/KEY-SMD_TS35CA-100GF-031.kicad_mod": "f679e9ab494ae2325db8b8d554c1c87ce57f0181c27df2bbec8553d06d98595c",
+    "TidyProcess.pretty/USB-C-SMD_TYPEC-324-BCP24.kicad_mod": "d9f2e1e1a64c926b06b0185f684ecb187f50d474ebc02fce921e3e1d6283c9ab",
+    "TidyProcess.pretty/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod": "e4a2bec9b029a03c7a7d3187184e8e261b0015c3ca98cfd9c131345dc72df37e",
+    "battery.kicad_sch": "15599233d437afa572192cfb316e5b9971cbd9e1fc3c6712f89c17c4a809d664",
+    "bias-parts.csv": "fe898d85eb58f14e48331311f596e25b0318828725950777368f481855b219e2",
+    "bom-per-ref.csv": "0d126a19de78e3beaed1e58fde11b109bbf03db6f4783f6bb9dbf123a05250f4",
+    "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+    "fp-lib-table": "c67d301e8feb3438274c65a8e3284c650791c99a794b5666d06b2ce31581f559",
+    "guard.kicad_sch": "7a5776b80b61010da758e1cc15948e30eb976ddee545ae11592c21e28c4fb5dc",
+    "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
+    "mechanical/Amphenol-1004-envelope.step": "a9b0c5eb76593321aaf71022fa8ec988db992e66af95b18287f063476c15dad9",
+    "mechanical/CM5-stack4-envelope.step": "9052e549de810cd46c3df2f9d62ff00e4b84ebc143d430d092f7c5445acf0e04",
+    "mechanical/G2RL-1-E-envelope.step": "28acf9388a1dfcc95fc6dac684622cec28bd2180839ba788cd0c62933e814df4",
+    "mechanical/HC-FPC-05-20-16RLTAG-envelope.step": "32daf0679986fb0915f32e3b43612f187b750901ffb43b88d51d89d3b68d02ec",
+    "mechanical/HDGC0802WV-S-10P-envelope.step": "f1f008dd0dee4ef31f6e84fda9b98dd75c5191a3c55a304cfe6da56e0e63d6ce",
+    "mechanical/HDMI-101W-envelope.step": "3a01b365c93c57f5979c305da251caf03a0ba24a9306c38517fdc136d56a7515",
+    "mechanical/Honor-RYHT25V1000UF10x12.step": "48ae2b56ce02417725507f9eb8fc1095f23df5523fea11bb4076723dacdb6cff",
+    "mechanical/OKR-T10-W12-C-envelope.step": "e2263fa690189155c835414cab59a4556740d80dcaf04b05e6ce3660f7890141",
+    "mechanical/TF-123-ARP9H15-envelope.step": "d8b265d504f7a7c73d6703ba9c30e169226a9e78e2e6f27a8a9b1ebc4eb87fe1",
+    "mechanical/TI-Q5B.step": "41f858136343fcebb3391833d11ef82e5db64feed3cd2d04d520bc005c620bcd",
+    "mechanical/TYPEC-304J-BCP16-envelope.step": "6b1153105da3cc8976441b67d5c2308d215592f57860511a4d40772ab51b32dd",
+    "mechanical/USB4081-envelope.step": "3aff449c0ee003043da2900c3d10b99e27013c19f0f7a577ccbd9e3d383c60c5",
+    "mechanical/VCD0009A-envelope.step": "0404b1315bc14942643d4431f5379d517691a154a6429b985d12ca77efea915e",
+    "mechanical/XT60PW-M-envelope.step": "b0cfaea72c1e0f42f58b2826b6ddfca40fcea0905c28d21d1027abe99b2d84eb",
+    "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
+    "rail5.kicad_sch": "d0af18e9465c86ad9cce631de78cbdc6d4e2044d2ae1d350259bb103b4e65731",
+    "rail5.kicad_sym": "97eced8fa6b147ff23ab4040c64c5ccd18dd0602117990d3fcbeb474dd5e45a5",
+    "service.kicad_sch": "7395b86ce98d64448b98453eef6f0360da6116b993e009ebeb9342c51687d8a7",
+    "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
+    "servo12.kicad_sch": "53ff8066ba2ecd7c9b81db9812e4f1cadece58ef4ae1f1406ef924daf400d5b8",
+    "servo12.kicad_sym": "f00e257ef06f1f3898b092d2c0aba778563865af20628ceb38621ca6733cbdaf",
+    "sym-lib-table": "bf99075f9b248148d330485f671ca47e66acf59e68c846d08e34b3d917b917a3",
+    "tidyboard.kicad_dru": "b63e7ede97df0c08315ffda3849de87a563e56be97902d3eec3f319b9f7de46b",
+    "tidyboard.kicad_pcb": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+    "tidyboard.kicad_pro": "7930c4f993272309d18b41d0c9596da68644357d82f983a1e5e05ee86f151bf1",
+    "tidyboard.kicad_sch": "8213d2d119163ac31b9b776f56361add7a3149790a3270303602c46304d66cd7",
+    "usb-argo-lib.kicad_sym": "2a5e709fb501281407db41c4c8edd6cbcf6d04bbdafc66f661b8243da405906e",
+    "usb-argo.kicad_sch": "8b9cf656757d9f2ba98c24e36126774d40b5f909d63de5c9fabf854da9bf6b1d",
+    "usb-argo.kicad_sym": "ac88d192e53aa2473cba9070b5c0f54e6dfe0de706c7273419ed455ac4d14004",
+    "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
+  },
+  "private_CAM_hashes": {
+    "tidyboard-Inner1.g1": "3bf887ae17ee7af38792f56b24e073cdaa67136079c634361c43c23d5dbbf594",
+    "tidyboard-Multi-Layer.gm1": "a832acf36282132253048a88b461afb9f5be119758be8af27cd00ee144061c8b",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "0d5dd1bd05fdb874f7af542f13baae1de68ec385de131787ef26674a9d99cdbc",
+    "tidyboard-Top Silkscreen Layer.gto": "d83fbc36717f4867e9c70b6f2b2d5e7645240a7a18e6a2005fd724c6852a120f",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "68a6eda17b3bb32c6651bd8ef151bdc34c653c42dad9a6aefa224950a83e26e5",
+    "tidyboard-Inner4.g4": "e5f60013d3279ef07829d6f3f535dd629e74ccaa9239f3aa1ac60037f0178c2e",
+    "tidyboard-Top Paste Mask Layer.gtp": "b575437338ea291e56cb46ee7ed2242885024feaab01b6b511a95e174c66eb24",
+    "tidyboard-Inner2.g2": "74ad1356030eb0db05e752b9eabf2c39609e3071c8296797957cd8812b3c0045",
+    "tidyboard-Bottom Layer.gbl": "bf2d81eab7c26f7248ae0add140a886be2f170b70add5049966e2cf3fda129fd",
+    "tidyboard-Top Layer.gtl": "8c1ae33babd81597f21447414aca8c6c9d269b8f7c0af89c9b62fefeb79c1cc3",
+    "tidyboard-NPTH.drl": "eb20b3d370e40183fe2fbb8458a4d4db455a20b5a96baf51cff4a3e15e07a2e7",
+    "tidyboard-Inner3.g3": "0f9ba07cac826fa711b7646713a4f3c1b12224d29ec16f5db08244d7d4c839ae",
+    "tidyboard-job.gbrjob": "726a6781cdf2756684fabe8919a354299f40db03c56c295bf9cc923d600ef0b6",
+    "tidyboard-PTH.drl": "1b9b2f5ba676d3780d8cd41618e144183e469419556d2a6747e1d3ff7af444a8",
+    "tidyboard-Top Solder Mask Layer.gts": "78fd42c239d999cabcfad9fd88052fa3c673b6cc9850bf08560ee4fba74c7bd1",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "ed0a4b7abc597f35066057518d28d5a12f011238057ecb02f12c83d3b0465939"
+  },
+  "private_fit2_images": {
+    "angled-top.png": {
+      "sha256": "e83c69d3dabaf3103940a42bc60024987594514bb812e9621b932dc614c1ae25",
+      "dimensions_px": [
+        1264,
+        928
+      ]
+    },
+    "profile-after.png": {
+      "sha256": "573fff6b92049f215f350963cf25e9f8ac3ab1f3edef59b44646cddd5000f0a2",
+      "dimensions_px": [
+        1280,
+        640
+      ]
+    },
+    "profile-before.png": {
+      "sha256": "6c786d2b0528243cb03f493a48523b615cd0b4a753d015cd242e286e5888e659",
+      "dimensions_px": [
+        1280,
+        640
+      ]
+    },
+    "profile-comparison.png": {
+      "sha256": "4b8d8fbdb9663c651a966571a4db945dbb01e60250a96011a5e1982232513487",
+      "dimensions_px": [
+        1280,
+        1280
+      ]
+    },
+    "angled-bottom.png": {
+      "sha256": "63152ffa306972c42dd63675ec274f5166855089faeaa91ff6d3c6a2fbf66ad9",
+      "dimensions_px": [
+        1264,
+        928
+      ]
+    }
+  },
+  "registered_pins": 1081,
+  "six_film_named_components": 325,
+  "erc": {
+    "warning": 41
+  },
+  "board_bounds_native_xy_mm": [
+    96.9,
+    100.0,
+    186.72,
+    193.95
+  ],
+  "area_mm2": 8433.223954084931,
+  "yard_delta_mm2_top_bottom": [
+    -56.25770000000001,
+    97.644451653632
+  ],
+  "assembled_xy_native_mm": [
+    [
+      96.89999990000001,
+      186.72
+    ],
+    [
+      99.35299999996622,
+      193.95
+    ]
+  ],
+  "min_max_z_and_refs": [
+    [
+      -16.585,
+      "U500"
+    ],
+    [
+      17.2534001,
+      "K301"
+    ]
+  ],
+  "total_seated_z_mm": 33.8384001,
+  "service_xy_span_z_minmax_mm": [
+    159.964,
+    173.95,
+    -16.585,
+    42.453400025363
+  ],
+  "loads_min_V": {
+    "0.2": {
+      "j530": 4.7789504,
+      "j611": 4.7650014,
+      "cc530": 4.879564507800702,
+      "cc611": 4.779159007809657,
+      "cm5": 4.8946853
+    },
+    "0.211": {
+      "j530": 4.778993,
+      "j611": 4.7648018,
+      "cc530": 4.879506397466363,
+      "cc611": 4.762672297475813,
+      "cm5": 4.8946925
+    },
+    "0.25": {
+      "j530": 4.7791443,
+      "j611": 4.764094,
+      "cc530": 4.87930058809916,
+      "cc611": 4.704219388110365,
+      "cm5": 4.8947179
+    }
+  },
+  "mesh_delta_V": 0.00047209999999964225,
+  "feed_W_fine_coarse": [
+    {
+      "run_steady": 1.6379915244945316,
+      "run_1s": 2.3133624526080308,
+      "mobile_steady": 1.0842222837289863,
+      "mobile_1s": 1.3701154651465457,
+      "usb_priority_steady": 0.9973062532530216,
+      "usb_priority_1s": 1.299938409460542,
+      "charge_only": 0.6187154976690021,
+      "guard_9A": 1.849077974340723,
+      "guard_11A": 2.8236944054865205
+    },
+    {
+      "run_steady": 1.6230037971642357,
+      "run_1s": 2.292801867090423,
+      "mobile_steady": 1.0749254782935336,
+      "mobile_1s": 1.3585284317920225,
+      "usb_priority_steady": 0.9880900430364674,
+      "usb_priority_1s": 1.2882046371004818,
+      "charge_only": 0.6135481202855426,
+      "guard_9A": 1.8321587924784035,
+      "guard_11A": 2.7985981175122596
+    }
+  ],
+  "SI": {
+    "max_postdrill_ground_gap_length_change_mm": 0.0,
+    "same_return_transition_distances": true,
+    "max_lateral_open_change_net_layer_mm": [
+      0.14620000000000033,
+      "HDMI0_TX0_P",
+      "gbl",
+      -0.14620000000000033
+    ]
+  },
+  "thermal_note": "Actual foil/via DC and local spreading proxies only. No release, test, order or powered operation.",
+  "receipts": {
+    "artwork.json.gz": "c7de43b2beeaf4377cf63b40973a238e9d384001ea34582dc561430f8bafed94",
+    "bodies.csv": "5411525d5b4196c9e6579eccf348171f9e411a4dbbd71aa2654062d873f4978f",
+    "camera.json": "0e6e3f85732ac42e2b8f5ab0927144fdfbc7b150099f03c34dfc897ecd3185c3",
+    "cooling.json": "59e031a647667efedd4f95fe8ed8b07861300611186cd6409a21fd5d37dac3d5",
+    "corners.json": "d5af90901be64edcea3288123e269344be1edecc92b2579b86cbddf4adec520f",
+    "erc.json.gz": "40a719671e9118b0f868980d29cf1b891bdb9d6b5387f67cae228c79d42eea56",
+    "expected.csv": "ab494ffcb18473a51e0bd32c50f63f908d6d222f14c2250b4fd23d3c47d5ce85",
+    "features.json.gz": "fdb27d9ac3f15d5ae7837b7d17916f04284adb6e897a91dbb640eb7e5e6ef8dc",
+    "feed.12.json.gz": "50ec988f2cd54bb261028d1a48c1fcae6947a21b75974270df521a03af861b7e",
+    "feed.30.json.gz": "911712c414b8da3e65f2cefc1070e0716d8e9ca5b5ea1629fe76224e7f907ca3",
+    "film.log": "04c1180bb704b47397fd5f1f15850fa411fe79bc0da8eacc18992ca154106139",
+    "fit.json.gz": "3c1ace098170acbb94ecdda5110b5b19ecdda2388f08b65b1863e9f53032f458",
+    "grouped-materials.csv": "1575441c0ec9dc2187787d9ed2cdb9a5b5980986afad4fa3707906951848acd5",
+    "heat.json.gz": "54e14953214d17c2feb5fb86c4dd7626ee7c23964758010043f40a628b00d294",
+    "hot.12.json.gz": "080f492ca162a0c6a123ba92c551dcd9a843e2593f279f605d72ee56d379093e",
+    "hot.30.json.gz": "c5c4d66487c1101ff1ce581ce6d88334a619cb99815999743f6c3c77e8e459e1",
+    "items.json.gz": "d159e27585a26da0680bacaf56ad96b973a67c78a3bc006ad72efcdb13ddac36",
+    "lands.csv.gz": "c338f5d330fc94166ba383ddcdad8e1f85555809b43e9cad691078eef348eabe",
+    "lands.json": "277d5219afca17b17481b3d4cd6114afd53ccb84a881f0d8874b7afda1257bc9",
+    "lips.json": "51b4bf5df92e9929bb6001e90f4896b4f6629ee24daa3c04383930e29278962d",
+    "local-compact-bias.075.json.gz": "a836350e18b137d704b6cd3c70729a38f70dc3b78f22e7a323ef552e588ba40b",
+    "local-compact-bias.15.json.gz": "1b374cb86acafc3bb00303dc8cd478ec6565ad464fb8256f6c9691cff769f6fa",
+    "local-lowz-select.075.json.gz": "077dedf20dee8316bd21cede1506e7b3738bc40487a94d79296fa5185d4b7247",
+    "local-lowz-select.15.json.gz": "ae5324825536933dbce52ff9f30624384feb274eb9fc626e81cd30b9e6febf6a",
+    "mate.json": "406b627ca8a0b3f5dcead78e674638a9cc5b5d535e6217fd67d52ebd872e4a2b",
+    "mcp.json": "2717d084d101f774d145e68ea2a15af1ca9834c49050371b6e9863fcf08e0034",
+    "orientation.json.gz": "d747fc6fc07e7b2e38fb2a4f51d0850c1675d94bdc5d2cafa24e2aecedb624e8",
+    "partitions.json.gz": "4b84eb9d5d67b633d5b220bbd688c01f78517d7d4b68c05c0b21c670c10fe332",
+    "placement-review.csv": "8574c24788c19ac22de8006736396943cfd698745edb3944a91f338b5e561689",
+    "process.json": "1fa843cdd647132aa94f1b7278ef02a8483e8e02d61042817c9d7c3ac86fa3ba",
+    "reconciliation.json": "c29c9831c769e94c4969b4129d57409fef70f88e232d261ba6ace73c41da6221",
+    "refill.json": "62e4ff6e9f3f9ab115729c021875422d887fe043cd23d119acdc8394d119aba7",
+    "register.json.gz": "829797467f85f691feacb4a7cc2cafb404b746bc661d7bb92d2ad047ec706822",
+    "saved.json": "f78c7c279903cab36a4776dd1d9425b092a81eaf438db238acbfbc7fe5caabe1",
+    "shoes.json.gz": "7eaf2b771d847de72b51235cd9dc26c128c7094f20724da77e51cd8c13731730",
+    "solid.json.gz": "8816ee54567723adbbee4b5c84d0036bf8ffa52b89bd079ef4a13aef8d37d90c",
+    "source.json": "2fb24a51b2a45c01bdac9fd5dc2b8fb754bbff119d14d110be2adb139d4fd223",
+    "surfaces.json.gz": "64e21b79bdafc3ce86245daa111a168e413d93eb99c45752145c84fad1282511"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "main_R_ohm": 264,
+  "unchanged_nom_V": 5.068272727272727,
+  "trim_only_indep_tolerance_100K_V": [
+    5.052645812813349,
+    5.0839869491273
+  ],
+  "no_trimmed_PVT_max": true,
+  "trim_does_not_bound_internal_reference_or_transients": true,
+  "boost_nom": 5.366666666666666,
+  "upper_lower_tolerance_multiplier": [
+    8.926982069852897,
+    8.96193764349001
+  ],
+  "reference_only_V": [
+    5.250416759568562,
+    5.483249668599917
+  ],
+  "external_divider_FPWM_table_adverse_signed_V": [
+    5.105799650036945,
+    5.413346554980694
+  ],
+  "published_5p6_printed_MIN_MAX_pct": [
+    4.2,
+    0.2
+  ],
+  "actual_source_model": [
+    5.102219538136105,
+    5.486829780500757
+  ],
+  "max_trim_ground_offset_V": 0.0035160124652779848,
+  "max_feedback_pickup_V": 0.0035801119008404617,
+  "terminal_extremes": {
+    "U530.IN2": [
+      5.075995592486616,
+      5.484919151765504
+    ],
+    "U22.VDD5": [
+      5.087920919257711,
+      5.484164031393252
+    ],
+    "U530.IN1": [
+      4.918293997180347,
+      5.230040562566355
+    ],
+    "U12.IN": [
+      4.9300344100452,
+      5.23012555084349
+    ],
+    "U508.VIN": [
+      4.923184791341761,
+      5.229931244261646
+    ]
+  },
+  "ripple_budget_each_side_V": 0.025,
+  "fb_leakage_max_abs_A": 3e-08,
+  "boost_ovp_trip_V": [
+    5.5,
+    6.0
+  ],
+  "limits": {
+    "0.2": {
+      "main_instant_floor_for_loaded_V": 4.9449986,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498231,
+      "aux_instant_floor_V": 5.0732879,
+      "aux_instant_ceiling_V": 5.4991132,
+      "below_min_west_disconnect": true,
+      "headroom_to_hotswitch_west_disconnect_A": 0.024999999999999994,
+      "load_step_efficiency_target": 0.85,
+      "boost_in_A": 0.7476866873065016,
+      "boost_out_A": 0.54887,
+      "remaining_5V_test_ballast_A": 0.39531331269349834
+    },
+    "0.211": {
+      "main_instant_floor_for_loaded_V": 4.9451982,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498231,
+      "aux_instant_floor_V": 5.0897246,
+      "aux_instant_ceiling_V": 5.4991132,
+      "below_min_west_disconnect": true,
+      "headroom_to_hotswitch_west_disconnect_A": 0.014000000000000012,
+      "load_step_efficiency_target": 0.85,
+      "boost_in_A": 0.7626712074303407,
+      "boost_out_A": 0.55987,
+      "remaining_5V_test_ballast_A": 0.38032879256965924
+    },
+    "0.25": {
+      "main_instant_floor_for_loaded_V": 4.945906,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498231,
+      "aux_instant_floor_V": 5.1480002,
+      "aux_instant_ceiling_V": 5.4991132,
+      "below_min_west_disconnect": false,
+      "headroom_to_hotswitch_west_disconnect_A": -0.024999999999999994,
+      "load_step_efficiency_target": 0.85,
+      "boost_in_A": 0.8157981424148608,
+      "boost_out_A": 0.59887,
+      "remaining_5V_test_ballast_A": 0.3272018575851392
+    }
+  },
+  "OKR_capacity_at_high_V_50W_A": 9.523809523809524,
+  "headroom_to_that_power_limit_A": 1.0238095238095237,
+  "conditional_hot_losses_W": {
+    "OKR": 7.875000000000002,
+    "U508_service": 0.5434032352941178
+  },
+  "qualification": false
+}
