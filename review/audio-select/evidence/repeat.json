@@ -1,0 +1,13 @@
+{
+  "native": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+  "independent_compiles": 2,
+  "invariant_geometry": true,
+  "pinned_pin_identities": 1186,
+  "named_components": 350,
+  "identical_receipts": {
+    "expected.csv": "14cd6f145d6bd01687ec801c3e2cbeb4315aced7606bba85bcd2c32f405305e4",
+    "film.log": "5a19f584e0a99d2bbaa35b90964e904ff0f2f6403456541da8c2167fc4951dea",
+    "logic.json": "0bed29bb82ed893113f56710e76f34dfec84880c87bd18a0f656d2862a7c6ff3",
+    "mic-film.json": "ce56b4d6f92d159e7dd5748364107bc821c19f1b3eef21086a283ecb201c9a20"
+  }
+}

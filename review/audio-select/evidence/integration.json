@@ -1,0 +1,104 @@
+{
+  "native": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+  "baseline": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+  "rejected_control": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "rejected_control_fine_V": {
+    "0.2": {
+      "j530": 4.7181221,
+      "j611": 4.7339811,
+      "cc530": 4.87951160771511,
+      "cc611": 4.779137707724056,
+      "cm5": 4.8966623
+    },
+    "0.211": {
+      "j530": 4.7184736,
+      "j611": 4.7337956,
+      "cc530": 4.879453567592403,
+      "cc611": 4.76265106760184,
+      "cm5": 4.8966614
+    },
+    "0.25": {
+      "j530": 4.7197196,
+      "j611": 4.733138,
+      "cc530": 4.879247561702804,
+      "cc611": 4.704198561713999,
+      "cm5": 4.8966579
+    }
+  },
+  "coarse_trials": {
+    "shadow": {
+      "native": "954c88de50827b1fcdcfa828004b4f3581833b109bc9dca617f4d02f219d2422",
+      "J530": 4.7195609,
+      "J611": 4.7347142,
+      "mesh_mm2": 0.3
+    },
+    "2.0": {
+      "native": "246edd0f9de98f42a1c3c45e5ddd1a00212810ac6ebd63f6664314ef4835db7f",
+      "J530": 4.7530604,
+      "J611": 4.7422418,
+      "mesh_mm2": 0.3
+    },
+    "4.0": {
+      "native": "9853687ac5fc3875166e3e7d707b8d1971a4cb8b99f66af4d3eb18475a93c058",
+      "J530": 4.7539285,
+      "J611": 4.7426707,
+      "mesh_mm2": 0.3
+    },
+    "12.0": {
+      "native": "4f73092c40536b1c6973f9ac819932a4e0b9852dc50e372ce0a5724bb9587156",
+      "J530": 4.757435,
+      "J611": 4.7431676,
+      "mesh_mm2": 0.3
+    },
+    "all-4.0": {
+      "native": "9b9da6888f810db975cdebc417d67074f426a47193a5cdd19e657e52daa088c3",
+      "J530": 4.7560107,
+      "J611": 4.7517987,
+      "mesh_mm2": 0.3
+    },
+    "stitched-4.0:front": {
+      "native": "dcb40260787772c99c97b1b2b5f09aa29b0e958d29db4455788549a1e643a9d7",
+      "J530": 4.7786168,
+      "J611": 4.7495027,
+      "mesh_mm2": 0.3
+    },
+    "all-4.0:front": {
+      "native": "9923a4ea7f0a70b20765afcd60a3136a29cf4d3a4c77292908df9cd9825fc0c3",
+      "J530": 4.7773326,
+      "J611": 4.7597107,
+      "mesh_mm2": 0.3
+    },
+    "route-4.0": {
+      "native": "8dccda16d1c97def23a051c9aff3336ef3cd39440fefc2972f32c223fa97555e",
+      "J530": 4.7528754,
+      "J611": 4.7505627,
+      "mesh_mm2": 0.3
+    },
+    "allroute-4.0": {
+      "native": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+      "J530": 4.755981,
+      "J611": 4.7552957,
+      "mesh_mm2": 0.3
+    }
+  },
+  "reference_legs": 56,
+  "highspeed_original_reference_table_unchanged": true,
+  "nearest_return_distances_unchanged": true,
+  "highspeed_copper_area_deltas_mm2": {
+    "gtl": {},
+    "g1": {},
+    "g2": {},
+    "g3": {},
+    "g4": {},
+    "gbl": {}
+  },
+  "maximum_high_side_contacts_V": {
+    "j530": 5.2299708,
+    "j611": 5.2300294,
+    "cc530": 5.4849291,
+    "cc611": 5.4841779,
+    "cm5": 5.230176
+  },
+  "source_5V": "same protected net; no load/trim or overcurrent settings changed",
+  "limits": "X2 area and projection screens are not a field solve or EMI/timing/USB qualification; all prior baseline discontinuities remain."
+}

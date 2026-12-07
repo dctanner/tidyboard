@@ -70,4 +70,4 @@ with tempfile.TemporaryDirectory(dir=T) as td:
                 for pin in string(z[n].get('pins',b'')).split('\0'):
                     if pin in ('gpio17','gpio18','gpio19','gpio20','gpio21'): owners.setdefault(pin,[]).append(s)
     assert owners=={**{f'gpio{i}':[prod] for i in range(18,22)},'gpio17':[codec]},owners
-    print(json.dumps(dict(dtc=sp.check_output(['dtc','-v'],text=True).strip(),base_sha256=sha(base),overlay_sha256=sha(o),merged_sha256=sha(p),kernel=(W/'git_hash').read_text().strip(),added=sorted(set(z)-set(a)),changed=changed,active_default_pin_owners=owners,dma=['tx','rx'],module_index=modules,target='real CM5/CM5IO, static application only'),indent=2))
+    print(json.dumps(dict(dtc=sp.check_output(['dtc','-v'],text=True).strip(),base_sha256=sha(base),dts_source_sha256=sha(D/'tidy-audio.dts'),overlay_sha256=sha(o),merged_sha256=sha(p),kernel=(W/'git_hash').read_text().strip(),added=sorted(set(z)-set(a)),changed=changed,active_default_pin_owners=owners,dma=['tx','rx'],module_index=modules,target='real CM5/CM5IO, static application only'),indent=2))

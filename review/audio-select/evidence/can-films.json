@@ -1,5 +1,5 @@
 {
-  "board_sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "board_sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
   "local_return_projection": {
     "C560_inner_feed": {
       "film": "g2",
@@ -57,18 +57,18 @@
   "surface_rule": "D/D8 max 6.8 square base and Dmax 6.8; +0.10 placement/side. Hmax 7.8/Wmax .75: external terminal projections extend to +/-4.0 and +/-0.475. Body: no conductors except the two actual solder lands. Extended leads: same-net toe feeds only on own lands. No drill, via, foreign paste or mask opening in either region.",
   "scope": "Mounted outer layer; all registered PTH/NPTH/slots. Opposite face reported, buried layers not a leak path. Static, not physical contamination or electrolytic life qualification.",
   "films": {
-    "tidyboard-Top Layer.gtl": "1c6576ac7bce4ecbcd5b64f69a4c46250637e1a329a8fb02e69d6801c5b57580",
-    "tidyboard-Bottom Layer.gbl": "f1cf6195d807fc88b4364b92c79e01085f33433e00b526e2fb76eaad4220fd26",
-    "tidyboard-Top Solder Mask Layer.gts": "87cac46fb14bca61c3c34648d7dc4e289588274114585dc6ce66e29d1ee5e15a",
-    "tidyboard-Bottom Solder Mask Layer.gbs": "05aefff1bbd545402bab2ba4722f8d119dd9a766e4c855d75c57a57ab56bda66",
-    "tidyboard-Top Paste Mask Layer.gtp": "06431c6aa2c3d70d53bc3e9a81ed898168f0fa72212266021bc4e7c00047d6da",
-    "tidyboard-Bottom Paste Mask Layer.gbp": "f3f3174e9d3c7750e8bb005e7f4f9c5897deed05d7808241161f42cec6bd2a68",
-    "tidyboard-Inner1.g1": "90702a2c2cd244b76b0854f48c45d1ffc9b943989337748816e5db0b569da821",
-    "tidyboard-Inner2.g2": "6b4ca3be079b782e50c81711a4e47fd6b1502c596e839535ea59818f0d420a6b",
-    "tidyboard-Inner3.g3": "cac8a569aafd57685cc1958de4d1cb739dfa92d575c510d0408dd048380d0427",
-    "tidyboard-Inner4.g4": "1845f1e7eb5cf60188764697a26583db93c5e1329e0bf45da552027459fd3ee6",
-    "tidyboard-PTH.drl": "646415be3207943cf1e1f0a03404ec780043b7d43e07972c503d88a06c6d9d95",
-    "tidyboard-NPTH.drl": "d23695b21aac6022ba3e3ecb9ef38982fde0313b77d40146e8c350d77bec50fc"
+    "tidyboard-Top Layer.gtl": "2a8af185de9a7a68ddc79cc713d543c276f94684ba56d39d484adbb7536ef24e",
+    "tidyboard-Bottom Layer.gbl": "aaa9827e2659d817de136ab665a7efd2d1aef27277b00f8159dad594136adfb2",
+    "tidyboard-Top Solder Mask Layer.gts": "e55509c29fe245946f013bc983b15d09e843f8689be3b559da7071d4bfc2f8bd",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "763fdcf148093f7f354a67fd9776637a785c72a9bc5bc7b5a526037e49bc201f",
+    "tidyboard-Top Paste Mask Layer.gtp": "da2bdcfe5976f8bc5cd28fa41a29040fdf358ad731ddfdcfaab6f1d83d6b49ee",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "6dd58e8a513639067715b292ce56fca170675e2b1e91d987bf96ce1313d91c18",
+    "tidyboard-Inner1.g1": "356708bdb03906b99400f8715b5280abd90c4bbd59e2e57388093e7000a82e04",
+    "tidyboard-Inner2.g2": "572a29017e7711a6cf3d08db8a05a1e2f9d44b4bea99081c191a5af8e76edd20",
+    "tidyboard-Inner3.g3": "e49010763e4329d70444e0f428cc0f35d52751621d08c49f54bcdb69a220b304",
+    "tidyboard-Inner4.g4": "7ad77032efc7a194783d0b2d6d05e999f769d7ad0663438962e154152c57347d",
+    "tidyboard-PTH.drl": "9d5aa1e93b397d654101ce8181cac53e4bbdf0a6300d2e220b8ddc5ab647e592",
+    "tidyboard-NPTH.drl": "a2116d84a23f8cd7c28cf590f17614ffd6d551bbf89d00c25393b5193aba7c50"
   },
   "sites": {
     "C510": {

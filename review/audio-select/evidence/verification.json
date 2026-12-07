@@ -1,5 +1,5 @@
 {
-  "sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
   "checks": {
     "saved": {
       "violations": 0,
@@ -13,8 +13,8 @@
     }
   },
   "artwork": [
-    "1026 plated and 13 nonplated hits/slots; 350 distinct named nets. Geometric opens: {}; geometric shorts: {}",
-    "CAM PASS: 6 Gerber images, 1026 plated / 13 nonplated drill hits/slots. 1186 numbered pin identities, 350 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.",
+    "1049 plated and 13 nonplated hits/slots; 350 distinct named nets. Geometric opens: {}; geometric shorts: {}",
+    "CAM PASS: 6 Gerber images, 1049 plated / 13 nonplated drill hits/slots. 1186 numbered pin identities, 350 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.",
     "  unlabelled area representative bounds (mm): (108.566, -105.92, 109.066, -105.22)",
     "  unlabelled area representative bounds (mm): (115.166, -105.92, 115.666, -105.22)",
     "  unlabelled area representative bounds (mm): (166.237, -184.775, 167.487, -182.425)",
@@ -92,11 +92,11 @@
       "J1000"
     ],
     "private_image_digests": {
-      "angled-top.png": "ea51f9f42d4879f817a5e8e185b1fc1809a7a31256e1301a883f4f45ba979170",
-      "profile-after.png": "e67c1dc7a2759883d9cd3982a0867290672f91f9157445f0299f126bf307a2ed",
+      "angled-top.png": "c9950e166b1639bb472ea7818e666652bb5b0ebbeffb19ef6d305c7c2086edc8",
+      "profile-after.png": "b4d024fd4c90e8b0c0a10bab550c9010c52391581e6b2271fffd41665efce6f0",
       "profile-before.png": "a78e37d24a0641e33ff73bc4e0f65bab4300eea1a4d989d823100eb1766a5818",
-      "profile-comparison.png": "d6efc7057c38a563adb7398c422f5fff55db61132633bde89f40c4ddb6af08af",
-      "angled-bottom.png": "1618e9cc878d4eab71a83970b60242525811b319f368d89e2e02e7808f621dc2"
+      "profile-comparison.png": "27c6b05046bf881fa9e6f3d58595d61720488f61c77c15e88c87a7073680e345",
+      "angled-bottom.png": "9c5b1c5ecc3376d315e291c9f36420c8a9588c32653c49f9f27f45907867aa8a"
     },
     "limitations": "Boxes are conservative occupancy bounds; no physical cable, lid, speaker cavity, finger, boot, sealing, tolerance or chassis model."
   }

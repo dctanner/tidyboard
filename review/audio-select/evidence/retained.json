@@ -1,5 +1,5 @@
 {
- "sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+ "sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
  "original_registered_footprints": 284,
  "old_tracks_except_J105_stubs_unchanged": 7803,
  "deleted_J105_stubs": [
@@ -115,11 +115,14 @@
   "MEMS front acoustic gasket - no parts or wiring",
   "MEMS acoustic aperture - all foil"
  ],
+ "new_copper_zones": [
+  "Protected host feeder parallel sheet 4.0"
+ ],
  "original_fills_symmetric_difference_mm2_by_zone_and_layer": [
   [
    "GND",
    "Top Layer",
-   421.94295
+   438.98011
   ],
   [
    "/battery/RUN",
@@ -129,7 +132,12 @@
   [
    "GND",
    "Bottom Layer",
-   294.36846
+   306.55355
+  ],
+  [
+   "BUCK_VIN",
+   "Bottom Layer",
+   0.31477
   ],
   [
    "/battery/RUN",
@@ -139,12 +147,12 @@
   [
    "GND",
    "Inner1",
-   61.60127
+   72.69195
   ],
   [
    "GND",
    "Inner1",
-   12.49203
+   17.64087
   ],
   [
    "BUCK_VIN",
@@ -164,7 +172,12 @@
   [
    "+5V",
    "Inner2",
-   24.3258
+   24.32206
+  ],
+  [
+   "+PACK_RUN",
+   "Inner3",
+   8.30572
   ],
   [
    "+5V",
@@ -174,7 +187,7 @@
   [
    "+5V",
    "Inner3",
-   448.37602
+   429.35862
   ],
   [
    "GND",
@@ -184,7 +197,7 @@
   [
    "GND",
    "Inner4",
-   70.76479
+   87.46132
   ]
  ],
  "scope": "UUID, position, native track centerline and barrel intent checks, not a blanket performance claim. Positive repour deltas require screening."

@@ -1,6 +1,7 @@
 {
   "dtc": "Version: DTC 1.7.2",
   "base_sha256": "5632603c29a65da9dc93a1b9b80f45245ff813cd13f97a6af5e0686d58e6b615",
+  "dts_source_sha256": "2bbbf0ae18f51bd75f5cb4506745eb393b02b5a940e49e88f3cbf65aee396fc7",
   "overlay_sha256": "22f599394bbb3715c61d112510995780e2351b80573f050765276e8896fb682f",
   "merged_sha256": "c88d62bede03877993c60c96f5d33d5fafe1fe06b0a8cbba69c2c73c3811d8cb",
   "kernel": "3dd2c2c507c271d411fab2e82a2b3b7e0b6d3f16",
