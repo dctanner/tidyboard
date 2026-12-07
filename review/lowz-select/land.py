@@ -11,8 +11,10 @@ ys=[(i-1.5)*1.27 for i in range(4)];lg=[rect(2.770,ys[0],1.372,.710)];ls=[rect(2
 for side,cu,stencil in [('Top Layer','gtl','gtp'),('Bottom Layer','gbl','gbp')]:
  data=read_x2(next(films.glob('*.'+cu)));paste_objs=[geom(o) for o,a in read_x2(next(films.glob('*.'+stencil)))];
  for ref,(rot,x,y) in poses.items():
+  if ref in ('Q101','Q102'):continue
   if A['items'][ref]['bottom']!=(side=='Bottom Layer'):continue
   def plot(g):return translate(rotate(scale(g,xfact=-1,yfact=-1 if side=='Bottom Layer' else 1,origin=(0,0)),rot,origin=(0,0)),x,-y)
   obs={pin:s.union_all([geom(o) for o,a in data if (p:=a.get('.P')) and p[:2]==(ref,pin)]) for pin in ['1','2','3']};expected={'1':plot(s.union_all(lg)),'2':plot(s.union_all(ld)),'3':plot(s.union_all(ls))};errors={n:expected[n].hausdorff_distance(g) for n,g in obs.items()};assert max(errors.values())<.001,(ref,errors)
   win=plot(rect(0,0,7.0,4.64));pa=s.union_all([g for g in paste_objs if win.covers(g.centroid)]);pe=plot(s.union_all(paste));err=pa.hausdorff_distance(pe);assert err<.001,(ref,err);out[ref]={'GDS_signed_land_error_mm':errors,'paste_hausdorff_mm':err,'stencil_open_mm2':pa.area,'gate_center_plot_mm':[expected['1'].centroid.x,expected['1'].centroid.y]}
-assert len(out)==5;print(json.dumps({'board':A['board_sha256'],'drawing':'SLPS488B p9 signed through native cardinal pose and bottom mirror','sites':out},indent=1))
+assert set(out)=={'Q201','Q202','Q301'};import subprocess
+ch=json.loads(subprocess.check_output([sys.executable,'review/charge-pair/land.py',str(W/'cam2')]));assert ch['board']==A['board_sha256'] and set(ch['sites'])=={'Q101','Q102'};print(json.dumps({'board':A['board_sha256'],'drawing':'SLPS488B p9 for three Q5Bs; AN826 72597 p7 for two SiSS76LDNs','sites':out|ch['sites']},indent=1))

@@ -1,0 +1,123 @@
+{
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "pass_exclusion": false,
+  "source": "EEUFR1E102 FR-A D10 +/-0.5, Panasonic Safety Precautions circuit board design; max radius 5.25 + .15 mm placement/radial allowance. Only own two PTH terminal lands and drill barrels allowed in wetted B.Cu circle. Opposite face and buried nets are not surface wiring.",
+  "center_native_mm": [
+    169.69278,
+    127.02593999999999
+  ],
+  "radius_mm": 5.4,
+  "signed_terminals": {
+    "1": {
+      "net": "SERVO_12V_SW",
+      "xy_native_mm": [
+        169.69278,
+        124.52594
+      ],
+      "drill_mm": 1.0,
+      "land_mm": 2.0,
+      "film_vs_native_shape_difference_mm2": 1.752e-05
+    },
+    "2": {
+      "net": "GND",
+      "xy_native_mm": [
+        169.69278,
+        129.52594
+      ],
+      "drill_mm": 1.0,
+      "land_mm": 2.0,
+      "film_vs_native_shape_difference_mm2": 0.00028036
+    }
+  },
+  "own_holes": 2,
+  "nearest_foreign_drill_boundary_mm": 0.0,
+  "wrong_body_samples": 110502,
+  "total_body_samples": 146604,
+  "raw_native_vs_all_copper_disagreements": 110502,
+  "own_native_vs_plotted_arc_edge_samples": 0,
+  "max_disagreement_to_analytic_land_edge_mm": 0.0,
+  "wrong_union_mm2": 75.80517997,
+  "nonterminal_copper_by_net_kind_mm2": {
+    "+5V track": 12.37471327,
+    "+5V via": 1.88500195,
+    "GND pour": 20.7140136,
+    "GND track": 13.90587328,
+    "GND via": 1.41316902,
+    "SERVO_12V_SW pour": 24.75115905,
+    "SERVO_12V_SW track": 30.67043412,
+    "USB30_D_N track": 1.21843158,
+    "USB30_D_N via": 0.28271495,
+    "USB30_D_P track": 1.20853745,
+    "USB30_D_P via": 0.39154169
+  },
+  "mask_paste": {
+    "gbs": {
+      "own_mm2": 7.08760708,
+      "foreign_mm2": 0.0
+    },
+    "gbp": {
+      "own_mm2": 0.0,
+      "foreign_mm2": 0.0
+    }
+  },
+  "opposite_mask_opening_mm2": 15.7724918,
+  "opposite_foil_nets": [
+    "+5V",
+    "GND",
+    "SERVO_12V_SW",
+    "USB30_D_N",
+    "USB30_D_P"
+  ],
+  "signed_outer_tracks_and_return": {
+    "gtl": {
+      "USB30_D_P": {
+        "track_wkb_sha256": "5e7cdc7b50c23ecd4068306418289a0f25af24031d745e579991feee9cc91dc4",
+        "void_projection_mm2": 0.6499328
+      },
+      "USB30_D_N": {
+        "track_wkb_sha256": "f419d5ffab74aa91481c8ffd98c360069b2c3b5cc76faa530ecb64833677b521",
+        "void_projection_mm2": 1.1664477
+      },
+      "S_ISP": {
+        "track_wkb_sha256": "ba6283f729c20a4404268203d55e0ee175475ee1229cc7fe7bb5e9a23b39bc02",
+        "void_projection_mm2": 0.2502801
+      },
+      "S_ISN": {
+        "track_wkb_sha256": "7f70a112fad7612362e4ef67ed32e8b5305b5f7bc5e0f1f535c424b013902e6b",
+        "void_projection_mm2": 0.1124755
+      }
+    },
+    "gbl": {
+      "USB30_D_P": {
+        "track_wkb_sha256": "eef41f1556e9449d2eedfec15e45dfd1eae240e55510109a5e192c7cbc8c59e0",
+        "void_projection_mm2": 0.6528696
+      },
+      "USB30_D_N": {
+        "track_wkb_sha256": "5452539eca53fec66b9c9699ffc35ddaf9668d064e134e47f4683ef823e1f2e0",
+        "void_projection_mm2": 0.899869
+      },
+      "S_ISP": {
+        "track_wkb_sha256": "d320e47e2dd7b1414291a6ffe1be1732aba0e3f22331e6b4ca103a997ab116b6",
+        "void_projection_mm2": 0.260109
+      },
+      "S_ISN": {
+        "track_wkb_sha256": "c826ef028da19a85323ef30b96b76a6dd29ad46ba8550e59d47397c7d0a2a665",
+        "void_projection_mm2": 0.2390736
+      }
+    }
+  },
+  "private_FR_bitmap_sha256": "f4f453db15aea4561def09bfd51e1cef4de004e584edce14dbe62563c67e189e",
+  "films": {
+    "tidyboard-Bottom Layer.gbl": "75c36f2e0e04c522179b474019dd88bbdeb34ccc2d1ebf5e2fada74bee437042",
+    "tidyboard-Top Layer.gtl": "63f91ad88f6e84947d808abb404798fdc9d8c84dcc23465e0090ee1dddaa70d2",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "1ad52f739e3efdb28ba84f4920e7fc8ad7d45b051e0578015b392ee06f5583e6",
+    "tidyboard-Top Solder Mask Layer.gts": "23e1b46f4418cfc05aecf5cc3d6e6cfc7a7b7a32619113a9ee28a808ae866f4f",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "9a6c92ff877daafe1616b0e4f79693958d9ccbf0acc3e9c174f9c88b2bf6c2c2",
+    "tidyboard-Inner1.g1": "33c8f6dbdaa43ada76b289d4e1c379c6e1af1a5c33cc760eccd68f93b77ba7c4",
+    "tidyboard-Inner2.g2": "db2d1647858439d9df3c9a0db75221d73bb19209b496ad57c5107f3f427773d9",
+    "tidyboard-Inner3.g3": "82f3db74fc9733d749b4545a6746dc1292e3631ee0331ee47b8f4590f60678ee",
+    "tidyboard-Inner4.g4": "44efa1e1094ab76f111ad40e8fd164e0745bf583ec07bb2a0f041e457da35e35",
+    "tidyboard-PTH.drl": "036d02e508275dde93e85f0c9c836b1c6874dd28d4f975479d51fcf0d42e9950",
+    "tidyboard-NPTH.drl": "c1445a67bb9ce0a084e6183bd82c9951bdc23fc5160f1715e42a817df33e49f7"
+  }
+}

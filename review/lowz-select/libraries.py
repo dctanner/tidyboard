@@ -12,6 +12,6 @@ for v in features:
 rows=[]
 for i,v in sorted(new.items()):
  x,y=v.GetPosition();fill=v.GetFillingMode()==k.FILLING_MODE_FILLED;cap=v.GetCappingMode()==k.CAPPING_MODE_CAPPED;assert fill==cap==bool(lands.get(i));rows.append(dict(uuid=i,net=v.GetNetname(),x_native_mm=x/1e6,y_native_mm=y/1e6,front_land_dia_mm=v.GetWidth(k.F_Cu)/1e6,back_land_dia_mm=v.GetWidth(k.B_Cu)/1e6,drill_mm=v.GetDrillValue()/1e6,front_tented=bool(v.IsTented(k.F_Cu)),back_tented=bool(v.IsTented(k.B_Cu)),filled=fill,copper_capped=cap,in_land=';'.join(sorted(lands.get(i,()))),identity=('parent' if old[i].GetPosition()==v.GetPosition() else 'relocated parent') if i in old else 'added'))
-assert set(old)<=set(new) and len(new)==849 and len(lands)==327;assert sum(r['filled']for r in rows)==327;assert sum(r['identity']=='added'for r in rows)==113;assert sum(r['identity']=='relocated parent'for r in rows)==4
+assert len(set(old)-set(new))==3 and len(new)==860 and len(lands)==309;assert sum(r['filled']for r in rows)==309;assert sum(r['identity']=='added'for r in rows)==127;assert sum(r['identity']=='relocated parent'for r in rows)==4
 with (W/'via-review.csv').open('w') as f:w=csv.DictWriter(f,fieldnames=rows[0],lineterminator='\n');w.writeheader();w.writerows(rows)
 (W/'libraries.json').write_text(json.dumps(dict(board_sha256=h(src),installed_land_libraries=libs,via_review_sha256=h(W/'via-review.csv'),numbered_land_matching='canonicalized pad number, own-face admitted signed local XY, pad size and drill; independent X2 GDS stencil separately tested'),indent=2)+'\n')
