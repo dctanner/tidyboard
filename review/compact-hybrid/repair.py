@@ -64,9 +64,6 @@ for t,a,start in badvia:
   break
  else:
   print('constraints',n,a,[(L,w,aa,bb) for n0,L,w,aa,bb in requests if n0==n and a in (aa,bb)],'lands',[(z.GetParentFootprint().GetReference(),z.GetNumber()) for z in lands], 'attached',connected,flush=True)
-  if a==(150.28,132.78689):
-   for x in range(148,156):
-    q=(float(x),132.58689);print('debug',q,ok(n,q,diam,h),ix.clear(n,k.B_Cu,.35,(151.08,132.58689),q),[(net,sh.Format()[:80] if hasattr(sh,'Format') else str(sh)) for net,sh in ix.tiles[k.B_Cu,int(q[0]/4),int(q[1]/4)] if net!=n and sh.Collide(k.SHAPE_SEGMENT(pt((151.08,132.58689)),pt(q),350000),200000)][:6],flush=True)
   raise ValueError(('cannot relocate',a,n))
  print('stitch',n,a,'->',q,flush=True);t.SetPosition(pt(q));b.Add(t);t.SetNet(b.FindNet(n));ix.insert(t)
  shifted_ends[(n,a)]=q

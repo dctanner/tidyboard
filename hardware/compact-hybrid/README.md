@@ -1,0 +1,5 @@
+# Compact hybrid · unpowered engineering article
+
+Open **`tidyboard.kicad_pro` in this directory** with KiCad 10, alongside its schematic hierarchy, embedded local libraries and six-foil native PCB. This is the routed **89.82 × 93.95 mm** layout with TPSM843A22RDGR and cable-only TPSM81033VCDR. It is not an assembly option for the old 91.7 mm board. [Selection, exact-board evidence and qualification holds](../../review/compact-hybrid/README.md) · [BOM and observed native placements](../../review/compact-hybrid/evidence/bom-per-ref.csv) · [mandatory pack-end HF1/HH1 and harness](../../review/harness-fuse/HARNESS.md).
+
+The public board uses nominal/local package models. The exact populated private overlay, full CM5, rendered inspections and back-read STEP are documented in the selection record. Do not mistake generic envelope solids for exact vendor assemblies. The fixture `mechanical/nominal-backup-lips.step` is a case-support concept, not an assembled component. No upload, order, assembly or energization authorization.

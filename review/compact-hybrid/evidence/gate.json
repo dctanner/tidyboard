@@ -1,0 +1,56 @@
+{
+ "board_sha256": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+ "post_tool_margins_mm_ref": {
+  "H1": [
+   0.7299999000000126,
+   "K301"
+  ],
+  "H2": [
+   0.6375299999999866,
+   "R112"
+  ],
+  "H3": [
+   3.4249116739842087,
+   "J800"
+  ],
+  "H4": [
+   1.1049999999999782,
+   "C526"
+  ]
+ },
+ "films": {
+  "tidyboard-Bottom Layer.gbl": "29b0ed2c4e8ebce2bfb217364f2176ef8e3ef6f94bf390331c4f32c0e03a4d53",
+  "tidyboard-Bottom Paste Mask Layer.gbp": "dd81f49e6795e5c19c4eda338fa6520d72a225e2e1b5dc6e7d91abdc163d6f88",
+  "tidyboard-Bottom Silkscreen Layer.gbo": "757727c844701a7a9537218629156555aeaecb7f81c84db0571585692f087b8f",
+  "tidyboard-Bottom Solder Mask Layer.gbs": "6ecebd4d56696e17a4304a19a51e25d48029a3be4245873199d1eff572bdbeb5",
+  "tidyboard-Inner1.g1": "5565ed0339c609485af500cebc76aed66d0206f4e1a3df25a3d4aa1acc427f22",
+  "tidyboard-Inner2.g2": "1c64398e48a140724f3b4b00dbdb9ca2c10be375fb69ecf3e55a82ee78440751",
+  "tidyboard-Inner3.g3": "99317fbd2917c20899157b65a443a33b8e3e448eecbe4c61fee55be0ef2392f9",
+  "tidyboard-Inner4.g4": "711503f88fe06e34e3b865efb199fee6c0f92350555d8b25443d9d558ac987de",
+  "tidyboard-Multi-Layer.gm1": "9107b6073e9baec0f9fd3e5eb17c437b4b2102bb27fee7aff70471695a8ec2aa",
+  "tidyboard-NPTH.drl": "0c7ccb9d737c7910b0a95cfaac7acd77caa7af36f365652fd1dfed702a79bf88",
+  "tidyboard-PTH.drl": "e96c8c088cb47239edf965b0ab5886b7e9985bb4d684eb3b113e8e94b03f75fd",
+  "tidyboard-Top Layer.gtl": "f9f08dbc04a7bcfb02397a6ec70123653890d5eaa91b2589ee3f928d9f71a189",
+  "tidyboard-Top Paste Mask Layer.gtp": "905116d2a33f8cec914253f71be5ab0a32a6286b4970e632f34b506925084741",
+  "tidyboard-Top Silkscreen Layer.gto": "d6295d273e530462f6115ffbcf27ba230b40a9567c26473038ddf683458034e2",
+  "tidyboard-Top Solder Mask Layer.gts": "062634a9f9bcae3e22efe2b6d07092d8c4f24f3e90ffcb8bee3817d43fc39b42",
+  "tidyboard-job.gbrjob": "c1ac54232b7f1c393216b8a69b2e8a57e6f4f10e10909611afdf704aaabfe864"
+ },
+ "step_sha256": "97e443378fe312cbb1cff8c0f4359b2fe71487cf085d6e44e7b64240e6c5d2e3",
+ "private_artifacts": "/var/tmp/hybrid-ruNp8D",
+ "drc_errors_warnings_exclusions": [
+  0,
+  0,
+  0
+ ],
+ "opens": 0,
+ "parity_errors": 0,
+ "erc_errors": 0,
+ "erc_warnings": 41,
+ "pads": 1113,
+ "conductive_partitions": 333,
+ "matched_holes": 864,
+ "regions_mm2": 8433.223954084931,
+ "precapped_delta_count": 54,
+ "release_status": "ENGINEERING HOLD; no powered, fab or order release"
+}

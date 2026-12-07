@@ -7,10 +7,12 @@ from build123d import Pos,Box,Align,Compound,export_step,import_step
 from OCP.BRepAlgoAPI import BRepAlgoAPI_Common
 from OCP.BRepGProp import BRepGProp
 from OCP.GProp import GProp_GProps
-W,J,O=map(Path,sys.argv[1:]);h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();sh=json.load(open(J));m=json.load(open(W/'native-proof.json'));assert sh['board_sha256']==m['board_sha256'];body=import_step(str(W/'native-all.step'));items=[]
+W,J,O=map(Path,sys.argv[1:]);h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();sh=json.load(open(J));hybrid=(W/'fitted.json').is_file();m=json.load(open(W/('fitted.json' if hybrid else 'native-proof.json')));assert sh['board_sha256']==m['board_sha256'];body=import_step(str(W/'native-all.step'));items=[]
 for q in body.children:
  bb=q.bounding_box();items.append((q,list(bb.min),list(bb.max)))
-assert len(items)==m['occurrences']==247;parts=[];hits=[];tests=0
+assert len(items)==(m['count'] if hybrid else m['occurrences'])==(263 if hybrid else 247);
+if hybrid:assert m['step_sha256']==h(W/'native-all.step')
+parts=[];hits=[];tests=0
 for shoe in sh['shoes']:
  pieces=[]
  for x,y,X,Y,z,Z in shoe['boxes_xyxyzz_mm']:pieces.append(Pos(x,-Y,z)*Box(X-x,Y-y,Z-z,align=(Align.MIN,Align.MIN,Align.MIN)))

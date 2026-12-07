@@ -11,9 +11,13 @@ from OCP.GProp import GProp_GProps
 D=Path(__file__).resolve().parent; R=D.parents[1]
 J=lambda p:json.loads(gzip.decompress(p.read_bytes()) if p.suffix=='.gz' else p.read_bytes())
 H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-source, output=map(Path,sys.argv[1:]);assert H(source)=='f5445201cdba04d7546f38b97e9104c16778ff5fc1eb8cdeb196c4ce7a7e381d'
+source, output=map(Path,sys.argv[1:3]);hybrid=Path(sys.argv[3]) if len(sys.argv)==4 else None;assert H(source)=='f5445201cdba04d7546f38b97e9104c16778ff5fc1eb8cdeb196c4ce7a7e381d'
 sink,=import_step(str(source)).solids(); print('Imported accessory',flush=True)
-lock=J(R/'review/compact-route/native/base/source-lock.json'); assembly=Path(lock['private_artifact_dir'])/'native-all.step';assert H(assembly)==lock['step_sha256'];mod,=[p for p in import_step(str(assembly)).children if p.label=='CM5R5-display-soldermask'];print('Imported installed module',flush=True)
+if hybrid:
+    model=J(hybrid/'fitted.json');lock={'step_sha256':model['step_sha256']};assembly=hybrid/'native-all.step';assert model['board_sha256']==H(R/'hardware/compact-hybrid/tidyboard.kicad_pcb')
+else:
+    lock=J(R/'review/compact-route/native/base/source-lock.json');assembly=Path(lock['private_artifact_dir'])/'native-all.step'
+assert H(assembly)==lock['step_sha256'];mod,=[p for p in import_step(str(assembly)).children if p.label=='CM5R5-display-soldermask'];print('Imported installed module',flush=True)
 
 def bounds(s):
     b=s.bounding_box(); return tuple(b.min),tuple(b.max)
@@ -38,8 +42,9 @@ err,angle,shift=min(options);assert err<1,options
 registered=sink.rotate(Axis.Z,angle).translate(shift);print('Bore/lid registered',err,angle,flush=True)
 # Across these boards MODULE1 has identical pose, model and mating interfaces.
 mods={};cases=[]
-for name in ('base','bay','bay-increment','power'):
-    if name=='power':
+for name in (('hybrid',) if hybrid else ('base','bay','bay-increment','power')):
+    if name=='hybrid':boxes=model['boxes'];native=model['board_sha256'];step=model['step_sha256']
+    elif name=='power':
         s=J(R/'review/compact-power/data/solid.json'); boxes=s['boxes'];native=s['native_sha256']; step=s['step_sha256']
     else:
         s=J(R/'review/compact-route/native'/name/'solid-fit.json.gz');boxes=s['occurrence_boxes_xyz_y_up_mm'];native=s['board_sha256'];step=s['native_assembly_sha256']

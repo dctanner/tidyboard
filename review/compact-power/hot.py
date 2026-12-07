@@ -2,6 +2,8 @@
 from pathlib import Path
 import os,sys,json,gzip,itertools,collections,math
 R=Path(__file__).resolve().parents[2];sys.path.insert(0,str(R/'manufacturing/size25/power'));mode,src,out=sys.argv[1:4];refs=set('U500 U530 U12 U22 J530 J611 CN1 CN2 J102 J101 U11 C603 U508 C509 R506 R507 R921 U510 Q202 J800 TP901 F500'.split())
+hybrid='--compact-hybrid' in sys.argv
+if hybrid:refs.update(('R504','R505','R508','R509'))
 if mode=='export':
  import host_copper as hc;hc.export(src,out,nets=hc.NETS|{'SS_CABLE_SUPPLY'},terminal_refs=refs);sys.exit()
 import host_fem as h,numpy as np,scipy.sparse as sp,scipy.sparse.linalg as spl
@@ -44,4 +46,7 @@ for flips in itertools.product(range(2),repeat=2):
   vs=lambda a,b:round(source+g(a)-g(b),7);pairs={ab:vs(x,y) for ab,x,y in [('j530','J0+','J0-'),('j611','J1+','J1-'),('cc530','C0','J0-'),('cc611','C1','J1-'),('cm5','CM+','CM-')]}
   if boost:pairs['cc611']=round((5.322*.985-.025)+g('C1')-g('J1-'),7)
   cur=[(a,b,(g(a)-g(b))/r) for _,_,r,a,b in cov];totloss=sum(i*i*r for (_,_,r,_,_),(_,_,i) in zip(cov,cur));pall=v@bI;rows.append(dict(mode=kind,flips=flips,CM5_A=cm,VCONN1_A=cc1,loaded=usb,rail_A=round(i5,4),boost_output_A=aux,boost_input_A=auxin,local_source_lo=source,local_source_hi=hi,sense_correction=adjust,contact_volts_lo=pairs,contact_volts_hi={n:round((5.322*1.015+.025)+g('C1')-g('J1-'),7) if boost and n=='cc611' else round(z+hi-source,7)for n,z in pairs.items()},plug_contact_max_A=max(abs(i)for a,b,i in cur if a.startswith(('J611','J530'))),cm5_max_positive_A=max(abs(i)for a,b,i in cur if b=='CM+'),copper_W=pall-totloss,switch_contact_W=totloss,kcl_A=kcl))
+  if hybrid:
+   assert boost and not base
+   rows[-1]['feedback_node_deltas_V']={key:g(a)-g(b) for key,a,b in [('pos_local_minus_remote','R504.1','R506.1'),('neg_local_minus_remote','R505.2','R507.1'),('neg_pickup_minus_AGND','R507.1','U500.4'),('boost_out_minus_upper_R','U508.7','R508.1'),('boost_GND_minus_lower_R','U508.2','R509.2')]}
 Path(out).write_text(json.dumps(dict(native_sha256=d['sha256'],area_mm2=area,barrel_mm=.018,Cu_C=80,min_foil=.9,rows=rows),indent=1)+'\n')

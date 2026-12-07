@@ -1,0 +1,35 @@
+{
+ "board_sha256": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+ "overlay_sha256": "f0a900f57525d484ea958f6d2ca0dbdb05333dc0f91495fcc481680a897a4c67",
+ "views": {
+  "top": {
+   "side": "top",
+   "rotation": "0,0,0",
+   "zoom": 0.95,
+   "pivot": "0.0000,0.0000,0",
+   "sha256": "14a83ace556a15b7948c593a651872be936b02b504ef820e86a6771a2faf859c"
+  },
+  "bottom": {
+   "side": "bottom",
+   "rotation": "0,0,0",
+   "zoom": 0.95,
+   "pivot": "0.0000,0.0000,0",
+   "sha256": "ae47d4dd4bf4a87fbd18af2251036d43b5f4cde80b1ea305150717c6c7ca624d"
+  },
+  "CM5-and-converter": {
+   "side": "bottom",
+   "rotation": "28,0,-18",
+   "zoom": 1.15,
+   "pivot": "-0.5560,-0.5469,0",
+   "sha256": "320d04707a2c1e5a0eea642e803faafc57846811a82506b3387cbe454404ec57"
+  },
+  "relay-and-pack": {
+   "side": "top",
+   "rotation": "32,0,-15",
+   "zoom": 1.75,
+   "pivot": "1.9828,-3.6795,0",
+   "sha256": "9e7a72a915496a5c626725b075ff395c1d0442623ca355cb5d9482f30d0d8296"
+  }
+ },
+ "plate_sha256": "d9b3c95bd2beb37572bae202dd9e733e2b952453bb0e2d2fdcbde74100d8a247"
+}
