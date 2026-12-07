@@ -1,5 +1,14 @@
 {
   "native": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
+  "codec_input_sha256": {
+    "Makefile": "b3cda5d87a42c62e9968f5e7454e070316c7161604a4681fa52a94e08271455c",
+    "build-offline.sh": "d8a4b4f4ee7a78496850c2833900ebe5befebc83a4fada6d375a8391f164edc3",
+    "inputs.sha256": "b00edf8958cbc54284b514a745964ece7e8ecbbc8dfaedfe25521f037e11c89d",
+    "sdmode.h": "471197af48efb2b02c44538f6f2c6b86b383a09ee17e54e0a23c54d6f2c68c13",
+    "stage-offline.sh": "bcd7b9c93ae6e00d0a319588d26c0b2d20d2b44b65c139981ed00f8e380be050",
+    "test-order.c": "5ce564484ba72b21bdf9fb8dedbf8ff65925da58c89e109e2f3bf6f83412ed12",
+    "tidy-codec.c": "928dead01f5003ca995b2d8165d11dd279184c7bc09500e684f1408ac2adb019"
+  },
   "rail_sha256": "a53b08ee2bc6367c5d2fd908562967451afd32782abcd404b5394b18e42f9f98",
   "ordered_DTBO": "199d84c787bff509b2b1a9b2d4bcbb59322947701457cef8ae7d219ae3bd95cf",
   "pcm_example_peak_dBFS": -25,
@@ -14,8 +23,8 @@
         2.6944299649
       ],
       "mic_SD_low_high_margin_V": [
-        0.2905663497000002,
-        0.2746889382000002
+        0.28261469800374545,
+        0.2664013039714077
       ],
       "buffer_output_min_margin_V": 0.5621160043,
       "restored_RX_low_high_V": [
@@ -34,8 +43,8 @@
         2.6944758340000003
       ],
       "mic_SD_low_high_margin_V": [
-        0.2906095117000001,
-        0.27473538220000004
+        0.2826577859159712,
+        0.2664477596694772
       ],
       "buffer_output_min_margin_V": 0.5621402852999999,
       "restored_RX_low_high_V": [
