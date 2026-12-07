@@ -19,8 +19,8 @@ def via(n,x,y):
 def rem(t):
  if t.GetParentGroup():t.GetParentGroup().RemoveItem(t)
  b.Remove(t)
-# Place physically, not on render overlay. Other ZK pair stays in original opposing locations.
-pos={'C510':(152.83,132.0),'C560':(179.95,106.71)};fps['C560'].SetOrientationDegrees(0)
+# Move actual native footprints. Shift the opposing ZK pair .55 mm north, away from the corner of the adjoining C525 land.
+pos={'C510':(152.83,132.0),'C560':(179.95,106.71),'C526':(152.87461,103.7719),'C561':(152.87461,103.7719)};fps['C560'].SetOrientationDegrees(0)
 for r,p in pos.items():fps[r].SetPosition(V(p))
 # Protect 6.8 max square body/base plus .10 lateral seated position allowance on each edge.
 # Only the two footprint lands are allowed in this surface projection. Toe connections outside.
@@ -28,7 +28,7 @@ for r in ('C510','C560','C526','C561'):
  f=fps[r];x,y=xy(f.GetPosition());z=k.ZONE(b);uid(z);z.SetZoneName(r+' Panasonic leakage exclusion: mounted face');z.SetIsRuleArea(True);z.SetDoNotAllowTracks(True);z.SetDoNotAllowVias(True);z.SetDoNotAllowPads(False);z.SetDoNotAllowFootprints(False);z.SetDoNotAllowZoneFills(True);z.SetLayer(f.GetLayer());p=z.Outline();p.NewOutline()
  for dx,dy in [(-3.5,-3.5),(3.5,-3.5),(3.5,3.5),(-3.5,3.5)]:p.Append(V((x+dx,y+dy)))
  b.Add(z);z.thisown=False
-P='+PACK_RUN';G='GND';S='S_PRE';out=(152.87461,104.32190);x,y=out
+P='+PACK_RUN';G='GND';S='S_PRE';out=pos['C526'];x,y=out
 original_tracks=list(b.GetTracks());original_tracks.sort(key=lambda t:t.m_Uuid.AsString())
 for t in original_tracks:
  n=t.GetNetname();a,c=xy(t.GetStart()),xy(t.GetEnd());l=t.GetLayer();v=isinstance(t,k.PCB_VIA)
@@ -53,7 +53,7 @@ for n,xx,sg in [(G,x-4.15,-1),(S,x+4.15,1)]:
  for dy in [-.48,.48]:
   vx=xx+sg*.92;vy=y+dy;via(n,vx,vy)
   for l in (F,R):track(n,l,.52,(xx,vy),(vx,vy))
-track(S,F,.55,(156.69963,107.0572),(157.67,106.4),(157.94461,104.8019));track('VBUS_EN',R,.20,(149.85736,109.7),(151.95,108.27),(157.60,108.27),(159.0873,106.78),(159.0873,105.5627))
+track(S,F,.55,(156.69963,107.0572),(157.67,106.4),(157.94461,104.2519));track('VBUS_EN',R,.20,(149.85736,109.7),(151.95,108.27),(157.60,108.27),(159.0873,106.78),(159.0873,105.5627))
 for a,c in [((156.8,128.70),(157.195,129.20661)),((157.86,129.75),(157.195,130.20661))]:track(G,k.In3_Cu,.62,a,c)
 # Fixed native coordinates from the bounded clearance search; no private solver dependency.
 via(G,148.3688,127.6613);track(G,F,.26,(150.26884,127.46132),(148.3688,127.6613));track(G,F,1.25,(149.61694,127.5373),(148.375,125.4573),(145.815,125.4573),(145.495,126.2573),(145.495,129.4573),(146.455,130.2573),(147.095,130.43689));track(G,F,.62,(148.7,132),(147.415,130.59689),(147.095,130.43689));track(P,F,.78,(158.31011,132.86701),(157.1,132));
