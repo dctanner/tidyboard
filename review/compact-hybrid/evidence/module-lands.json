@@ -1,0 +1,34 @@
+{
+  "native_sha256": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+  "land_patterns": {
+    "U500": {
+      "side": "bottom",
+      "copper_layer": "gbl",
+      "land_count": 25,
+      "numbered_land_max_Hausdorff_mm": 0.0,
+      "pin_1_drawing_centroid_xy_mm": [
+        -2.75,
+        -3.075000000000001
+      ],
+      "ref_origin_native_xy_mm": [
+        148.33,
+        129.51189
+      ]
+    },
+    "U508": {
+      "side": "top",
+      "copper_layer": "gtl",
+      "land_count": 9,
+      "numbered_land_max_Hausdorff_mm": 0.0,
+      "pin_1_drawing_centroid_xy_mm": [
+        -0.9835585296343811,
+        -0.7882599117593747
+      ],
+      "ref_origin_native_xy_mm": [
+        146.2,
+        111.45
+      ]
+    }
+  },
+  "scope": "Named Gerber lands against signed assembly-view artwork; verify physical feeder mark, package drawing revision, orientation and vendor stencil before qualification."
+}

@@ -20,6 +20,7 @@ bwrap --bind / / --ro-bind "$TB_KI/lib/x86_64-linux-gnu/kicad/plugins/3d" /usr/l
 CAD="$HOME/.local/share/uv/tools/print-check-toolkit/bin/python"
 env -u PYTHONPATH -u LD_LIBRARY_PATH "$CAD" -B review/compact-hybrid/fitted.py "$W/strap-fit" "$W/strap-cam"
 python3 -B review/compact-hybrid/render.py "$W/strap-fit"
+python3 -B review/compact-hybrid/lands.py "$W" >"$W/module-lands.json"
 python3 -B manufacturing/size25/six/shoes.py "$B" "$W/strap-cam/fit.json" >"$W/shoes.json"
 env -u PYTHONPATH -u LD_LIBRARY_PATH "$CAD" -B review/compact-route/lips.py "$W/strap-fit" "$W/shoes.json" "$W/lips.step" >"$W/lips.json"
 env -u PYTHONPATH -u LD_LIBRARY_PATH "$CAD" -B review/compact-first/cooling.py "$HOME/.cache/tidyboard-nest-recovery-F2TKbt/argo-carrier-src/Argo CM5 Heatsink.step" "$W/cooling.json" "$W/strap-fit"
