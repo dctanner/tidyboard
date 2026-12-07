@@ -10,6 +10,11 @@ cases['charge_only']=[('J401.1','Q101.2',3),('Q101.3','Q102.3',3),('Q102.2','R10
 sys.path.append(str(root/'manufacturing/size25'));from population import board_sha,HARNESS
 rev=board_sha(src) if mode=='export' else json.load(gzip.open(src))['sha256']
 target='a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd'
+if '--compact-hybrid' in sys.argv:
+ candidate=root/'hardware/compact-hybrid/tidyboard.kicad_pcb';target=hashlib.sha256(candidate.read_bytes()).hexdigest();assert rev==target
+ if mode=='export':
+  import pcbnew as k
+  br=k.LoadBoard(str(candidate));uu=br.FindFootprintByReference('U500');assert uu.GetValue()=='TPSM843A22RDGR' and all(uu.FindPadByNumber(str(i)).GetNetname()=='BUCK_VIN' for i in (6,7,14,15,23)) and all(uu.FindPadByNumber(str(i)).GetNetname()=='GND' for i in (8,9,12,13,21,22,24,25));assert br.FindFootprintByReference('F201') is None and br.FindFootprintByReference('U508').FindPadByNumber('7').GetNetname()=='SS_CABLE_SUPPLY'
 layout_controls=(HARNESS,'495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d','c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c')
 assert rev in (*layout_controls,target)
 if rev in (*layout_controls,target):
