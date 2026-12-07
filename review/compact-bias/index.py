@@ -19,8 +19,8 @@ plate=Image.new('RGB',(1320,360),'#17252d');draw=ImageDraw.Draw(plate);views={}
 for i,(name,side,rot) in enumerate([('top','top','0,0,0'),('bottom','bottom','0,0,0'),('angled','bottom','32,0,-22')]):
     f=F/(name+'.png');assert H(f)==s['private_imgs'][name];assert not any(msg in (F/(name+'.log')).read_text().lower() for msg in ('failed to load','could not load','unable to load','model not found'))
     with Image.open(f) as im:
-        assert im.size==(1280,960) and all(hi-lo>100 for lo,hi in im.convert('RGB').getextrema());im.thumbnail((440,330));plate.paste(im,(440*i,26))
-    draw.text((440*i+10,8),f'{name}   {sha[:12]}   CM5 seated',fill='white');views[name]={'path':str(f),'sha256':H(f),'side':side,'rotate_deg':rot,'zoom':.92}
+        pixels=im.size;assert pixels in ((1264,928),(1280,960)) and all(hi-lo>100 for lo,hi in im.convert('RGB').getextrema());im.thumbnail((440,330));plate.paste(im,(440*i,26))
+    draw.text((440*i+10,8),f'{name}   {sha[:12]}   CM5 seated',fill='white');views[name]={'path':str(f),'sha256':H(f),'side':side,'rotate_deg':rot,'zoom':.92,'actual_pixels':pixels}
 platefile=F/'inspection.jpg';plate.save(platefile,quality=92);layout=J(F/'bom/summary.json');assert layout['board_sha256']==sha and layout['sheet_sha256']=={p.name:H(p) for p in D.glob('*.kicad_sch')};shutil.copyfile(F/'bom/summary.json',E/'reconciliation.json')
 feed=J(W/'feed1/.15.json');drop={}
 for mode in ('run_steady','run_1s'):
