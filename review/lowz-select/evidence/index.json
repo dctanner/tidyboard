@@ -65,6 +65,7 @@
     "usb-argo.kicad_sym": "ac88d192e53aa2473cba9070b5c0f54e6dfe0de706c7273419ed455ac4d14004",
     "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
   },
+  "published_repeat_sha256": "99bafd87efd88e1d9792cde4c253bf2553b142f42504b03fd91f9ed61874e957",
   "private_CAM_hashes": {
     "tidyboard-Inner1.g1": "a72428350c17d6561cd0ca5b1c9689334955ff9053824732fad3c0986abb5382",
     "tidyboard-Multi-Layer.gm1": "4bec632f94edfd7c4bdbf29ecbf233dbccf05ce5564dda63184e62dcc0c95a8f",

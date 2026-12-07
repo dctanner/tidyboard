@@ -5,6 +5,7 @@ D=Path(__file__).resolve().parent;R=D.parents[1];H=R/'hardware/lowz-select';E=D/
 def must(ok,msg):
  if not ok:raise SystemExit('REFUSED: '+msg)
 s=J(E/'index.json');h=sha(args.board);must(s['production_release'] is False and not args.release,'engineering only: charge, SOA, thermal, ESR, fuse and enclosure evidence incomplete');must(h==s['native_sha256']=='24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd','not the combined PCB')
+must(sha(D/'repeat.json')==s['published_repeat_sha256'],'published second CAM receipt')
 for key,folder in [('files',H),('receipts',E)]:
  for name,val in s[key].items():must(sha(folder/name)==val,'modified '+name)
 solid=J(E/'solid.json.gz');orient=J(E/'orientation.json.gz');rows=lambda p:list(csv.DictReader(p.open()));bom={i['ref']:i for i in rows(H/'bom-per-ref.csv')if i['population']=='fit'};f=set(bom)|{'MODULE1'};must(set(solid['boxes'])==set(orient['registered'])=={r['ref']for r in rows(E/'bodies.csv')}==f and len(f)==257 and solid['board_sha256']==orient['board']==h,'fit coverage');must(solid['all_component_pairs']==math.comb(len(f),2) and not solid['unintended_clashes'] and [(a,b)for a,b,v in solid['intended_mates']]==[('CN1','MODULE1'),('CN2','MODULE1')],'body interference');must(solid['step_sha256']==s['private_step_sha256']==J(E/'camera.json')['source_sha256'][1],'profile not derived from final assembled STEP');must(set(s['private_fit2_images'])==set(['profile-before.png','profile-after.png','profile-comparison.png','angled-top.png','angled-bottom.png']),'image set')
@@ -16,5 +17,9 @@ q=J(E/'repair-check.json');must(q['board_sha256']==h and q['all_four_surface_scr
 for mesh in ('.12','.30'):
  loop=J(E/('fr-loop'+mesh+'.json.gz'));must(loop['board_sha256']==h and set(loop['case'])=={'brake_current_into_FR','negative_clamp_return'},'reservoir terminal solve');must(all(0 < sum(r['actual_drop_mV'][0] for r in cc) < 25 and all(r['max_residual_A']<.00002 for r in cc)for cc in loop['case'].values()),'DC conductor sensitivity (not installed ESR)')
 if args.private:
+ # Authenticate the second film set itself, not only its saved proof JSONs.
+ import subprocess,sys
+ receipt=json.loads(subprocess.check_output([sys.executable,'-B',str(D/'repeat.py'),str(args.private/'cam2'),str(args.private/'repeatcam3')]))
+ reference=J(D/'repeat.json');receipt.pop('passes');reference.pop('passes');must(receipt==reference,'repeat compile does not match published receipt')
  w=args.private;m=w/'fit2';c=w/'cam2/films';must([sha(w/(n+'-proof/can-films.json'))for n in ('cam2','repeatcam3')]==q['primary_and_second_proof_sha256'] and [sha(w/(n+'-proof/fr-films.json')) for n in ('cam2','repeatcam3')]==q['both_FR_film_runs'],'cannot identify the two can surface runs');must(sha(m/'native-all.step')==solid['step_sha256'] and sha(m/'assembled.kicad_pcb')==s['overlay_sha256'],'model/overlay drift');must(all(sha(m/k)==v['sha256']for k,v in s['private_fit2_images'].items()) and {f.name:sha(f)for f in c.iterdir()}==images,'private render/CAM drift')
 print(h, 'verified integrated engineering evidence; 1081 pins / 325 nets / 257 registered bodies. No production or operating release.')

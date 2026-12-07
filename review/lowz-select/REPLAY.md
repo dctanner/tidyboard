@@ -34,7 +34,7 @@ bash "$D/views.sh" "$W" "$P"  # new native obliques + two STEP silhouettes in id
 source review/compact-bias/env.sh
 # Required second isolated compile; compare geometry, not timestamp-sensitive header bytes.
 bash "$D/verify-cam.sh" "$W/repeatcam3"
-python3 "$D/repeat.py" "$W/cam2" "$W/repeatcam3"
+python3 "$D/repeat.py" "$W/cam2" "$W/repeatcam3" > "$W/repeat.json"  # archived as repeat.json beside this document; --private reruns this comparison
 for run in cam2 repeatcam3; do python3 "$D/can-films.py" "$W/$run" "$W/$run-proof"; python3 "$D/fr-films.py" "$W/$run" "$W/$run-proof"; done
 python3 -B "$D/policy-provenance.py" "$W"
 python3 -B "$D/repair-check.py" "$W"
