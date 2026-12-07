@@ -1,0 +1,191 @@
+{
+ "sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+ "original_registered_footprints": 284,
+ "old_tracks_except_J105_stubs_unchanged": 7803,
+ "deleted_J105_stubs": [
+  [
+   "GPIO19",
+   [
+    102.875,
+    128.0
+   ],
+   [
+    103.4,
+    128.5
+   ]
+  ],
+  [
+   "GPIO19",
+   [
+    103.4,
+    128.5
+   ],
+   [
+    105.35,
+    128.8
+   ]
+  ],
+  [
+   "GPIO20",
+   [
+    103.685,
+    126.64
+   ],
+   [
+    102.115,
+    126.64
+   ]
+  ],
+  [
+   "GPIO20",
+   [
+    103.685,
+    126.98
+   ],
+   [
+    103.685,
+    126.64
+   ]
+  ],
+  [
+   "GPIO21",
+   [
+    104.475,
+    126.863
+   ],
+   [
+    104.475,
+    128.0
+   ]
+  ],
+  [
+   "GPIO21",
+   [
+    103.731,
+    125.067
+   ],
+   [
+    104.475,
+    126.863
+   ]
+  ],
+  [
+   "GPIO18",
+   [
+    106.875,
+    127.5
+   ],
+   [
+    106.875,
+    128.8
+   ]
+  ],
+  [
+   "GPIO18",
+   [
+    106.21,
+    130.115
+   ],
+   [
+    106.175,
+    128.8
+   ]
+  ],
+  [
+   "GPIO18",
+   [
+    106.875,
+    128.8
+   ],
+   [
+    106.175,
+    128.8
+   ]
+  ]
+ ],
+ "edge_bounds_xy": [
+  96.9,
+  100.0,
+  186.72,
+  193.95
+ ],
+ "native_outline_area_mm2": 8433.21171430582,
+ "all_original_zone_boundaries_and_rule_areas_retained": 67,
+ "new_rule_areas": [
+  "MEMS front acoustic gasket - no parts or wiring",
+  "MEMS acoustic aperture - all foil"
+ ],
+ "original_fills_symmetric_difference_mm2_by_zone_and_layer": [
+  [
+   "GND",
+   "Top Layer",
+   421.94295
+  ],
+  [
+   "/battery/RUN",
+   "Top Layer",
+   0.46094
+  ],
+  [
+   "GND",
+   "Bottom Layer",
+   294.36846
+  ],
+  [
+   "/battery/RUN",
+   "Bottom Layer",
+   0.54472
+  ],
+  [
+   "GND",
+   "Inner1",
+   61.60127
+  ],
+  [
+   "GND",
+   "Inner1",
+   12.49203
+  ],
+  [
+   "BUCK_VIN",
+   "Inner2",
+   29.64807
+  ],
+  [
+   "+PACK_PROTECTED",
+   "Inner2",
+   0.33847
+  ],
+  [
+   "GND",
+   "Inner2",
+   0.8559
+  ],
+  [
+   "+5V",
+   "Inner2",
+   24.3258
+  ],
+  [
+   "+5V",
+   "Inner3",
+   10.78164
+  ],
+  [
+   "+5V",
+   "Inner3",
+   448.37602
+  ],
+  [
+   "GND",
+   "Inner3",
+   9.81788
+  ],
+  [
+   "GND",
+   "Inner4",
+   70.76479
+  ]
+ ],
+ "scope": "UUID, position, native track centerline and barrel intent checks, not a blanket performance claim. Positive repour deltas require screening."
+}

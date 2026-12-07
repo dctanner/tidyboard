@@ -1,0 +1,103 @@
+{
+  "sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "checks": {
+    "saved": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    },
+    "refill": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  },
+  "artwork": [
+    "1026 plated and 13 nonplated hits/slots; 350 distinct named nets. Geometric opens: {}; geometric shorts: {}",
+    "CAM PASS: 6 Gerber images, 1026 plated / 13 nonplated drill hits/slots. 1186 numbered pin identities, 350 distinct nets. Zero geometric open or short on named nets. Unlabelled islands: 4.",
+    "  unlabelled area representative bounds (mm): (108.566, -105.92, 109.066, -105.22)",
+    "  unlabelled area representative bounds (mm): (115.166, -105.92, 115.666, -105.22)",
+    "  unlabelled area representative bounds (mm): (166.237, -184.775, 167.487, -182.425)",
+    "  unlabelled area representative bounds (mm): (179.737, -184.775, 180.987, -182.425)"
+  ],
+  "baseline_erc": 41,
+  "actual_erc": 41,
+  "new_erc": [
+    [
+      "/Audio/",
+      "pin_to_pin",
+      "Pins of type Unspecified and Power input are connected",
+      [
+        [
+          "3ed9eaed-2430-5810-ad70-935063e4ad38",
+          "Symbol U1002 Pin 17 [PAD, Unspecified, Line]"
+        ],
+        [
+          "86a8ae08-4bf8-5151-95dc-b6613022162a",
+          "Symbol U1002 Pin 3 [GND, Power input, Line]"
+        ]
+      ]
+    ]
+  ],
+  "removed_erc": [
+    [
+      "/usb-argo/usb31/",
+      "isolated_pin_label",
+      "Label connected to only one pin",
+      [
+        [
+          "b8ac7dd6-bb7b-47de-9f10-d47777bcf353",
+          "Global Label 'GPIO17'"
+        ]
+      ]
+    ]
+  ],
+  "netclass_defaults_same_as_baseline": true,
+  "mechanical": {
+    "occurrences": 287,
+    "baseline_boxes_unchanged": 257,
+    "new_phys_intersections": [],
+    "primary_pair_boolean_count": 20,
+    "installed_nominal_mm": 37.3564001,
+    "z_limits": [
+      -20.103,
+      17.2534001
+    ],
+    "front_exit_bbox": [
+      [
+        181.9,
+        -185.89,
+        1.6
+      ],
+      [
+        185.1,
+        -182.69,
+        100
+      ]
+    ],
+    "front_blockers": [],
+    "mate_handling_bbox": [
+      [
+        183,
+        -173.05,
+        -3.15
+      ],
+      [
+        194.5,
+        -167.95,
+        0.0
+      ]
+    ],
+    "rear_handling_bbox_hits": [
+      "J1000"
+    ],
+    "private_image_digests": {
+      "angled-top.png": "ea51f9f42d4879f817a5e8e185b1fc1809a7a31256e1301a883f4f45ba979170",
+      "profile-after.png": "e67c1dc7a2759883d9cd3982a0867290672f91f9157445f0299f126bf307a2ed",
+      "profile-before.png": "a78e37d24a0641e33ff73bc4e0f65bab4300eea1a4d989d823100eb1766a5818",
+      "profile-comparison.png": "d6efc7057c38a563adb7398c422f5fff55db61132633bde89f40c4ddb6af08af",
+      "angled-bottom.png": "1618e9cc878d4eab71a83970b60242525811b319f368d89e2e02e7808f621dc2"
+    },
+    "limitations": "Boxes are conservative occupancy bounds; no physical cable, lid, speaker cavity, finger, boot, sealing, tolerance or chassis model."
+  }
+}

@@ -15,6 +15,16 @@ def close(v):
    for pos,l in states:
     pp=(pos,l,ni,ident);arr[pp]=min(flag,arr.get(pp,8))
   return arr
+ if os.getenv('GROUND'):
+  vs=[t for t in tracks if isinstance(t,k.PCB_VIA) and t.GetNetname()=='GND'];
+  for r,num in [tuple(t.split('.')) for t in os.getenv('GROUND').split(',')]:
+   z=b.FindFootprintByReference(r).FindPadByNumber(num);src=xy(z.GetPosition());ok=False
+   for t in sorted(vs,key=lambda ob:math.dist(src,xy(ob.GetPosition())))[:25]:
+    for l in v['L']:
+     old=len(v['log']);v['connect']((src,2,'GND',r+'.'+num),(xy(t.GetPosition()),l,'GND',ids(t)),.15)
+     if len(v['log'])>old:ok=True;break
+    if ok:break
+   stats.append(['GND',r,num,ok]);print('GROUND_RESULT',stats[-1],flush=True)
  for item in D['unconnected_items']:
   ia,ib=[i['uuid'] for i in item['items']];
   if ia not in ix or ib not in ix:continue

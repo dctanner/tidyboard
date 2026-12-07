@@ -17,7 +17,7 @@ def setnet(p,ref):
 F={f.GetReference():f for f in b.GetFootprints()}
 for p in F['J105'].Pads():
  if p.GetNetname() in mov:setnet(p,'J105')
-reg=s.box(96,100,186.8,194);obs=copper(b,reg);shield=[x for x,n in boxes[0]];tree=s.STRtree(shield);court=[x for x,n in boxes[2]];ct=s.STRtree(court);block={l:s.STRtree([g for g,n in q]) for l,q in obs.items()};newc=[];newpads=[];poses={};owned=[];aux={};
+reg=s.box(96,100,186.8,194);obs=copper(b,reg);shield=[x for x,n in boxes[0]];tree=s.STRtree(shield);court=[x for x,n in boxes[2]];ct=s.STRtree(court);block={l:s.STRtree([g for g,n in q]) for l,q in obs.items()};viaTree=s.STRtree([g for l,rows in copper(b,reg,True).items() for g,net in rows if l!='drill' and not net.startswith('FILL:')]);newc=[];newpads=[];poses={};owned=[];aux={};
 for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C1005','C1006','C1000','C1001','C1002','R1004','R1005','R1001','R1000','R1002','R1003','R1006','R1007','U1003','U1004','U1005','C1007','C1008','C1009','C1010','R1008','R1009']:
  p=parts[r];lib,n=p['fp'].split(':');f=k.FootprintLoad(os.environ['KICAD10_FOOTPRINT_DIR']+'/'+lib+'.pretty',n);f.SetFPID(k.LIB_ID(lib,n));f.SetUuid(k.KIID(uid('fp'+r)));f.SetReference(r);f.SetValue(p['val']);f.SetPath(k.KIID_PATH('/'+sheetid+'/'+uid(r)));f.SetSheetname('Audio');f.SetSheetfile('audio.kicad_sch');f.SetDNP(p['dnp']);f.Reference().SetVisible(False);f.Value().SetVisible(False);x,y,angle=p['seed'];b.Add(f);f.Flip(vec((0,0)),k.FLIP_DIRECTION_TOP_BOTTOM);angle=-angle if r=='J1000' else angle
  if r=='U1000' or r in ('C1000','R1000','R1001','R1002','R1003'):y+=22
@@ -40,13 +40,17 @@ for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C10
  if r in ('U1003','U1004','U1005','C1007','C1008','C1009','C1010','R1008','R1009'):
   group={'C1007':'U1003','C1008':'U1003','C1009':'U1004','C1010':'U1005','R1008':'U1005','R1009':'U1005'}.get(r);x,y,angle=p['seed'];
   if group:x+=poses[group][0]-parts[group]['seed'][0];y+=poses[group][1]-parts[group]['seed'][1]
+ if os.getenv('ACCESS'):
+  exact={'U1001':(183.25,185),'U1003':(171.75,183.5),'U1004':(178,185),'U1005':(181.5,183),'FB1000':(180.2,177.3),'FB1001':(180.2,175.5)}
+  if r in exact:x,y=exact[r]
+  if r in ('R1004','R1005'):x,y=poses['U1001'][0]-2,poses['U1001'][1]-(3 if r=='R1004' else 4.75)
  choices=[]
  for a in ([angle] if r=='J1000' else [angle,angle+180,angle+90,angle-90]):
-  f.SetOrientationDegrees(a);g=s.union_all(list(polys(f.GetCourtyard(k.B_CrtYd))));pads=s.union_all([g for pp in f.Pads() for g in polys(pp.GetEffectivePolygon(2))]);hole=next((xy(z.GetPosition()) for z in f.Pads() if not z.GetNumber()),None);choices.append((a,g,pads,hole));
+  f.SetOrientationDegrees(a);g=s.union_all(list(polys(f.GetCourtyard(k.B_CrtYd))));pads=s.union_all([g for pp in f.Pads() for g in polys(pp.GetEffectivePolygon(2))]);hole=next((xy(z.GetPosition()) for z in f.Pads() if not z.GetNumber()),None);pins=[s.Point(xy(z.GetPosition())) for z in f.Pads() if z.GetNumber()];choices.append((a,g,pads,hole,pins));
  best=None
  for _,i,j in sorted((i*i+j*j,i,j) for i in range(-80,161 if r.startswith(('J','U')) else 61) for j in range(-120 if r.startswith(('J','U')) else -60,121 if r.startswith(('J','U')) else 61)):
   xx,yy=round((x+i*.25)*4)/4,round((y+j*.25)*4)/4
-  for a,crt,pad,h in choices:
+  for a,crt,pad,h,pins in choices:
    cg=sa.translate(crt,xx,yy);pg=sa.translate(pad,xx,yy);bounds=cg.bounds
    if bounds[0]<97.5 or bounds[3]>193.3 or bounds[2]>186.0 or bounds[1]<100.6:continue
    if len(ct.query(cg,predicate='dwithin',distance=.08)) or any(cg.distance(g)<.08 for g in newc):continue
@@ -57,6 +61,8 @@ for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C10
    if r!='J1000' and travel.intersects(cg):continue
    if os.getenv('ALT')=='east' and r in ('U1000','U1001','U1002') and len(block[2].query(cg,predicate='dwithin',distance=.35)):continue
    if r=='U1000' and os.getenv('ALT')=='east' and a not in (90,-90):continue
+   if os.getenv('ACCESS') and r not in ('J1000','U1000','U1002','C1003','C1004','C1000','R1000','R1001','R1002','R1003','R1006','R1007','FB1000','FB1001'):
+    if any(len(viaTree.query(s.Point(xx+z.x,yy+z.y),predicate='dwithin',distance=.415)) for z in pins):continue
    if h:
     port=s.Point(h[0]+xx,h[1]+yy)
     if len(tree.query(port,predicate='dwithin',distance=1.6)) or any(len(block[l].query(port,predicate='dwithin',distance=.9)) for l in ls):continue

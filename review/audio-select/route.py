@@ -4,9 +4,9 @@ import os,json,ctypes,collections,itertools,math,sys,time
 from PIL import Image,ImageDraw
 W=Path(os.environ['TMPDIR']).parent;A=Path(project);b=k.LoadBoard(os.getenv('SOURCE',str(W/'cluster.kicad_pcb')));F={f.GetReference():f for f in b.GetFootprints()};
 for ref,p in parts.items():F[ref].SetField('MPN',p['mpn']);F[ref].GetField('MPN').SetVisible(False);F[ref].SetValue(p['val'])
-S=float(os.getenv('PITCH','.065'));x0,y0=97.75,100.85;X=int((185.91-x0)/S);Y=int((193.25-y0)/S);L=[2,6,8,0]+([4,10] if os.getenv('RELIEF') else []);N=X*Y; region=s.box(x0-.7,y0-.7,x0+X*S+.7,y0+Y*S+.7);obs=copper(b,region,True)
+S=float(os.getenv('PITCH','.065'));x0,y0=97.75,100.85;X=int((186.13-x0)/S);Y=int((193.25-y0)/S);L=[2,6,8,0]+([4,10] if os.getenv('RELIEF') else []);N=X*Y; region=s.box(x0-.7,y0-.7,x0+X*S+.7,y0+Y*S+.7);obs=copper(b,region,True)
 from fanout import plan
-fpins=[('U1000',z.GetNumber()) for z in F['U1000'].Pads() if z.GetNetname() not in ('+3V3','GND')]+[('U1002',str(i)) for i in [1,4,14,16]]+[('CN1','25')]+[('J105',q) for q in ['1','2','3','6']]+[('U1001','6')];fan=plan(b,obs,fpins,None) if os.getenv('FAN') else {};fan_entry={v[0]:F[name.split('.')[0]].GetLayer() for name,v in fan.items()};obs=copper(b,region,True) if fan else obs;route_net={p.GetNetname() for r in parts for p in F[r].Pads() if p.GetNetname() and not p.GetNetname().startswith('unconnected')};route_net.discard('GND'); active=sorted(route_net); obs_reg=collections.defaultdict(lambda:collections.defaultdict(list));
+fpins=[('U1000',z.GetNumber()) for z in F['U1000'].Pads() if z.GetNetname() not in ('+3V3','GND')]+[('U1002',str(i)) for i in [1,4,14,16]]+[('CN1','25')]+[('J105',q) for q in ['1','2','3','6']]+[(r,str(i)) for r,pp in {'U1001':[1,4,6],'U1003':[5],'U1004':[1,3,4,5,6],'U1005':[1,3,4,5]}.items() for i in pp];fan=plan(b,obs,fpins,None) if os.getenv('FAN') else {};fan_entry={v[0]:F[name.split('.')[0]].GetLayer() for name,v in fan.items()};obs=copper(b,region,True) if fan else obs;route_net={p.GetNetname() for r in parts for p in F[r].Pads() if p.GetNetname() and not p.GetNetname().startswith('unconnected')};route_net.discard('GND') if not os.getenv('GROUND') else None; active=sorted(route_net); obs_reg=collections.defaultdict(lambda:collections.defaultdict(list));
 if os.getenv('RELIEF'):
  # Limit reference-layer relief to short heavily penalized stitching jumps; prohibit projection of critical USB/TMDS/PCIe and Kelvin copper/launches on either side.
  for side,ref in [(0,4),(2,10)]:
@@ -33,7 +33,8 @@ def ras(gg,m):
  return np.asarray(im).copy()
 fine=bool(os.getenv('FINE'));rad=.2 if fine else .25;hole=.1 if fine else .125;gap=.165 if fine else .205
 if fine:
- group=k.PCB_GROUP(b);group.SetName('Audio bounded repair '+os.getenv('OFFSET','0'));b.Add(group)
+ group=next((g for g in b.Groups() if g.GetName()=='Audio bounded repair 20000'),None)
+ if group is None:group=k.PCB_GROUP(b);group.SetName('Audio bounded repair 20000');b.Add(group)
 new_obs=collections.defaultdict(lambda:collections.defaultdict(list));barriers={};drills=ras(obs_reg['*']['drill'],hole+.25+.045);static={};
 # Each search excludes only its own net. Actual barrel spans six foils, independent of the four allowed signal layers.
 maskcache={};conncache={}
@@ -50,7 +51,7 @@ def masks(net,width):
    for j,l in enumerate(L):mask[j]|=ras(ob[l],tc)
    via|=ras(sum([ob[l] for l in ls],[]),vc)
   else:via|=ras(ob['drill'],hole+.25+.04)
- maskcache[(net,width,counter)]=(mask,via);return mask,via
+ via[:,int((186.72-.50-rad-x0)/S):]=1;maskcache[(net,width,counter)]=(mask,via);return mask,via
 engine=ctypes.CDLL(str(W/'search.so')).path;engine.argtypes=[ctypes.c_int]*3+[ctypes.c_void_p]*2+[ctypes.c_int]*2+[ctypes.c_void_p,ctypes.c_int];engine.restype=ctypes.c_int
 log=[];miss=[];counter=int(os.getenv('OFFSET','0'))
 
@@ -144,7 +145,7 @@ for n,(p,l) in extra.items():by[n].append((p,l,n,'retained escape'))
 by['GPIO17'].append(pt('CN1',25));by['+3V3'].append(supply)
 for z in F['J105'].Pads():
  if z.GetNetname().startswith('J105_'):by[z.GetNetname()].append(pt('J105',z.GetNumber()))
-order=['/Audio/BTL_RAW_N','/Audio/MIC_SD','/Audio/RX_RESTORED','/Audio/MIC_MID','/Audio/MIC_WS','/Audio/MIC_BCLK','/Audio/MIC_1V8','/Audio/AUD_SELECT','GPIO17','J105_WS','J105_RX','J105_TX','J105_CLK','GPIO18','GPIO19','GPIO20','GPIO21','/Audio/BTL_RAW_P','/Audio/SPK_P','/Audio/SPK_N','+3V3']+sorted(n for n in by if n.startswith('/Audio/AUD') and n!='/Audio/AUD_SELECT');print('order',order,flush=True);assert set(order)==set(by)
+order=['/Audio/BTL_RAW_N','/Audio/MIC_SD','/Audio/RX_RESTORED','/Audio/MIC_MID','/Audio/MIC_WS','/Audio/MIC_BCLK','/Audio/MIC_2V5','/Audio/AUD_SELECT','GPIO17','J105_WS','J105_RX','J105_TX','J105_CLK','GPIO18','GPIO19','GPIO20','GPIO21','/Audio/BTL_RAW_P','/Audio/SPK_P','/Audio/SPK_N','+3V3']+sorted(n for n in by if n.startswith('/Audio/AUD') and n!='/Audio/AUD_SELECT');print('order',order,flush=True);assert set(order)==set(by)
 for net in order:
  endpoints=by[net];width=.30 if net=='+3V3' or 'SPK_' in net else .20; done=[endpoints[0]];todo=endpoints[1:]
  while todo:

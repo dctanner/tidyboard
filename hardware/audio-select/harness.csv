@@ -1,0 +1,6 @@
+assembly,component,interface,quantity,engineering_condition
+J1000,SM02B-SRSS-TB(LF)(SN),board receptacle keyed JST SH 1mm side entry,1,Measured nominal header height from JST drawing 2.95 mm; no generic 2pin substitute
+External speaker,CMS-160925-078L100B,SHR-02V-S-B with OEM 100 mm twisted pair,1,Factory black pin1 SPK_N; red pin2 SPK_P. 16 x 9 x 2.5 mm 8 ohm nominal 0.7W. Keep both floating; verify exact plug latch/orientation and inductance
+Speaker cavity,not selected,1 cc nominal back volume,1,User enclosure must provide back volume strain relief wire exit and controlled acoustic isolation from mic; not charged to board Z
+Mic acoustic interface,not selected,front NPTH/gasket to enclosure,1,Keep 1.6 mm radius exit unobstructed on front; no adhesive coating paste solder flux vacuum nozzle or assembly wash over opening; case thickness grommet/duct resonance unqualified
+Incumbent equipment,See review/compact-bias/evidence/system-materials.csv,HF1 and HH1 and retained ports/harness,retained,No deletion substitution or transfer of USB motor or CMOS rail budget

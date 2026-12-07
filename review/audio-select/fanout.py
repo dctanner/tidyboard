@@ -18,7 +18,7 @@ def plan(b,objects,refs,allow):
    box=p.GetBoundingBox();axis=np.array([1.,0.] if box.GetWidth()>box.GetHeight() else [0.,1.]);sg=np.sign(np.dot(np.array(org)-sp,axis)) or 1
   axis*=sg;tang=np.array([-axis[1],axis[0]]);options=[];db={}
   for sign in [1,-1]:
-   for first in [.45,.8,1.12,1.4]:
+   for first in ([0,.25,.45,.8,1.12,1.4] if r in ('U1001','U1003','U1004','U1005') else [.45,.8,1.12,1.4]):
     mid=np.array(org)+axis*first*sign
     for dist in [0,.35,.65,1,1.4,1.8,2.2,2.8,3.5]:
      for off in ([0] if not dist else [0,.24,-.24,.50,-.50,.85,-.85,1.3,-1.3]):

@@ -1,0 +1,144 @@
+{
+  "board": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "results": {
+    ".12": {
+      "host_worst_V_by_J611_CC_A": {
+        "0.2": {
+          "j530": 4.7181221,
+          "j611": 4.7339811,
+          "cc530": 4.87951160771511,
+          "cc611": 4.779137707724056,
+          "cm5": 4.8966623
+        },
+        "0.211": {
+          "j530": 4.7184736,
+          "j611": 4.7337956,
+          "cc530": 4.879453567592403,
+          "cc611": 4.76265106760184,
+          "cm5": 4.8966614
+        },
+        "0.25": {
+          "j530": 4.7197196,
+          "j611": 4.733138,
+          "cc530": 4.879247561702804,
+          "cc611": 4.704198561713999,
+          "cm5": 4.8966579
+        }
+      },
+      "calc_216_hot_rows": 216,
+      "run_current_guard_copper_only": {
+        "guard_9A": {
+          "sum_sheet_loss_W": 1.8595981352462405,
+          "max_KCL_A": 1.382431946694851e-10
+        },
+        "guard_11A": {
+          "sum_sheet_loss_W": 2.837398358858884,
+          "max_KCL_A": 1.0362555258325301e-10
+        }
+      },
+      "FR_terminal_sheet_mV_at_test_currents": {
+        "brake_current_into_FR": 15.0986,
+        "negative_clamp_return": 17.265900000000002
+      },
+      "local_thermal_spreading_delta_K_per_W_vs_base": {
+        "K301.common": 0.0,
+        "K301.NC_RUN_12": 0.0,
+        "K301.NO_CHARGE_14": 0.0,
+        "Q201.tab": 0.0,
+        "U500.out": 7.39038,
+        "U12.in": 79.78785,
+        "U530.VBUS": -0.30599,
+        "U22.VDD5": 0.0,
+        "U508.ground": 0.0014,
+        "Q101.drain": 0.0,
+        "Q101.source": 0.0,
+        "Q102.drain": 0.0,
+        "Q102.source": 0.0,
+        "Q201.drain": 0.0,
+        "Q201.source": 0.0,
+        "Q202.drain": 0.0,
+        "Q202.source": 0.58869,
+        "Q301.drain": 0.00018,
+        "Q301.source": 0.0,
+        "C510.1": 0.0,
+        "C526.1": 0.0,
+        "C560.1": 0.0,
+        "C561.1": 0.0,
+        "C562.1": 0.0,
+        "C911.1": 0.0,
+        "R921.1": 0.0
+      },
+      "thermal_mesh_mm2": ".075"
+    },
+    ".30": {
+      "host_worst_V_by_J611_CC_A": {
+        "0.2": {
+          "j530": 4.7190322,
+          "j611": 4.7347736,
+          "cc530": 4.879677887338914,
+          "cc611": 4.779202687348674,
+          "cm5": 4.8968087
+        },
+        "0.211": {
+          "j530": 4.7193806,
+          "j611": 4.7345886,
+          "cc530": 4.879620184526941,
+          "cc611": 4.7627172845372385,
+          "cm5": 4.8968078
+        },
+        "0.25": {
+          "j530": 4.720616,
+          "j611": 4.7339328,
+          "cc530": 4.879415729102671,
+          "cc611": 4.704269029114883,
+          "cm5": 4.8968043
+        }
+      },
+      "calc_216_hot_rows": 216,
+      "run_current_guard_copper_only": {
+        "guard_9A": {
+          "sum_sheet_loss_W": 1.841669889405554,
+          "max_KCL_A": 6.821210263296962e-11
+        },
+        "guard_11A": {
+          "sum_sheet_loss_W": 2.8110860858528666,
+          "max_KCL_A": 9.094947017729282e-11
+        }
+      },
+      "FR_terminal_sheet_mV_at_test_currents": {
+        "brake_current_into_FR": 14.9777,
+        "negative_clamp_return": 17.194300000000002
+      },
+      "local_thermal_spreading_delta_K_per_W_vs_base": {
+        "K301.common": 0.0,
+        "K301.NC_RUN_12": 0.0,
+        "K301.NO_CHARGE_14": 0.0,
+        "Q201.tab": 0.0,
+        "U500.out": 7.69407,
+        "U12.in": 78.16746,
+        "U530.VBUS": 0.93166,
+        "U22.VDD5": 0.0,
+        "U508.ground": 0.00987,
+        "Q101.drain": 0.0,
+        "Q101.source": 0.0,
+        "Q102.drain": 0.0,
+        "Q102.source": 0.0,
+        "Q201.drain": 0.0,
+        "Q201.source": 0.0,
+        "Q202.drain": 0.0,
+        "Q202.source": 0.51577,
+        "Q301.drain": 0.0001,
+        "Q301.source": 0.0,
+        "C510.1": 0.0,
+        "C526.1": 0.0,
+        "C560.1": 0.0,
+        "C561.1": 0.0,
+        "C562.1": 0.0,
+        "C911.1": 0.0,
+        "R921.1": 0.0
+      },
+      "thermal_mesh_mm2": ".15"
+    }
+  },
+  "limitations": "No extra audio watts in inherited CM5/guard envelope. Copper sheet/barrel-only, no contact or device requalification. Local K/W at clamped radius is not case or junction temp. Do not use stress as an operational rating."
+}

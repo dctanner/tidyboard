@@ -1,0 +1,64 @@
+{
+  "board_sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+  "part": "U1001",
+  "mounted": "B",
+  "exit": "F",
+  "native_xy_mm": [
+    183.5,
+    184.29
+  ],
+  "nonplated_diameter_mm": 0.5,
+  "registered_hits": {
+    "PTH": [],
+    "NPTH": [
+      [
+        183.25,
+        -184.54,
+        183.75,
+        -184.04
+      ]
+    ]
+  },
+  "foil": {
+    "gtl": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 1.59657
+    },
+    "g1": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.464
+    },
+    "g2": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.87504
+    },
+    "g3": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.87446
+    },
+    "g4": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.464
+    },
+    "gbl": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.464
+    },
+    "gtp": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": null
+    },
+    "gbp": {
+      "metal_or_paste_in_bore_mm2": 0.0,
+      "nearest_edge_mm": 0.5597
+    },
+    "gts": {
+      "r0p24_open_area_fraction": 1.0000000000000002
+    },
+    "gbs": {
+      "r0p24_open_area_fraction": 1.0000000000000002
+    }
+  },
+  "passed": true,
+  "limit": "Physical case/gasket seal, assembly cleanliness, membrane, port length and acoustic response not tested."
+}
