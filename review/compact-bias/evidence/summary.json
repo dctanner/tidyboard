@@ -1,0 +1,1077 @@
+{
+  "native_sha256": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "release": false,
+  "filled_saved_refill_DRC_opens_parity": [
+    0,
+    0,
+    0
+  ],
+  "erc": {
+    "warning": 41
+  },
+  "pins": 1075,
+  "physical_nets": 325,
+  "registered_artifacts": {
+    "tidyboard-Inner1.g1": "960892cb425e0bd40fffe624024b27a95c9ad169998b21200863ec28f526b4f6",
+    "tidyboard-Multi-Layer.gm1": "cfad092470b8fd83ce5e4ffe4e6bd9b2f3eb93ad7d59faeef6a128bfe1ce49b7",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "23411289568a1ea7e645aa03a1a03a5697202f0463c48bcdcb12d29d0f5c58fb",
+    "tidyboard-Top Silkscreen Layer.gto": "c9d73297e9caa8c6c675cadd4b1b406cf4d8b23511d8285022bbef997448deba",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "c7fa312e66878154bda50b426b926228f8b25d336933bdd939ec041a8263fa90",
+    "tidyboard-Inner4.g4": "60a5166636b51ad8327d8233df67502ec5f1763c158428fc06ccb5f27a79f0e5",
+    "tidyboard-Top Paste Mask Layer.gtp": "ee7220446cd6e9a71cddc47d2c37eb974ae3ca67eb6bc99ff5c35bb7377ead97",
+    "tidyboard-Inner2.g2": "f78e3a705a74f2c9a8d784cb58a18afd4ac455b220bcdf9bf8958d60babe0735",
+    "tidyboard-Bottom Layer.gbl": "df934411b81233e142bfd1844475cbb9c24c455020954281df69f7148bb7d468",
+    "tidyboard-Top Layer.gtl": "7955da26be6b323a758814bd824dd4796d698df727c2e0ddc2394a3afe8a82f9",
+    "tidyboard-NPTH.drl": "b500473df9f47283c6f7959664088a2452317c3ca1385c2289b098516d38ddd2",
+    "tidyboard-Inner3.g3": "b92fbdcc44f06b7a540bd0359457204679a684126d3a87a5ad86d39f2965b688",
+    "tidyboard-job.gbrjob": "c3d502d5444bee2922335540fb4698fb0d95f75f7c9a129afbd44f358983a065",
+    "tidyboard-PTH.drl": "27233f5e71d5d2038ba4ee55d222d4e3a55ec4e1267062586a12d14c61845eba",
+    "tidyboard-Top Solder Mask Layer.gts": "870e01020f270a6b50eeb79fc878b349cc63575a27533df613909b31bf5b18c1",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "d89e9158ce01eebf65fd8f09d7b048d13217bbf219fde737ffa335dcfa550bb4"
+  },
+  "drills": {
+    "PTH": 809,
+    "NPTH": 12
+  },
+  "process": {
+    "board_sha256": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+    "registered_drills": 821,
+    "unique_in_land_by_kind": {
+      "via": 252,
+      "PTH": 6
+    },
+    "mismatches": [],
+    "stencil": {
+      "gtp": {
+        "count": 569,
+        "minimum_ratio": 0.9729310645150137,
+        "below_0p66": 0
+      },
+      "gbp": {
+        "count": 451,
+        "minimum_ratio": 0.8695844135797799,
+        "below_0p66": 0
+      }
+    }
+  },
+  "area": 8433.223954084931,
+  "board_wh": [
+    89.82,
+    93.94999999999999
+  ],
+  "assembled_XYZ": [
+    89.82000009999999,
+    94.59700000003377,
+    40.4314
+  ],
+  "boot_XY": [
+    159.964,
+    173.95
+  ],
+  "service_XYZ": [
+    159.964,
+    173.95,
+    62.556400025363004
+  ],
+  "boot_check": {
+    "J530": {
+      "min_other_fitted_XY_mm": [
+        3.8845977912777614,
+        "R916"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 35,
+      "width_mm": 16
+    },
+    "J610": {
+      "min_other_fitted_XY_mm": [
+        2.1865000000000094,
+        "R6"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 35,
+      "width_mm": 16
+    },
+    "J611": {
+      "min_other_fitted_XY_mm": [
+        1.5439999999999827,
+        "MODULE1"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 35,
+      "width_mm": 16
+    },
+    "J201": {
+      "min_other_fitted_XY_mm": [
+        8.479999900000022,
+        "K301"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 45,
+      "width_mm": 24
+    },
+    "HDMI1": {
+      "min_other_fitted_XY_mm": [
+        2.589179338130158,
+        "SW3"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 35,
+      "width_mm": 12
+    },
+    "J101": {
+      "min_other_fitted_XY_mm": [
+        0.0,
+        "MODULE1"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 39,
+      "width_mm": 8.57
+    },
+    "J104": {
+      "min_other_fitted_XY_mm": [
+        0.0,
+        "C102"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 25,
+      "width_mm": 11.4
+    },
+    "J102": {
+      "min_other_fitted_XY_mm": [
+        3.826846138493124,
+        "R210"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 16,
+      "width_mm": 7.5
+    },
+    "J103": {
+      "min_other_fitted_XY_mm": [
+        0.0,
+        "MODULE1"
+      ],
+      "overlapping_other_boot_XY": [],
+      "axial_mm": 19,
+      "width_mm": 8.5
+    }
+  },
+  "actual_plug_fixture": {
+    "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+    "step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+    "plug": "USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step",
+    "plug_sha256": "eb4e8e0c9e3186e3cbb5889d350087ce722e7cfab168b9f3dbc75b14cbcbf541",
+    "all_3_plug_pairs_disjoint": true,
+    "rows": [
+      {
+        "ref": "J530",
+        "depth_mm": 0,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            186.7120001,
+            -119.4500001,
+            1.8334001000000009
+          ],
+          [
+            193.9120002,
+            -111.19999990000001,
+            4.713400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J530",
+        "depth_mm": 3,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            183.7120001,
+            -119.4500001,
+            1.8334001000000009
+          ],
+          [
+            190.9120002,
+            -111.19999990000001,
+            4.713400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.444452,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J530",
+        "depth_mm": 6.2,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            180.51200010000002,
+            -119.4500001,
+            1.8334001000000009
+          ],
+          [
+            187.7120002,
+            -111.19999990000001,
+            4.713400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 25.74562,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J530",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            180.11200010000002,
+            -119.4500001,
+            1.8334001000000009
+          ],
+          [
+            187.3120002,
+            -111.19999990000001,
+            4.713400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 32.337605,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J530",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": -0.1,
+        "plug_bounds": [
+          [
+            180.11200010000002,
+            -119.4500001,
+            1.7334001000000008
+          ],
+          [
+            187.3120002,
+            -111.19999990000001,
+            4.613400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 33.450014,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J530",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0.1,
+        "plug_bounds": [
+          [
+            180.11200010000002,
+            -119.4500001,
+            1.933400100000001
+          ],
+          [
+            187.3120002,
+            -111.19999990000001,
+            4.813400100000001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 32.720153,
+        "registration_mouth": [
+          186.7120001,
+          -115.325,
+          3.273400100000001
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 0,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -99.35299999996622,
+            1.7934664856870013
+          ],
+          [
+            116.24100371403091,
+            -92.15299989996622,
+            4.673466485687002
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 3,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -102.35299999996622,
+            1.7934664856870013
+          ],
+          [
+            116.24100371403091,
+            -95.15299989996622,
+            4.673466485687002
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.291557,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 6.2,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -105.55299999996622,
+            1.7934664856870013
+          ],
+          [
+            116.24100371403091,
+            -98.35299989996622,
+            4.673466485687002
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.406506,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -105.95299999996622,
+            1.7934664856870013
+          ],
+          [
+            116.24100371403091,
+            -98.75299989996623,
+            4.673466485687002
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.406506,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": -0.1,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -105.95299999996622,
+            1.6934664856870014
+          ],
+          [
+            116.24100371403091,
+            -98.75299989996623,
+            4.573466485687002
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.782798,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J611",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0.1,
+        "plug_bounds": [
+          [
+            107.99100351403092,
+            -105.95299999996622,
+            1.8934664856870016
+          ],
+          [
+            116.24100371403091,
+            -98.75299989996623,
+            4.773466485687003
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 36.543621,
+        "registration_mouth": [
+          112.11600361403092,
+          -99.35299999996622,
+          3.2334664856870017
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 0,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            89.69999980000001,
+            -165.6250001,
+            1.6844001
+          ],
+          [
+            96.89999990000001,
+            -157.3749999,
+            4.5644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 3,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            92.69999980000001,
+            -165.6250001,
+            1.6844001
+          ],
+          [
+            99.89999990000001,
+            -157.3749999,
+            4.5644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 0.427956,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 6.2,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            95.89999980000002,
+            -165.6250001,
+            1.6844001
+          ],
+          [
+            103.09999990000001,
+            -157.3749999,
+            4.5644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 21.035304,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0,
+        "plug_bounds": [
+          [
+            96.29999980000002,
+            -165.6250001,
+            1.6844001
+          ],
+          [
+            103.49999990000002,
+            -157.3749999,
+            4.5644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 27.906795,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": -0.1,
+        "plug_bounds": [
+          [
+            96.29999980000002,
+            -165.6250001,
+            1.5844000999999999
+          ],
+          [
+            103.49999990000002,
+            -157.3749999,
+            4.4644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 29.292577,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      },
+      {
+        "ref": "J610",
+        "depth_mm": 6.6,
+        "vertical_sensitivity_mm": 0.1,
+        "plug_bounds": [
+          [
+            96.29999980000002,
+            -165.6250001,
+            1.7844001
+          ],
+          [
+            103.49999990000002,
+            -157.3749999,
+            4.6644001
+          ]
+        ],
+        "other_fitted_body_AABB_overlaps": [],
+        "nominal_mate_common_mm3": 28.642832,
+        "registration_mouth": [
+          96.89999990000001,
+          -161.5,
+          3.1244001
+        ]
+      }
+    ],
+    "limits": "JingTuoJin vertical bare PCB plug only: not a cable boot. Mated source power/blade contacts intentionally touch; simplified rigid models can overlap at compliant terminals or shell, so nonzero mating volumes are not seating/force certification. XY boot/grip checked separately. Actual cable/boot, Z throat, strain, latch, insertion stop and cycles need physical review."
+  },
+  "panels": [
+    [
+      [
+        250.0,
+        250.0
+      ],
+      4,
+      9033.42
+    ],
+    [
+      [
+        350.0,
+        450.0
+      ],
+      12,
+      9033.42
+    ],
+    [
+      [
+        460.0,
+        610.0
+      ],
+      24,
+      9033.42
+    ]
+  ],
+  "placed": 253,
+  "mpns": 158,
+  "added_courtyards_mm2": 45.249899999999954,
+  "overlay": "b280cdafbd72f4d65ab75a0e97429bac65d341dc96174eb0d38cce5315125334",
+  "private_step_sha256": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+  "all_pairs": 32131,
+  "solid_boolean_tests": 422,
+  "unintended_collisions": 0,
+  "private_imgs": {
+    "top": "72d0402c00cc8cc31ed510f826f0005e073eaaedecff9fe43afe5a459a6c760d",
+    "bottom": "4fdd2c14a39273acf4198c5561006aa7768176b892be01c623f22da33fadff95",
+    "angled": "de4d8ec39a3b2224fae428cd3c25a145f5cfa857343e96fc799941afd1d98a8f"
+  },
+  "loads": {
+    "0.2": {
+      "west_CC_A": 0.2,
+      "forced_min": {
+        "j530": 4.778746,
+        "j611": 4.7646445,
+        "cc530": 4.8795837852781885,
+        "cc611": 4.779160685287483,
+        "cm5": 4.894572
+      },
+      "service_DC_screen": true,
+      "aux_in_max_A": 0.7476866873065016,
+      "aux_out_A": 0.54887,
+      "min_aux_vin_V": 4.9246298
+    },
+    "0.211": {
+      "west_CC_A": 0.211,
+      "forced_min": {
+        "j530": 4.7787888,
+        "j611": 4.7644445,
+        "cc530": 4.879525751521042,
+        "cc611": 4.7626723515308536,
+        "cm5": 4.8945793
+      },
+      "service_DC_screen": true,
+      "aux_in_max_A": 0.7626712074303407,
+      "aux_out_A": 0.55987,
+      "min_aux_vin_V": 4.9242763
+    },
+    "0.25": {
+      "west_CC_A": 0.25,
+      "forced_min": {
+        "j530": 4.7789408,
+        "j611": 4.7637354,
+        "cc530": 4.879320413654806,
+        "cc611": 4.704213913666438,
+        "cm5": 4.894605
+      },
+      "service_DC_screen": false,
+      "aux_in_max_A": 0.8157981424148608,
+      "aux_out_A": 0.59887,
+      "min_aux_vin_V": 4.9230231
+    }
+  },
+  "max_mesh_delta_V": 0.00040260000000014173,
+  "boost_V": [
+    5.102309063691751,
+    5.4867402549451105
+  ],
+  "max_model_high": {
+    "j530": 5.2300707,
+    "j611": 5.2300457,
+    "cc530": 5.4850109,
+    "cc611": 5.4841485,
+    "cm5": 5.2301744
+  },
+  "feed_W": {
+    ".15": {
+      "run_steady": 1.8390667513607315,
+      "run_1s": 2.5910872890469756,
+      "mobile_steady": 1.208653638144458,
+      "mobile_1s": 1.523767921180708,
+      "usb_priority_steady": 1.120274193175516,
+      "usb_priority_1s": 1.4582117222778144,
+      "charge_only": 0.677277726060734
+    },
+    ".30": {
+      "run_steady": 1.8241406546421313,
+      "run_1s": 2.570559661485672,
+      "mobile_steady": 1.1993833053301959,
+      "mobile_1s": 1.5122350148536088,
+      "usb_priority_steady": 1.1111110070547863,
+      "usb_priority_1s": 1.4465063313572903,
+      "charge_only": 0.6733692112851877
+    }
+  },
+  "source_notes": "4.960/5.230 V across OKR module pins CONDITIONAL; \u00a75.6 adverse sensitivity and \u00b125mV bias ripple also conditional; no load-step or feedback-fault certification.",
+  "cooling": [
+    {
+      "assumed_lid_to_pocket_mm": 0.0,
+      "overlap_CM5_mm3": 65.880164,
+      "CM5_solids_intersected": 3,
+      "boards": {
+        "packed-bias": {
+          "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+          "assembly_step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.25,
+      "overlap_CM5_mm3": 11.784894,
+      "CM5_solids_intersected": 1,
+      "boards": {
+        "packed-bias": {
+          "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+          "assembly_step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.5,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "packed-bias": {
+          "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+          "assembly_step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 0.75,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "packed-bias": {
+          "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+          "assembly_step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    },
+    {
+      "assumed_lid_to_pocket_mm": 1.0,
+      "overlap_CM5_mm3": 0.0,
+      "CM5_solids_intersected": 0,
+      "boards": {
+        "packed-bias": {
+          "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+          "assembly_step": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+          "other_AABB_overlap": [],
+          "nearest_in_slab_XY_mm_ref": [
+            3.244131517999989,
+            "U500"
+          ],
+          "with_sink_external_Z_mm": 40.4314
+        }
+      }
+    }
+  ],
+  "local_spread": {
+    "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+    "fixed_radius_mm": 6,
+    "Cu_W_mK": 390,
+    "Cu_factor": 0.9,
+    "barrel_mm": 0.018,
+    "mesh_mm2": 0.075,
+    "cases": {
+      "K301.common": {
+        "K_per_W": 76.79705406031252,
+        "source_nodes": 2,
+        "temperature_residual_W": 4.683753385137379e-15,
+        "nodes": 3137
+      },
+      "K301.NC_RUN_12": {
+        "K_per_W": 360.0122506727896,
+        "source_nodes": 2,
+        "temperature_residual_W": 5.35682609381638e-15,
+        "nodes": 1986
+      },
+      "K301.NO_CHARGE_14": {
+        "K_per_W": 612.4612138966894,
+        "source_nodes": 2,
+        "temperature_residual_W": 6.050715484207103e-15,
+        "nodes": 1842
+      },
+      "Q201.tab": {
+        "K_per_W": 165.122590356351,
+        "source_nodes": 1,
+        "temperature_residual_W": 4.440892098500626e-15,
+        "nodes": 705
+      },
+      "U500.out": {
+        "K_per_W": 101.19930846460709,
+        "source_nodes": 1,
+        "temperature_residual_W": 3.1086244689504383e-15,
+        "nodes": 3297
+      },
+      "U12.in": {
+        "K_per_W": 252.28906338728672,
+        "source_nodes": 1,
+        "temperature_residual_W": 7.993605777301127e-15,
+        "nodes": 3693
+      },
+      "U530.VBUS": {
+        "K_per_W": 390.02493179992973,
+        "source_nodes": 2,
+        "temperature_residual_W": 4.884981308350689e-15,
+        "nodes": 3027
+      },
+      "U22.VDD5": {
+        "K_per_W": 1368.6517182790321,
+        "source_nodes": 1,
+        "temperature_residual_W": 2.4130003550837387e-15,
+        "nodes": 916
+      },
+      "U508.ground": {
+        "K_per_W": 133.1182669055462,
+        "source_nodes": 1,
+        "temperature_residual_W": 2.4750167193499095e-15,
+        "nodes": 8999
+      }
+    },
+    "limits": "1 K ideal common source at contacted mounted-face anchors (50 um electrode approximation); 0 K beyond 6 mm from nearest anchor, through-plane conduction only along registered same-net barrel sites. No solder, dielectric, other physical body, coefficient of convection, heat generation/thermal interactions or junction-to-air model."
+  },
+  "thermal_incumbent": {
+    "native": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+    "fixed_radius_mm": 6,
+    "Cu_W_mK": 390,
+    "Cu_factor": 0.9,
+    "barrel_mm": 0.018,
+    "mesh_mm2": 0.075,
+    "cases": {
+      "K301.common": {
+        "K_per_W": 81.06843150567376,
+        "source_nodes": 2,
+        "temperature_residual_W": 5.821731985378165e-15,
+        "nodes": 2318
+      },
+      "K301.NC_RUN_12": {
+        "K_per_W": 363.13515109874197,
+        "source_nodes": 2,
+        "temperature_residual_W": 5.329070518200751e-15,
+        "nodes": 1669
+      },
+      "K301.NO_CHARGE_14": {
+        "K_per_W": 947.448792974416,
+        "source_nodes": 2,
+        "temperature_residual_W": 5.821731985378165e-15,
+        "nodes": 1391
+      },
+      "Q201.tab": {
+        "K_per_W": 231.305095199277,
+        "source_nodes": 1,
+        "temperature_residual_W": 6.435824095873954e-15,
+        "nodes": 705
+      },
+      "U500.out": {
+        "K_per_W": 92.0162216982652,
+        "source_nodes": 1,
+        "temperature_residual_W": 5.773159728050814e-15,
+        "nodes": 3500
+      },
+      "U12.in": {
+        "K_per_W": 232.40146450078242,
+        "source_nodes": 1,
+        "temperature_residual_W": 5.863365348801608e-15,
+        "nodes": 4558
+      },
+      "U530.VBUS": {
+        "K_per_W": 318.3511436544758,
+        "source_nodes": 2,
+        "temperature_residual_W": 5.603156827405087e-15,
+        "nodes": 2697
+      },
+      "U22.VDD5": {
+        "K_per_W": 1153.6299828541141,
+        "source_nodes": 1,
+        "temperature_residual_W": 8.881784197001252e-16,
+        "nodes": 5424
+      }
+    },
+    "limits": "1 K ideal common source at contacted mounted-face anchors (50 um electrode approximation); 0 K beyond 6 mm from nearest anchor, through-plane conduction only along registered same-net barrel sites. No solder, dielectric, other physical body, coefficient of convection, heat generation/thermal interactions or junction-to-air model."
+  },
+  "cost": {
+    "snapshot": "2026-12-04",
+    "quantity": 5,
+    "currency": "USD; unquoted partial materials only",
+    "fitted_lot5_partial": 490.51,
+    "sufficient_stock_priced_only": 358.77,
+    "groups": 158,
+    "unpriced": [
+      "C139302",
+      "C167456",
+      "C1723227",
+      "C2079226",
+      "C2167391",
+      "C2167742",
+      "C3834822",
+      "C3836009",
+      "C3839693",
+      "C3901066",
+      "C4261947",
+      "C6248593",
+      "C6538166",
+      "C711059",
+      "C7469868",
+      "C86027",
+      "C97890",
+      "RG1005N-1432-W-T5",
+      "RG1005V-182-P-T1"
+    ],
+    "below_qty": [
+      "C139302",
+      "C167456",
+      "C1723227",
+      "C182412",
+      "C188254",
+      "C2079226",
+      "C2162824",
+      "C2167391",
+      "C2167742",
+      "C2859913",
+      "C3011671",
+      "C309561",
+      "C3281309",
+      "C3834822",
+      "C3836009",
+      "C3839693",
+      "C3901066",
+      "C407888",
+      "C4261947",
+      "C437574",
+      "C542443",
+      "C6248593",
+      "C6538166",
+      "C711059",
+      "C7469868",
+      "C77057",
+      "C77095",
+      "C86027",
+      "C97890",
+      "RG1005N-1432-W-T5",
+      "RG1005V-182-P-T1"
+    ],
+    "added_lot5_partial": 22.68,
+    "delta": {
+      "GRM155R71E104KE14D": {
+        "refs": [
+          "C547"
+        ],
+        "mpn": "GRM155R71E104KE14D",
+        "code": "C77014",
+        "package": "0402",
+        "description": "100nF 25V X7R \u00b110%",
+        "price_tiers": "1-:0.006",
+        "stock": "378587",
+        "lot5_cost": 0.03
+      },
+      "GRM21BR61C106KE15L": {
+        "refs": [
+          "C508"
+        ],
+        "mpn": "GRM21BR61C106KE15L",
+        "code": "C77075",
+        "package": "0805",
+        "description": "10uF 16V X5R \u00b110%",
+        "price_tiers": "1-199:0.037,200-599:0.029,600-2999:0.026,3000-8999:0.022,9000-20999:0.021,21000-:0.020",
+        "stock": "431711",
+        "lot5_cost": 0.185
+      },
+      "GRM31CR61E226KE15L": {
+        "refs": [
+          "C546"
+        ],
+        "mpn": "GRM31CR61E226KE15L",
+        "code": "C77091",
+        "package": "1206",
+        "description": "22uF 25V X5R \u00b110%",
+        "price_tiers": "1-49:0.312,50-149:0.238,150-499:0.201,500-1999:0.169,2000-3999:0.160,4000-:0.154",
+        "stock": "17723",
+        "lot5_cost": 1.56
+      },
+      "GRM31CR71C106KA12L": {
+        "refs": [
+          "C509"
+        ],
+        "mpn": "GRM31CR71C106KA12L",
+        "code": "C97954",
+        "package": "1206",
+        "description": "10uF 16V X7R \u00b110%",
+        "price_tiers": "1-49:0.214,50-149:0.171,150-499:0.152,500-1999:0.129,2000-3999:0.118,4000-:0.112",
+        "stock": "42927",
+        "lot5_cost": 1.07
+      },
+      "RG1005N-1432-W-T5": {
+        "refs": [
+          "R508"
+        ],
+        "mpn": "RG1005N-1432-W-T5",
+        "code": "C4241799",
+        "package": "0402",
+        "description": "62.5mW Thin Film Resistor \u00b110ppm/\u2103 \u00b10.05% 14.3k\u03a9",
+        "price_tiers": "",
+        "stock": "0",
+        "lot5_cost": null
+      },
+      "RG1005V-182-P-T1": {
+        "refs": [
+          "R509"
+        ],
+        "mpn": "RG1005V-182-P-T1",
+        "code": "C4112312",
+        "package": "0402",
+        "description": "63mW Thin Film Resistor \u00b15ppm/\u2103 \u00b10.02% 1.8k\u03a9",
+        "price_tiers": "",
+        "stock": "0",
+        "lot5_cost": null
+      },
+      "TPSM81033VCDR": {
+        "refs": [
+          "U508"
+        ],
+        "mpn": "TPSM81033VCDR",
+        "code": "C43695412",
+        "package": "QFN-FCMOD-9(2.5x2.6)",
+        "description": "-40\u2103~+125\u2103 1.8V~5.5V 1000uF 2.4MHz 2.5mm 2.6mm 20uA 5V 93% Boost Short Circuit Protection\u3001Over-temperature protection\u3001Over Current Protection\u3001Overvoltage protection\u3001Under Voltage Protection\u3001Automatic fault recovery\u3001Programmable output voltage\u3001Light load efficient mode \u00b11.5%",
+        "price_tiers": "1-9:3.967,10-29:3.866,30-99:3.799,100-:3.730",
+        "stock": "5",
+        "lot5_cost": 19.835
+      }
+    }
+  }
+}

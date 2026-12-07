@@ -1,0 +1,189 @@
+{
+  "independent_sibling_replays": {
+    "hybrid": {
+      "commit": "072d2381faa894054e48be8732eade45b011d039",
+      "native": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+      "gate": {
+        "board_sha256": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+        "post_tool_margins_mm_ref": {
+          "H1": [
+            0.7299999000000126,
+            "K301"
+          ],
+          "H2": [
+            0.6375299999999866,
+            "R112"
+          ],
+          "H3": [
+            3.4249116739842087,
+            "J800"
+          ],
+          "H4": [
+            1.1049999999999782,
+            "C526"
+          ]
+        },
+        "films": {
+          "tidyboard-Bottom Layer.gbl": "697b71a142d47b925952785e5396237a05d5848a1687c6080eba76fb18016317",
+          "tidyboard-Bottom Paste Mask Layer.gbp": "d37296d97370fd68be51f93e493ae47741d876871dd29ce3ce65ccee28b57ff9",
+          "tidyboard-Bottom Silkscreen Layer.gbo": "25bf9399e93881c2ed3056528037c40a835eb0eb4435971e88624d5677003a51",
+          "tidyboard-Bottom Solder Mask Layer.gbs": "a0ccef097a3ceaaaeec128a43b49b3d4f7e95f5d8aaf0800e9a0d08b61f08972",
+          "tidyboard-Inner1.g1": "50ef6ec1e59141933fb1a8f7d9df0b884a57c4dfcc895d0302459be8ae61e373",
+          "tidyboard-Inner2.g2": "51b5add6abe5e5d5e86bfcec760e6079b3d352473cc328ccaab07a0cfc1f015f",
+          "tidyboard-Inner3.g3": "9da02b9665585b6f3967036fe17621637d651ea3a7dd5540109ab112f05cc2c4",
+          "tidyboard-Inner4.g4": "28468f4c049542042d115fbf10a1b97525fe8239bf142fd720d07f8dc388c8c0",
+          "tidyboard-Multi-Layer.gm1": "2e28a6165f95be981ee08e560128f2deb5906d178e56207bd2a7ae49b0933cd3",
+          "tidyboard-NPTH.drl": "ceaae0ff40857d610bb7be99e9b27860a0167a5d8a1f72f63174ab96df790def",
+          "tidyboard-PTH.drl": "9f9b57862ae0e538e4f8eab8c0edc04dadbee977526491fc86eedcaffc643dcb",
+          "tidyboard-Top Layer.gtl": "73b52913e7ce9516f14ca2c6c33e749f24c34219ab750116e02cf3077c2d21ea",
+          "tidyboard-Top Paste Mask Layer.gtp": "e2694753ce61244970635f4cd72f4878bdb27d3519778a6bb02aae0b751ed8fa",
+          "tidyboard-Top Silkscreen Layer.gto": "1f08160b2d1171300d2519827d49494039736a0e8f82c34102e94a1dd90c1b2c",
+          "tidyboard-Top Solder Mask Layer.gts": "d64d749628a359d5d8ed8586d32339a696d4574bb08c8c4aeb7a9f6185de9992",
+          "tidyboard-job.gbrjob": "39376166666c61868ae904256084af0af7d10847fe43fc05446eb6e8a5a6db36"
+        },
+        "step_sha256": "0cd61e99a8f707bb31d7830a88277dd32c117e53ad08a04a84b5145dbd941fa2",
+        "private_artifacts": "/var/tmp/hybrid-selection-dz12OC/h",
+        "drc_errors_warnings_exclusions": [
+          0,
+          0,
+          0
+        ],
+        "opens": 0,
+        "parity_errors": 0,
+        "erc_errors": 0,
+        "erc_warnings": 41,
+        "pads": 1113,
+        "conductive_partitions": 333,
+        "matched_holes": 864,
+        "regions_mm2": 8433.223954084931,
+        "precapped_delta_count": 54,
+        "release_status": "ENGINEERING HOLD; no powered, fab or order release"
+      },
+      "signed_partition_sha256": "9881e88afc9b2a3354f142c40193d05846265505f6792207e20bc4fbcab7f811",
+      "fresh_private_plate": "/var/tmp/hybrid-selection-dz12OC/h/strap-fit/images/inspection.jpg",
+      "plate_sha256": "74762b1d6452747fedded36c070a529cc4ac1e025d60c5cc0f9b3439765ed762",
+      "fitted_pairs": 34453,
+      "nominal_fixture_mate_overlap_mm3": {
+        "J530": 32.337605,
+        "J611": 0.406506,
+        "J610": 27.906795
+      },
+      "actual_fixture_other_intersections": [
+        [],
+        [],
+        []
+      ]
+    },
+    "bare": {
+      "commit": "ffaa80d8a2a2b3fe8feff2cd1b48c1dd1bcc290d",
+      "native": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+      "signed_partition_sha256": "f427fda9b41887fa32082ac9a7a22fdbec8e6748114283b8581bf55ffaa139f9",
+      "fresh_private_render_dir": "/var/tmp/hybrid-selection-dz12OC/b/fit1",
+      "imgs": {
+        "top": "65cfb267fef66b6b273d5b5ac16fc8ea4e30a2e7eb364d2e39e25de6ab59aadf",
+        "bottom": "6f64d09a4b6f05bdee802bb6ae49845b2dfbc7ea5de78fa8d1ae24d3eff49a23",
+        "angled": "122bdeceb8039cb4deb95ba44b4698e55ba6fb1530a6e465a84b61e787b04454"
+      },
+      "new_build_step": "c77ac878279319209dc6920e0ac05a9036a47edabf80fbe8d82afc6ac932ca21",
+      "pins": 1075,
+      "net_partitions": 325,
+      "drills": {
+        "PTH": 809,
+        "NPTH": 12
+      },
+      "all_pairs": 32131,
+      "lane_original_model": {
+        "0.2": {
+          "west_CC_A": 0.2,
+          "forced_min": {
+            "j530": 4.778746,
+            "j611": 4.7646445,
+            "cc530": 4.882847,
+            "cc611": 4.7824237,
+            "cm5": 4.894572
+          },
+          "service_DC_screen": true,
+          "aux_in_max_A": 0.7476866873065016,
+          "aux_out_A": 0.54887,
+          "min_aux_vin_V": 4.9246292
+        },
+        "0.211": {
+          "west_CC_A": 0.211,
+          "forced_min": {
+            "j530": 4.7787888,
+            "j611": 4.7644445,
+            "cc530": 4.882839,
+            "cc611": 4.7659854,
+            "cm5": 4.8945793
+          },
+          "service_DC_screen": true,
+          "aux_in_max_A": 0.7626712074303407,
+          "aux_out_A": 0.55987,
+          "min_aux_vin_V": 4.9242757
+        },
+        "0.25": {
+          "west_CC_A": 0.25,
+          "forced_min": {
+            "j530": 4.7789408,
+            "j611": 4.7637354,
+            "cc530": 4.8828107,
+            "cc611": 4.707704,
+            "cm5": 4.894605
+          },
+          "service_DC_screen": false,
+          "aux_in_max_A": 0.8157981424148608,
+          "aux_out_A": 0.59887,
+          "min_aux_vin_V": 4.9230225
+        }
+      }
+    }
+  },
+  "common_raw_inputs": {
+    "base": {
+      "board_sha256": "fc8a07c546285d876cad1a3d0f1eba0ed5c3009cfdfbfa03d3549a4eac1c081a",
+      "raw_2xhot_2xfeed": {
+        "base-feed.15.json.gz": "d86f37c1c4bdac9ab908ca9b2c6307f6ecb3596723e4182f0774399fc8bb6bbd",
+        "base-feed.30.json.gz": "32f0184b0d2ff5600ba70c74dbcd9cfabd374bd6f6e75c9f302d9724e38ce5b6",
+        "base-hot.075.json.gz": "5d34027bcbc84e493d88bafaae91e749a47e47b355ec277a4e93b1f4a28d26b4",
+        "base-hot.15.json.gz": "c31ffab6cf4edaa9abea88e86faef9deb9e66b5f7df2c1a2e777c076cc4cb6da"
+      }
+    },
+    "bay": {
+      "board_sha256": "495d08ae8bc5ee858ee6e3cd4400dd5c9974f6f3f950bbb17d2bfcf2b38d9c0d",
+      "raw_2xhot_2xfeed": {
+        "bay-feed.15.json.gz": "292124e4e35b029047d2b652bf1566c9c70ea436b7a723def64582cede202e4d",
+        "bay-feed.30.json.gz": "4f43519c52cced2426e914bd68803cfced308d6b973e651c0937cc06e386fc81",
+        "bay-hot.075.json.gz": "b492d34b95c5356916e2887211b1db86f1b94901e17873341f64ff70a4252ef2",
+        "bay-hot.15.json.gz": "40c9978113b7e9bc1cf01a362f499ce3d9374d4822e2cbae1b022a73b9d6f8b8"
+      }
+    },
+    "inc": {
+      "board_sha256": "c7f997439d211895c951c0568baea274f044a4441b1b1dd4c730e4e3a6bd425c",
+      "raw_2xhot_2xfeed": {
+        "inc-feed.15.json.gz": "e6782fde1e8a020e6abd81a9fdab568380a89aceb5922dd60b662d3e6c57fb57",
+        "inc-feed.30.json.gz": "82f7486a8a17702d96d67539a0fd3feb441e584ace61045ac1171d2d409efbe6",
+        "inc-hot.075.json.gz": "5b2b1c3bbef922ae3bd9da0ec342f2752ebe65663c5ede3a0c87c832abf92f79",
+        "inc-hot.15.json.gz": "701e19111f1de446a5beaed7cb29f75f9e5103ea1f479586b6326894b8b649f5"
+      }
+    },
+    "power": {
+      "board_sha256": "a030a796d22d725a753e8d736835364ce33e733934027571928822a8cbc4aacd",
+      "raw_2xhot_2xfeed": {
+        "power-feed.15.json.gz": "9dcac5b6a56759cf0d6214e4d838f810017e5beaa5841df86b866528fc738fda",
+        "power-feed.30.json.gz": "b88080295bfcf0e71591db75f582eabdc66694d071e38256e2aa17a5f94e1d9c",
+        "power-hot.075.json.gz": "0d14e80cf60a122b99aab0c9fba040f87bc42668b4349a831e6bb5185302ecd2",
+        "power-hot.15.json.gz": "22bff051f6f1cd6ac2551e968a669fc44bf75523172de3b90877ffb7aab4dfaa"
+      }
+    },
+    "hybrid": {
+      "board_sha256": "e6ccc1aeaad1808e645e9b67516c496729c12e240521079b7ccf790f1ef0ee05",
+      "raw_2xhot_2xfeed": {
+        "hybrid-feed.15.json.gz": "a28dfdd8a364f83b7f7fa3ec6eae30ef39c88b8c48ee8ae20628fcbb947e92c8",
+        "hybrid-feed.30.json.gz": "fdc19e72eaf85b744e99d60c702c6b5f85e5e83b9b45d6b2f453faf97cd8cbce",
+        "hybrid-hot.075.json.gz": "d2ef54fdd9da17e62cf87a3f56a5daa78a987a36c26cacd6b181e8919b9879d7",
+        "hybrid-hot.15.json.gz": "e2500a51b3db609567a72e9fd658025ae613dec09161b320f28ea3ad227d7d02"
+      }
+    }
+  },
+  "raw_note": "A22 hot raw voltages include legacy nominal reference offsets as a numerical basis; compare.py replaces them with proper adverse divider/feedback endpoints. Read common-results, not uncorrected west voltage in raw rows."
+}

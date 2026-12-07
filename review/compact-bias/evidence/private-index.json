@@ -1,0 +1,102 @@
+{
+  "inspection_only": true,
+  "pcb_sha256": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "project": "hardware/compact-bias/tidyboard.kicad_pro",
+  "sheets": {
+    "battery.kicad_sch": "2c0e7ec0d883ea55ff47a4f18f46ea81ba856452ecb8b74897317641e1a6693e",
+    "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+    "guard.kicad_sch": "257df962939bf6e1bd83d71b37e01ca15ed703e1c241fa15410b22a6c07840ed",
+    "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
+    "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
+    "rail5.kicad_sch": "d0af18e9465c86ad9cce631de78cbdc6d4e2044d2ae1d350259bb103b4e65731",
+    "service.kicad_sch": "7395b86ce98d64448b98453eef6f0360da6116b993e009ebeb9342c51687d8a7",
+    "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
+    "servo12.kicad_sch": "97e90076402d6cab3bc9dc4b2d26e38e8bf8bad8f47b3115f518a7caa37efe9e",
+    "tidyboard.kicad_sch": "8213d2d119163ac31b9b776f56361add7a3149790a3270303602c46304d66cd7",
+    "usb-argo.kicad_sch": "8b9cf656757d9f2ba98c24e36126774d40b5f909d63de5c9fabf854da9bf6b1d",
+    "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
+  },
+  "dru_sha256": "b63e7ede97df0c08315ffda3849de87a563e56be97902d3eec3f319b9f7de46b",
+  "pro_sha256": "7930c4f993272309d18b41d0c9596da68644357d82f983a1e5e05ee86f151bf1",
+  "bom_sha256": "2ac7b91bd0c05783c3a2439e11ce2e0210d227a2829c1702745ed0e2283264ed",
+  "system_materials_sha256": "ff0c38faa5e7d2aff62d5bfc2720215364663f20ba0406aba07ed676c1d0db8f",
+  "overlay": {
+    "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/assembled.kicad_pcb",
+    "sha256": "b280cdafbd72f4d65ab75a0e97429bac65d341dc96174eb0d38cce5315125334"
+  },
+  "step": {
+    "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/native-all.step",
+    "sha256": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de"
+  },
+  "fitted_occurrences": 254,
+  "views": {
+    "top": {
+      "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/top.png",
+      "sha256": "72d0402c00cc8cc31ed510f826f0005e073eaaedecff9fe43afe5a459a6c760d",
+      "side": "top",
+      "rotate_deg": "0,0,0",
+      "zoom": 0.92,
+      "actual_pixels": [
+        1264,
+        928
+      ]
+    },
+    "bottom": {
+      "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/bottom.png",
+      "sha256": "4fdd2c14a39273acf4198c5561006aa7768176b892be01c623f22da33fadff95",
+      "side": "bottom",
+      "rotate_deg": "0,0,0",
+      "zoom": 0.92,
+      "actual_pixels": [
+        1264,
+        928
+      ]
+    },
+    "angled": {
+      "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/angled.png",
+      "sha256": "de4d8ec39a3b2224fae428cd3c25a145f5cfa857343e96fc799941afd1d98a8f",
+      "side": "bottom",
+      "rotate_deg": "32,0,-22",
+      "zoom": 0.92,
+      "actual_pixels": [
+        1264,
+        928
+      ]
+    }
+  },
+  "plate": {
+    "path": "/var/tmp/hybrid-selection-dz12OC/promoted/fit1/inspection.jpg",
+    "sha256": "795fdb66818be045c33a03d7f275509e6647202ef83f7afba12dae9f510995f2"
+  },
+  "film_directory": "/var/tmp/hybrid-selection-dz12OC/promoted/cam1/films",
+  "fresh_artifact_digests": {
+    "tidyboard-Inner1.g1": "960892cb425e0bd40fffe624024b27a95c9ad169998b21200863ec28f526b4f6",
+    "tidyboard-Multi-Layer.gm1": "cfad092470b8fd83ce5e4ffe4e6bd9b2f3eb93ad7d59faeef6a128bfe1ce49b7",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "23411289568a1ea7e645aa03a1a03a5697202f0463c48bcdcb12d29d0f5c58fb",
+    "tidyboard-Top Silkscreen Layer.gto": "c9d73297e9caa8c6c675cadd4b1b406cf4d8b23511d8285022bbef997448deba",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "c7fa312e66878154bda50b426b926228f8b25d336933bdd939ec041a8263fa90",
+    "tidyboard-Inner4.g4": "60a5166636b51ad8327d8233df67502ec5f1763c158428fc06ccb5f27a79f0e5",
+    "tidyboard-Top Paste Mask Layer.gtp": "ee7220446cd6e9a71cddc47d2c37eb974ae3ca67eb6bc99ff5c35bb7377ead97",
+    "tidyboard-Inner2.g2": "f78e3a705a74f2c9a8d784cb58a18afd4ac455b220bcdf9bf8958d60babe0735",
+    "tidyboard-Bottom Layer.gbl": "df934411b81233e142bfd1844475cbb9c24c455020954281df69f7148bb7d468",
+    "tidyboard-Top Layer.gtl": "7955da26be6b323a758814bd824dd4796d698df727c2e0ddc2394a3afe8a82f9",
+    "tidyboard-NPTH.drl": "b500473df9f47283c6f7959664088a2452317c3ca1385c2289b098516d38ddd2",
+    "tidyboard-Inner3.g3": "b92fbdcc44f06b7a540bd0359457204679a684126d3a87a5ad86d39f2965b688",
+    "tidyboard-job.gbrjob": "c3d502d5444bee2922335540fb4698fb0d95f75f7c9a129afbd44f358983a065",
+    "tidyboard-PTH.drl": "27233f5e71d5d2038ba4ee55d222d4e3a55ec4e1267062586a12d14c61845eba",
+    "tidyboard-Top Solder Mask Layer.gts": "870e01020f270a6b50eeb79fc878b349cc63575a27533df613909b31bf5b18c1",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "d89e9158ce01eebf65fd8f09d7b048d13217bbf219fde737ffa335dcfa550bb4"
+  },
+  "warnings_compared": 41,
+  "feed_copper_only_J201_to_converter_mV": {
+    "run_steady": {
+      "U500": 212.345,
+      "U510": 199.7592
+    },
+    "run_1s": {
+      "U500": 244.113,
+      "U510": 240.3803
+    }
+  },
+  "limits": "Private timestamped CAM and proprietary views, not fabrication or machine placement outputs. Independent replay may have new digests/paths; compare reconstructed partitions/geometry instead."
+}

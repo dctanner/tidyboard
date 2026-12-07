@@ -1,0 +1,21 @@
+{
+  "board": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "ref": "U508",
+  "native_origin_F_mm": [
+    146.2,
+    111.45
+  ],
+  "angle_deg": 0,
+  "per_numbered_land_Hausdorff_mm": {
+    "1": 3.1776437161565096e-14,
+    "2": 1.4210854715202004e-14,
+    "3": 0.0,
+    "4": 1.4210854715202004e-14,
+    "5": 1.4210854715202004e-14,
+    "6": 0.0,
+    "7": 3.1776437161565096e-14,
+    "8": 1.4210854715202004e-14,
+    "9": 3.1776437161565096e-14
+  },
+  "basis": "signed top copper against 4230162/A VCD land drawing, not physical reel verification"
+}

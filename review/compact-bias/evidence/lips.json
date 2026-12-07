@@ -1,0 +1,27 @@
+{
+  "native_sha256": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "assembly_STEP_sha256": "412adcb9925a11c2030ab4581dcb73ed6444506eb1a4242bfa0f3211b59ae6de",
+  "backup_STEP_sha256": "608a6219c64304fd2e02059d841c95f0a413ce9f901639fbd80ba1494a67d24c",
+  "total_occurrence_pairs": 3048,
+  "boolean_pairs": 0,
+  "common_volumes": [],
+  "unavailable_flanks": [
+    [
+      "J530",
+      1
+    ],
+    [
+      "J611",
+      1
+    ],
+    [
+      "J201",
+      1
+    ],
+    [
+      "HDMI1",
+      -1
+    ]
+  ],
+  "note": "No real enclosure, preload, shock, insertion-force or cable strain-relief test."
+}
