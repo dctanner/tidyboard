@@ -1,11 +1,11 @@
 {
-  "assembly_overlay_sha256": "55ac3a01a4cad04f3e8f31e33f44eb419566bb6cd206f1d81976620670b57287",
+  "assembly_overlay_sha256": "11ca3984b5bd7111600ce6818e1d88f98d3d76469762437246dc67ad72944d07",
   "rotation": "32,0,-22; native top and bottom sides",
   "zoom": 0.58,
   "gate": ">=16 px background all around every nonzero-alpha pixel, includes shadows",
   "views": {
     "top": {
-      "image_sha256": "2909ed1d544c341da1ea246033177c8dfc4012afc7d222649f95e3ec69f8cc15",
+      "image_sha256": "aaf4619210277f20aec1a40d5b0484db6f29c5467f088bd3cf3eaa89b700cf9f",
       "actual_px": [
         1264,
         928
@@ -24,19 +24,19 @@
       ]
     },
     "bottom": {
-      "image_sha256": "ddb1b370e27c4a008ca029c66208eaaf25becdac83b5e3edb8d45c89408446c7",
+      "image_sha256": "b506fa76e032abcba71999cec20079f0f19ac4025105847d23f324bc0ea68ef1",
       "actual_px": [
         1264,
         928
       ],
       "all_nonzero_alpha_bounds_half_open": [
-        225,
+        226,
         44,
         1039,
         756
       ],
       "left_top_right_bottom_margin_px": [
-        225,
+        226,
         44,
         225,
         172

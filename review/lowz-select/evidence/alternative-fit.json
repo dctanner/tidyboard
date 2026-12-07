@@ -1,52 +1,52 @@
 {
-  "native_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-  "film_sha256": "63f91ad88f6e84947d808abb404798fdc9d8c84dcc23465e0090ee1dddaa70d2",
+  "native_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+  "film_sha256": "4f324849c2845287f46a864881068d9a6f1620cf524f77ab8464cfb1880e4a3b",
   "candidate": "TO-252-2 DPAK possible adapter-site NCE0125AK; approximate land, not exact matched package certification",
   "sites": {
     "Q101": {
       "poses": 1156,
-      "native_courtyard_clear": 97,
-      "yard_and_foreign_metal_clear": 4,
-      "clear_with_0p2mm_foreign_copper_spacing": 1,
+      "native_courtyard_clear": 96,
+      "yard_and_foreign_metal_clear": 10,
+      "clear_with_0p2mm_foreign_copper_spacing": 4,
       "also_keeps_all_different_net_via_lands_at_0p2": 0,
       "best_wrong_net_via_spacing": [
         0.0,
         90,
-        -0.5,
-        -2.0,
+        -1.0,
+        2.5,
         {
-          "1": 0.8992455683417718,
+          "1": 0.20584052045110424,
           "2": 0.0,
-          "3": 0.25539000000000556
+          "3": 0.32795464064779095
         }
       ],
       "best": {
         "courtyard_intersections_mm2": {},
         "foreign_metal_intersections_mm2": {},
-        "native_rotation": 90,
-        "dx": -1.0,
-        "dy": 1.5
+        "native_rotation": 270,
+        "dx": -0.5,
+        "dy": 0.5
       },
       "native_center_mm": [
-        118.88237,
-        171.34
+        118.83237,
+        170.2
       ]
     },
     "Q102": {
       "poses": 1156,
-      "native_courtyard_clear": 68,
-      "yard_and_foreign_metal_clear": 7,
-      "clear_with_0p2mm_foreign_copper_spacing": 1,
+      "native_courtyard_clear": 67,
+      "yard_and_foreign_metal_clear": 8,
+      "clear_with_0p2mm_foreign_copper_spacing": 3,
       "also_keeps_all_different_net_via_lands_at_0p2": 0,
       "best_wrong_net_via_spacing": [
         0.0,
         0,
-        0.5,
-        1.0,
+        -0.5,
+        -0.5,
         {
-          "1": 0.0,
+          "1": 0.19081015401335297,
           "2": 0.0,
-          "3": 1.5804381002715897
+          "3": 1.7458212508352524
         }
       ],
       "best": {
@@ -57,8 +57,8 @@
         "dy": 0.0
       },
       "native_center_mm": [
-        116.17712,
-        160.785
+        116.97712,
+        161.72
       ]
     }
   },

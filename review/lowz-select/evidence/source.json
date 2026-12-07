@@ -25,31 +25,31 @@
     0.2
   ],
   "actual_source_model": [
-    5.102242807020264,
-    5.486806511616598
+    5.102234198358711,
+    5.486815120278151
   ],
-  "max_trim_ground_offset_V": 0.0035496266833985367,
-  "max_feedback_pickup_V": 0.003556843016680893,
+  "max_trim_ground_offset_V": 0.003551284838474524,
+  "max_feedback_pickup_V": 0.0035654516782347625,
   "terminal_extremes": {
     "U530.IN2": [
-      5.075963690455272,
-      5.484977908788564
+      5.075922710592737,
+      5.484858055162897
     ],
     "U22.VDD5": [
-      5.087931644556695,
-      5.4841992373105395
+      5.087928834306165,
+      5.484235188343999
     ],
     "U530.IN1": [
-      4.917874917848726,
-      5.230027630795777
+      4.914044788936471,
+      5.229969489288737
     ],
     "U12.IN": [
-      4.9298362573386925,
-      5.230123615691528
+      4.929839083140315,
+      5.230127043856266
     ],
     "U508.VIN": [
-      4.923040957370211,
-      5.229931179733805
+      4.9230320603815745,
+      5.229931168721366
     ]
   },
   "ripple_budget_each_side_V": 0.025,
@@ -60,10 +60,10 @@
   ],
   "limits": {
     "0.2": {
-      "main_instant_floor_for_loaded_V": 4.9452008,
-      "main_instant_ceiling_for_CM5_idle_V": 5.2498249,
-      "aux_instant_floor_V": 5.0733016,
-      "aux_instant_ceiling_V": 5.4991008,
+      "main_instant_floor_for_loaded_V": 4.9451992,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498187,
+      "aux_instant_floor_V": 5.0732969,
+      "aux_instant_ceiling_V": 5.4992251,
       "below_min_west_disconnect": true,
       "headroom_to_hotswitch_west_disconnect_A": 0.024999999999999994,
       "load_step_efficiency_target": 0.85,
@@ -72,10 +72,10 @@
       "remaining_5V_test_ballast_A": 0.39531331269349834
     },
     "0.211": {
-      "main_instant_floor_for_loaded_V": 4.9454002,
-      "main_instant_ceiling_for_CM5_idle_V": 5.2498249,
-      "aux_instant_floor_V": 5.0897383,
-      "aux_instant_ceiling_V": 5.4991008,
+      "main_instant_floor_for_loaded_V": 4.9453985,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498187,
+      "aux_instant_floor_V": 5.0897336,
+      "aux_instant_ceiling_V": 5.4992251,
       "below_min_west_disconnect": true,
       "headroom_to_hotswitch_west_disconnect_A": 0.014000000000000012,
       "load_step_efficiency_target": 0.85,
@@ -84,10 +84,10 @@
       "remaining_5V_test_ballast_A": 0.38032879256965924
     },
     "0.25": {
-      "main_instant_floor_for_loaded_V": 4.9461069,
-      "main_instant_ceiling_for_CM5_idle_V": 5.2498249,
-      "aux_instant_floor_V": 5.1480141,
-      "aux_instant_ceiling_V": 5.4991008,
+      "main_instant_floor_for_loaded_V": 4.9461052,
+      "main_instant_ceiling_for_CM5_idle_V": 5.2498187,
+      "aux_instant_floor_V": 5.1480093,
+      "aux_instant_ceiling_V": 5.4992251,
       "below_min_west_disconnect": false,
       "headroom_to_hotswitch_west_disconnect_A": -0.024999999999999994,
       "load_step_efficiency_target": 0.85,

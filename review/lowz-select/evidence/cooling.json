@@ -1,6 +1,6 @@
 {
   "source_sha256": "f5445201cdba04d7546f38b97e9104c16778ff5fc1eb8cdeb196c4ce7a7e381d",
-  "baseline_assembly_sha256": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+  "baseline_assembly_sha256": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
   "module_bores": 4,
   "raw_sink_to_installed_pretranslate_deg_Z": 0,
   "pocket_to_lid_XY_centroid_error_mm": 0.004078526239874857,
@@ -11,8 +11,8 @@
       "CM5_solids_intersected": 3,
       "boards": {
         "lowz-select": {
-          "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-          "assembly_step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+          "native": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+          "assembly_step": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
           "other_AABB_overlap": [],
           "nearest_in_slab_XY_mm_ref": [
             3.244131517999989,
@@ -28,8 +28,8 @@
       "CM5_solids_intersected": 1,
       "boards": {
         "lowz-select": {
-          "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-          "assembly_step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+          "native": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+          "assembly_step": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
           "other_AABB_overlap": [],
           "nearest_in_slab_XY_mm_ref": [
             3.244131517999989,
@@ -45,8 +45,8 @@
       "CM5_solids_intersected": 0,
       "boards": {
         "lowz-select": {
-          "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-          "assembly_step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+          "native": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+          "assembly_step": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
           "other_AABB_overlap": [],
           "nearest_in_slab_XY_mm_ref": [
             3.244131517999989,
@@ -62,8 +62,8 @@
       "CM5_solids_intersected": 0,
       "boards": {
         "lowz-select": {
-          "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-          "assembly_step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+          "native": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+          "assembly_step": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
           "other_AABB_overlap": [],
           "nearest_in_slab_XY_mm_ref": [
             3.244131517999989,
@@ -79,8 +79,8 @@
       "CM5_solids_intersected": 0,
       "boards": {
         "lowz-select": {
-          "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
-          "assembly_step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+          "native": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+          "assembly_step": "c522a7c9e469016973d92185f9dae7c1d916ba3b2b48e2901f01b7da9b28986f",
           "other_AABB_overlap": [],
           "nearest_in_slab_XY_mm_ref": [
             3.244131517999989,

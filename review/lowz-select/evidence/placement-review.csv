@@ -89,7 +89,7 @@ C907,Bottom,172.501290,112.686430,-90.000000,1,172.501290,111.911430,native anch
 C908,Bottom,165.128300,116.220990,-90.000000,1,165.128300,114.745990,native anchor; not verified nozzle centroid,SMT,not released
 C909,Bottom,165.475790,110.875000,-90.000000,1,165.475790,109.925000,native anchor; not verified nozzle centroid,SMT,not released
 C910,Bottom,165.732780,120.275990,-90.000000,1,165.732780,119.325990,native anchor; not verified nozzle centroid,SMT,not released
-C911,Bottom,169.692780,124.525940,-90.000000,1,169.692780,124.525940,native anchor; not verified nozzle centroid,secondary PTH,not released
+C911,Bottom,180.917889,129.299513,-95.000000,1,180.917889,129.299513,native anchor; not verified nozzle centroid,secondary PTH,not released
 CN1,Bottom,136.769500,130.943500,90.000000,1,135.229500,121.143500,native anchor; not verified nozzle centroid,SMT,not released
 CN2,Bottom,102.770500,130.931000,90.000000,1,101.230500,121.131000,native anchor; not verified nozzle centroid,SMT,not released
 D101,Top,125.500000,158.000000,90.000000,1,125.500000,160.000000,native anchor; not verified nozzle centroid,SMT,not released
@@ -100,7 +100,7 @@ D800,Top,128.926000,137.075000,0.000000,1,127.876000,137.075000,native anchor; n
 D801,Top,174.632690,140.650000,180.000000,1,175.332690,140.650000,native anchor; not verified nozzle centroid,SMT,not released
 D900,Bottom,134.299000,186.719630,180.000000,1,135.949000,186.719630,native anchor; not verified nozzle centroid,SMT,not released
 D901,Bottom,168.252240,104.770830,-90.000000,1,168.252240,102.770830,native anchor; not verified nozzle centroid,SMT,not released
-D902,Bottom,178.347780,128.675000,-90.000000,1,178.347780,125.275000,native anchor; not verified nozzle centroid,SMT,not released
+D902,Top,176.640000,148.320000,-90.000000,1,176.640000,144.920000,native anchor; not verified nozzle centroid,SMT,not released
 F500,Bottom,142.232910,121.111890,-90.000000,1,142.232910,118.656890,native anchor; not verified nozzle centroid,SMT,not released
 H1,Top,161.857000,190.000000,180.000000,,,,native anchor; not verified nozzle centroid,NO PLACE,n/a
 H2,Top,143.841750,149.623010,90.000000,,,,native anchor; not verified nozzle centroid,NO PLACE,n/a
@@ -126,8 +126,8 @@ L101,Top,134.061580,160.100430,90.000000,1,134.061580,162.525930,native anchor; 
 L510,Top,146.705400,120.080500,90.000000,1,146.705400,122.490500,native anchor; not verified nozzle centroid,SMT,not released
 LED1,Top,120.395000,148.888000,-90.000000,1,120.395000,148.038000,native anchor; not verified nozzle centroid,SMT,not released
 MODULE1,Bottom,136.250000,152.444000,180.000000,,,,native anchor; not verified nozzle centroid,NO PLACE,n/a
-Q101,Top,118.882370,171.340000,-90.000000,1,116.977370,168.570000,native anchor; not verified nozzle centroid,SMT,not released
-Q102,Top,116.177120,160.785000,90.000000,1,118.082120,163.555000,native anchor; not verified nozzle centroid,SMT,not released
+Q101,Top,118.832370,170.200000,-90.000000,1,117.842370,168.765000,native anchor; not verified nozzle centroid,SMT,not released
+Q102,Top,116.977120,161.720000,90.000000,1,117.967120,163.155000,native anchor; not verified nozzle centroid,SMT,not released
 Q201,Bottom,176.892000,162.070000,0.000000,1,174.122000,160.165000,native anchor; not verified nozzle centroid,SMT,not released
 Q202,Top,177.392000,157.150000,0.000000,1,174.622000,159.055000,native anchor; not verified nozzle centroid,SMT,not released
 Q301,Top,158.241480,151.715000,90.000000,1,160.146480,154.485000,native anchor; not verified nozzle centroid,SMT,not released

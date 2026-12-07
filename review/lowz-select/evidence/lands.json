@@ -1,33 +1,7 @@
 {
- "board": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
- "drawing": "SLPS488B p9 signed through native cardinal pose and bottom mirror",
+ "board": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+ "drawing": "SLPS488B p9 for three Q5Bs; AN826 72597 p7 for two SiSS76LDNs",
  "sites": {
-  "Q101": {
-   "GDS_signed_land_error_mm": {
-    "1": 2.842170943040401e-14,
-    "2": 3.1776437161565096e-14,
-    "3": 3.1776437161565096e-14
-   },
-   "paste_hausdorff_mm": 2.842170943040401e-14,
-   "stencil_open_mm2": 11.688960000000119,
-   "gate_center_plot_mm": [
-    116.97737,
-    -168.56999999999996
-   ]
-  },
-  "Q102": {
-   "GDS_signed_land_error_mm": {
-    "1": 2.842170943040401e-14,
-    "2": 3.1776437161565096e-14,
-    "3": 3.1776437161565096e-14
-   },
-   "paste_hausdorff_mm": 2.842170943040401e-14,
-   "stencil_open_mm2": 11.688960000000119,
-   "gate_center_plot_mm": [
-    118.08212,
-    -163.555
-   ]
-  },
   "Q202": {
    "GDS_signed_land_error_mm": {
     "1": 2.842170943040401e-14,
@@ -65,6 +39,56 @@
    "gate_center_plot_mm": [
     174.122,
     -160.165
+   ]
+  },
+  "Q101": {
+   "xy_mm": [
+    118.83237,
+    170.2
+   ],
+   "rotation": -90,
+   "net": {
+    "1": "/battery/AC_GATE",
+    "2": "/battery/ADAPTER",
+    "3": "/battery/AC_SOURCE"
+   },
+   "GDS_hausdorff_mm": {
+    "1": 0.0,
+    "2": 2.842170943040401e-14,
+    "3": 1.4210854715202004e-14
+   },
+   "mask_hausdorff_mm": 0.0,
+   "paste_hausdorff_mm": 2.842170943040401e-14,
+   "open_paste_mm2": 4.823000000000077,
+   "paste_count": 12,
+   "G_xy_film_mm": [
+    117.84237000000002,
+    -168.765
+   ]
+  },
+  "Q102": {
+   "xy_mm": [
+    116.97712,
+    161.72
+   ],
+   "rotation": 90,
+   "net": {
+    "1": "/battery/AC_GATE",
+    "2": "/battery/ACP",
+    "3": "/battery/AC_SOURCE"
+   },
+   "GDS_hausdorff_mm": {
+    "1": 0.0,
+    "2": 2.842170943040401e-14,
+    "3": 0.0
+   },
+   "mask_hausdorff_mm": 0.0,
+   "paste_hausdorff_mm": 2.842170943040401e-14,
+   "open_paste_mm2": 4.823000000000076,
+   "paste_count": 12,
+   "G_xy_film_mm": [
+    117.96711999999998,
+    -163.15500000000003
    ]
   }
  }

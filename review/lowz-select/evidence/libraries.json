@@ -1,5 +1,5 @@
 {
-  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "board_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
   "installed_land_libraries": {
     "C510": {
       "library": "Capacitor_SMD:CP_Elec_6.3x7.7",
@@ -73,12 +73,24 @@
         "2": "GND"
       }
     },
-    "Q101": {
-      "library": "TidyJoined:TI_Q5B_GDS",
-      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
-      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+    "D902": {
+      "library": "Diode_SMD:D_SMC",
+      "file_sha256": "27d6a82f606544b92f552e8553603bf7a9953c48b32288661478bd77be661d4b",
+      "pad_signature": "783c5af7bf1488ba19914af029593fadcff087bd40339267c630ecc96a2ee8ed",
       "model_filename": [
-        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+        "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMC.step"
+      ],
+      "native_nets": {
+        "1": "SERVO_12V_SW",
+        "2": "GND"
+      }
+    },
+    "Q101": {
+      "library": "TidyJoined:PowerPAK_1212_8S_GDS",
+      "file_sha256": "6af85e5866f576180b2d6609fada85fc927fe7f22d37ed2ceec968b2271019c5",
+      "pad_signature": "40178b65895049555fae1b0925645c036d4a47b671780522b46206a2c3e930ff",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/SiSS76LDN.step"
       ],
       "native_nets": {
         "1": "/battery/AC_GATE",
@@ -87,11 +99,11 @@
       }
     },
     "Q102": {
-      "library": "TidyJoined:TI_Q5B_GDS",
-      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
-      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "library": "TidyJoined:PowerPAK_1212_8S_GDS",
+      "file_sha256": "6af85e5866f576180b2d6609fada85fc927fe7f22d37ed2ceec968b2271019c5",
+      "pad_signature": "40178b65895049555fae1b0925645c036d4a47b671780522b46206a2c3e930ff",
       "model_filename": [
-        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+        "${KIPRJMOD}/mechanical/SiSS76LDN.step"
       ],
       "native_nets": {
         "1": "/battery/AC_GATE",
@@ -139,6 +151,6 @@
       }
     }
   },
-  "via_review_sha256": "9f205d45c8c003b3f5b49ef314084f2630c4edf1484cb40c442da46b2a4ec270",
+  "via_review_sha256": "296a513ca6e388c593a8c1c38a30a0116815e83ca205f13cdf81677a17d65e1f",
   "numbered_land_matching": "canonicalized pad number, own-face admitted signed local XY, pad size and drill; independent X2 GDS stencil separately tested"
 }

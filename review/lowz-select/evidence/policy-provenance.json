@@ -1,12 +1,17 @@
 {
-  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "board_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
   "catalog": {
     "historical_unused_Honor_row_included_sha256": "afcda2c01489ce3ef39fef51c193d17467b0c14f74dc7cd6fa73fc1060571675",
-    "current_unused_row_removed_sha256": "7837b634f382a0a4d576d32e8ea0e743694e984273493cf4c618e49eb97fc8e8",
-    "selected_row_difference": [],
+    "historical_FR_unused_row_removed_sha256": "7837b634f382a0a4d576d32e8ea0e743694e984273493cf4c618e49eb97fc8e8",
+    "current_with_SiSS76LDN_sha256": "be6fde711992feafcbeba41aa67133f6d75b923e6b4f2f0186abdb6ee845e726",
+    "historical_Honor_row_selected_difference": [],
+    "current_changed_refs": [
+      "Q101",
+      "Q102"
+    ],
     "discarded_catalog_row": "C48970514",
-    "current_BOM_sha256": "2a9b9e0effaea04a55c8d42cc22f1ae308129499c75389682133ff8bbe9e35f9",
-    "note": "Recomputed both from identical final/catalog.csv + e06e645/current curated delta, LF serialization. Unused Honor removed; no change to any selected MPN."
+    "current_BOM_sha256": "6ad412142f40b745f424ccd707be38515d7df76970936d584718542ab86a57bc",
+    "note": "Historical FR catalog diff removed unused Honor; current selection adds one real C3289436 row for Vishay Q101/Q102. LF serialization."
   },
   "host_and_guard": {
     "source_sha256": {

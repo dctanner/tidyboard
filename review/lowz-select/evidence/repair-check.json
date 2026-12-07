@@ -1,5 +1,11 @@
 {
-  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "board_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+  "both_FR_film_runs": [
+    "c2e254ca75f65c169bace5a4a9f0b7fa83021c17d179f1b779e68d16d793c04d",
+    "c2e254ca75f65c169bace5a4a9f0b7fa83021c17d179f1b779e68d16d793c04d"
+  ],
+  "FR_pass": true,
+  "prior_FR_control_sha256": "2560b7ed41bd361e825ff082bc033618713fb9a4f697f49b1858e574473fc7af",
   "vent_check": "2 mm above max catalog can height plus illustrative .25 seat/.19 tilt; bounded XY prism against other registered body AABBs, not enclosure, nominal placement only",
   "vent": {
     "C510": {
@@ -65,13 +71,13 @@
     "C911": {
       "prism_world_mm": [
         [
-          164.34278,
-          -132.37944,
+          175.2999996431309,
+          -137.20249376723592,
           -24.525000000000002
         ],
         [
-          175.04278,
-          -121.67944,
+          186.0999996431309,
+          -126.40249376723591,
           -20.103
         ]
       ],
@@ -83,8 +89,8 @@
     "first-repair-control.json": "57a07cef8c79b14d05ce223b6537c216dad0e1ef63f86d57fb5d6283f673616d"
   },
   "primary_and_second_proof_sha256": [
-    "6642e958ceb46d0123971af582d7f35c7f0dfa781e46d6ef1fd1c652af030cdb",
-    "7c3b5a658694456be45cbdad92b44ccde36a307d8f06789172f454f40a8dde36"
+    "e31e90f2af4704a586f979236a2fc3f2746c685f748d48f5f015ffe3e326f7b4",
+    "e31e90f2af4704a586f979236a2fc3f2746c685f748d48f5f015ffe3e326f7b4"
   ],
   "same_sites_polygons_pixels_and_return_geometry": true,
   "unchanged_Kelvin_outer_metal_and_adjacent_ground_projections": true,
