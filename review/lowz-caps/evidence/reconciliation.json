@@ -1,0 +1,41 @@
+{
+  "board_sha256": "d0e152290b24e13eb860889b38109b2cc39493cba1e5f7ba2f4a64ecf818959c",
+  "sheet_sha256": {
+    "battery.kicad_sch": "2c0e7ec0d883ea55ff47a4f18f46ea81ba856452ecb8b74897317641e1a6693e",
+    "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+    "guard.kicad_sch": "7a5776b80b61010da758e1cc15948e30eb976ddee545ae11592c21e28c4fb5dc",
+    "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
+    "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
+    "rail5.kicad_sch": "d0af18e9465c86ad9cce631de78cbdc6d4e2044d2ae1d350259bb103b4e65731",
+    "service.kicad_sch": "7395b86ce98d64448b98453eef6f0360da6116b993e009ebeb9342c51687d8a7",
+    "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
+    "servo12.kicad_sch": "53ff8066ba2ecd7c9b81db9812e4f1cadece58ef4ae1f1406ef924daf400d5b8",
+    "tidyboard.kicad_sch": "8213d2d119163ac31b9b776f56361add7a3149790a3270303602c46304d66cd7",
+    "usb-argo.kicad_sch": "8b9cf656757d9f2ba98c24e36126774d40b5f909d63de5c9fabf854da9bf6b1d",
+    "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
+  },
+  "selections_sha256": "1d26248c53a2e7b5bf61560a0e746643c7cd991d32af2e0070a21d115aa50cfd",
+  "catalog_sha256": "159052d29bd30cf7a289286a857bac08af7b9dbb620e7ac98108aa02121935f3",
+  "schematic_refs": 279,
+  "board_only": 5,
+  "numbered_land_instances": 1108,
+  "distinct_ref_pads": 1081,
+  "named_nets": 325,
+  "population": {
+    "fit": 256,
+    "DNP": 1,
+    "copper only": 22
+  },
+  "assembly": {
+    "SMT": 238,
+    "secondary PTH": 14,
+    "NO PLACE": 28,
+    "SMT+shell PTH": 4
+  },
+  "side": {
+    "Top": 176,
+    "Bottom": 80
+  },
+  "lcsc_matched": 249,
+  "result": "engineering reconciliation only; NOT RELEASED"
+}

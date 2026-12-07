@@ -1,0 +1,3 @@
+[
+  "# PCB Statistics: /home/dctanner/.cache/tidyboard-lowz-m82FMG/caps/hardware/compact-bias/tidyboard.kicad_pcb\n\n## Board Information\n**Dimensions:** 89.87 x 94.00 mm\n**Copper Layers:** 6\n**Board Thickness:** 1.600 mm\n\n## Elements\n**Footprints:** 284\n**Track Segments:** 6458\n**Vias:** 741\n**Copper Zones:** 62\n**Nets:** 326\n\n## Design Rules\n**Smallest Clearance:** 0.2000 mm\n**Default Track Width:** 0.2000 mm\n**Default Via Size/Drill:** 0.6000 / 0.3000 mm\n**Diff Pair Width/Gap:** 0.2000 / 0.2500 mm"
+]
