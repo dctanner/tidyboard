@@ -1,0 +1,31 @@
+{
+  "amp": {
+    "author": "Limor Fried / Ladyada, Adafruit Industries",
+    "license": "CC BY-SA 3.0 Unported; preserve complete upstream README notices and license with any redistribution",
+    "repo": "https://github.com/adafruit/Adafruit-MAX98357-I2S-Amp-Breakout",
+    "commit": "c7cf21b4a83affb8bd0ee4fb8251d5b266d964ff",
+    "local_dir": "Adafruit-MAX98357-I2S-Amp-Breakout", "basename": "Adafruit MAX98357 Breakout",
+    "brd": "de54250dee04ac9aa117992ecf2da398a11785ee4310fdfde1480231e2b54f84",
+    "sch": "293c896e06264070003c83f09d000e52a9c095b56f83e2eb06711a8eec40ba8f",
+    "focus": ["U1", "X1", "JP1"], "functional_pads": ["U1", "R1", "C1", "C2", "FB1", "FB2", "C4", "C5", "X1"]
+  },
+  "mic": {
+    "author": "Limor Fried / Ladyada, Adafruit Industries",
+    "license": "CC BY-SA 3.0 Unported; preserve complete upstream README notices and license with any redistribution",
+    "repo": "https://github.com/adafruit/Adafruit-I2S-MEMS-Microphone-Breakout-PCB",
+    "commit": "cde79ddef57c7df69a5e7268b66567fa50b7e42d",
+    "local_dir": "Adafruit-I2S-MEMS-Microphone-Breakout-PCB", "basename": "Adafruit I2S MEMS Microphone Breakout - ICS-43434",
+    "brd": "7d9e59db046d49f8e54f1896ad9cf11875e30911d32c8ab85071b79651eecd4f",
+    "sch": "8c10b76eee4e566c12f2e40e5fe6e4c0abc645ccdd6358b89cac94b159e40188",
+    "focus": ["IC1", "JP2"], "functional_pads": ["IC1", "R1", "R2", "R3", "C2", "C4"]
+  },
+  "seeed_v1": {
+    "author": "Seeed Studio", "license": "Embedded CAD frame: CC Attribution 4.0 text, links BY-SA 4.0; treat conservatively; measurements only",
+    "repo": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/", "archive_date": "2017-08-16",
+    "url_prefix": "https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_",
+    "pcb_zip_sha256": "f36b653f3e0ac9a7be10da62e0d70b241187c01b709bc79e3e70b781d6cf1fc0", "sch_zip_sha256": "a9b4f69fe61724a168e763b082fa08a1b250cc0df9a28fcc39cedf66492cf186",
+    "local_dir": "seeed", "basename": "ReSpeaker 2-Mics Pi HAT",
+    "brd": "ceeb026e44cd7da6c8676539b407ca114172cc371b5941129242fd2ca0234e01", "sch": "5d00f07b7b5ab188fe62a68131ce4b4ebac7c9b63f170ed31376c680a28b6cf9",
+    "focus": ["U2", "J2", "MIC1", "MIC2", "X2", "U4"], "functional_pads": []
+  }
+}
