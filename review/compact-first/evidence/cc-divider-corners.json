@@ -1,0 +1,131 @@
+{
+  "main_static_V": [
+    5.011481259370314,
+    5.121947973986993
+  ],
+  "boost_static_V": [
+    5.232876953046954,
+    5.411425255255255
+  ],
+  "mesh": {
+    ".075": {
+      "0.2": {
+        "west_CC_A": 0.2,
+        "lower_on_state_V": {
+          "j530": 4.851352,
+          "j611": 4.837731,
+          "cc530": 4.794241,
+          "cc611": 4.856978,
+          "cm5": 4.986697
+        },
+        "upper_on_state_V": {
+          "j530": 4.984613,
+          "j611": 4.970353,
+          "cc530": 4.936002,
+          "cc611": 5.101204,
+          "cm5": 5.119414
+        },
+        "below_west_min_disconnect": true,
+        "conditional_loaded_lower_screen": true
+      },
+      "0.211": {
+        "west_CC_A": 0.211,
+        "lower_on_state_V": {
+          "j530": 4.851637,
+          "j611": 4.837613,
+          "cc530": 4.794527,
+          "cc611": 4.83951,
+          "cm5": 4.986938
+        },
+        "upper_on_state_V": {
+          "j530": 4.984899,
+          "j611": 4.970234,
+          "cc530": 4.936288,
+          "cc611": 5.084583,
+          "cm5": 5.119655
+        },
+        "below_west_min_disconnect": true,
+        "conditional_loaded_lower_screen": true
+      },
+      "0.25": {
+        "west_CC_A": 0.25,
+        "lower_on_state_V": {
+          "j530": 4.852649,
+          "j611": 4.837194,
+          "cc530": 4.795539,
+          "cc611": 4.777577,
+          "cm5": 4.987793
+        },
+        "upper_on_state_V": {
+          "j530": 4.985911,
+          "j611": 4.969816,
+          "cc530": 4.9373,
+          "cc611": 5.025652,
+          "cm5": 5.12051
+        },
+        "below_west_min_disconnect": false,
+        "conditional_loaded_lower_screen": false
+      }
+    },
+    ".15": {
+      "0.2": {
+        "west_CC_A": 0.2,
+        "lower_on_state_V": {
+          "j530": 4.851239,
+          "j611": 4.837995,
+          "cc530": 4.7941,
+          "cc611": 4.857051,
+          "cm5": 4.986418
+        },
+        "upper_on_state_V": {
+          "j530": 4.984494,
+          "j611": 4.970616,
+          "cc530": 4.935828,
+          "cc611": 5.101253,
+          "cm5": 5.119133
+        },
+        "below_west_min_disconnect": true,
+        "conditional_loaded_lower_screen": true
+      },
+      "0.211": {
+        "west_CC_A": 0.211,
+        "lower_on_state_V": {
+          "j530": 4.851522,
+          "j611": 4.837877,
+          "cc530": 4.794384,
+          "cc611": 4.839586,
+          "cm5": 4.986657
+        },
+        "upper_on_state_V": {
+          "j530": 4.984778,
+          "j611": 4.970498,
+          "cc530": 4.936111,
+          "cc611": 5.084633,
+          "cm5": 5.119372
+        },
+        "below_west_min_disconnect": true,
+        "conditional_loaded_lower_screen": true
+      },
+      "0.25": {
+        "west_CC_A": 0.25,
+        "lower_on_state_V": {
+          "j530": 4.852527,
+          "j611": 4.837458,
+          "cc530": 4.795389,
+          "cc611": 4.777663,
+          "cm5": 4.987505
+        },
+        "upper_on_state_V": {
+          "j530": 4.985782,
+          "j611": 4.970078,
+          "cc530": 4.937116,
+          "cc611": 5.025708,
+          "cm5": 5.12022
+        },
+        "below_west_min_disconnect": false,
+        "conditional_loaded_lower_screen": false
+      }
+    }
+  },
+  "note": "On-state source sensitivity only; original ripple deductions retained. 0.225 A is TI minimum J611 disconnect threshold; 0.250 A is trip-possible stress, not qualified continuous cable power. No release."
+}

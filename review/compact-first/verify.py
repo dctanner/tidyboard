@@ -35,5 +35,9 @@ base=c['base']; power=c['power']
 for q in (c['bay'],c['inc']):
     assert q['native_dielectric_mm2']<base['native_dielectric_mm2'] and all(x<y for x,y in zip(q['bare_wh_mm'],base['bare_wh_mm'])) and q['pack_feed_W_by_mesh']['.15']['run_steady']<base['pack_feed_W_by_mesh']['.15']['run_steady'] and q['contact_min_V_by_west_CC_A']['0.25']['cc611']<4.75
 assert base['contact_min_V_by_west_CC_A']['0.25']['cc611']<4.75 and power['bare_wh_mm']==base['bare_wh_mm'] and power['native_dielectric_mm2']==base['native_dielectric_mm2'] and min(power['contact_min_V_by_west_CC_A']['0.25'].values())>4.75
+from cc_corners import result as cc_corners
+corrected=cc_corners(); assert corrected==J(E/'cc-divider-corners.json')
+# The 250 mA row above is only the counterfactual closed-switch voltage. U22 can trip.
+assert not corrected['mesh']['.075']['0.25']['conditional_loaded_lower_screen']
 if args.private: assert H(args.private/'fitted/comparison.jpg')==views['plate_sha256'] and H(args.private/'cooling.json')==H(E/'cooling.json')
 print('HOLD: no complete, proven smaller-and-better board; retain fc8a07c5 for engineering inspection only.')
