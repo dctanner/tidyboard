@@ -1,0 +1,33 @@
+{
+  "stage": "second independently generated selected native CAM, actual assembly, three views, hot/fit/cool/plug/partition checks, no release",
+  "board_sha256": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "native_copy_SHA": "3c86722b557f1884ef71759fcf28bfdc8a7883137e9f35340b10590256b0212a",
+  "repeated_Cu_pin_graph_identical": true,
+  "unchanged_keys": [
+    "native_sha256",
+    "erc",
+    "drills",
+    "area",
+    "assembled_XYZ",
+    "placed",
+    "mpns",
+    "all_pairs",
+    "solid_boolean_tests",
+    "unintended_collisions",
+    "pins",
+    "physical_nets"
+  ],
+  "max_loaded_minimum_difference_V": 0.0,
+  "max_feed_sheet_W_difference": 0.0,
+  "private_index": "/var/tmp/hybrid-selection-dz12OC/clean3/evidence/private-index.json",
+  "private_index_sha256": "f7db8654889bf94989147025507e1798e3184c8b2871d467554a23561e85ed94",
+  "inspection_plate": {
+    "path": "/var/tmp/hybrid-selection-dz12OC/clean3/fit1/inspection.jpg",
+    "sha256": "c17d39f8e3e561cb59873ff96cf690d7eb8073aad06c28f9781301134a3efa32"
+  },
+  "film_dir": "/var/tmp/hybrid-selection-dz12OC/clean3/cam1/films",
+  "fitted_step": {
+    "path": "/var/tmp/hybrid-selection-dz12OC/clean3/fit1/native-all.step",
+    "sha256": "da06d73fb3c82084f4e21c384b3f51b3fcc2257bb443b1b7da95111bbf4959a7"
+  }
+}
