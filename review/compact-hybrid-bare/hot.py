@@ -24,7 +24,7 @@ for flips in itertools.product(range(2),repeat=2):
  for kind,rturn,cm,cc1,usb in itertools.product(['host','run','pulse'],[0],[0.0,2.95,5.0],[.20,.211,.25],[0,1]):
   bI=np.zeros(N+8)
   def pair(a,b,i):bI[ids[a]]-=i;bI[ids[b]]+=i
-  pair('CM+','CM-',cm); pair('U12.5','U12.3',.0007);pair('U12.2','U12.3',.0003);pair('U530.5','U530.21',.001);pair('U22.30','U22.31',.001);pair('U508.7','U508.2',.00013);pair('U530.4','U530.21',.00035) # divider+strap allowance and IN2 bias; do not assume zero accessory consumption
+  pair('CM+','CM-',cm); pair('U12.5','U12.3',.0007);pair('U12.2','U12.3',.0003);pair('U530.5','U530.21',.001);pair('U22.30','U22.31',.001);pair('U508.7','U508.2',.00052);pair('U530.4','U530.21',.00035) # divider+strap allowance and IN2 bias; do not assume zero accessory consumption
   for j,ic in enumerate([.25,cc1]):pair('J'+str(j)+'+','J'+str(j)+'-',1.50*usb);pair('C'+str(j),'J'+str(j)+'-',ic*usb)
   if cm==2.95:
    for a in ['J101.1','J101.2']:pair(a,'J101.3',.50)
@@ -33,17 +33,17 @@ for flips in itertools.product(range(2),repeat=2):
   # For simultaneous 2x.25 +5A CM5 keep even the 47mA accessory, label 8.55A as stress.
   if cm==5:fan=.047
   if cm==0:fan=0
-  aux=(.00148+(.097 if cm==2.95 else 0)+(.25+cc1)*usb) if boost else 0;auxin=aux*5.50/(4.75*.85)
-  if boost and cm==2.95:fan-=auxin-aux+.00048 # only the extra stress ballast, never the 350mA cooler or any entitlements
-  pair('J102.1','J102.3',fan);i5=cm+3*usb+(.25+cc1)*usb+.00348+fan+(1+.055+.097 if cm==2.95 else 0)+auxin-aux
+  aux=(.00187+(.097 if cm==2.95 else 0)+(.25+cc1)*usb) if boost else 0;auxin=aux*5.50/(4.75*.85)
+  if boost and cm==2.95:fan-=auxin-aux+.00087 # only the extra stress ballast, never the 350mA cooler or any entitlements
+  pair('J102.1','J102.3',fan);i5=cm+3*usb+(.25+cc1)*usb+.00387+fan+(1+.055+.097 if cm==2.95 else 0)+auxin-aux
   if boost:pair('U508.1','U508.2',auxin)
   if kind!='host':
    mot=2 if kind=='run' else 3;pair('U510.9','J800.1',mot);pair('U510.9','R921.2',.045);pair('Q202.3','U510.9',12.25*(mot+.045)/(.85*9.7));pair('Q202.3','U500.3' if base else 'U500.24',5.25*i5/(.85*9.7));pair('Q202.3','TP901.1',.020)
   assert all(keep[i] or i in fixed for i in np.flatnonzero(bI));v=np.zeros(N+8);v[keep]=lu(bI[keep]);kcl=max(abs((A@v-bI)[keep]));assert kcl<2e-5
   g=lambda k:v[ids[k]];adjust=0 if base else g('R507.1')-g('R506.1');source=(4.96 if base else ((5.0666667 if boost else 5.065)*.99-.011))+adjust;hi=(5.23 if base else (5.0666667 if boost else 5.065)*1.01+.011)+adjust
   vs=lambda a,b:round(source+g(a)-g(b),7);pairs={ab:vs(x,y) for ab,x,y in [('j530','J0+','J0-'),('j611','J1+','J1-'),('cc530','C0','J0-'),('cc611','C1','J1-'),('cm5','CM+','CM-')]}
-  # Independent tolerance and opposing 25 ppm/K drifts over 100 K, magnitude of 30 nA worst-case FB leakage, local ripple budget.
-  dt=.001+.0025; top_hi=78.7e3*(1+dt);lo=.591*(1+78.7*(1-dt)/(10*(1+dt)))-30e-9*top_hi-.025;hi_cc=.609*(1+78.7*(1+dt)/(10*(1-dt)))+30e-9*top_hi+.025
+  # TI SLVSHL0F p7 §5.6 prints MIN 4.2 and MAX 0.2% FPWM external divider. Treat 4.2% as adverse negative deviation from VOUT_SET per footnote, not additional to reference offset contained in this end-to-end row. Neither characterized row is a guarantee at actual VIN/VOUT. Use wider of §5.5 and §5.6 at each end, plus independent external errors and ripple.
+  tr=.0005+.001;br=.0002+.0005;top_hi=14300*(1+tr);lo=min(.591,.6*(1-.042))*(1+14.3*(1-tr)/(1.80*(1+br)))-30e-9*top_hi-.025;hi_cc=max(.609,.6*(1+.002))*(1+14.3*(1+tr)/(1.80*(1-br)))+30e-9*top_hi+.025
   for j,key in enumerate(('cc530','cc611')):pairs[key]=round(lo+g('C'+str(j))-g('J'+str(j)+'-'),7)
   cur=[(a,b,(g(a)-g(b))/r) for _,_,r,a,b in cov];totloss=sum(i*i*r for (_,_,r,_,_),(_,_,i) in zip(cov,cur));pall=v@bI;rows.append(dict(mode=kind,flips=flips,CM5_A=cm,VCONN1_A=cc1,loaded=usb,rail_A=round(i5,4),boost_output_A=aux,boost_input_A=auxin,local_source_lo=source,local_source_hi=hi,boost_source_lo=lo,boost_source_hi=hi_cc,boost_input_terminal_lo=vs('U508.1','U508.2'),boost_input_terminal_hi=round(hi+g('U508.1')-g('U508.2'),7),sense_correction=adjust,contact_volts_lo=pairs,contact_volts_hi={n:round(z+hi_cc-lo,7) if n in ('cc530','cc611') else round(z+hi-source,7)for n,z in pairs.items()},plug_contact_max_A=max(abs(i)for a,b,i in cur if a.startswith(('J611','J530'))),cm5_max_positive_A=max(abs(i)for a,b,i in cur if b=='CM+'),copper_W=pall-totloss,switch_contact_W=totloss,kcl_A=kcl))
 Path(out).write_text(json.dumps(dict(native_sha256=d['sha256'],area_mm2=area,barrel_mm=.018,Cu_C=80,min_foil=.9,rows=rows),indent=1)+'\n')
