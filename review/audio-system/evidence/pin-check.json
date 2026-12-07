@@ -1,0 +1,72 @@
+[
+  {
+    "project": "vendored Argo v2",
+    "pcb_sha256": "689d2405fe956d4f2ea9c2764cad4073422259454e876c99bd5fcd0160cae3b0",
+    "prior_header": "SPI",
+    "header_pad_checks": 12,
+    "cm_lane_checks": 4
+  },
+  {
+    "project": "lowz-select",
+    "pcb_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
+    "pin_checks": 32,
+    "incumbent_pin_name_changes": [],
+    "base_single_pad_GPIOS": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      26
+    ],
+    "j105": [
+      "GPIO19",
+      "GPIO20",
+      "GPIO21",
+      "GPIO24",
+      "GND",
+      "GPIO18",
+      "GPIO27",
+      "GPIO25",
+      "GND",
+      "+3V3",
+      "GND",
+      "GND"
+    ],
+    "audio_schematic_sha256": null
+  },
+  {
+    "project": "audio-select",
+    "pcb_sha256": "553c732be371768239196ec07dad270e813ad61e2cc2cf14b1639eae963fd43d",
+    "pin_checks": 107,
+    "incumbent_pin_name_changes": [
+      "J105.1",
+      "J105.2",
+      "J105.3",
+      "J105.6"
+    ],
+    "base_single_pad_GPIOS": null,
+    "j105": [
+      "J105_WS",
+      "J105_RX",
+      "J105_TX",
+      "GPIO24",
+      "GND",
+      "J105_CLK",
+      "GPIO27",
+      "GPIO25",
+      "GND",
+      "+3V3",
+      "GND",
+      "GND"
+    ],
+    "audio_schematic_sha256": "d7ff6af0f1764832f9e55eb462d041135535a15a3992da5e651aa6f9f0b3f55a"
+  }
+]

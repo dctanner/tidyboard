@@ -1,0 +1,50 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// Independent carrier, not an attached HAT. Use ONLY with the physical audio strap.
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "raspberrypi,5-compute-module", "brcm,bcm2712";
+    fragment@0 {
+        target = <&i2s_clk_producer>;
+        __overlay__ {
+            pinctrl-names = "default";
+            pinctrl-0 = <&rp1_i2s0_18_21>;
+            status = "okay";
+        };
+    };
+    fragment@1 {
+        target = <&rp1_gpio>;
+        __overlay__ {
+            tidy_sd16: tidy-audio-sd16 {
+                function = "gpio";
+                pins = "gpio16";
+                bias-pull-down;
+                drive-strength = <8>; // mA pad setting; R1006 is 750 ohms
+            };
+        };
+    };
+    fragment@2 {
+        target-path = "/";
+        __overlay__ {
+            // Keep EXACT root node name for the downstream by-name codec binding.
+            voicehat-codec {
+                compatible = "google,voicehat";
+                #sound-dai-cells = <0>;
+                pinctrl-names = "default";
+                pinctrl-0 = <&tidy_sd16>;
+                sdmode-gpios = <&rp1_gpio 16 0>; // active-high LEFT; probe requests OUT_LOW
+                voicehat_sdmode_delay = <5>;
+                status = "okay";
+            };
+        };
+    };
+    fragment@3 {
+        target = <&sound>;
+        __overlay__ {
+            compatible = "googlevoicehat,googlevoicehat-soundcard";
+            i2s-controller = <&i2s_clk_producer>;
+            status = "okay";
+        };
+    };
+};

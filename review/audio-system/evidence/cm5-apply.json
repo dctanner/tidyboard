@@ -1,0 +1,51 @@
+{
+  "dtc": "Version: DTC 1.7.2",
+  "base_sha256": "5632603c29a65da9dc93a1b9b80f45245ff813cd13f97a6af5e0686d58e6b615",
+  "overlay_sha256": "aaeca6a595574de8722c477357ab327018d68d14d79132d218e5809488550465",
+  "merged_sha256": "6b171952e966971f58171cdec97ddb21843f3f3f204687c94e13924361ae78ca",
+  "kernel": "3dd2c2c507c271d411fab2e82a2b3b7e0b6d3f16",
+  "added": [
+    "/axi/pcie@1000120000/rp1/gpio@d0000/tidy-audio-sd16",
+    "/voicehat-codec"
+  ],
+  "changed": {
+    "/soc@107c000000/sound": [
+      "compatible",
+      "i2s-controller",
+      "status"
+    ],
+    "/axi/pcie@1000120000/rp1/i2s@a0000": [
+      "status"
+    ],
+    "/__symbols__": [
+      "tidy_sd16"
+    ]
+  },
+  "active_default_pin_owners": {
+    "gpio16": [
+      "/voicehat-codec"
+    ],
+    "gpio18": [
+      "/axi/pcie@1000120000/rp1/i2s@a0000"
+    ],
+    "gpio19": [
+      "/axi/pcie@1000120000/rp1/i2s@a0000"
+    ],
+    "gpio20": [
+      "/axi/pcie@1000120000/rp1/i2s@a0000"
+    ],
+    "gpio21": [
+      "/axi/pcie@1000120000/rp1/i2s@a0000"
+    ]
+  },
+  "dma": [
+    "tx",
+    "rx"
+  ],
+  "module_index": [
+    "snd-soc-googlevoicehat-codec",
+    "snd-soc-rpi-simple-soundcard",
+    "designware_i2s"
+  ],
+  "target": "real CM5/CM5IO, static application only"
+}
