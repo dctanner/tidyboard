@@ -69321,12 +69321,12 @@
 			)
 		)
 	)
-	(footprint "Bias:RYHT_D10_L12_P5"
+	(footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 		(layer "B.Cu")
 		(uuid "efe3ac14-c036-47c6-a4ca-50e77a13cd92")
 		(at 169.69278 124.52594 -90)
-		(descr "CP, Radial series, Radial, pin pitch=5.00mm, diameter=10mm, height=12mm, Electrolytic Capacitor")
-		(tags "CP Radial series Radial pin pitch 5.00mm diameter 10mm height 12mm Electrolytic Capacitor")
+		(descr "CP, Radial series, Radial, pin pitch=5.00mm, diameter=10mm, height=16mm, Electrolytic Capacitor")
+		(tags "CP Radial series Radial pin pitch 5.00mm diameter 10mm height 16mm Electrolytic Capacitor")
 		(property "Reference" "C911"
 			(at 2.5 6.25 90)
 			(layer "B.SilkS")
@@ -69340,7 +69340,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1000u 25V RYHT screened"
+		(property "Value" "1000u 25V LOW ESR"
 			(at 2.5 -6.25 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -71404,7 +71404,7 @@
 			(uuid "e2829b94-4f37-4888-b639-aa502aa5981d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/mechanical/Honor-RYHT25V1000UF10x12.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
