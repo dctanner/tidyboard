@@ -1,0 +1,61 @@
+{
+ "pcb_sha256": "707e7a9b89187384c3c45752d8da1ec94c75453cfd7d3f09c7d40b7a4badb887",
+ "xy_six_layer_register": [
+  96.9,
+  100.0,
+  186.72,
+  193.95
+ ],
+ "actual_assembly_z": [
+  -20.103,
+  17.2534001
+ ],
+ "exact_STEP": {
+  "path": "/var/tmp/lowzfets/mech/native-all.step",
+  "sha256": "d5b13428f2e011b97b25420aacd08714c47ff3906102127aae0cfe216d5efa1b"
+ },
+ "inspection_CAM": {
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Bottom Layer.gbl": "6af1041e32084036603ac57e06dceb042c29607732a7647dbfbb917afc381876",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Bottom Paste Mask Layer.gbp": "b5d6be58754c3fd581ef2a82590482d98cef34cdc2d89db25da3fdcd901fa2b1",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Bottom Silkscreen Layer.gbo": "587153008c9582661dc7d561f7f9a5cafd8659dd01d6c42e15e77d07b0959257",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Bottom Solder Mask Layer.gbs": "639738e282cee529261420b3980d38eff877ef62964ed6f1fd428cb54e7ba903",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Inner1.g1": "ec8cda6f2be031c118cffe5565fb0907435f0677f4fba5ee56cf6933f9fa2412",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Inner2.g2": "c3fd1534cd95cc7ba1d0c803b657c1867fc4f6da855115a4d071d7525548de96",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Inner3.g3": "19e9f2cde020d488ec75cac9a1c3596ea7a331da7ad6bf9825513af7c893dd58",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Inner4.g4": "eff3e4d609a15e4ec72dc9e7a21728a4410df677db7d8c6c3f9b35ecb223ca9a",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Multi-Layer.gm1": "a2b63b046a84de96cbc7b94a4a3672049899a09e2853d9739c117387c027e685",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-NPTH.drl": "da74a972de49da926f415df4245957e55446c26ea4237283b098d6996bbaabcf",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-PTH.drl": "56b9e451326eae86ae4a2cbac1f92e9bc6024d6de7f1242c1d19e740a1ea8c17",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Top Layer.gtl": "8a6f06f763584d29ea807f47fe3d92aa2b131dc2fc944fa0f564324d9184235e",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Top Paste Mask Layer.gtp": "20694c0ecb42dcd176122275977a4b5dc663cbb2188e60ec74fbfb9c30d28fff",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Top Silkscreen Layer.gto": "3168e1b65674424357709bd0cbe74893dbdef3aec44c575c922670555c0b2afe",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-Top Solder Mask Layer.gts": "98fac9ea92052deaf71d9f529b90c11b04d12f0c28b89d4b0e55c6c512df5fc4",
+  "/var/tmp/lowzfets/finalcam/films/tidyboard-job.gbrjob": "22730a794fd1fd5f9ff1776b26fe3732d6ea988c7f28256578e0c16684534909"
+ },
+ "manufacturer_sources": {
+  "csd18535kcs": {
+   "URL": "https://www.ti.com/lit/ds/symlink/csd18535kcs.pdf",
+   "sha256": "55894e8461dc3663fcd2eb1880b5dbd1056acc734b0b799e69c1faa305bd5e5b"
+  },
+  "csd18535ktt": {
+   "URL": "https://www.ti.com/lit/ds/symlink/csd18535ktt.pdf",
+   "sha256": "c5953e46eae18b90b6865d6a3e678b683712206b66c6bc23c004869c792f5a66"
+  },
+  "csd18540q5b": {
+   "URL": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+   "sha256": "2e43c4a2ac82af8a089be0a9e413282326f8d7857254ac07390b458deca854e0"
+  },
+  "bq24133": {
+   "URL": "https://www.ti.com/lit/ds/symlink/bq24133.pdf",
+   "sha256": "e9edd50ef4421c1e48c2e0b5aa1a840caa013f78f8ea68726006f4b8e2a8203a"
+  },
+  "bq77915": {
+   "URL": "https://www.ti.com/lit/ds/symlink/bq77915.pdf",
+   "sha256": "b4c3be4ca64c0bd08b725e53538382c59dcc25a5dc455ffb827b8216dd42930d"
+  },
+  "lm74700-q1": {
+   "URL": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+   "sha256": "e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f"
+  }
+ }
+}

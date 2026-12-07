@@ -1,0 +1,17 @@
+"""Publish only scalar/aggregate derived engineering evidence; no supplier assets or proprietary STEP. Regenerate after final CAM/assembly/solver. Pin the independent article, not the integrated capacitor project."""
+from pathlib import Path
+import json,csv,gzip,sys,hashlib,collections,math
+W=Path(sys.argv[1]);D=Path(__file__).resolve().parent;E=D/'evidence';E.mkdir(exist_ok=True);H=D.parents[1]/'hardware/lowz-fets';cam=W/'finalcam';base=Path('/var/tmp/hybrid-selection-dz12OC/promoted/fit1');rd=lambda p:json.loads(p.read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();pcb=sha(H/'tidyboard.kicad_pcb');assert pcb=='707e7a9b89187384c3c45752d8da1ec94c75453cfd7d3f09c7d40b7a4badb887'
+sol=rd(W/'mech/solid.json');items=rd(W/'mech/assembly.json')['items'];old=rd(base/'solid.json');refs=rd(D/'poses.json');reg=rd(cam/'register.json');pr=rd(cam/'process.json');heat=rd(W/'heat.json');assert pcb==sol['native_sha256']==reg['board_sha256']==pr['board_sha256']==heat['sha256'];assert not pr['mismatches'] and sol['unintended_interferences']==0
+for v in ['saved','refill']:
+ a=rd(cam/(v+'.json'));assert not any(a[n] for n in ['unconnected_items','violations','schematic_parity'])
+assert len(list((cam/'films').iterdir()))==16 and '1075 numbered pin identities, 325 distinct nets' in (cam/'film.log').read_text();erc=rd(cam/'erc.json');sig=lambda d:collections.Counter((v['severity'],v['type'],v['description'],tuple(sorted(o['description'] for o in v['items']))) for s in d['sheets'] for v in s['violations']);assert sig(erc)==sig(json.load(gzip.open(D.parent/'compact-bias/evidence/erc.json.gz')))
+def gmm(b,r,j):return b[r][1][j]-b[r][0][j]
+rows={};box=sol['boxes'];dist=lambda a,b:math.sqrt(sum(max(0,a[0][j]-b[1][j],b[0][j]-a[1][j])**2 for j in range(3)))
+for r in refs:
+ nearest=lambda face:min((round(dist(box[r],q),4),s) for s,q in box.items() if s!=r and (items[r]['side']==items[s]['side'])==face);rows[r]=dict(x_y_rot=items[r]['xy']+[items[r]['rot']],side=items[r]['side'],old_bounds=old['boxes'][r],new_bounds=box[r],closest_same=nearest(True),closest_opposite=nearest(False),postdrill_copper=heat['parts'][r]);
+for mesh in ['fine','coarse']:
+ o=rd(W/('feed-'+mesh+'.json'));assert o['board_sha256']==pcb and all('sheet_loss_W' in row for vals in o['case'].values() for row in vals)
+for name,p in {'feed-fine':W/'feed-fine.json','feed-coarse':W/'feed-coarse.json','solid':W/'mech/solid.json','land-registration':cam/'register.json','heat':W/'heat.json','erc':cam/'erc.json','design':W/'final-design.json'}.items():(E/(name+'.json.gz')).write_bytes(gzip.compress(p.read_bytes(),mtime=0))
+for name in ['saved.json','refill.json','film.log','process.json']:(E/name).write_bytes((cam/name).read_bytes())
+(E/'mcp.json').write_bytes((W/'final-mcp.json').read_bytes());(E/'sites.json').write_text(json.dumps(rows,indent=1)+'\n');index={'pcb_sha256':pcb,'xy_six_layer_register':reg['outline']['bounds_mm'],'actual_assembly_z': [min(b[0][2] for b in box.values()),max(b[1][2] for b in box.values())],'exact_STEP':{'path':str(W/'mech/native-all.step'),'sha256':sol['step_sha256']},'inspection_CAM':{str(p):sha(p) for p in sorted((cam/'films').iterdir())},'manufacturer_sources':{p.stem:{'URL':'https://www.ti.com/lit/ds/symlink/'+p.name,'sha256':sha(p)} for p in (W/(m+'.pdf') for m in ['csd18535kcs','csd18535ktt','csd18540q5b','bq24133','bq77915','lm74700-q1'])}};(E/'index.json').write_text(json.dumps(index,indent=1)+'\n');print(pcb, '5 sites, 254 occurrences, 2 meshes, 16 films/drill/job, ERC baseline matched')

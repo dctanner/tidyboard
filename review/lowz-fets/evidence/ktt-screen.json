@@ -1,0 +1,90 @@
+{
+  "Q101": {
+    "sampled": 162,
+    "shadow_clear": 0,
+    "best_offsets_xy": [
+      4,
+      -4
+    ],
+    "offset_unit_mm": 0.5,
+    "best_clearance_box": [
+      16,
+      10.76
+    ],
+    "overlap_mm2_by_ref": {
+      "C101": 5.12,
+      "C102": 0.1712,
+      "C104": 1.28,
+      "C105": 1.28,
+      "J202": 0.2546
+    }
+  },
+  "Q102": {
+    "sampled": 162,
+    "shadow_clear": 0,
+    "best_offsets_xy": [
+      -2,
+      0
+    ],
+    "offset_unit_mm": 0.5,
+    "best_clearance_box": [
+      16,
+      10.76
+    ],
+    "overlap_mm2_by_ref": {
+      "C103": 1.28,
+      "R104": 1.28,
+      "R106": 0.0443
+    }
+  },
+  "Q201": {
+    "sampled": 162,
+    "shadow_clear": 0,
+    "best_offsets_xy": [
+      0,
+      4
+    ],
+    "offset_unit_mm": 0.5,
+    "best_clearance_box": [
+      16,
+      10.76
+    ],
+    "overlap_mm2_by_ref": {
+      "D301": 2.025
+    }
+  },
+  "Q202": {
+    "sampled": 162,
+    "shadow_clear": 0,
+    "best_offsets_xy": [
+      -4,
+      -4
+    ],
+    "offset_unit_mm": 0.5,
+    "best_clearance_box": [
+      10.76,
+      16
+    ],
+    "overlap_mm2_by_ref": {
+      "R202": 0.512,
+      "R204": 0.2512
+    }
+  },
+  "Q301": {
+    "sampled": 162,
+    "shadow_clear": 0,
+    "best_offsets_xy": [
+      4,
+      4
+    ],
+    "offset_unit_mm": 0.5,
+    "best_clearance_box": [
+      16,
+      10.76
+    ],
+    "overlap_mm2_by_ref": {
+      "C303": 1.28,
+      "U301": 3.2014
+    }
+  }
+}
