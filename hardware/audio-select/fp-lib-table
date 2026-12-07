@@ -28,4 +28,5 @@
 (lib (name "GuardParts") (type "KiCad") (uri "${KIPRJMOD}/../guard/GuardParts.pretty") (options "") (descr ""))
 (lib (name "TidyProcess") (type "KiCad") (uri "${KIPRJMOD}/TidyProcess.pretty") (options "") (descr "JLC06161H-3313 reviewed lands; J611 mechanical pitch on HOLD"))
 (lib (name "TidyJoined") (type "KiCad") (uri "${KIPRJMOD}/TidyJoined.pretty") (options "") (descr "Drawing-specific local assembly variants"))
-(lib (name "Bias") (type "KiCad") (uri "${KIPRJMOD}/Bias.pretty") (options "") (descr "")))
+(lib (name "Bias") (type "KiCad") (uri "${KIPRJMOD}/Bias.pretty") (options "") (descr ""))
+(lib (name "Sensor_Audio") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Sensor_Audio.pretty") (options "") (descr "KiCad standard library")))
