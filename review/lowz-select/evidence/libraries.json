@@ -1,0 +1,144 @@
+{
+  "board_sha256": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "installed_land_libraries": {
+    "C510": {
+      "library": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "file_sha256": "81b72303abbe9d8b2d736276a64002df29937b29faf6959e3a627f2d7c253ce2",
+      "pad_signature": "912577902ac9e7012c78bbafbdba47baf1cd5068eb208ef771f96834165f499e",
+      "model_filename": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+      ],
+      "native_nets": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      }
+    },
+    "C526": {
+      "library": "Capacitor_SMD:CP_Elec_6.3x5.8",
+      "file_sha256": "984b5d5fc095d8b29106905f6020e16a4b1e80f409cc4b4250461a4385f8e60f",
+      "pad_signature": "912577902ac9e7012c78bbafbdba47baf1cd5068eb208ef771f96834165f499e",
+      "model_filename": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step"
+      ],
+      "native_nets": {
+        "1": "S_PRE",
+        "2": "GND"
+      }
+    },
+    "C560": {
+      "library": "Capacitor_SMD:CP_Elec_6.3x7.7",
+      "file_sha256": "81b72303abbe9d8b2d736276a64002df29937b29faf6959e3a627f2d7c253ce2",
+      "pad_signature": "912577902ac9e7012c78bbafbdba47baf1cd5068eb208ef771f96834165f499e",
+      "model_filename": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+      ],
+      "native_nets": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      }
+    },
+    "C561": {
+      "library": "Capacitor_SMD:CP_Elec_6.3x5.8",
+      "file_sha256": "984b5d5fc095d8b29106905f6020e16a4b1e80f409cc4b4250461a4385f8e60f",
+      "pad_signature": "912577902ac9e7012c78bbafbdba47baf1cd5068eb208ef771f96834165f499e",
+      "model_filename": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step"
+      ],
+      "native_nets": {
+        "1": "S_PRE",
+        "2": "GND"
+      }
+    },
+    "C562": {
+      "library": "Capacitor_SMD:C_1206_3216Metric",
+      "file_sha256": "0bbfd1e461a7affe3ccb4f4dfe2534925ca853c7537e23addb29066df8015135",
+      "pad_signature": "1622b9acad1339d1e6d73346d9e03d587cac358d8fb6c1e7d9d5ca5bbbd1583e",
+      "model_filename": [
+        "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+      ],
+      "native_nets": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      }
+    },
+    "C911": {
+      "library": "Bias:RYHT_D10_L12_P5",
+      "file_sha256": "631c0d77d88fd1fa9f1d4bdb34a7d782ed476b801ac61f194f9b12e22c29fdf1",
+      "pad_signature": "04ba222cf23a36d9416998744249909b074c5eb33562fe75206573adfc0a6dd8",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/Honor-RYHT25V1000UF10x12.step"
+      ],
+      "native_nets": {
+        "1": "SERVO_12V_SW",
+        "2": "GND"
+      }
+    },
+    "Q101": {
+      "library": "TidyJoined:TI_Q5B_GDS",
+      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+      ],
+      "native_nets": {
+        "1": "/battery/AC_GATE",
+        "2": "/battery/ADAPTER",
+        "3": "/battery/AC_SOURCE"
+      }
+    },
+    "Q102": {
+      "library": "TidyJoined:TI_Q5B_GDS",
+      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+      ],
+      "native_nets": {
+        "1": "/battery/AC_GATE",
+        "2": "/battery/ACP",
+        "3": "/battery/AC_SOURCE"
+      }
+    },
+    "Q201": {
+      "library": "TidyJoined:TI_Q5B_GDS",
+      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+      ],
+      "native_nets": {
+        "1": "/battery/DSG_G",
+        "2": "/battery/FET_D",
+        "3": "/battery/SHUNT_LOW"
+      }
+    },
+    "Q202": {
+      "library": "TidyJoined:TI_Q5B_GDS",
+      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+      ],
+      "native_nets": {
+        "1": "/battery/CHG_G",
+        "2": "/battery/FET_D",
+        "3": "GND"
+      }
+    },
+    "Q301": {
+      "library": "TidyJoined:TI_Q5B_GDS",
+      "file_sha256": "94256879144c72f23dce0b3504fd62d81f643ec805f79ebf67c4b061a3189ccd",
+      "pad_signature": "dfaa5aa86acd3305f41be021ebfc534e710461fb8d55cc9c2043e47e63e30e1b",
+      "model_filename": [
+        "${KIPRJMOD}/mechanical/TI-Q5B.step"
+      ],
+      "native_nets": {
+        "1": "/battery/ID_GATE",
+        "2": "+PACK_PROTECTED",
+        "3": "/battery/RUN"
+      }
+    }
+  },
+  "via_review_sha256": "83d63d445f75c289d626ef8ffab12e19c8af22c03d100cba17d49a632c9054d8",
+  "numbered_land_matching": "canonicalized pad number, own-face admitted signed local XY, pad size and drill; independent X2 GDS stencil separately tested"
+}

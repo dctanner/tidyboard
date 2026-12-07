@@ -1,0 +1,8 @@
+"""Compare fresh completed CAM compiles without requiring timestamped Gerber byte hashes to match; verify each registered file set independently and signed physical partitions exactly."""
+from pathlib import Path
+import sys,json,hashlib,collections
+P,Q=map(Path,sys.argv[1:3]);J=lambda p:json.loads(p.read_bytes());H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();rev='efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34';results=[]
+for w in (P,Q):
+ reg=J(w/'register.json');part=J(w/'partitions.json');hashes={p.name:H(p)for p in (w/'films').iterdir()};assert len(hashes)==16 and reg.pop('films_sha256')==part.pop('film_sha256')==hashes and H(w/'src/hardware/lowz-select/tidyboard.kicad_pcb')==reg['board_sha256']==rev
+ assert all(not J(w/(mode+'.json'))[n]for n in ('violations','schematic_parity','unconnected_items')for mode in ('saved','refill'));erc=sorted((v['severity'],v['type'],v['description'],sorted(i['description']for i in v['items']))for s in J(w/'erc.json')['sheets']for v in s['violations']);assert collections.Counter(r[0] for r in erc)=={'warning':41};results.append((reg,part,erc))
+assert results[0]==results[1];members={n:H(P/n)for n in ('expected.csv','film.log','process.json','features.json','holes.json','fit.json')};assert all(H(Q/n)==v for n,v in members.items());print(json.dumps(dict(board_sha256=rev,passed=True,named_nets=len(results[0][1]['components']),identical_geometry_checks=['registered outline, copper areas, pads, via transitions, stack and drills','six-film & drill connected components including pin IDs and labels','saved and refill DRC, opens and parity clean; identical 41 ERC warning signatures'],identical_receipts=members,passes=[str(p.resolve()) for p in (P,Q)]),indent=2))

@@ -2,7 +2,7 @@
 # Additional independent geometry and process screens. CAM and private all-fitted STEP must exist.
 set -eu
 export W=$(realpath "$1"); source review/compact-bias/env.sh; D=review/lowz-select; C="$W/cam2"; M="$W/fit2"; B=hardware/lowz-select/tidyboard.kicad_pcb
-python3 "$D/bom.py" "$W/bom"; python3 "$D/orient.py" "$M"; python3 "$D/land.py" "$W" >"$W/lands.json"; python3 "$D/corners.py" >"$W/corners.json"
+python3 "$D/bom.py" "$W/bom"; python3 "$D/orient.py" "$M"; python3 "$D/libraries.py" "$W"; python3 "$D/land.py" "$W" >"$W/lands.json"; python3 "$D/corners.py" >"$W/corners.json"
 "$HOME/.local/share/seeed-kicad-mcp/runtime/bin/python" manufacturing/minsize/selected/mcp_stats.py "$B" >"$W/mcp.json"
 python3 manufacturing/size25/six/shoes.py "$B" "$C/fit.json" >"$C/shoes.json"
 python3 review/compact-route/heat.py "$B" "$C/films" >"$C/heat.json" & t=$!

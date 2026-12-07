@@ -1,0 +1,22 @@
+{
+  "board_sha256": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "passed": true,
+  "named_nets": 325,
+  "identical_geometry_checks": [
+    "registered outline, copper areas, pads, via transitions, stack and drills",
+    "six-film & drill connected components including pin IDs and labels",
+    "saved and refill DRC, opens and parity clean; identical 41 ERC warning signatures"
+  ],
+  "identical_receipts": {
+    "expected.csv": "ab494ffcb18473a51e0bd32c50f63f908d6d222f14c2250b4fd23d3c47d5ce85",
+    "film.log": "04c1180bb704b47397fd5f1f15850fa411fe79bc0da8eacc18992ca154106139",
+    "process.json": "1fa843cdd647132aa94f1b7278ef02a8483e8e02d61042817c9d7c3ac86fa3ba",
+    "features.json": "b361ef727bc70af1be7461e04cdf1914095c95b7294666135bb572c5ecdb5165",
+    "holes.json": "b310be45e838ef36ea967aefda78f170c5100752c6dc001046f68b2a66929767",
+    "fit.json": "11437b44f0b37a3e72b90054147ed0666a7bb0705778d3a8dbc11b69274cee0a"
+  },
+  "passes": [
+    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz/cam2",
+    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz/repeatcam3"
+  ]
+}
