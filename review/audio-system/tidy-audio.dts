@@ -29,11 +29,11 @@
         __overlay__ {
             // Keep EXACT root node name for the downstream by-name codec binding.
             voicehat-codec {
-                compatible = "google,voicehat";
+                compatible = "tidyboard,ordered-voicehat"; // audio-driver/ only; no vendor fallback
                 #sound-dai-cells = <0>;
                 pinctrl-names = "default";
                 pinctrl-0 = <&tidy_sd17>;
-                sdmode-gpios = <&rp1_gpio 17 0>; // active-high LEFT; probe requests OUT_LOW
+                sdmode-gpios = <&rp1_gpio 17 0>; // active-high LEFT; probe sets output low
                 voicehat_sdmode_delay = <5>;
                 status = "okay";
             };

@@ -31,6 +31,28 @@ def read_dtb(f):
 def string(b): return b.rstrip(b'\0').decode()
 def cells(b): return list(struct.unpack('>'+str(len(b)//4)+'I',b))
 def sha(f): return hashlib.sha256(f.read_bytes()).hexdigest()
+
+def validate_dma(nodes, prod):
+    provider = string(nodes['/__symbols__']['rp1_dma'])
+    controller = nodes[provider]
+    if (provider != prod.rsplit('/',1)[0]+'/dma@188000' or
+            string(controller['compatible']) != 'snps,axi-dma-1.01a' or
+            cells(controller['#dma-cells']) != [1]):
+        raise ValueError('RP1 DMA controller identity/cell format')
+    h, = cells(controller['phandle'])
+    names = string(nodes[prod]['dma-names']).split('\0')
+    raw = cells(nodes[prod]['dmas'])
+    if names != ['tx','rx'] or len(raw) != 4:
+        raise ValueError('DMA names/tuple count')
+    tx, rx = raw[:2], raw[2:]
+    # include/dt-bindings/mfd/rp1.h at pinned Linux SHA, not inferred from DTB.
+    if tx[1] == rx[1]:
+        raise ValueError('duplicate TX/RX request')
+    if tx != [h,0x20] or rx != [h,0x1f]:
+        raise ValueError('wrong DMA provider or I2S0 request')
+    return {name:dict(provider=provider,phandle=handle,request=req)
+            for name,(handle,req) in zip(names,(tx,rx))}
+
 with tempfile.TemporaryDirectory(dir=T) as td:
     o=Path(td)/'tidy-audio.dtbo'; p=Path(td)/'applied.dtb'
     sp.run(['dtc','-@','-I','dts','-O','dtb','-o',o,D/'tidy-audio.dts'],check=True)
@@ -48,8 +70,21 @@ with tempfile.TemporaryDirectory(dir=T) as td:
     assert prod==sym('rp1_i2s0') and prod.endswith('/i2s@a0000') and pins.startswith(g+'/')
     assert cells(z[prod]['pinctrl-0'])==[ph(pins)] and string(z[pins]['function'])=='i2s0'
     assert string(z[pins]['pins']).split('\0')==['gpio18','gpio19','gpio20','gpio21']
-    assert string(z[prod]['dma-names']).split('\0')==['tx','rx'] and len(cells(z[prod]['dmas']))==4
-    assert string(z[codec]['compatible'])=='google,voicehat' and cells(z[codec]['sdmode-gpios'])==[ph(g),17,0]
+    dma=validate_dma(z,prod)
+    assert is_enabled(dma['tx']['provider'])
+    # Actual mutated applied DTBs, not fabricated parser inputs.
+    negative=[]; h=dma['tx']['phandle']
+    for raw,error in (([h,32,h,32],'duplicate TX/RX request'),
+                      ([ph(g),32,h,31],'wrong DMA provider or I2S0 request'),
+                      ([h,31,h,32],'wrong DMA provider or I2S0 request')):
+        bad=Path(td)/'bad.dtb'; bad.write_bytes(p.read_bytes())
+        sp.run(['fdtput','-t','u',bad,prod,'dmas',*map(str,raw)],check=True)
+        try: validate_dma(read_dtb(bad),prod)
+        except ValueError as e:
+            if str(e)!=error: raise
+            negative.append(dict(cells=raw,rejected=error))
+        else: raise AssertionError('accepted malformed DMA tuples')
+    assert string(z[codec]['compatible'])=='tidyboard,ordered-voicehat' and cells(z[codec]['sdmode-gpios'])==[ph(g),17,0]
     assert cells(z[codec]['pinctrl-0'])==[ph(sd)] and string(z[sd]['function'])=='gpio' and string(z[sd]['pins'])=='gpio17' and 'bias-pull-down' in z[sd]
     assert cells(z[sd]['drive-strength'])==[8]
     assert cells(z[codec]['voicehat_sdmode_delay'])==[5] and cells(z[sound]['i2s-controller'])==[ph(prod)] and string(z[sound]['compatible'])=='googlevoicehat,googlevoicehat-soundcard'
@@ -70,4 +105,4 @@ with tempfile.TemporaryDirectory(dir=T) as td:
                 for pin in string(z[n].get('pins',b'')).split('\0'):
                     if pin in ('gpio17','gpio18','gpio19','gpio20','gpio21'): owners.setdefault(pin,[]).append(s)
     assert owners=={**{f'gpio{i}':[prod] for i in range(18,22)},'gpio17':[codec]},owners
-    print(json.dumps(dict(dtc=sp.check_output(['dtc','-v'],text=True).strip(),base_sha256=sha(base),dts_source_sha256=sha(D/'tidy-audio.dts'),overlay_sha256=sha(o),merged_sha256=sha(p),kernel=(W/'git_hash').read_text().strip(),added=sorted(set(z)-set(a)),changed=changed,active_default_pin_owners=owners,dma=['tx','rx'],module_index=modules,target='real CM5/CM5IO, static application only'),indent=2))
+    print(json.dumps(dict(dtc=sp.check_output(['dtc','-v'],text=True).strip(),base_sha256=sha(base),dts_source_sha256=sha(D/'tidy-audio.dts'),overlay_sha256=sha(o),merged_sha256=sha(p),kernel=(W/'git_hash').read_text().strip(),added=sorted(set(z)-set(a)),changed=changed,active_default_pin_owners=owners,dma=dma,dma_negative=negative,vendor_module_index_before_replacement=modules,target='real CM5/CM5IO, static application only'),indent=2))

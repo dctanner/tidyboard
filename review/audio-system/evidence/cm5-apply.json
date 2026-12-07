@@ -1,9 +1,9 @@
 {
   "dtc": "Version: DTC 1.7.2",
   "base_sha256": "5632603c29a65da9dc93a1b9b80f45245ff813cd13f97a6af5e0686d58e6b615",
-  "dts_source_sha256": "2bbbf0ae18f51bd75f5cb4506745eb393b02b5a940e49e88f3cbf65aee396fc7",
-  "overlay_sha256": "22f599394bbb3715c61d112510995780e2351b80573f050765276e8896fb682f",
-  "merged_sha256": "c88d62bede03877993c60c96f5d33d5fafe1fe06b0a8cbba69c2c73c3811d8cb",
+  "dts_source_sha256": "75054dd0d6ec3a2d7814ad88d43b4256bd0fa11b988710b16d592aa23cf94536",
+  "overlay_sha256": "199d84c787bff509b2b1a9b2d4bcbb59322947701457cef8ae7d219ae3bd95cf",
+  "merged_sha256": "451b563550847f6997c9fa2fb967497cdfaea8185dd883f00928bfd1627ec50e",
   "kernel": "3dd2c2c507c271d411fab2e82a2b3b7e0b6d3f16",
   "added": [
     "/axi/pcie@1000120000/rp1/gpio@d0000/tidy-audio-sd17",
@@ -39,11 +39,48 @@
       "/axi/pcie@1000120000/rp1/i2s@a0000"
     ]
   },
-  "dma": [
-    "tx",
-    "rx"
+  "dma": {
+    "tx": {
+      "provider": "/axi/pcie@1000120000/rp1/dma@188000",
+      "phandle": 42,
+      "request": 32
+    },
+    "rx": {
+      "provider": "/axi/pcie@1000120000/rp1/dma@188000",
+      "phandle": 42,
+      "request": 31
+    }
+  },
+  "dma_negative": [
+    {
+      "cells": [
+        42,
+        32,
+        42,
+        32
+      ],
+      "rejected": "duplicate TX/RX request"
+    },
+    {
+      "cells": [
+        45,
+        32,
+        42,
+        31
+      ],
+      "rejected": "wrong DMA provider or I2S0 request"
+    },
+    {
+      "cells": [
+        42,
+        31,
+        42,
+        32
+      ],
+      "rejected": "wrong DMA provider or I2S0 request"
+    }
   ],
-  "module_index": [
+  "vendor_module_index_before_replacement": [
     "snd-soc-googlevoicehat-codec",
     "snd-soc-rpi-simple-soundcard",
     "designware_i2s"
