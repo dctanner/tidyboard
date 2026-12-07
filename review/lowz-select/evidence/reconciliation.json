@@ -1,5 +1,5 @@
 {
-  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
   "sheet_sha256": {
     "battery.kicad_sch": "15599233d437afa572192cfb316e5b9971cbd9e1fc3c6712f89c17c4a809d664",
     "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
@@ -15,7 +15,7 @@
     "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
   },
   "selections_sha256": "b710314b1e880c43e93a2e78fcce22da61d81a8ac7086ec58811554f39227c79",
-  "catalog_sha256": "afcda2c01489ce3ef39fef51c193d17467b0c14f74dc7cd6fa73fc1060571675",
+  "catalog_sha256": "7837b634f382a0a4d576d32e8ea0e743694e984273493cf4c618e49eb97fc8e8",
   "schematic_refs": 279,
   "board_only": 5,
   "numbered_land_instances": 1138,

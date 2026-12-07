@@ -1,10 +1,10 @@
 {
-  "native_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
-  "source_CAD": "FR-default (source digests below); efb511f0 is a separate, non-orderable bin study",
+  "native_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "source_CAD": "Can-clearance repair candidate; c9238ab remains the prior FR default; efb511f0 is a separate non-orderable bin study",
   "production_release": false,
-  "private_root": "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fr",
-  "private_step_sha256": "42d71a31344b7d46975ac5b8962a3faf5e23b58bb46c0c6791234511db5df1a7",
-  "overlay_sha256": "5da33aefee327fdd93b579e74393cc76d6f6066eff2e7b98b9dee6d2693b70b0",
+  "private_root": "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fixed",
+  "private_step_sha256": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
+  "overlay_sha256": "55ac3a01a4cad04f3e8f31e33f44eb419566bb6cd206f1d81976620670b57287",
   "files": {
     ".gitignore": "79537ce34d896cc83687ea965c036a54cf5f993453635248a430fc71194df143",
     "AssembledPower.kicad_sym": "d355bad530ea5192956dc6ed749f20eefcb9a6151f92159a2eecfa6122dec7e7",
@@ -13,7 +13,7 @@
     "GuardSymbols.kicad_sym": "a8c26b6a397fbeff0d1f56359fcd77d942c7f430c76abc9f233181131ccfbf02",
     "KeyedEco.kicad_sym": "37cae51a4e288e6b35d19392455bfb9ef5a3997b1ee795e1f84c6e24e8e7a288",
     "PackCM5.kicad_sym": "ea515217265df71b43dbdc99caafb3e106c4aa54c0e4f816e1805c3d46e2b7a5",
-    "README.md": "5d03c98e6b2d2bf32fc9565936e79d7e8ce4d09284cb001af72c8e803ae023e8",
+    "README.md": "836c3b511a2d11ce3cdf4cc0c509a4f39438026e215ce27ac9f62f2e98ad3ab7",
     "TidyJoined.pretty/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod": "a2706abb5441894a3c9676584cb2cc74605e7da442dbcc2f058d846620daf23b",
     "TidyJoined.pretty/Amphenol_10164227-1004A1RLF.kicad_mod": "8154589323d683bba449acad01a4f5dd86d3361047b743b640ff62c2af7bc30b",
     "TidyJoined.pretty/CP_Elec_6.3x5.8.kicad_mod": "274dab134b6968554373cdaf3eb71cf7bfaf57c8c1e4389dffe340bb0bf1696f",
@@ -55,7 +55,7 @@
     "servo12.kicad_sym": "f00e257ef06f1f3898b092d2c0aba778563865af20628ceb38621ca6733cbdaf",
     "sym-lib-table": "bf99075f9b248148d330485f671ca47e66acf59e68c846d08e34b3d917b917a3",
     "tidyboard.kicad_dru": "b63e7ede97df0c08315ffda3849de87a563e56be97902d3eec3f319b9f7de46b",
-    "tidyboard.kicad_pcb": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
+    "tidyboard.kicad_pcb": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
     "tidyboard.kicad_pro": "7930c4f993272309d18b41d0c9596da68644357d82f983a1e5e05ee86f151bf1",
     "tidyboard.kicad_sch": "8213d2d119163ac31b9b776f56361add7a3149790a3270303602c46304d66cd7",
     "usb-argo-lib.kicad_sym": "2a5e709fb501281407db41c4c8edd6cbcf6d04bbdafc66f661b8243da405906e",
@@ -64,33 +64,33 @@
     "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
   },
   "private_CAM_hashes": {
-    "tidyboard-Inner1.g1": "1b3955d5df75ea51bf8ee048347a6ddacff1817d80811722f4fcde233ae227da",
-    "tidyboard-Multi-Layer.gm1": "5fe83ae826446c4c0e530f1629cbd32ee1f6a55bb6bb364842de351acee96403",
-    "tidyboard-Bottom Paste Mask Layer.gbp": "0513b4d5a1ac25cfdbbea0b2644006ce1b0fc39a50d49012af7f6cc8cd9145a2",
-    "tidyboard-Top Silkscreen Layer.gto": "72fb33bded38a574166976c4bcb2d3ff0fd1cf4c0b55ffb55077a9d45ab5a4c3",
-    "tidyboard-Bottom Silkscreen Layer.gbo": "98f598b0b83148102b4dfc1b21e6f052dfcfdd659f7e4efbd333e864c54bc0b0",
-    "tidyboard-Inner4.g4": "1af491c4580b7b47c23684f9770a739a447f8b477d9369f653941b8dce6b1552",
-    "tidyboard-Top Paste Mask Layer.gtp": "895c06a2345b2edcbf0687e18cfcab546af89fc18792ce6e02d2d57f397e265f",
-    "tidyboard-Inner2.g2": "ae8afdcaabb72db6531edd0f82731412445819c3892ff8d033c1d29b71b4d2c3",
-    "tidyboard-Bottom Layer.gbl": "9a64bba7621f9f3922a870ac5b4d7e8253018dc066281a2d2c714fa22d60a778",
-    "tidyboard-Top Layer.gtl": "7c498ec4dd42293e9a2259fb7c69a82993b38f19e1ad859108095eb79061cdc1",
-    "tidyboard-NPTH.drl": "ecc6af538bfdec9c36250d8714ca48b7e178322177ac2d0c3fb7469a8c666609",
-    "tidyboard-Inner3.g3": "30e72c72b2f2ceeb35ee045f8a738af15c424bd1ece8d15829f3bf29b957a415",
-    "tidyboard-job.gbrjob": "48d0e9bba1357dd38254b41c52d777caec5bca91ba6faa654a56a6c5b1bfa314",
-    "tidyboard-PTH.drl": "e3bafe097e7a3cf90058b12d8499f786ab1e0bd68a2ba437bc04c3e4d1dec4d0",
-    "tidyboard-Top Solder Mask Layer.gts": "0d0ca18e6db5ac68a36aa953e8eec5242ee504d61d63d0dbe2b3f2afd11aacd3",
-    "tidyboard-Bottom Solder Mask Layer.gbs": "7375674f835f13965187f8a01a09b9dc69b6cc8b8bf7151e0e3dc7f46f36424d"
+    "tidyboard-Inner1.g1": "33c8f6dbdaa43ada76b289d4e1c379c6e1af1a5c33cc760eccd68f93b77ba7c4",
+    "tidyboard-Multi-Layer.gm1": "ba737773fdbe4d5b1e12365c1a50edc86d2d28367aa9bdd75abc4bd3c03cda93",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "9a6c92ff877daafe1616b0e4f79693958d9ccbf0acc3e9c174f9c88b2bf6c2c2",
+    "tidyboard-Top Silkscreen Layer.gto": "6b8aeee5f3016f27294375ffefb821a78fd892d1eace6087589f55cc1c494c92",
+    "tidyboard-Bottom Silkscreen Layer.gbo": "a35d681ae8eea5fc138a0a76cc4573f768d96d9dddcce864b2cb2225d8f4c46a",
+    "tidyboard-Inner4.g4": "44efa1e1094ab76f111ad40e8fd164e0745bf583ec07bb2a0f041e457da35e35",
+    "tidyboard-Top Paste Mask Layer.gtp": "4c9a2a982fb6593a04ca6fc4c3b52db887436bb793a2ce73da4689494ece391f",
+    "tidyboard-Inner2.g2": "db2d1647858439d9df3c9a0db75221d73bb19209b496ad57c5107f3f427773d9",
+    "tidyboard-Bottom Layer.gbl": "75c36f2e0e04c522179b474019dd88bbdeb34ccc2d1ebf5e2fada74bee437042",
+    "tidyboard-Top Layer.gtl": "63f91ad88f6e84947d808abb404798fdc9d8c84dcc23465e0090ee1dddaa70d2",
+    "tidyboard-NPTH.drl": "c1445a67bb9ce0a084e6183bd82c9951bdc23fc5160f1715e42a817df33e49f7",
+    "tidyboard-Inner3.g3": "82f3db74fc9733d749b4545a6746dc1292e3631ee0331ee47b8f4590f60678ee",
+    "tidyboard-job.gbrjob": "36d1bb281b7238fce1396d2fba1dccaac7358bee7a286d0ec3c808400d391314",
+    "tidyboard-PTH.drl": "036d02e508275dde93e85f0c9c836b1c6874dd28d4f975479d51fcf0d42e9950",
+    "tidyboard-Top Solder Mask Layer.gts": "23e1b46f4418cfc05aecf5cc3d6e6cfc7a7b7a32619113a9ee28a808ae866f4f",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "1ad52f739e3efdb28ba84f4920e7fc8ad7d45b051e0578015b392ee06f5583e6"
   },
   "private_fit2_images": {
     "angled-top.png": {
-      "sha256": "8540def5c29a2c106c047b44ad28ed1bfb68712af4420a8980b85cf148c98201",
+      "sha256": "2909ed1d544c341da1ea246033177c8dfc4012afc7d222649f95e3ec69f8cc15",
       "dimensions_px": [
         1264,
         928
       ]
     },
     "profile-after.png": {
-      "sha256": "111c5c1ccc30a765fe2bc497a7feb2130ad056b2429e08041e7bca8c4c1e99b4",
+      "sha256": "642177fcb7b8ff6f642d8af2be3f81e71b5265e04f557abd7f888421fd0376b6",
       "dimensions_px": [
         1280,
         640
@@ -104,14 +104,14 @@
       ]
     },
     "profile-comparison.png": {
-      "sha256": "d0cb4bf6db989644ee0d6bd583bf12117d9e032ed8fb8164eae7d00c1611a773",
+      "sha256": "195942099c813ac2d5e4e51c0d9c5776a1c40327fb438db7c142024802c202df",
       "dimensions_px": [
         1280,
         1280
       ]
     },
     "angled-bottom.png": {
-      "sha256": "a5313e7b4c33b0d55e3039a1bfe0c616a1fbec525037aaa7799a039a46b8c0e9",
+      "sha256": "ddb1b370e27c4a008ca029c66208eaaf25becdac83b5e3edb8d45c89408446c7",
       "dimensions_px": [
         1264,
         928
@@ -163,104 +163,108 @@
   ],
   "loads_min_V": {
     "0.2": {
-      "j530": 4.7789504,
-      "j611": 4.7650014,
-      "cc530": 4.879564507800702,
-      "cc611": 4.779159007809657,
-      "cm5": 4.8946853
+      "j530": 4.778533,
+      "j611": 4.7647992,
+      "cc530": 4.879532783849066,
+      "cc611": 4.779167383858009,
+      "cm5": 4.8944104
     },
     "0.211": {
-      "j530": 4.778993,
-      "j611": 4.7648018,
-      "cc530": 4.879506397466363,
-      "cc611": 4.762672297475813,
-      "cm5": 4.8946925
+      "j530": 4.7785765,
+      "j611": 4.7645998,
+      "cc530": 4.879475035938599,
+      "cc611": 4.7626809359480395,
+      "cm5": 4.8944181
     },
     "0.25": {
-      "j530": 4.7791443,
-      "j611": 4.764094,
-      "cc530": 4.87930058809916,
-      "cc611": 4.704219388110365,
-      "cm5": 4.8947179
+      "j530": 4.7787307,
+      "j611": 4.7638931,
+      "cc530": 4.879270356983319,
+      "cc611": 4.704228756994516,
+      "cm5": 4.8944453
     }
   },
-  "mesh_delta_V": 0.00047209999999964225,
+  "mesh_delta_V": 0.00045770000000011635,
   "feed_W_fine_coarse": [
     {
-      "run_steady": 1.6379915244945316,
-      "run_1s": 2.3133624526080308,
-      "mobile_steady": 1.0842222837289863,
-      "mobile_1s": 1.3701154651465457,
-      "usb_priority_steady": 0.9973062532530216,
-      "usb_priority_1s": 1.299938409460542,
-      "charge_only": 0.6187154976690021,
-      "guard_9A": 1.849077974340723,
-      "guard_11A": 2.8236944054865205
+      "run_steady": 1.64632282626849,
+      "run_1s": 2.3243958303216026,
+      "mobile_steady": 1.0889690427776781,
+      "mobile_1s": 1.375916506614587,
+      "usb_priority_steady": 1.0024840792660208,
+      "usb_priority_1s": 1.306352790271775,
+      "charge_only": 0.6187322644652569,
+      "guard_9A": 1.8584829232537319,
+      "guard_11A": 2.837161766335361
     },
     {
-      "run_steady": 1.6230037971642357,
-      "run_1s": 2.292801867090423,
-      "mobile_steady": 1.0749254782935336,
-      "mobile_1s": 1.3585284317920225,
-      "usb_priority_steady": 0.9880900430364674,
-      "usb_priority_1s": 1.2882046371004818,
-      "charge_only": 0.6135481202855426,
-      "guard_9A": 1.8321587924784035,
-      "guard_11A": 2.7985981175122596
+      "run_steady": 1.630469992328495,
+      "run_1s": 2.302879979077314,
+      "mobile_steady": 1.0793500658604147,
+      "mobile_1s": 1.3639732586755704,
+      "usb_priority_steady": 0.9926969974259019,
+      "usb_priority_1s": 1.2940065287976947,
+      "charge_only": 0.6135652728418506,
+      "guard_9A": 1.8405871492946095,
+      "guard_11A": 2.8108994792825124
     }
   ],
   "SI": {
     "max_postdrill_ground_gap_length_change_mm": 0.0,
     "same_return_transition_distances": true,
     "max_lateral_open_change_net_layer_mm": [
-      0.14620000000000033,
-      "HDMI0_TX0_P",
-      "gbl",
-      -0.14620000000000033
+      6.382000000000005,
+      "USB30_D_N",
+      "gtl",
+      6.382000000000005
     ]
   },
   "thermal_note": "Actual foil/via DC and local spreading proxies only. No release, test, order or powered operation.",
   "receipts": {
-    "alternative-fit.json": "8c958710f01d17bdad43292298d0cded5be66eca2b55aa3df87b8023452ad21f",
-    "artwork.json.gz": "c7de43b2beeaf4377cf63b40973a238e9d384001ea34582dc561430f8bafed94",
-    "bodies.csv": "5d4cff502627d60fe797368f06bcdd8644f90d13b77b58db46a0597709b3c81a",
-    "camera.json": "ece7201d6c830b97925b3e77678c9c571b0575f8a25ab006d8ee619ce872ded0",
-    "cooling.json": "1ede880d9ba9ca7ce92aa1744c87d60635736418c8be73f87d915964a1f24b5f",
-    "corners.json": "7f9efc2659d6bf4c4dff646ab4f91095782c4adc5211e73295bb1cb70b37499d",
-    "erc.json.gz": "e63646bcfc4fbbb4d96a6b1a5bc0b596c4ea05b06ddb520d7e4137f58a818605",
+    "alternative-fit.json": "c280d98369943ffd4218b427992644e6373926e2df03f15c72bcb442b4f01f1b",
+    "artwork.json.gz": "0cb921b5f480acb4d7e88c86e0584dc9d545b437f37d7d3cb3a7d9ffda2449b0",
+    "bodies.csv": "999e88a0e65269fb4675ca16ee3ee82f03bd03d3b71bced13fbab0bee1c6d41f",
+    "camera.json": "6468b9cc86c9a1d98f961160a17d64aca40d8cf880c74399b2b1061a9881a359",
+    "can-films.json": "6642e958ceb46d0123971af582d7f35c7f0dfa781e46d6ef1fd1c652af030cdb",
+    "cooling.json": "abaf0212a77b044c52d539fa37021e04159dcf262bc0cae30f2fb86b6fd4ebef",
+    "corners.json": "029e8292f8ed014a150ec05258a14aac72a324deebf2f9668d5e7dd6c1237360",
+    "erc.json.gz": "5b26044514f29b0c749c0ae236b3819dd6542f022c6b3b651706669c3a6e46b6",
     "expected.csv": "ab494ffcb18473a51e0bd32c50f63f908d6d222f14c2250b4fd23d3c47d5ce85",
-    "features.json.gz": "fdb27d9ac3f15d5ae7837b7d17916f04284adb6e897a91dbb640eb7e5e6ef8dc",
-    "feed.12.json.gz": "8547bf48ef5a53ac59a4d7b94100180f78fdf26656674aea72751ae5fdbf557e",
-    "feed.30.json.gz": "838414b5cbeb2c5f74bc7b3aa0d4e0987517fbe1415e92a89678636e680904a5",
-    "film.log": "04c1180bb704b47397fd5f1f15850fa411fe79bc0da8eacc18992ca154106139",
+    "features.json.gz": "f550d63e4a9f73cc79d336291c7eaa0dbbd9dba92319ed03c9dfbace0d471178",
+    "feed.12.json.gz": "4e74d3da52ec67f673d37de93eddd2591eac658e1abe8fe61a1c67b6597eb475",
+    "feed.30.json.gz": "93c631acde4769f142b3b103544641ec648df50d164b94d6279b3b8b74d773d9",
+    "film.log": "17abdfcc76370f60d6bd99040b4b37455267f52b85e5abbf852dbabf8b7f569f",
     "fit.json.gz": "3c1ace098170acbb94ecdda5110b5b19ecdda2388f08b65b1863e9f53032f458",
     "grouped-materials.csv": "1852cf2da6e9be753ef47eefea9fd5612c975e706e60585e6614c874ca85bfcf",
-    "heat.json.gz": "e59f90dbd875154410e196d5535b1c69273907d13b9ddbbee6fc308886921374",
-    "hot.12.json.gz": "e2b8e44768f0ea4fae33ef2edb84c3d3919572cdd7bf0ef65a88f125dd1ba400",
-    "hot.30.json.gz": "b1e11967cd6822b26d515d191a7b82980193c4711c484d4349cd8766e8863655",
-    "items.json.gz": "a910c7ab01ee751becacde16b0049ad0a45ec5b165f1ade3182f710073410e23",
-    "lands.csv.gz": "c338f5d330fc94166ba383ddcdad8e1f85555809b43e9cad691078eef348eabe",
-    "lands.json": "75837cbc2cbf07232d9115e5bd806e66b42703755df1fce433874e342db2ea5d",
-    "libraries.json": "465f45898d703ba5e9a6ae9367ce56a1e1a8ad1facb4780aa78ca74dc905b265",
-    "lips.json": "dc28f4b980268afb1a9a333221e29266c9d6d229a0bcadec87e3f84810ee040a",
+    "heat.json.gz": "79ab4cb418f6259a38f19b89dace4e56948033e39e836b55986de6746ee3d398",
+    "hot.12.json.gz": "cd6ee0e50337c068e8b04e20c1bc6d540dc22493d9562a1c4e4bb1f725771a95",
+    "hot.30.json.gz": "72f7fcf6c925a44312919d2c81a7fba0dc61ec48c86ff77b05a01531f7d48e9e",
+    "items.json.gz": "df8a6edc85d6c162093c6cd6b56c02c417ad4a74adaa67041c6830789b3edb3f",
+    "lands.csv.gz": "04a6f21bd742a79dcc87df8bf8247ea2c50bc1889cb78391b0f6129732b39355",
+    "lands.json": "5c966880ac8e7fe0fe470dc7631388277670b57f7a48f9e99a9ca5931a0cc37b",
+    "libraries.json": "aec6dc907bd0926d3c137db6e6998da94ea15aadf7e2c88aba1a7629a39f481d",
+    "lips.json": "d73982f21bc1711373fbb45fb76b5336ec78ad0e667ac692f183e0e0ec94f61f",
     "local-compact-bias.075.json.gz": "a836350e18b137d704b6cd3c70729a38f70dc3b78f22e7a323ef552e588ba40b",
     "local-compact-bias.15.json.gz": "1b374cb86acafc3bb00303dc8cd478ec6565ad464fb8256f6c9691cff769f6fa",
-    "local-lowz-select.075.json.gz": "e36dc312e7cd94f9c0738fb958f0c7b4da369f6d937a3d2fc2943e33eb4d312c",
-    "local-lowz-select.15.json.gz": "f2a5c82c2d3ab146af29f9859e3856b6cb2ed2e092979741e855e8019036d8ac",
-    "mate.json": "1dac6f8352149584af1a28a146a6eb716483e8e96bc6e628c86dc6d51865bead",
-    "mcp.json": "2717d084d101f774d145e68ea2a15af1ca9834c49050371b6e9863fcf08e0034",
-    "orientation.json.gz": "220fa72c401b9b1aa27e18262eb69c739dc9ecffb014dee64f84cd8e7687b218",
-    "partitions.json.gz": "7805f8fee8c329964bbf842af5004b992954e1c65f23c7f09cf85eb87887673f",
-    "placement-review.csv": "8574c24788c19ac22de8006736396943cfd698745edb3944a91f338b5e561689",
-    "process.json": "3d8a6d4a8bb18b07df8c6bf1201d586e92070a326814e9ea10a736340bbf55fe",
-    "reconciliation.json": "a35786a718d3a22eb1eaf8b16cebf9b816d2352da47d12e46c99c84110af418a",
-    "refill.json": "a444aae3154403cc193e710843b8990f9f1d760ea944f85ba3d36de9709eac54",
-    "register.json.gz": "13c68f41ccae2e5c6401f3b06503f095c1dc735205224413ec46afa7e9854b20",
-    "saved.json": "18e600c57a479e7713cac95b29bd692915889a01ab66cb1bdb1ded3b1579fb9a",
-    "shoes.json.gz": "bab6ebf32756b4c1c52d094f98b803b034b6ae00e265219bd228f32f318761e1",
-    "solid.json.gz": "a9f1fc5f376f6189eba31143bbd795b6f6b2e1e9dac0745df8b8769190917519",
-    "source.json": "2fb24a51b2a45c01bdac9fd5dc2b8fb754bbff119d14d110be2adb139d4fd223",
-    "surfaces.json.gz": "19f798461d98f28b761bb10cd395221fc6becd37e473e0d0fdb599ae6b90a9dd",
-    "via-review.csv": "83d63d445f75c289d626ef8ffab12e19c8af22c03d100cba17d49a632c9054d8"
+    "local-lowz-select.075.json.gz": "551c302b33523201ab5a929be9166512abd392abc078d1c3ba9950e1d92bcdc5",
+    "local-lowz-select.15.json.gz": "d878786a1e3e152165eb86ae8e3fa4e0bf7c8453c3958badbde17f96ebe8cfc6",
+    "mate.json": "12b58925e61e398a24562958bf5fdc739a2e6acc1e19c6150b35e1187a0305a5",
+    "mcp.json": "ce8d547c5ce5e7a5f071072ffbce4a941207e98a89c68ad4d95133b3899b7f77",
+    "orientation.json.gz": "1f1a6317f674c8a6c5be8f1b4c1fa3a76584a3cadddbd84ad1214923a9dec1de",
+    "partitions.json.gz": "cdd3522e72a31eb19e21ab1d9ce3b1c433879387ccaa36b9d6ce91734942fcb9",
+    "placement-review.csv": "8b7d9b013fdfd8420366f84db2fdef1283eac6b56244c4bd32136ddc01d3e5a9",
+    "policy-provenance.json": "dcf6180c9aa04fbe3a0863afa74b62097b0c2ce19942068b1438a318facc67ec",
+    "process.json": "1f9b57e16100f0dbb599b50bd131e1108fda839e18a0a7d3ff5d0a626009dccb",
+    "reconciliation.json": "8f646dd75614dc3d90ff368dd205b381fe8a6a3447698a2ea2ce38b9f0cccd53",
+    "refill.json": "b8467677f492ed3a2aa7edb1c73165119ffa1475898c123d8e676d577075bd75",
+    "register.json.gz": "a4389520b3ca8f0284bb85ca0a0dcff2d79ab6afac453b34f633576482770ad6",
+    "repair-check.json": "80d1f8780d19b0fe5698f8e5b6c040dbedfaa1fc715da0e9995d2bb341f31e2b",
+    "saved.json": "c88cd1db0c72c48884efd3099a7baea805818f8a1f67a459e34e16371c748d60",
+    "shoes.json.gz": "8aa434a320fe6918b31881ee9679daf8ecc7e1d39d99c0a662d5e97aad00a33d",
+    "solid.json.gz": "3bae0da3680347048a9e430f77979e10b25db94cf8bb981f0e794d07b5ccfac2",
+    "source.json": "bc85f3a43cfcf9c36eaa9dc9c7feace1a76f67d86e517972a87831f8c9090f6c",
+    "surfaces.json.gz": "ca9161b5d9d4a97f9a8649a99a8da8d04b7e18bf34abdb32cb25e67a22af22b1",
+    "via-review.csv": "9f205d45c8c003b3f5b49ef314084f2630c4edf1484cb40c442da46b2a4ec270",
+    "views-margin.json": "476b9f97d97757e0325206ee2b0c34f068ec33d90920b2602ef6e517cadb9d44"
   }
 }

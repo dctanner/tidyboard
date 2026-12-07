@@ -1,0 +1,791 @@
+{
+  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
+  "passed": false,
+  "surface_rule": "D/D8 max 6.8 square base and Dmax 6.8; +0.10 placement/side. Hmax 7.8/Wmax .75: external terminal projections extend to +/-4.0 and +/-0.475. Body: no conductors except the two actual solder lands. Extended leads: same-net toe feeds only on own lands. No drill, via, foreign paste or mask opening in either region.",
+  "scope": "Mounted outer layer; all registered PTH/NPTH/slots. Opposite face reported, buried layers not a leak path. Static, not physical contamination or electrolytic life qualification.",
+  "films": {
+    "tidyboard-Top Layer.gtl": "7c498ec4dd42293e9a2259fb7c69a82993b38f19e1ad859108095eb79061cdc1",
+    "tidyboard-Bottom Layer.gbl": "9a64bba7621f9f3922a870ac5b4d7e8253018dc066281a2d2c714fa22d60a778",
+    "tidyboard-Top Solder Mask Layer.gts": "0d0ca18e6db5ac68a36aa953e8eec5242ee504d61d63d0dbe2b3f2afd11aacd3",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "7375674f835f13965187f8a01a09b9dc69b6cc8b8bf7151e0e3dc7f46f36424d",
+    "tidyboard-Top Paste Mask Layer.gtp": "895c06a2345b2edcbf0687e18cfcab546af89fc18792ce6e02d2d57f397e265f",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "0513b4d5a1ac25cfdbbea0b2644006ce1b0fc39a50d49012af7f6cc8cd9145a2",
+    "tidyboard-Inner1.g1": "1b3955d5df75ea51bf8ee048347a6ddacff1817d80811722f4fcde233ae227da",
+    "tidyboard-Inner2.g2": "ae8afdcaabb72db6531edd0f82731412445819c3892ff8d033c1d29b71b4d2c3",
+    "tidyboard-Inner3.g3": "30e72c72b2f2ceeb35ee045f8a738af15c424bd1ece8d15829f3bf29b957a415",
+    "tidyboard-Inner4.g4": "1af491c4580b7b47c23684f9770a739a447f8b477d9369f653941b8dce6b1552",
+    "tidyboard-PTH.drl": "e3bafe097e7a3cf90058b12d8499f786ab1e0bd68a2ba437bc04c3e4d1dec4d0",
+    "tidyboard-NPTH.drl": "ecc6af538bfdec9c36250d8714ca48b7e178322177ac2d0c3fb7469a8c666609"
+  },
+  "sites": {
+    "C510": {
+      "face": "gtl",
+      "native_xy_mm": [
+        155.06011,
+        132.86701
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 39.1705967,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 0.7766696,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.1413575,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.0,
+      "opposite_face_nets_under_body": [
+        "+PACK_RUN",
+        "/servo/SERVO_DATA",
+        "G9_CORE_ON",
+        "G9_PULL",
+        "GND"
+      ],
+      "opposite_mask_opening_mm2": 10.9143448,
+      "foreign_objects": [
+        [
+          "via",
+          "",
+          "GND",
+          0.06266,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.321667,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.321667,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.06266,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "G9_CORE_ON",
+          0.008016,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.336302,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.369002,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.127284,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.086417,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.432847,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          2.153467,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.914104,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          3.968453,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.398943,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          3.022857,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "SERVO_12V_SW",
+          0.469851,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "SERVO_12V_SW",
+          1.328669,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "SERVO_12V_SW",
+          0.057672,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "SERVO_12V_SW",
+          0.926852,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "SERVO_12V_SW",
+          1.502979,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "+PACK_RUN",
+          0.065706,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "USB30_D_P",
+          0.105593,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "USB30_D_P",
+          1.034511,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "USB30_D_N",
+          0.105593,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "USB30_D_N",
+          1.034511,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "+PACK_RUN",
+          13.333984,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          18.607704,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          0.003721,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "+PACK_RUN",
+          1.472157,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 49612,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "8838bddc7e1ffc108804e2efead2850e309fb5ee6ce27707b80801665e735765"
+    },
+    "C560": {
+      "face": "gbl",
+      "native_xy_mm": [
+        159.55,
+        115.83
+      ],
+      "lead_axis": "Y",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 35.1356064,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 2.6159385,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.6339334,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.0,
+      "opposite_face_nets_under_body": [
+        "+PACK_RUN",
+        "GND",
+        "S_ISN",
+        "S_ISP",
+        "S_PRE",
+        "S_SW2",
+        "S_VCC"
+      ],
+      "opposite_mask_opening_mm2": 9.6131416,
+      "foreign_objects": [
+        [
+          "via",
+          "",
+          "GND",
+          0.316862,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.316862,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "+PACK_RUN",
+          0.331797,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.321667,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.321667,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_ISN",
+          0.282715,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_ISN",
+          0.219213,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_ISP",
+          0.282715,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_ISP",
+          0.22244,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "+PACK_RUN",
+          1.924297,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISN",
+          0.271413,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISN",
+          0.391413,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISN",
+          0.240586,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISN",
+          0.237921,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.20884,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.315959,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.188885,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.30108,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.315958,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_ISP",
+          0.186011,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          29.452931,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 48904,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "09dc894922254f18aa38f140e74b83961669e8ea1982b7c68aa632c2aa7fe36f"
+    },
+    "C526": {
+      "face": "gtl",
+      "native_xy_mm": [
+        152.87461,
+        104.3219
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "S_PRE",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 47.203773,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 1.3071095,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0119098
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0119098
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.282715,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.0,
+      "opposite_face_nets_under_body": [
+        "GND",
+        "S_PRE",
+        "VBUS_EN"
+      ],
+      "opposite_mask_opening_mm2": 9.0563298,
+      "foreign_objects": [
+        [
+          "pad",
+          "C525",
+          "S_PRE",
+          0.01191,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.331797,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.321757,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.321757,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.331797,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.33491,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.379248,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.240086,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          0.852981,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          36.26494,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "S_PRE",
+          10.938833,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 62837,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "2384eec1df8412fb8cc2ef133c4b1ff18d7d49dcaea0a6a1aebcce85da9000c5"
+    },
+    "C561": {
+      "face": "gbl",
+      "native_xy_mm": [
+        152.87461,
+        104.3219
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "S_PRE",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 41.5444529,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 1.3071095,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.282715,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.0,
+      "opposite_face_nets_under_body": [
+        "GND",
+        "S_PRE"
+      ],
+      "opposite_mask_opening_mm2": 9.0682396,
+      "foreign_objects": [
+        [
+          "via",
+          "",
+          "GND",
+          0.331797,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "GND",
+          0.321757,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.321757,
+          0.0
+        ],
+        [
+          "via",
+          "",
+          "S_PRE",
+          0.331797,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          1.084962,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "VBUS_EN",
+          0.098527,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "VBUS_EN",
+          0.404622,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "VBUS_EN",
+          0.290628,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "VBUS_EN",
+          0.172574,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          38.359837,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 58292,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "f0d4aedb38066706deb31a4904279527159ee17fc3361199ca79e0f361cae008"
+    }
+  },
+  "kelvin_and_host_pair": {
+    "S_ISN": {
+      "gtl": {
+        "plotted_track_area_mm2": 0.1124755,
+        "signed_track_geometry_sha256": "7f70a112fad7612362e4ef67ed32e8b5305b5f7bc5e0f1f535c424b013902e6b",
+        "missing_adjacent_ground_area_mm2": 0.1124755
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 1.047088,
+        "signed_track_geometry_sha256": "c826ef028da19a85323ef30b96b76a6dd29ad46ba8550e59d47397c7d0a2a665",
+        "missing_adjacent_ground_area_mm2": 0.2390736
+      }
+    },
+    "S_ISP": {
+      "gtl": {
+        "plotted_track_area_mm2": 0.7333261,
+        "signed_track_geometry_sha256": "ba6283f729c20a4404268203d55e0ee175475ee1229cc7fe7bb5e9a23b39bc02",
+        "missing_adjacent_ground_area_mm2": 0.2502801
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 1.3591652,
+        "signed_track_geometry_sha256": "d320e47e2dd7b1414291a6ffe1be1732aba0e3f22331e6b4ca103a997ab116b6",
+        "missing_adjacent_ground_area_mm2": 0.260109
+      }
+    },
+    "USB30_D_N": {
+      "gtl": {
+        "plotted_track_area_mm2": 24.3675926,
+        "signed_track_geometry_sha256": "68bb5993f6c501a8f6a3f95c2e0ca995ba48715f81c16150c145b8a0346de7a7",
+        "missing_adjacent_ground_area_mm2": 1.1664477
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 6.5547763,
+        "signed_track_geometry_sha256": "5452539eca53fec66b9c9699ffc35ddaf9668d064e134e47f4683ef823e1f2e0",
+        "missing_adjacent_ground_area_mm2": 0.899869
+      }
+    },
+    "USB30_D_P": {
+      "gtl": {
+        "plotted_track_area_mm2": 24.6388084,
+        "signed_track_geometry_sha256": "77965b170d9063160123700c9a8d54a1f0a139b43767ed622515e473629ff5a6",
+        "missing_adjacent_ground_area_mm2": 0.6499328
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 5.7696316,
+        "signed_track_geometry_sha256": "eef41f1556e9449d2eedfec15e45dfd1eae240e55510109a5e192c7cbc8c59e0",
+        "missing_adjacent_ground_area_mm2": 0.6528696
+      }
+    }
+  }
+}

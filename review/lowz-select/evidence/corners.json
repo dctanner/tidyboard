@@ -11,14 +11,8 @@
     1198.92
   ],
   "not_installed_Honor_screen_assumptions": "true installed initial 930..970uF; family \u00b120% endurance at reference; separately establish <=3% additional combined effective departure to bound temp, bias, event bandwidth and measurement error incl after ageing. Not measured.",
-  "C911_stored_j_at12V60": 0.09525599999999998,
   "R921_hot_W": 0.4859504132231405,
-  "tau_s": 0.39996,
-  "time_to_1V_s_no_regen": 1.0133773777104145,
   "bleed_min_mA_at12V25": 36.75367536753675,
-  "fast_remote_V": 12.448858802792248,
-  "U905_typ_ramp_A": 0.7929999999999999,
-  "max_downstream_stored_J_at12V60": 0.103194,
   "static_bias_leakage_available_mA_at12V60": 6.432506887052341,
   "bank_catalog_initial_min_uF_input_out": [
     52.800000000000004,
@@ -42,5 +36,35 @@
     0.08,
     0.12
   ],
-  "old_output_bulk_C_ESR_zero_Hz": 45472.84088339866
+  "old_output_bulk_C_ESR_zero_Hz": 45472.84088339866,
+  "required_window_only": {
+    "C911_low_high_uF": [
+      720,
+      1200
+    ],
+    "external_ceiling_uF": 100,
+    "C911_J_at_12V6": 0.09525599999999998,
+    "including_external_J": 0.103194,
+    "C911_tau_s_333p3ohm": 0.39996,
+    "including_external_tau_s": 0.43329,
+    "C911_only_seconds_to_1V": 1.0133773777104145,
+    "including_external_seconds_to_1V": 1.0978254925196158,
+    "capacitive_only_typical_610V_per_s_A": 0.7929999999999999,
+    "fast_remote_V_if_80mOhm_at_lower_end": 12.448858802792248
+  },
+  "retained_FR_reference_sensitivity_not_guarantee": {
+    "C911_low_high_uF": [
+      600,
+      1500
+    ],
+    "external_ceiling_uF": 100,
+    "C911_J_at_12V6": 0.11907,
+    "including_external_J": 0.127008,
+    "C911_tau_s_333p3ohm": 0.49995,
+    "including_external_tau_s": 0.5332800000000001,
+    "C911_only_seconds_to_1V": 1.2667217221380183,
+    "including_external_seconds_to_1V": 1.3511698369472196,
+    "capacitive_only_typical_610V_per_s_A": 0.9760000000000001,
+    "fast_remote_V_if_80mOhm_at_lower_end": 12.471307155389137
+  }
 }

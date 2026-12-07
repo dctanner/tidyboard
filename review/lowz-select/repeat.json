@@ -1,5 +1,5 @@
 {
-  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
   "passed": true,
   "named_nets": 325,
   "identical_geometry_checks": [
@@ -9,14 +9,14 @@
   ],
   "identical_receipts": {
     "expected.csv": "ab494ffcb18473a51e0bd32c50f63f908d6d222f14c2250b4fd23d3c47d5ce85",
-    "film.log": "04c1180bb704b47397fd5f1f15850fa411fe79bc0da8eacc18992ca154106139",
-    "process.json": "3d8a6d4a8bb18b07df8c6bf1201d586e92070a326814e9ea10a736340bbf55fe",
-    "features.json": "b361ef727bc70af1be7461e04cdf1914095c95b7294666135bb572c5ecdb5165",
-    "holes.json": "b310be45e838ef36ea967aefda78f170c5100752c6dc001046f68b2a66929767",
+    "film.log": "17abdfcc76370f60d6bd99040b4b37455267f52b85e5abbf852dbabf8b7f569f",
+    "process.json": "1f9b57e16100f0dbb599b50bd131e1108fda839e18a0a7d3ff5d0a626009dccb",
+    "features.json": "b3a356700424331148c963d5de717d90ff99c0af395c5c87b520fdfc8844c59c",
+    "holes.json": "8e3e6b4577a75353686e27d44a2c1f75e32998bec853d701f612df923784633f",
     "fit.json": "11437b44f0b37a3e72b90054147ed0666a7bb0705778d3a8dbc11b69274cee0a"
   },
   "passes": [
-    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fr/cam2",
-    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fr/repeatcam3"
+    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fixed/cam2",
+    "/home/dctanner/.cache/tidyboard-lowz-m82FMG/select/.git/lowz-fixed/repeatcam3"
   ]
 }

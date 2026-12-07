@@ -1,6 +1,6 @@
 {
-  "native": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
-  "step": "42d71a31344b7d46975ac5b8962a3faf5e23b58bb46c0c6791234511db5df1a7",
+  "native": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "step": "e589812dc95d59dae38b506c0120c5db1f63fc6553752da375181af90eccd388",
   "plug": "USB_C_Plug_ShenzhenJingTuoJin_918-118A2021Y40002_Vertical.step",
   "plug_sha256": "eb4e8e0c9e3186e3cbb5889d350087ce722e7cfab168b9f3dbc75b14cbcbf541",
   "all_3_plug_pairs_disjoint": true,

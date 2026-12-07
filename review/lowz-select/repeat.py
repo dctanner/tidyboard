@@ -1,7 +1,7 @@
 """Compare fresh completed CAM compiles without requiring timestamped Gerber byte hashes to match; verify each registered file set independently and signed physical partitions exactly."""
 from pathlib import Path
 import sys,json,hashlib,collections
-P,Q=map(Path,sys.argv[1:3]);J=lambda p:json.loads(p.read_bytes());H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();rev='03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe';results=[]
+P,Q=map(Path,sys.argv[1:3]);J=lambda p:json.loads(p.read_bytes());H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();rev='af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603';results=[]
 for w in (P,Q):
  reg=J(w/'register.json');part=J(w/'partitions.json');hashes={p.name:H(p)for p in (w/'films').iterdir()};assert len(hashes)==16 and reg.pop('films_sha256')==part.pop('film_sha256')==hashes and H(w/'src/hardware/lowz-select/tidyboard.kicad_pcb')==reg['board_sha256']==rev
  assert all(not J(w/(mode+'.json'))[n]for n in ('violations','schematic_parity','unconnected_items')for mode in ('saved','refill'));erc=sorted((v['severity'],v['type'],v['description'],sorted(i['description']for i in v['items']))for s in J(w/'erc.json')['sheets']for v in s['violations']);assert collections.Counter(r[0] for r in erc)=={'warning':41};results.append((reg,part,erc))

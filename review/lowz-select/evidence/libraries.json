@@ -1,5 +1,5 @@
 {
-  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
   "installed_land_libraries": {
     "C510": {
       "library": "Capacitor_SMD:CP_Elec_6.3x7.7",
@@ -139,6 +139,6 @@
       }
     }
   },
-  "via_review_sha256": "83d63d445f75c289d626ef8ffab12e19c8af22c03d100cba17d49a632c9054d8",
+  "via_review_sha256": "9f205d45c8c003b3f5b49ef314084f2630c4edf1484cb40c442da46b2a4ec270",
   "numbered_land_matching": "canonicalized pad number, own-face admitted signed local XY, pad size and drill; independent X2 GDS stencil separately tested"
 }

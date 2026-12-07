@@ -1,0 +1,91 @@
+{
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "catalog": {
+    "historical_unused_Honor_row_included_sha256": "afcda2c01489ce3ef39fef51c193d17467b0c14f74dc7cd6fa73fc1060571675",
+    "current_unused_row_removed_sha256": "7837b634f382a0a4d576d32e8ea0e743694e984273493cf4c618e49eb97fc8e8",
+    "selected_row_difference": [],
+    "discarded_catalog_row": "C48970514",
+    "current_BOM_sha256": "2a9b9e0effaea04a55c8d42cc22f1ae308129499c75389682133ff8bbe9e35f9",
+    "note": "Recomputed both from identical final/catalog.csv + e06e645/current curated delta, LF serialization. Unused Honor removed; no change to any selected MPN."
+  },
+  "host_and_guard": {
+    "source_sha256": {
+      "hardware/guard/tools/pack_contract.py": "9a2b63c23b2f924ba11e10e66fb8a057e7cc2f1257acc40e9e57040e18b009b0",
+      "hardware/guard/attachments/guard-poweroff.py": "7c3d9c8f594e5d9a095fa329d3ac4841d9a5360e47dff31c97ef998b64063a20",
+      "hardware/guard/attachments/guard-poweroff.service": "8ff5afdf75922e6df8705513e06c695ed3c526506c2ea5468fb51685cf3d6a0d",
+      "hardware/guard/README.md": "db4d711319defc2658b5b8208f321bbd5dca237b7cdc58513e8974d0bf86810d",
+      "manufacturing/final/PACK-ECO.md": "8a5c42288c20b54cc86bba07eafdbc08105c078cb7e2611d6693cb92979ca98e"
+    },
+    "actual_guard_nets": {
+      "U903": {
+        "1": "G9_CLEAR",
+        "2": "G9_WARN_OK",
+        "3": "G9_ARM",
+        "5": "G9_CORE_ON",
+        "6": "G9_CORE_OFF",
+        "8": "G9_SHED",
+        "11": "G9_ARM",
+        "13": "G9_WARN_OK"
+      },
+      "Q902": {
+        "1": "G9_SHED",
+        "2": "GND",
+        "3": "GPIO23"
+      },
+      "Q903": {
+        "1": "G9_SHED",
+        "2": "GND",
+        "3": "G9_EN12"
+      },
+      "Q904": {
+        "1": "G9_CORE_OFF",
+        "2": "GND",
+        "3": "G9_EN12"
+      },
+      "U902": {
+        "1": "G9_WARN_OK",
+        "2": "G9_CLEAR",
+        "14": "G9_CLEAR"
+      },
+      "U905": {
+        "1": "G9_EN12",
+        "5": "+12V_SERVO",
+        "6": "SERVO_12V_SW"
+      }
+    },
+    "actual_warn_rising_falling_V": {
+      "fall": [
+        11.367147368783167,
+        11.782074576948093
+      ],
+      "rise": [
+        11.856293139897549,
+        12.30732622111876
+      ],
+      "same_unit_min_hysteresis_V": 0.42033282756963025
+    },
+    "actual_hard_rising_falling_V": {
+      "fall": [
+        10.368451674962595,
+        10.742622351729318
+      ],
+      "rise": [
+        10.802666637556111,
+        11.208888517142855
+      ],
+      "same_unit_min_hysteresis_V": 0.37312967581047385
+    },
+    "timer_s": [
+      4.981737640818014,
+      14.075371408009872
+    ],
+    "offline_monitor_cases": [
+      "low at startup",
+      "falling edge",
+      "low",
+      "cannot monitor: stub-called; no shutdown invoked"
+    ],
+    "service": "Mandatory image-specific /etc/guard-gpio.conf and libgpiod v2; GPIO23 line-name assertion (must not use optimized Python), falling edge + 250 ms poll, single-force systemctl poweroff, Restart=on-failure with 250 ms retry. Missing service/config can prevent process start entirely; hardware cut remains. No fitted ATmega/ATtiny in BOM."
+  },
+  "limits": "Source and mock audit only. No loaded timing, actual OS image, daemon installation, GPIO mapping, firmware/readback, clean shutdown or electrical SOA proven. No alternate robot AVR/multi-load mode credited."
+}

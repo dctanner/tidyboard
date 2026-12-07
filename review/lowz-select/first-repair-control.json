@@ -1,0 +1,372 @@
+{
+  "board_sha256": "49e780caa2eceb9b083609a9817fcda0b53ea0974d99253270879702193e68b0",
+  "passed": false,
+  "surface_rule": "D/D8 max 6.8 square base and Dmax 6.8; +0.10 placement/side. Hmax 7.8/Wmax .75: external terminal projections extend to +/-4.0 and +/-0.475. Body: no conductors except the two actual solder lands. Extended leads: same-net toe feeds only on own lands. No drill, via, foreign paste or mask opening in either region.",
+  "scope": "Mounted outer layer; all registered PTH/NPTH/slots. Opposite face reported, buried layers not a leak path. Static, not physical contamination or electrolytic life qualification.",
+  "films": {
+    "tidyboard-Top Layer.gtl": "f5574d8b9854bf25925e52e5c38faa679b4ec7b3788393c38ae7f67c599b93d5",
+    "tidyboard-Bottom Layer.gbl": "150667f4fb059adfeae12a3b8261fb03a40ebf90f3c7bfb611f3fccbf2d55eec",
+    "tidyboard-Top Solder Mask Layer.gts": "0b6a32ced883ebe193f37c4b642419e9dccc6eedd6f5f2a3cbc84ab42a45202a",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "c2bf8a51b36666e99ddbc62d14dbf0f3f2988798e4b42da70c9577ed653817a4",
+    "tidyboard-Top Paste Mask Layer.gtp": "fc9f0ad86f2083e482777a1e002258f6c5599fa60b2e9d70a87a68ade6867fe9",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "8b5b771390d45d61149ae56dde59f3e196b4a7d7ecff24460b8a989d59aba6c4",
+    "tidyboard-Inner1.g1": "515a71fd2e52df0b1cbce62f828afd3479975b8ad04c2789baca0d520a27a69f",
+    "tidyboard-Inner2.g2": "6cf71a8965277477a97ba12ac76f2fa1eb581a2afb22b0d438b2202bfad51456",
+    "tidyboard-Inner3.g3": "f5a1b46ccfcd1d5a22ad23c4f484cfcb9fe6ef70fbdbdc8e5d8b847352866aff",
+    "tidyboard-Inner4.g4": "db4d75b9ec29687a3a9263a5b97752b908b713b25d8c063e34838834e6985811",
+    "tidyboard-PTH.drl": "a57e0849150900dc1f14031190adecdcfec648277312a463e4ea96d638d92d37",
+    "tidyboard-NPTH.drl": "5c74da9e1f361548fadff61f1871694320e43fd48def191e089cf1a1302b2b50"
+  },
+  "sites": {
+    "C510": {
+      "face": "gtl",
+      "native_xy_mm": [
+        152.83,
+        132.0
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 0.0,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 0.0,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.0,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.32,
+      "opposite_face_nets_under_body": [
+        "+5V",
+        "/servo/SERVO_DATA",
+        "BUCK_VIN",
+        "G9_PULL",
+        "GND"
+      ],
+      "opposite_mask_opening_mm2": 10.0532874,
+      "foreign_objects": [
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "+PACK_RUN",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "+PACK_RUN",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 0,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "40ba09eaba456888bd59bcf674e18f9f5fdef41e76f7c8285a7f756d5fcfbbef"
+    },
+    "C560": {
+      "face": "gbl",
+      "native_xy_mm": [
+        179.95,
+        106.71
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "+PACK_RUN",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 0.0,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 0.0,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.0,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.46,
+      "opposite_face_nets_under_body": [
+        "+5V",
+        "GND"
+      ],
+      "opposite_mask_opening_mm2": 7.648345,
+      "foreign_objects": [
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "+PACK_RUN",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 0,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "40ba09eaba456888bd59bcf674e18f9f5fdef41e76f7c8285a7f756d5fcfbbef"
+    },
+    "C526": {
+      "face": "gtl",
+      "native_xy_mm": [
+        152.87461,
+        104.3219
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "S_PRE",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 0.0119098,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 0.0,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0119098
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0119098
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.0,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.919623,
+      "opposite_face_nets_under_body": [
+        "GND",
+        "S_PRE"
+      ],
+      "opposite_mask_opening_mm2": 9.0563298,
+      "foreign_objects": [
+        [
+          "pad",
+          "C525",
+          "S_PRE",
+          0.01191,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "S_PRE",
+          0.0,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 21,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "51974c8c4ade4060ed902e2cc0f7baaea03bd263ea4b18d14af34f55c01d9c77"
+    },
+    "C561": {
+      "face": "gbl",
+      "native_xy_mm": [
+        152.87461,
+        104.3219
+      ],
+      "lead_axis": "X",
+      "protected_body_mm2": 49.0,
+      "extra_lead_strips_mm2": 0.95,
+      "film_net_and_terminal": {
+        "1": "S_PRE",
+        "2": "GND"
+      },
+      "inside_body_nonterminal_cu_mm2": 0.0,
+      "illegal_lead_cu_mm2": 0.0,
+      "via_land_mm2": 0.0,
+      "surface_mask": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "surface_paste": {
+        "own_open_mm2": 9.0563298,
+        "other_open_mm2": 0.0
+      },
+      "drill_overlap_mm2": {
+        "PTH": 0.0,
+        "NPTH": 0.0
+      },
+      "nearest_drill_boundary_mm": 0.919623,
+      "opposite_face_nets_under_body": [
+        "GND",
+        "S_PRE"
+      ],
+      "opposite_mask_opening_mm2": 9.0682396,
+      "foreign_objects": [
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          0.0,
+          0.0
+        ],
+        [
+          "track",
+          "",
+          "S_PRE",
+          0.0,
+          0.0
+        ],
+        [
+          "pour",
+          "",
+          "GND",
+          0.0,
+          0.0
+        ]
+      ],
+      "body_pixels": 78400,
+      "wrong_body_pixels": 0,
+      "native_vs_X2_own_land_symdiff_mm2": 2.96e-05,
+      "private_body_bitmap_sha256": "40ba09eaba456888bd59bcf674e18f9f5fdef41e76f7c8285a7f756d5fcfbbef"
+    }
+  },
+  "kelvin_and_host_pair": {
+    "S_ISN": {
+      "gtl": {
+        "plotted_track_area_mm2": 0.1124755,
+        "signed_track_geometry_sha256": "7f70a112fad7612362e4ef67ed32e8b5305b5f7bc5e0f1f535c424b013902e6b",
+        "missing_adjacent_ground_area_mm2": 0.1124755
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 1.047088,
+        "signed_track_geometry_sha256": "c826ef028da19a85323ef30b96b76a6dd29ad46ba8550e59d47397c7d0a2a665",
+        "missing_adjacent_ground_area_mm2": 0.2390736
+      }
+    },
+    "S_ISP": {
+      "gtl": {
+        "plotted_track_area_mm2": 0.7333261,
+        "signed_track_geometry_sha256": "ba6283f729c20a4404268203d55e0ee175475ee1229cc7fe7bb5e9a23b39bc02",
+        "missing_adjacent_ground_area_mm2": 0.2502801
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 1.3591652,
+        "signed_track_geometry_sha256": "d320e47e2dd7b1414291a6ffe1be1732aba0e3f22331e6b4ca103a997ab116b6",
+        "missing_adjacent_ground_area_mm2": 0.260109
+      }
+    },
+    "USB30_D_N": {
+      "gtl": {
+        "plotted_track_area_mm2": 24.4632955,
+        "signed_track_geometry_sha256": "f419d5ffab74aa91481c8ffd98c360069b2c3b5cc76faa530ecb64833677b521",
+        "missing_adjacent_ground_area_mm2": 1.1664477
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 6.5547763,
+        "signed_track_geometry_sha256": "5452539eca53fec66b9c9699ffc35ddaf9668d064e134e47f4683ef823e1f2e0",
+        "missing_adjacent_ground_area_mm2": 0.899869
+      }
+    },
+    "USB30_D_P": {
+      "gtl": {
+        "plotted_track_area_mm2": 24.7345112,
+        "signed_track_geometry_sha256": "5e7cdc7b50c23ecd4068306418289a0f25af24031d745e579991feee9cc91dc4",
+        "missing_adjacent_ground_area_mm2": 0.6499328
+      },
+      "gbl": {
+        "plotted_track_area_mm2": 5.7696316,
+        "signed_track_geometry_sha256": "eef41f1556e9449d2eedfec15e45dfd1eae240e55510109a5e192c7cbc8c59e0",
+        "missing_adjacent_ground_area_mm2": 0.6528696
+      }
+    }
+  }
+}

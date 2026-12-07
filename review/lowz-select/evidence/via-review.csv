@@ -35,6 +35,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 0abed5ab-9e3e-5847-be2e-6f67dc990e4a,GPIO25,115.32,125.6,0.6,0.6,0.3,True,True,False,False,,parent
 0b2dd867-7de0-4588-a86a-903e74a912ad,CRX2_P,110.685,110.534,0.61,0.61,0.305,True,True,False,False,,parent
 0d4f4fe0-2cc8-4ab5-992d-89e9e486fd1d,GND,134.4225,111.991,0.61,0.61,0.305,True,True,False,False,,parent
+0d7108ee-0e7e-59bf-a967-78e1c8e6de97,SERVO_12V_SW,148.3763,136.797,0.6,0.6,0.3,True,True,False,False,,added
 0d9f5a54-b95d-5649-a3ec-891a6cbd6247,GND,136.5,160.67778,0.66,0.66,0.3,True,True,False,False,,parent
 0e1b8005-1c89-5b00-a4c2-b12f414861ac,GND,105.89175,173.360606,0.6,0.6,0.3,True,True,False,False,,parent
 0e94376a-94d6-5a13-a02a-d27c85bf7643,GND,137.4345,122.3435,0.6,0.6,0.3,True,True,False,False,,parent
@@ -149,6 +150,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 2e4202cb-4773-4999-83ab-228a90faa351,/battery/TAP3,149.96072,183.465,0.6,0.6,0.3,True,True,True,True,"gtl:R214,1",parent
 2e7bc6c7-281f-4f77-a65a-5a74e256c823,+12V_SERVO,161.89689,107.8987,0.64,0.64,0.3,True,True,True,True,"gtl:R510,2,2_2",parent
 2ef9c0f8-bd1c-5d30-9edb-1cddf25d39d4,/battery/SHUNT_LOW,173.087,162.3125,0.6,0.6,0.3,True,True,False,False,,added
+2efcc06f-facb-5c2e-8d58-0feda6748077,SERVO_12V_SW,149.176293,137.097,0.6,0.6,0.3,True,True,False,False,,added
 2f93cf8f-4774-5daf-bc5e-2c6459b10d71,GND,134.3545,122.3435,0.6,0.6,0.3,True,True,False,False,,parent
 2fa8b9b0-9081-464a-ab64-731ef58b5116,GPIO25,124.445,126.34,0.61,0.61,0.305,True,True,False,False,,parent
 2ff1dbc6-92c3-44bd-93d6-0980e75c1898,P0_VBUS,180.837,123.25,0.6,0.6,0.3,True,True,True,True,"gtl:C533,1,1_1",parent
@@ -219,6 +221,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 428c55f6-f3c9-40d4-8bfb-6f45d45e689a,+12V_SERVO,161.82777,103.35,0.64,0.64,0.3,True,True,True,True,"gtl:TP512,1,JOIN_1",parent
 432734d2-67d9-57b6-81c4-9d65d5b848b7,H1_VBUS,122.2735,119.61,0.6,0.6,0.3,True,True,False,False,,parent
 4336475f-5375-48b4-ba99-b61727bb051d,G9_AON5,127.138,179.78554,0.6,0.6,0.3,True,True,True,True,"gbl:U903,10,2PRE#_10",parent
+4377fb27-23c6-5b09-bfbe-bf8b858347d8,S_PRE,157.94461,104.2519,0.6,0.6,0.3,True,True,False,False,,added
 445a23d6-8e85-4bb7-8b7e-59e500177703,CTX2_N,110.184,111.385,0.42,0.42,0.2,True,True,False,False,,parent
 44899f4c-0ef4-4b70-b188-e1076c43c2d4,+5V,103.978,109.029,0.61,0.61,0.305,True,True,False,False,,parent
 44943d4a-27ec-5248-b526-c6eda15300ce,+PACK_PROTECTED,158.69148,150.5445,0.6,0.6,0.3,True,True,True,True,"gtl:Q301,2,D_2",added
@@ -230,6 +233,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 451257d1-b65d-5d86-9629-7b0b3ee43dbb,SS_ATT_N,118.884,112.37,0.55,0.55,0.3,True,True,False,False,,parent
 46200f40-89d4-58f5-9dd6-7c215e9753f1,+5V,145.28159,139.57443,0.6,0.6,0.3,True,True,False,False,,parent
 46247317-2fae-4825-bddf-ee2514ae4f93,G9_GATE,163.83,141.61161,0.6,0.6,0.3,True,True,True,True,"gbl:Q900,1,G_1",parent
+46b7e7a2-b509-5ed4-88e0-2606e4115139,GND,147.80461,104.2519,0.6,0.6,0.3,True,True,False,False,,added
 46de588c-2e53-457a-a87a-a3cba14ff385,G9_GATE,155.59689,144.01222,0.6,0.6,0.3,True,True,True,True,"gbl:R900,2,2_2",parent
 47c7ac59-ed3d-565a-958c-c6249a0c7891,USB31_D_P,112.616,106.73,0.4,0.4,0.2,True,True,True,True,"gtl:J611,A6",parent
 484e641d-08b0-59af-b70a-9048c9596cca,GPIO19,116.0,126.4,0.6,0.6,0.3,True,True,False,False,,parent
@@ -255,7 +259,6 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 5048fbc6-19f7-5079-85f4-7ee4cb8b6d53,/battery/AC_SOURCE,116.83462,163.44,0.6,0.6,0.3,True,True,True,True,"gtl:Q102,3,S_3",added
 50638c44-14a5-4f4c-bb2e-c1223401ec29,+12V_SERVO,171.20015,112.91632,0.65,0.65,0.3,True,True,False,False,,parent
 50d1c179-b5c5-4459-a45a-ef4b1fd75a17,CTX1_P,111.984,112.32,0.42,0.42,0.2,True,True,False,False,,parent
-511b9866-fdaf-40db-9719-7a35f461bb4f,GND,150.69461,106.0,0.65,0.65,0.3,True,True,False,False,,added
 5160669c-b804-4129-9121-0f56f467b70f,GND,109.9795,141.7775,0.61,0.61,0.305,True,True,False,False,,parent
 51f4c8ed-da53-4554-8679-7909b52ef9ab,/battery/ADAPTER,125.5,156.0,0.6,0.6,0.3,True,True,True,True,"gtl:D101,2,A_2",parent
 522c18d1-dfaf-443c-b54f-ae9a9b266f43,+PACK_RUN,162.3,117.56,0.65,0.65,0.3,True,True,False,False,,added
@@ -282,6 +285,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 57ed4434-414d-5e17-a7de-b1a7b08d3fc5,VBUS_EN,120.734,112.3975,0.55,0.55,0.3,True,True,True,True,"gtl:Q601,1,G_1",parent
 58d73fd0-0e60-5c9a-a0af-51e4cb0cfdc0,SS_VBUS_GATE,129.284,120.55,0.55,0.55,0.3,True,True,True,True,"gtl:R604,2,2_2",parent
 58f8e5a7-e132-565c-8dd9-8907302f6eb9,/servo/SERVO_DATA,117.2,139.6,0.6,0.6,0.3,True,True,False,False,,parent
+591a1e8a-1b5e-5d1c-aaeb-59dbe2f137b0,GND,147.80461,103.2919,0.6,0.6,0.3,True,True,False,False,,added
 5960f460-94cd-5db0-9f5a-1c4454b1e2c2,USB30_D_P,167.662473,126.100381,0.6,0.6,0.3,True,True,False,False,,parent
 5a0bcc57-e8a3-5b4c-96c8-6ce90770464b,GND,120.775,108.25,0.56,0.56,0.25,True,True,True,True,"gtl:C546,2,2",parent
 5a0e87e2-c52e-5f27-8344-f4b7dfdcc7e8,+5V,120.584,117.56,0.65,0.65,0.3,True,True,False,False,,parent
@@ -309,7 +313,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 638fd62d-5ef9-52e4-908d-5274be91bc45,TACHO,125.25,126.84,0.6,0.6,0.3,True,True,False,False,,parent
 63aaa28e-2698-4188-89d4-2e5fa6bfaabd,+5V,116.6205,122.1785,0.5,0.5,0.22,True,True,True,True,"gtl:U12,2,VIN",parent
 6520f8c1-3e8b-4207-8bde-cc039786616c,GPIO3,121.4625,129.24,0.61,0.61,0.305,True,True,False,False,,parent
-65abbcf0-76d3-4bee-92d2-fdb145a4390d,GND,178.437,104.185,0.5,0.5,0.22,True,True,True,True,"gtl:TP554,1,JOIN_1",parent
+65abbcf0-76d3-4bee-92d2-fdb145a4390d,GND,177.97,102.64,0.5,0.5,0.22,True,True,True,True,"gtl:TP554,1,JOIN_1",relocated parent
 65f12e42-0196-5bdf-8188-d00235cb2b28,GND,166.925784,156.504481,0.6,0.6,0.3,True,True,False,False,,parent
 667adb30-c14e-5f75-b05b-b3a5dbd10626,Net-(HDMI1-+5V),101.72,185.95,0.6,0.6,0.3,True,True,False,False,,parent
 66c09f18-a448-55c1-a5ad-e9705678176e,+3V3,108.884,121.06,0.6,0.6,0.3,True,True,True,True,"gtl:TP601,1,JOIN_1",parent
@@ -378,6 +382,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 79bb7471-6ce2-586d-9256-0418abb5bcc3,GND,136.1045,123.2435,0.6,0.6,0.3,True,True,False,False,,parent
 7a053aff-42ca-47ea-a534-688c761bb892,GND,114.6335,119.4525,0.48,0.48,0.22,True,True,False,False,,parent
 7a1e76ae-61e7-5a24-a74b-9df68e34dafb,/battery/FET_D,177.6125,161.295,0.6,0.6,0.3,True,True,True,True,"gbl:Q201,2,D_2",added
+7a82913e-0588-5a4b-8830-746fbdbbbdc0,GND,185.65,107.25,0.6,0.6,0.3,True,True,False,False,,added
 7ad79f6e-91e7-5806-8d13-70a03fdb71a8,+5V,146.55006,148.65789,0.6,0.6,0.3,True,True,False,False,,parent
 7b280c97-6535-4c96-a5a2-fc02eb491f8c,/battery/VREF,144.97552,156.19437,0.6,0.6,0.3,True,True,True,True,"gtl:R111,1",parent
 7bf04817-cffe-4dc2-b95a-a924fbe16231,GND,108.711,115.37,0.61,0.61,0.305,True,True,False,False,,parent
@@ -425,7 +430,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 85a05b0b-9fff-5815-a714-bd767ff83003,/battery/BMS_SRN,173.592,172.85,0.66,0.66,0.3,True,True,False,False,,parent
 85c9a718-e7d1-50b3-a148-78abf94ee89b,G9_CORE_ON,150.63397,148.14088,0.6,0.6,0.3,True,True,False,False,,parent
 85e506d4-18c2-4a5e-8bc8-fcabdfafe789,+5V,104.7015,109.029,0.61,0.61,0.305,True,True,False,False,,parent
-862fe37a-cdf7-4ab9-97d0-85a38ac071a6,GND,178.437,103.465,0.5,0.5,0.22,True,True,True,True,"gtl:TP554,1,JOIN_1",parent
+862fe37a-cdf7-4ab9-97d0-85a38ac071a6,GND,178.9,102.64,0.5,0.5,0.22,True,True,True,True,"gtl:TP554,1,JOIN_1",relocated parent
 86ac0cbb-91ee-582d-a686-4a4c997acf7a,/battery/AC_SOURCE,117.79987,167.285,0.6,0.6,0.3,True,True,False,False,,added
 86b6ebe0-fe28-5d1c-ab86-38642fc51083,/battery/ADAPTER,153.8,140.38,0.66,0.66,0.3,True,True,False,False,,parent
 86f2898a-471e-483a-8919-51003d093194,OCC1,114.045,117.519,0.61,0.61,0.305,True,True,False,False,,parent
@@ -439,7 +444,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 8994b98f-dcf0-5beb-9d2d-8121c13e4bd8,+PACK_PROTECTED,160.212,140.77383,0.6,0.6,0.3,True,True,False,False,,parent
 89c48f3c-e7b1-5296-a4fa-6d7bac3fe439,GPIO22,136.0495,129.9235,0.6,0.6,0.3,True,True,False,False,,parent
 8a46b123-c3fe-4e23-a44b-ee36dbfff5b2,SD_CLK,134.238,134.1905,0.61,0.61,0.305,True,True,False,False,,parent
-8b06e35e-b3d7-4c03-8be2-01bf8953ae13,GND,155.995,130.40661,0.64,0.64,0.3,True,True,True,True,"gbl:TP501,1,JOIN_1",parent
+8b06e35e-b3d7-4c03-8be2-01bf8953ae13,GND,157.86,129.75,0.64,0.64,0.3,True,True,True,True,"gbl:TP501,1,JOIN_1",relocated parent
 8b0b6515-f2e5-58ef-96cd-436fd89c22e1,GPIO18,129.2,123.845,0.6,0.6,0.3,True,True,False,False,,parent
 8c2448d5-861b-487b-b257-dbd829ff94c4,GND,127.191,146.205,0.61,0.61,0.305,True,True,False,False,,parent
 8c6fd088-9089-40a0-aca5-96a2ad389147,GND,105.6535,140.435,0.61,0.61,0.305,True,True,False,False,,parent
@@ -468,6 +473,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 9285096c-1ac0-4583-bb44-7f1de75b5090,+5V,116.6205,121.4585,0.5,0.5,0.22,True,True,True,True,"gtl:U12,2,VIN",parent
 92871542-518b-4dcd-a6cb-c309765cea3e,GND,113.258,138.1195,0.61,0.61,0.305,True,True,True,True,"gbl:U7,2,GND_2",parent
 9290dda9-117d-4228-9c9f-74be6e08c114,GND,151.76465,155.45939,0.6,0.6,0.3,True,True,True,True,"gtl:U301,2,GND_2",parent
+929e3952-9cfe-554e-9c6a-0c12d3223847,GND,151.8,109.8,0.6,0.6,0.3,True,True,False,False,,added
 92f6b6da-e514-5839-a86b-7599cae930d9,G9_REF,137.76074,175.48177,0.6,0.6,0.3,True,True,False,False,,parent
 933878e9-59d0-538e-bc8c-19ab0a00d08c,/battery/ADAPTER,118.18237,171.8105,0.6,0.6,0.3,True,True,True,True,"gtl:Q101,2,D_2",added
 9359098d-3423-50bf-a015-86df7952a9e8,GND,149.47881,187.4005,0.6,0.6,0.3,True,True,True,True,"gtl:J102,3,3_3",parent
@@ -493,6 +499,7 @@ uuid,net,x_native_mm,y_native_mm,front_land_dia_mm,back_land_dia_mm,drill_mm,fro
 9919c02a-9302-4d62-8ceb-ccc1aee9d12e,/battery/TS_BMS,133.19783,185.66318,0.6,0.6,0.3,True,True,False,False,,parent
 993d2f31-8488-4d7c-98c4-9d9504b95973,+5V,146.10168,143.61891,0.64,0.64,0.3,True,True,True,True,"gbl:TP502,1,JOIN_1",parent
 9960c0c2-2c38-5ca8-ad5d-7e10d7a99941,SS_VBUS_GATE,118.5205,121.8185,0.55,0.55,0.3,True,True,False,False,,parent
+99c9186a-1232-5f40-966a-4e33f612280a,SERVO_12V_SW,159.7823,139.1033,0.6,0.6,0.3,True,True,False,False,,added
 9a086bde-24f1-56ae-b365-115f2e233710,/battery/ADAPTER,117.48237,171.8105,0.6,0.6,0.3,True,True,True,True,"gtl:Q101,2,D_2",added
 9a692ed8-4bdc-56ef-9de5-a6708ca62f14,G9_DELAY,135.2,176.282,0.6,0.6,0.3,True,True,False,False,,parent
 9a7e4d12-55e3-459a-8fcb-6a2109299c78,GND,106.007,122.1065,0.61,0.61,0.305,True,True,False,False,,parent
@@ -520,7 +527,7 @@ a1941fda-9886-4c3b-81ca-1d496ddfb91d,+3V3,134.238,127.044,0.61,0.61,0.305,True,T
 a1b9347e-c491-59a0-b1ca-9eb0f145f805,GND,175.437,155.3825,0.6,0.6,0.3,True,True,True,True,"gtl:Q202,3,S_3",added
 a1fa5ab1-d3a8-5396-9fa3-334a63238808,GND,127.31,106.662,0.6,0.6,0.3,True,True,False,False,,parent
 a22f761f-0f4a-48e8-a8dd-8baed8087329,+12V_SERVO,161.82777,102.25,0.64,0.64,0.3,True,True,True,True,"gtl:TP512,1,JOIN_1",parent
-a2f3557d-1cac-4926-8cd2-10550396068a,GND,155.995,129.20661,0.64,0.64,0.3,True,True,True,True,"gbl:TP501,1,JOIN_1",parent
+a2f3557d-1cac-4926-8cd2-10550396068a,GND,156.8,128.7,0.64,0.64,0.3,True,True,True,True,"gbl:TP501,1,JOIN_1",relocated parent
 a3144be0-1e60-47f2-ae39-c8708865f0f1,GND,124.226,138.675,0.65,0.65,0.3,True,True,False,False,,parent
 a33152b1-016c-557e-80f1-7cb801a4f48c,/battery/DSG_G,174.122,160.165,0.6,0.6,0.3,True,True,True,True,"gbl:Q201,1,G_1",added
 a33b6559-1084-4e78-aa49-0b0d3e35455e,/battery/DSG,142.06389,179.54626,0.6,0.6,0.3,True,True,True,True,"gtl:U201,12,DSG_12",parent
@@ -586,8 +593,8 @@ b359286f-d967-572b-976b-c5e94fe141b2,/battery/AC_SOURCE,116.13462,164.14,0.6,0.6
 b4101504-a32b-5e03-bfe7-1a1cf33f188a,GPIO24,105.275,127.2,0.6,0.6,0.3,True,True,True,True,"gtl:J105,4,4_4",parent
 b42a6dd4-37fa-5a23-bacb-d8578c7a94d7,+5V,118.584,118.36,0.65,0.65,0.3,True,True,True,True,"gtl:C51,1,1_1",parent
 b43b18d3-48ed-4c23-a814-bbac06933c02,S_COMP,151.92392,113.67462,0.6,0.6,0.3,True,True,True,True,"gtl:R516,1,1_1",parent
-b46da130-1a84-4c1a-b9ba-0ce9a5df497a,GND,149.65461,106.0,0.65,0.65,0.3,True,True,False,False,,added
 b48c67c6-2833-55b8-ad8a-7d22c950956e,+PACK_RUN,151.76059,120.94238,0.6,0.6,0.3,True,True,False,False,,parent
+b4ea74fa-df35-509a-8967-8c027902e9db,S_PRE,157.94461,103.2919,0.6,0.6,0.3,True,True,False,False,,added
 b4fbfab4-321e-5ab5-8b61-240ce2f41f37,/battery/ACP,115.75212,159.6145,0.6,0.6,0.3,True,True,True,True,"gtl:Q102,2,D_2",added
 b57bec07-14a4-5655-ba9c-64e54b1e178c,GND,173.716633,146.985645,0.6,0.6,0.3,True,True,False,False,,parent
 b685c286-df1b-5bc3-bdd5-e77929d3b264,GND,105.83,183.684577,0.6,0.6,0.3,True,True,False,False,,parent
@@ -646,7 +653,6 @@ c580283f-9ef7-5ebe-8c15-97e84c3605e2,/battery/OVPSET,141.36835,157.19125,0.66,0.
 c59f5f1d-d5b1-4cd2-b8a3-69dc82867fbb,GND,133.99809,165.92369,0.7,0.7,0.35,True,True,True,True,"gbl:C117,2;gtl:C107,2",parent
 c66bba7e-a5da-4cc9-8987-7c150258aa41,S_VCC,154.49025,113.75142,0.6,0.6,0.3,True,True,True,True,"gtl:C518,1,1_1",parent
 c68e1741-4bf3-5034-93cc-e8642c2bfa59,GND,139.705647,119.393323,0.6,0.6,0.3,True,True,False,False,,parent
-c6d5c9b8-ba56-4019-9fe1-6e7d33037c53,S_PRE,156.09461,106.0,0.65,0.65,0.3,True,True,False,False,,added
 c71de22d-0d27-5e13-b13d-2dba23f652ba,/battery/ADAPTER,117.48237,172.5105,0.6,0.6,0.3,True,True,True,True,"gtl:Q101,2,D_2",added
 c7514f08-d9be-455f-b5cb-19d6571a2be2,G9_CORE_OFF,118.45302,177.97646,0.6,0.6,0.3,True,True,True,True,"gbl:Q904,1,G_1",parent
 c774c6d2-096c-475d-96c2-e1602d4a0158,GND,168.25224,106.77083,0.6,0.6,0.3,True,True,True,True,"gbl:D901,2,A_2",parent
@@ -670,6 +676,7 @@ cc3d978e-1631-51fc-9f60-1596cd0cb4b7,HDMI0_HOTPLUG,107.65,185.656,0.6,0.6,0.3,Tr
 cc5451d2-0a0e-5642-bb8b-b6d0fc8d8772,GND,99.8555,126.756,0.6,0.6,0.3,True,True,False,False,,parent
 ccbb2a81-9a2d-423c-9355-f2ac4b532572,+5V,119.484,111.75,0.42,0.42,0.2,True,True,True,True,"gbl:R603,1,1_1",parent
 cd5227c9-5905-5701-80e2-ab4611438d8d,+5V,146.22162,138.82541,0.6,0.6,0.3,True,True,False,False,,parent
+cd5d1f51-f8a9-5aeb-8e90-262f96fac0f4,+PACK_RUN,174.97,107.25,0.6,0.6,0.3,True,True,False,False,,added
 cdb782fc-15a8-5951-9dd6-6d0d6a30b7dd,/battery/ACP,113.65212,159.6145,0.6,0.6,0.3,True,True,False,False,,added
 cdf8829a-2959-5cbc-8066-10d0dbe343e9,HDMI0_HOTPLUG,106.2,182.074,0.6,0.6,0.3,True,True,False,False,,parent
 ce91179b-f0fd-5b07-9131-9074f28fccad,GND,133.99809,167.62369,0.6,0.6,0.3,True,True,True,True,"gbl:C117,2;gtl:C107,2",parent
@@ -696,6 +703,7 @@ d396a2a2-6b3e-4ae3-9521-8e8ba75bfd1d,GND,163.25042,127.586,0.64,0.64,0.3,True,Tr
 d3b805f1-d750-41e4-b9f0-7fd687bf86ad,/battery/IBAT_P,142.0992,159.16406,0.6,0.6,0.3,True,True,False,False,,parent
 d432818e-cb81-52e1-bb36-a24576d1be0f,GPIO22,138.9,152.6,0.6,0.6,0.3,True,True,False,False,,parent
 d4633515-1cb8-5b58-805b-2be6514e35aa,/battery/AC_SOURCE,119.19987,167.285,0.6,0.6,0.3,True,True,False,False,,added
+d46535bb-8d0a-5f10-8c21-de3a197b0f5e,GND,148.3688,127.6613,0.6,0.6,0.3,True,True,False,False,,added
 d5b977df-1577-5b68-b41c-6ef0118c52ee,PWR_BUTTON,114.52,165.57933,0.6,0.6,0.3,True,True,False,False,,parent
 d5d76724-995c-5b3f-8173-4e90a89b63ef,/battery/ACP,113.92712,160.785,0.8,0.8,0.4,True,True,True,True,"gtl:Q102,2,D_2",added
 d6f92c51-ea94-5d18-8fde-5914ee503cd0,/battery/PVCC,136.94809,166.47369,0.6,0.6,0.3,True,True,True,True,"gbl:C117,1;gtl:C107,1",parent
@@ -722,6 +730,7 @@ dbc9d6f2-78a7-457c-be60-0fb71cb8e2bd,GND,114.609,118.01,0.61,0.61,0.305,True,Tru
 dcbe58e7-0eb3-55bd-b110-8074d0a8bc24,GND,139.556302,177.008579,0.6,0.6,0.3,True,True,False,False,,parent
 dcfd53bb-5cc4-4e91-a18b-3b77de7c7e15,GND,115.442,146.221,0.61,0.61,0.305,True,True,False,False,,parent
 dd136290-5b7b-5c25-ba69-05d54e05abef,GND,143.197075,130.047642,0.6,0.6,0.3,True,True,False,False,,parent
+dddb22b0-17db-5231-b0f3-a944b3649ea8,SERVO_12V_SW,160.6823,139.1033,0.6,0.6,0.3,True,True,False,False,,added
 de2fb98e-3529-5910-9dd2-f21f3654cd44,/battery/CHARGE_BAT,146.28217,151.51168,0.66,0.66,0.3,True,True,False,False,,parent
 debf0244-1a7b-4e72-8fb8-2de8d95c0e39,/battery/CMSRC,112.6427,152.5798,0.6,0.6,0.3,True,True,False,False,,parent
 ded0eaa4-e5f9-4d4d-97fd-7e6b06d055f6,+3V3,123.5065,132.9495,0.61,0.61,0.305,True,True,False,False,,parent
@@ -745,7 +754,6 @@ e3de6b87-9af6-507c-9375-dea977fae781,/battery/RUN,156.97398,155.07,0.6,0.6,0.3,T
 e3f35b2d-eac5-5cb1-a368-4de97b8ac266,/battery/PRES,136.70936,185.05179,0.66,0.66,0.3,True,True,False,False,,parent
 e45fe70a-ceae-5bf3-adb6-c2856a51ded1,/battery/SHUNT_LOW,173.787,162.3125,0.6,0.6,0.3,True,True,True,True,"gbl:Q201,3,S_3",added
 e46fdd01-8746-5c7b-a101-3d942a9c3530,/battery/FET_D,177.392,163.32,0.8,0.8,0.4,True,True,True,True,"gbl:Q201,2,D_2",added
-e4a15ad1-4cc7-4d0c-86c5-bbc5cbf5ff55,S_PRE,155.05461,106.0,0.65,0.65,0.3,True,True,False,False,,added
 e4b4dfa6-7938-40bb-a18d-b83dcf3971d7,GND,125.856,108.629,0.61,0.61,0.305,True,True,True,True,"gtl:J103,5",parent
 e4d02a81-1d07-502f-86fc-80b657311814,/battery/ACP,115.75212,160.3145,0.6,0.6,0.3,True,True,True,True,"gtl:Q102,2,D_2",added
 e532f26e-be02-4145-b916-49d8c78d4f22,S_FB,155.48941,116.40982,0.6,0.6,0.3,True,True,True,True,"gtl:U510,14,FB_14",parent

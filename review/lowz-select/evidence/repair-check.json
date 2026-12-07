@@ -1,0 +1,96 @@
+{
+  "board_sha256": "af208f73256e840d553cbda199008895b38b001cccfbf81908de68a3da0c2603",
+  "vent_check": "2 mm above max catalog can height plus illustrative .25 seat/.19 tilt; bounded XY prism against other registered body AABBs, not enclosure, nominal placement only",
+  "vent": {
+    "C510": {
+      "prism_world_mm": [
+        [
+          149.33,
+          -135.5,
+          9.253400099999999
+        ],
+        [
+          156.33,
+          -128.5,
+          11.9934
+        ]
+      ],
+      "other_registered_body_AABB_intersections": []
+    },
+    "C560": {
+      "prism_world_mm": [
+        [
+          176.45,
+          -110.21,
+          -10.525
+        ],
+        [
+          183.45,
+          -103.21,
+          -7.7850001
+        ]
+      ],
+      "other_registered_body_AABB_intersections": []
+    },
+    "C526": {
+      "prism_world_mm": [
+        [
+          149.37461,
+          -107.2719,
+          7.3534001
+        ],
+        [
+          156.37461,
+          -100.2719,
+          10.093399999999999
+        ]
+      ],
+      "other_registered_body_AABB_intersections": []
+    },
+    "C561": {
+      "prism_world_mm": [
+        [
+          149.37461,
+          -107.2719,
+          -8.625
+        ],
+        [
+          156.37461,
+          -100.2719,
+          -5.8850001
+        ]
+      ],
+      "other_registered_body_AABB_intersections": []
+    },
+    "C911": {
+      "prism_world_mm": [
+        [
+          164.34278,
+          -132.37944,
+          -24.525000000000002
+        ],
+        [
+          175.04278,
+          -121.67944,
+          -20.103
+        ]
+      ],
+      "other_registered_body_AABB_intersections": []
+    }
+  },
+  "control_file_sha256": {
+    "old-can-control.json": "609f0c3b6bf120ce7997f984ac2a467660c228869e543bf4635891a555ecef84",
+    "first-repair-control.json": "57a07cef8c79b14d05ce223b6537c216dad0e1ef63f86d57fb5d6283f673616d"
+  },
+  "primary_and_second_proof_sha256": [
+    "6642e958ceb46d0123971af582d7f35c7f0dfa781e46d6ef1fd1c652af030cdb",
+    "7c3b5a658694456be45cbdad92b44ccde36a307d8f06789172f454f40a8dde36"
+  ],
+  "same_sites_polygons_pixels_and_return_geometry": true,
+  "unchanged_Kelvin_outer_metal_and_adjacent_ground_projections": true,
+  "all_four_surface_screens_pass": true,
+  "profile_and_obliques_verified": true,
+  "original_c9238ab_catalog_resolved": true,
+  "host_shutdown_mock_only": true,
+  "candidate_comparison": "Rebind all geometry, sources, signed nets, electrical and thermal evidence after either donor changes native; no promotion by this receipt."
+}
