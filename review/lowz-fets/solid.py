@@ -1,0 +1,3 @@
+"""Apply original OCC all-pair tester to re-export, with the immediately prior 254 exact fitted boxes and mating exceptions as oracle."""
+import pathlib
+src=pathlib.Path('review/compact-bias/solid.py').resolve();t=src.read_text();needle="old=json.load(open('/var/tmp/compact-first-layout/model-bay-plus/solid-fit.json'));assert old['board_sha256']==m['before']";assert t.count(needle)==1;t=t.replace(needle,"baseline=json.load(open('/var/tmp/hybrid-selection-dz12OC/promoted/fit1/solid.json'));assert baseline['native_sha256']==m['before'];old={'occurrence_boxes_xyz_y_up_mm':baseline['boxes'],'positive_common_volumes':baseline['positive_changed_common_mm3']}");exec(compile(t,str(src),'exec'),{'__name__':'__main__','__file__':str(src)})

@@ -1,0 +1,3 @@
+# Low-Z MOSFET ECO — independent engineering candidate, not a production article
+
+Open `tidyboard.kicad_pro` **here**. Six layers, same 89.820 × 93.950 mm outline as `../compact-bias`. Only Q101/Q102/Q201/Q202/Q301 change package; this project does **not** include any capacitor ECO. `bom-per-ref.csv` is the per-board selection; the [external harness BOM](../../review/harness-fuse/bom/system-materials.csv), covered pack fuse, isolation, independent guard and every baseline limit still apply. Do not order, fabricate, energize or transplant old CAM. See [reproduction, evidence and holds](../../review/lowz-fets/README.md).
