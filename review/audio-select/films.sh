@@ -11,6 +11,7 @@ w=Path(sys.argv[1]);pins={(z.get('ref'),z.get('pin')):n.get('name').replace('/',
 with open(w/'expected.csv','w') as f:q=csv.writer(f);q.writerow(['assembled_ref','pad','assembled_pcb_net']);q.writerows([a,b,c] for (a,b),c in sorted(pins.items()))
 PY
 python3 review/audio-select/logic.py "$W/pins.xml" > "$W/logic.json"
+python3 review/audio-select/idle.py "$W/pins.xml" "${B%/*}" > "$W/idle.json"
 kicad-cli pcb export gerbers --check-zones -l F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,Edge.Cuts,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,F.Paste,B.Paste -o "$W/films" "$B";kicad-cli pcb export drill --excellon-separate-th -o "$W/films" "$B"
 python3 review/compact-route/register_native.py "$B" "$W/films" > "$W/register.json";python3 manufacturing/size25/cam_audit.py "$W/films" "$W/expected.csv" "$W/partitions.json" > "$W/film.log"
 # Both established can checkers retrieve their input at one literal path. Provide the audio board ONLY in this private verification directory, assert identity before invoking.

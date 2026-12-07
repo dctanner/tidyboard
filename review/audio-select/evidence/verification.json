@@ -1,5 +1,5 @@
 {
-  "sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+  "sha256": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
   "checks": {
     "saved": {
       "violations": 0,
@@ -92,11 +92,11 @@
       "J1000"
     ],
     "private_image_digests": {
-      "angled-top.png": "c9950e166b1639bb472ea7818e666652bb5b0ebbeffb19ef6d305c7c2086edc8",
-      "profile-after.png": "b4d024fd4c90e8b0c0a10bab550c9010c52391581e6b2271fffd41665efce6f0",
+      "angled-top.png": "ec8382a0f105d5d01bd865f1c76ea84ca4f053f3ca3a9a55e6110f08fff510e0",
+      "profile-after.png": "29c1ea0e0483c0dcf803c84767c4ae9a4eda27c6b6769c74862c75e531e2781a",
       "profile-before.png": "a78e37d24a0641e33ff73bc4e0f65bab4300eea1a4d989d823100eb1766a5818",
-      "profile-comparison.png": "27c6b05046bf881fa9e6f3d58595d61720488f61c77c15e88c87a7073680e345",
-      "angled-bottom.png": "9c5b1c5ecc3376d315e291c9f36420c8a9588c32653c49f9f27f45907867aa8a"
+      "profile-comparison.png": "a7f5b487b6618fd1da641d17c039d38d83426bc9da5f8fb48d2b9e73ef779da8",
+      "angled-bottom.png": "30d18db8e75cc0ea4f6a29bd609734e8fe4de84d60128af2f21f34412772c37b"
     },
     "limitations": "Boxes are conservative occupancy bounds; no physical cable, lid, speaker cavity, finger, boot, sealing, tolerance or chassis model."
   }

@@ -1,0 +1,145 @@
+{
+  "native": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
+  "sheet": "f03d93701e96436a918f29c7fa40881f69a09aaab6e4dbece08b1293527f4074",
+  "temperature_C": [
+    -40,
+    85
+  ],
+  "default_R1000": "DNP: D\u2192A legacy, audio clocks/DIN isolated from RP1",
+  "audio_population": "R1000 fitted unpowered: D\u2192B audio, weak-pull scenario is high-Z RP1, not an actively-driven-high inhibit",
+  "conditions": "Conditional design allocations: 20uA MAX input and 4uA PCB leakage per net, >=50mV noise/GND budget; true hot VDD=3.135..3.465 V MAX digital-input leakage limit NOT published. 1uA MAX applies only VDD=5.5 V,Vin=0,25 C. No arbitrary live external header drive allowed.",
+  "per_net": {
+    "AUD_BCLK": {
+      "resistor": "R1002",
+      "r_minmax_ohm": [
+        4622.7555,
+        4777.8555
+      ],
+      "powered_isolated_budgets_uA": {
+        "buffer": 5.0,
+        "amp_assumed_ceiling": 20.0,
+        "mux_allowance": 1,
+        "other_board": 4
+      },
+      "isolated_at_datasheet_test_magnitudes_V": 0.029144918549999992,
+      "iso_adverse_V": 0.14333566499999997,
+      "selected_hiz_37k_up_adverse_V": 0.5359066568890785,
+      "selected_hiz_remaining_LOW_margin_after_50mV_V": 0.014093343110921475,
+      "max_amp_leak_uA_before_guarded_failure_with_weakup": 23.330622669069378,
+      "pull_high_A": 0.0007495529452076796,
+      "RP1_max_source_A_including_possible_pulldown": 0.0008785529452076796,
+      "driven_bus_lowmax_highmin_V": [
+        0.400135,
+        2.731046511746565
+      ],
+      "routed_mm_audio_and_RP1": [
+        28.392811583939572,
+        160.2436189592279
+      ],
+      "allocated_C_pF_active_isolated": [
+        72.72728610863349,
+        34.67856231678792
+      ],
+      "driven_threshold_crossings_ns": [
+        4.508599796888606,
+        12.636146231351866
+      ],
+      "isolated_release_to_0p55V_ns": 347.98586191250484,
+      "open_branch_ideal_step_mutual_C_pF_at_0p55V": 4.611179421769787,
+      "conditional_step_10_to_90_ns": 10.169694005278627
+    },
+    "AUD_WS": {
+      "resistor": "R1003",
+      "r_minmax_ohm": [
+        4622.7555,
+        4777.8555
+      ],
+      "powered_isolated_budgets_uA": {
+        "buffer": 5.0,
+        "amp_assumed_ceiling": 20.0,
+        "mux_allowance": 1,
+        "other_board": 4
+      },
+      "isolated_at_datasheet_test_magnitudes_V": 0.029144918549999992,
+      "iso_adverse_V": 0.14333566499999997,
+      "selected_hiz_37k_up_adverse_V": 0.5359066568890785,
+      "selected_hiz_remaining_LOW_margin_after_50mV_V": 0.014093343110921475,
+      "max_amp_leak_uA_before_guarded_failure_with_weakup": 23.330622669069378,
+      "pull_high_A": 0.0007495529452076796,
+      "RP1_max_source_A_including_possible_pulldown": 0.0008785529452076796,
+      "driven_bus_lowmax_highmin_V": [
+        0.400135,
+        2.731046511746565
+      ],
+      "routed_mm_audio_and_RP1": [
+        43.48868304532718,
+        168.20453228970518
+      ],
+      "allocated_C_pF_active_isolated": [
+        77.33864306700647,
+        37.69773660906544
+      ],
+      "driven_threshold_crossings_ns": [
+        4.794472736170927,
+        13.437355570635129
+      ],
+      "isolated_release_to_0p55V_ns": 378.2820996505283,
+      "open_branch_ideal_step_mutual_C_pF_at_0p55V": 5.012636501798356,
+      "conditional_step_10_to_90_ns": 10.814515113352376
+    },
+    "AUD_TX": {
+      "resistor": "R1007",
+      "r_minmax_ohm": [
+        4622.7555,
+        4777.8555
+      ],
+      "powered_isolated_budgets_uA": {
+        "buffer": 0.0,
+        "amp_assumed_ceiling": 20.0,
+        "mux_allowance": 1,
+        "other_board": 4
+      },
+      "isolated_at_datasheet_test_magnitudes_V": 0.00525564105,
+      "iso_adverse_V": 0.11944638749999997,
+      "selected_hiz_37k_up_adverse_V": 0.5147494371868848,
+      "selected_hiz_remaining_LOW_margin_after_50mV_V": 0.035250562813115116,
+      "max_amp_leak_uA_before_guarded_failure_with_weakup": 28.330622669069378,
+      "pull_high_A": 0.0007495529452076796,
+      "RP1_max_source_A_including_possible_pulldown": 0.0008735529452076796,
+      "driven_bus_lowmax_highmin_V": [
+        0.40011250000000004,
+        2.7310690117465652
+      ],
+      "routed_mm_audio_and_RP1": [
+        43.300863647318195,
+        184.67861350514826
+      ],
+      "allocated_C_pF_active_isolated": [
+        73.5958954304933,
+        30.66017272946364
+      ],
+      "driven_threshold_crossings_ns": [
+        3.026945330843454,
+        12.786571617745091
+      ],
+      "isolated_release_to_0p55V_ns": 300.3504774933756,
+      "open_branch_ideal_step_mutual_C_pF_at_0p55V": 4.350331639709865,
+      "conditional_step_10_to_90_ns": 10.291154484365558
+    }
+  },
+  "clock_and_data_all_high_max_mA": 2.248658835623039,
+  "audio_select_plus_three_high_max_mA": 2.6009487198706482,
+  "all_three_high_and_strap_resistive_A": 0.0026009487198706484,
+  "readback": {
+    "return_routed_mm": 266.4212035293325,
+    "return_C_pF": 81.2842407058665,
+    "return_crossing_ns": 16.578789860693306,
+    "flight_allowance_ns": 3.3351352388996567,
+    "pre_RC_bucket_ns": 38.20833333333334,
+    "post_RC_conditional_bucket_ns": 5.658262002388515,
+    "limits": "Lumped sensitivity, source impedances, capacitances and flight assumptions not maxima; includes two threshold crossings and flight conservatively, excludes launch jitter, ground shift, actual RP1 setup/hold and worker behavior. No timing closure."
+  },
+  "active_max_all_three_driven_capacitive_A_at_BCLK_equivalent": 0.0023807638187834934,
+  "control_100k_fails_legacy_published_point": true,
+  "control_10k_fails_selected_weakup": true
+}

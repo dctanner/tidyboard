@@ -44,7 +44,7 @@
   },
   {
     "project": "audio-select",
-    "pcb_sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+    "pcb_sha256": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
     "pin_checks": 137,
     "incumbent_pin_name_changes": [
       "J105.1",
@@ -67,6 +67,6 @@
       "GND",
       "GND"
     ],
-    "audio_schematic_sha256": "4e8743b5196ba30bbee1e3d7625f18f550a65e2a45e19ec4f98c57617441ddbc"
+    "audio_schematic_sha256": "f03d93701e96436a918f29c7fa40881f69a09aaab6e4dbece08b1293527f4074"
   }
 ]

@@ -20,12 +20,12 @@ for i,mpn,val,fp,a,b,sx,sy,x,y,ang in [
 for i,val,mpn,a,b,sx,sy,x,y,ang in [
  (0,'0R AUDIO SELECT (DNP)','RC0402JR-070RL','+3V3','AUD_SELECT',73,120,110.8,125,0),
  (1,'10k','RC0402FR-0710KL','AUD_SELECT','GND',109,120,109.7,125,90),
- (2,'100k','RC0402FR-07100KL','AUD_BCLK','GND',66,165,106,123,90),
- (3,'100k','RC0402FR-07100KL','AUD_WS','GND',104,165,106,125,90),
+ (2,'4.7k','RC0402FR-074K7L','AUD_BCLK','GND',66,165,106,123,90),
+ (3,'4.7k','RC0402FR-074K7L','AUD_WS','GND',104,165,106,125,90),
  (4,'68R','RC0402FR-0768RL','RX_RESTORED','AUD_RX',265,65,109,155.5,0),
  (5,'47k','RC0402FR-0747KL','MIC_SD','GND',285,104,109,154.3,0),
  (6,'750R MUTE','RC0402FR-07750RL','GPIO17','GND',238,201,108.5,137.8,0),
- (7,'100k','RC0402FR-07100KL','AUD_TX','GND',141,165,108.5,135.8,0)]:part('R'+str(1000+i),'Device:R',mpn,val,R,[a,b],sx,sy,x,y,ang,i==0)
+ (7,'4.7k','RC0402FR-074K7L','AUD_TX','GND',141,165,108.5,135.8,0)]:part('R'+str(1000+i),'Device:R',mpn,val,R,[a,b],sx,sy,x,y,ang,i==0)
 for i,pol in enumerate('PN'):part('FB'+str(1000+i),'Device:FerriteBead','BLM18PG121SN1D','120R@100MHz',FB,['BTL_RAW_'+pol,'SPK_'+pol],277+35*i,160,104,135.6+2*i,0)
 part('U1003','Regulator_Linear:TLV70012_SOT23-5','TLV75525PDBVR','TLV75525PDBVR','Package_TO_SOT_SMD:SOT-23-5',['+3V3','GND','+3V3',None,'MIC_2V5'],455,65,176,159)
 part('U1004','AudioLocal:ClockBuffer','SN74LVC2G34DCKR','SN74LVC2G34','Package_TO_SOT_SMD:SOT-363_SC-70-6',['AUD_BCLK','GND','AUD_WS','MIC_WS','MIC_2V5','MIC_BCLK'],455,125,173,162)

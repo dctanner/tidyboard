@@ -20,13 +20,13 @@
   "pre_layout_launch_to_sample_remaining_ns": 38.20833333333334,
   "output_Vrms": 1.4142135623730951,
   "screen_added_3V3_A_at_8ohm_and_6p48": [
-    0.12432642211589583,
-    0.14926718779740222
+    0.13032642211589582,
+    0.15526718779740223
   ],
   "existing_0p400A_worksheet_remainder": [
-    0.2756735778841042,
-    0.2507328122025978
+    0.2696735778841042,
+    0.2447328122025978
   ],
-  "signed_model_assumptions": "Worst input logic contrasts from ICS Table 5, TI SN74LVC2G34, TLV755P, TLV3501 and CM5. Positive modeled margins are not tests of actual timing, working voltage, startup or acoustics. Assume 75% overall output efficiency; fixed 18 mA screening allowance not guaranteed; no USB or CM5 budget increase.",
+  "signed_model_assumptions": "Worst input logic contrasts from ICS Table 5, TI SN74LVC2G34, TLV755P, TLV3501 and CM5. Positive modeled margins are not tests of actual timing, working voltage, startup or acoustics. Assume 75% overall output efficiency; 24 mA auxiliary allowance (18 mA prior plus 3 mA static pulls/strap and 3 mA provisional switched-capacitance share), not a guaranteed full local or host load; see idle.json and P1 hold; no USB or CM5 budget increase.",
   "pass_offline": true
 }

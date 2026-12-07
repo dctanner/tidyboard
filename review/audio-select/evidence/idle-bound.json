@@ -1,0 +1,50 @@
+{
+  "native": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
+  "prior": "d227539ae3b73c71a19befdf14f5583d82ca22a0",
+  "only_six_native_PCB_value_and_MPN_attributes_changed": true,
+  "verified_fresh_receipts_identical_to_prior_excluding_only_identity_fields": {
+    "register.json.gz": true,
+    "partitions.json.gz": true,
+    "solid.json.gz": true,
+    "power.json": true,
+    "mic-film.json": true,
+    "retained.json": true
+  },
+  "verified_private_final_pngs": 5,
+  "fresh_step_sha256": "7d89277e7eb847fd6df841d58f103cce056e1ab15342fb0eee93bed93cfaa7fe",
+  "fresh_mesh_file_sha256": {
+    "hot.12.json": "df3e9d3d8e194b2f6b5e988c878f54db0dbc75851119db61b8aa522940ba2acc",
+    "hot.30.json": "dbafff1e0b2f58d3ab41836f6740ff41ac8f92659391c80a263be2bbfd8dc061",
+    "thermal.075.json": "a619f461c317fe53e484761d3d0a962cf540f8c4d1eab6d2de0d10e48a364a21",
+    "thermal.15.json": "56faf20421620a5660a52e19411f5c1ffccabd008755e2184572b71782e8f643",
+    "feed.12.json": "939302b3c52e2b8bbba1a0e07f140ddf72105dfb61b539b9e7f23f31cf0f6b35",
+    "feed.30.json": "0b7753fe7c5c86302346d195ff944fd8ef624008fca73cb62aa94ed71f53804d",
+    "fr-loop.12.json": "57f97d5af96e9a29744c04ecd95365a7dbc033825867f81ed446e8591a46e84e",
+    "fr-loop.30.json": "5163c2f72be5db234169b2513242f7f1f68bb07d9c2557746589292611bfe4ad"
+  },
+  "files": {
+    "hardware/audio-select/audio.kicad_sch": "f03d93701e96436a918f29c7fa40881f69a09aaab6e4dbece08b1293527f4074",
+    "hardware/audio-select/tidyboard.kicad_pcb": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
+    "hardware/audio-select/tidyboard.kicad_pro": "7930c4f993272309d18b41d0c9596da68644357d82f983a1e5e05ee86f151bf1",
+    "hardware/audio-select/tidyboard.kicad_dru": "7989d0143e106f8e7d5cda491580ce6676d180036bf28492411f24b3daa0eb9f",
+    "hardware/audio-select/bom-per-ref.csv": "325177ac6a52927046da222901d36bb716cff6845b548b840dcf9222733a2df4",
+    "review/audio-select/design.py": "6353fe2a77f1507b1f97135dcfc5a915d5be53a9dcb340a50d6d4a8c87a95394",
+    "review/audio-select/logic.py": "006fc7952f8bf7036200d278159422c2c91a716de834c8822f57931c459b4379",
+    "review/audio-select/idle.py": "ad577dfa3a3298458df17b480016429390f2db1a4863a7a3ef154d5e4fa45560",
+    "review/audio-select/IDLE.md": "65d99d2dec538b594ad71738c37669a8f3f7b58c205af9b8bffc3bf1011f76f8",
+    "review/audio-select/evidence/idle.json": "b4e0c552ab45bf99044cf473b5705159ecca8c4de6e3f15186f7484e25fadafc",
+    "review/audio-select/evidence/logic.json": "0e5a6dc05044653acd29eba8458381e0d0eeb6bcc8d129afe6fe35715a444f8a",
+    "review/audio-select/evidence/integration.json": "7f609b461c5e55ec32cb80655462fc35af352452ee92e5396ab99ecbfb86aac9",
+    "review/audio-select/evidence/verification.json": "a0dd99a0ba6b086a9d9c492422fff32dbd688faf5a6f9f7a62ab4a00796e37ad",
+    "review/audio-select/evidence/repeat.json": "2c81922f41f1e5a398af30cf01cf1af0012a6e36d09d75d77ff02e3d267566fd",
+    "review/audio-select/evidence/register.json.gz": "acb1fec3a29f62e94b83ef29e8e0804961fd5c3c4da55d0c36398d76bd697e6f",
+    "review/audio-select/evidence/power.json": "3a0d3f12e807cfd1edd62a98b2f7d3c12abf1ce24e4c25e4db59a16a7e8a64ad",
+    "review/audio-select/evidence/partitions.json.gz": "fc5c08794f884bc32df4bcd38c6c9af9d7044d4e958ce646cff528bcd6cddea1",
+    "review/audio-select/evidence/solid.json.gz": "2093b185c16867fd679b9bada0fbdb7f40ce4e36fda76ceb2e74dad332771b48",
+    "review/audio-select/evidence/mic-film.json": "a4839f0150f10df8e8a97eb94dc0ebc7fc8ee08b747b798f0e1be003a051dd1e",
+    "review/audio-select/evidence/retained.json": "355daaa559d169f1e2ba5423e5e0414e6d12f9bb1c1861c19e35cd5a37639ffb",
+    "review/audio-select/evidence/camera.json": "63607861ff228ab96fe57ce9efc05b52e91597cb041126ea0853a9ffc1d181ab",
+    "review/audio-select/evidence/process.json": "3e9294ffd31844ba1f1546014e00270eb66240bab35c50042229db4c2e2bae88"
+  },
+  "qualification": false
+}

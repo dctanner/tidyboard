@@ -1,5 +1,5 @@
 {
-  "board_sha256": "0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803",
+  "board_sha256": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
   "pass_exclusion": true,
   "source": "EEUFR1E102 FR-A D10 +/-0.5, Panasonic Safety Precautions circuit board design; max radius 5.25 + .15 mm placement/radial allowance. Only own two PTH terminal lands and drill barrels allowed in wetted B.Cu circle. Opposite face and buried nets are not surface wiring.",
   "center_native_mm": [
@@ -94,16 +94,16 @@
   },
   "private_FR_bitmap_sha256": "d9a64f257ed7cf833c26a4c2c3f5877accc6cd3624a0f55483f40549f9d92086",
   "films": {
-    "tidyboard-Bottom Layer.gbl": "aaa9827e2659d817de136ab665a7efd2d1aef27277b00f8159dad594136adfb2",
-    "tidyboard-Top Layer.gtl": "2a8af185de9a7a68ddc79cc713d543c276f94684ba56d39d484adbb7536ef24e",
-    "tidyboard-Bottom Solder Mask Layer.gbs": "763fdcf148093f7f354a67fd9776637a785c72a9bc5bc7b5a526037e49bc201f",
-    "tidyboard-Top Solder Mask Layer.gts": "e55509c29fe245946f013bc983b15d09e843f8689be3b559da7071d4bfc2f8bd",
-    "tidyboard-Bottom Paste Mask Layer.gbp": "6dd58e8a513639067715b292ce56fca170675e2b1e91d987bf96ce1313d91c18",
-    "tidyboard-Inner1.g1": "356708bdb03906b99400f8715b5280abd90c4bbd59e2e57388093e7000a82e04",
-    "tidyboard-Inner2.g2": "572a29017e7711a6cf3d08db8a05a1e2f9d44b4bea99081c191a5af8e76edd20",
-    "tidyboard-Inner3.g3": "e49010763e4329d70444e0f428cc0f35d52751621d08c49f54bcdb69a220b304",
-    "tidyboard-Inner4.g4": "7ad77032efc7a194783d0b2d6d05e999f769d7ad0663438962e154152c57347d",
-    "tidyboard-PTH.drl": "9d5aa1e93b397d654101ce8181cac53e4bbdf0a6300d2e220b8ddc5ab647e592",
-    "tidyboard-NPTH.drl": "a2116d84a23f8cd7c28cf590f17614ffd6d551bbf89d00c25393b5193aba7c50"
+    "tidyboard-Bottom Layer.gbl": "587023d4932b689195c4cc63dcadae4c361b63c26c05b73bb1ac9bc7db93ce45",
+    "tidyboard-Top Layer.gtl": "bc2f2ed8eec82932bc73a027d27dbc19ce598617acc65d37e3720854577f82b9",
+    "tidyboard-Bottom Solder Mask Layer.gbs": "a7f49c1e6c496b21834cdd0604df726c1d78a24871329cc8bfc25ab82fdbd9cd",
+    "tidyboard-Top Solder Mask Layer.gts": "df4036afef150f9040fc261f77167b5d9d8355bf0cae957ae3b5e31cd40b3425",
+    "tidyboard-Bottom Paste Mask Layer.gbp": "2529ea369746a59ca145ee1d14f10a7b9aae719ed0862dd6aa849eff7fc89cd7",
+    "tidyboard-Inner1.g1": "0bc53788201db1453f7df3b79e39fc42f179e703131cb20eef6f75dfaf6a2e77",
+    "tidyboard-Inner2.g2": "54d198c372d2830ca92196b72ffeb16a7c60fdcff4ed8cf405c380dd4c25857c",
+    "tidyboard-Inner3.g3": "fb342e78570632282a451a5566ca2d77468cd91539597cbcbaf91276a3354395",
+    "tidyboard-Inner4.g4": "af9a1d148a518c332f8fd01e7e9e3c2c82f99d5fde47660b4ec7d9e690f44e83",
+    "tidyboard-PTH.drl": "852623783cab84b2bcf8f3c47c6e0190f1120fed076e8fd3513d3b72b701e67b",
+    "tidyboard-NPTH.drl": "5dda017fdfb9fcc39abe417e9786f0d10df464e875636aa576d3825c1e9a4cac"
   }
 }

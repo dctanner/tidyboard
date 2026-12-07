@@ -1,0 +1,16 @@
+"""Exact prior-vs-new geometry proof, independent physical receipts and source manifests. Compare *fresh compile outputs*, not cached status or copied hashes. No fabrication files in Git."""
+import gzip,hashlib,json,sys,subprocess
+from pathlib import Path
+D=Path(__file__).resolve().parent;R=D.parents[1];A=R/'hardware/audio-select';E=D/'evidence';O=Path(sys.argv[1]);pre='d227539ae3b73c71a19befdf14f5583d82ca22a0';prior=lambda path:subprocess.check_output(['git','show',pre+':'+str(path.relative_to(R))]);H=lambda b:hashlib.sha256(b).hexdigest();J=lambda p:json.loads(p.read_bytes());C=O/'finalcam';M=O/'finalfit';h=H((A/'tidyboard.kicad_pcb').read_bytes());assert J(C/'idle.json')['native']==J(E/'idle.json')['native']==J(E/'repeat.json')['native']==h
+compare={}
+for name,ignore in [('register.json.gz',('board_sha256','films_sha256')),('partitions.json.gz',('film_sha256',)),('solid.json.gz',('overlay_board_sha256','step_sha256','native_sha256')),('power.json',('board',)),('mic-film.json',('board_sha256',)),('retained.json',('sha256',))]:
+ p=E/name;f=lambda raw:json.loads(gzip.decompress(raw) if name.endswith('.gz') else raw);old=f(prior(p));now=f(p.read_bytes());
+ for i in ignore:del old[i],now[i]
+ assert old==now,name;compare[name]=True
+# The only PCB bytes changed are the Value and MPN attributes on the three specified package occurrences. BOM and XML agree separately via idle.py.
+z=(A/'tidyboard.kicad_pcb').read_bytes().split(b'\n\t(footprint ')
+for r in ('R1002','R1003','R1007'):
+ i,=[i for i,s in enumerate(z) if f'(property "Reference" "{r}"'.encode() in s];
+ for a,b in [(b'(property "Value" "4.7k"',b'(property "Value" "100k"'),(b'(property "MPN" "RC0402FR-074K7L"',b'(property "MPN" "RC0402FR-07100KL"')]:assert z[i].count(a)==1;z[i]=z[i].replace(a,b)
+assert b'\n\t(footprint '.join(z)==prior(A/'tidyboard.kicad_pcb');v=J(E/'verification.json');images=v['mechanical']['private_image_digests'];assert all(H((M/n).read_bytes())==sha for n,sha in images.items()) and len(images)==5;solid=json.loads(gzip.decompress((E/'solid.json.gz').read_bytes()));assert H((M/'native-all.step').read_bytes())==solid['step_sha256']==J(E/'camera.json')['source_sha256'][1];assert H((O/'mesh2'/'hot.12.json').read_bytes())!=H((O/'mesh2'/'hot.30.json').read_bytes());assert J(O/'mesh2'/'hot.12.json')['native_sha256']==J(O/'mesh2'/'hot.30.json')['native_sha256']==h
+files=[A/n for n in ('audio.kicad_sch','tidyboard.kicad_pcb','tidyboard.kicad_pro','tidyboard.kicad_dru','bom-per-ref.csv')]+[D/n for n in ('design.py','logic.py','idle.py','IDLE.md')]+[E/n for n in ('idle.json','logic.json','integration.json','verification.json','repeat.json','register.json.gz','power.json','partitions.json.gz','solid.json.gz','mic-film.json','retained.json','camera.json','process.json')];print(json.dumps(dict(native=h,prior=pre,only_six_native_PCB_value_and_MPN_attributes_changed=True,verified_fresh_receipts_identical_to_prior_excluding_only_identity_fields=compare,verified_private_final_pngs=len(images),fresh_step_sha256=solid['step_sha256'],fresh_mesh_file_sha256={n:H((O/'mesh2'/n).read_bytes()) for n in ('hot.12.json','hot.30.json','thermal.075.json','thermal.15.json','feed.12.json','feed.30.json','fr-loop.12.json','fr-loop.30.json')},files={str(p.relative_to(R)):H(p.read_bytes()) for p in files},qualification=False),indent=2))
