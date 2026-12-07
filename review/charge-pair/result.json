@@ -1,0 +1,879 @@
+{
+  "scope": "charger-only routed CAD, NOT a production or operating release",
+  "board_sha256": "9c2a43bf30cfe42a3568ee9ab0d5dbfbd71156204d900a57d8272f1bd9c55b24",
+  "raw_sha256": {
+    "hot.12.json": "ab79a22cbaaf2e14230da6eed4ad8834fc99858a7ccae87a45e1c01e3fcb8722",
+    "hot.30.json": "ab748fc2314287d29afbd0f8dcfc167515700f2f550a1b8b609f15dd18540ff6",
+    "feed.12.json": "189792fdb2afe6896d38c31a35cd25ac1bc1146c0331444c4f03f58c03c6191a",
+    "feed.30.json": "e7629c2a123b767ba7346b9d23832fda5d4b17aad44ad05f4fd86d67be01756e",
+    "local-lowz-select.075.json": "4a825ae0bf67c9057cc8c16e45370e89eed89e27f6bad7e13515302eadb50fe3",
+    "local-lowz-select.15.json": "72ecc2659713fbe465f189ecd360e0429e5704e6f2c068817ffdbc206af32e4c",
+    "cam2/film.log": "04c1180bb704b47397fd5f1f15850fa411fe79bc0da8eacc18992ca154106139",
+    "cam2/process.json": "201facc2f92aeacc2163b9e66438870072a66054d553962702b5029b558ce404",
+    "cam2/expected.csv": "ab494ffcb18473a51e0bd32c50f63f908d6d222f14c2250b4fd23d3c47d5ce85",
+    "fit2/solid.json": "78c9635ae450c1386457bba2ea4be8a3629b49d9c3d201951e1b4e75dd9f7aec"
+  },
+  "stack": {
+    "name": "JLC06161H-3313",
+    "layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "B.Cu"
+    ],
+    "mm_center_depths_from_L1": [
+      0.0,
+      0.1245,
+      0.6897,
+      0.8137,
+      1.3789,
+      1.5034
+    ],
+    "copper_mm": [
+      0.035,
+      0.0152,
+      0.0152,
+      0.0152,
+      0.0152,
+      0.035
+    ],
+    "dielectric_mm": [
+      0.0994,
+      0.55,
+      0.1088,
+      0.55,
+      0.0994
+    ]
+  },
+  "board_area_mm2": 8433.223954084931,
+  "board_bounds": [
+    96.9,
+    100.0,
+    186.72,
+    193.95
+  ],
+  "repeat_passes": [
+    {
+      "films_sha256": {
+        "tidyboard-Inner1.g1": "1585381b3a265e809c56c03750a358c5c318003b1166e171908d05c3968360e7",
+        "tidyboard-Multi-Layer.gm1": "8b4cd8a98fd3636c794112b2d4183e6f1a170a47b5b4d7dfa24b31eb500dc0d5",
+        "tidyboard-Bottom Paste Mask Layer.gbp": "401ec9e0a3149e2a5c287ecce79af03145c6087dc6fe089a0c89f29d1045d326",
+        "tidyboard-Top Silkscreen Layer.gto": "8f23a8aa44293e001ab888030b9aba5cde0723b717a73efb9c355df46c9fd7f2",
+        "tidyboard-Bottom Silkscreen Layer.gbo": "2d19a5dc8657f915b363477bab278ab9151eb9e55012be85eb170bf6ff85355d",
+        "tidyboard-Inner4.g4": "69e2531f58b751d63ae44a3dc9a1ebe43bc60b463d2342dfdb78a58ed2b7f359",
+        "tidyboard-Top Paste Mask Layer.gtp": "2ba3b92af76761cab790af8c1b50a0e2334e1e52f2024aa45f381e17f50c2c75",
+        "tidyboard-Inner2.g2": "b1acf152852a2d2ff208cea7ad40b2fb63fdde47e5e3677be669696280c1ec18",
+        "tidyboard-Bottom Layer.gbl": "6f2ce8b6e4c064350f863a177eebe884d533bfeafd4bb44c21e9d4e2c327265e",
+        "tidyboard-Top Layer.gtl": "dd073e489113186259ac992969d4672ca9b469d1cf4d709b1e5220eb597b10c9",
+        "tidyboard-NPTH.drl": "48d08faa7926321bc0cfb63857f7082067a77fe6a08d491efee25df7725f58d6",
+        "tidyboard-Inner3.g3": "d4629ac0cd290f1039595bb39020f471cbca0b96f04da54f25d16c7843224578",
+        "tidyboard-job.gbrjob": "06323771b989e507be0aab3d792d805d05eb75632bce1df1432ccea7f66e2173",
+        "tidyboard-PTH.drl": "a789009e7011fc2f0dd74734b675295ed0cde45548852a2d98d076046d00fcd8",
+        "tidyboard-Top Solder Mask Layer.gts": "d372272dc8ccf3d0f8d2076c472007f3a77e6c51edc4d245760efb36daeb79cc",
+        "tidyboard-Bottom Solder Mask Layer.gbs": "68b4a851181352e60f4a80ef40efaa451e49f3129dc0e0c593c5ed2f91380793"
+      },
+      "named_nets": 325,
+      "signed_pins": 1081,
+      "plated": 899,
+      "NPTH": 12,
+      "flags": {
+        "via": 311,
+        "PTH": 6
+      },
+      "saved_drc_open_parity": [
+        0,
+        0,
+        0
+      ],
+      "refilled_drc_open_parity": [
+        0,
+        0,
+        0
+      ],
+      "erc_inherited_warnings": 41
+    },
+    {
+      "films_sha256": {
+        "tidyboard-Inner1.g1": "142a5cefef6a5112d461c5044e4d6cd2025788180d09453fffcbc4517ff5d447",
+        "tidyboard-Multi-Layer.gm1": "c75fc2e86745e3d7c49ba992491645a3ca923c3eb2c7b07d25ea41f430e08815",
+        "tidyboard-Bottom Paste Mask Layer.gbp": "713656ef6910ffb83bb691dba7dee5e6c5324f1fba25171e5addd94c67d9970c",
+        "tidyboard-Top Silkscreen Layer.gto": "d4cde786a9b56ec39ca52804ce7475573f3eb167259d56dab6616932f4436414",
+        "tidyboard-Bottom Silkscreen Layer.gbo": "8eec5bbf8f4ddb2c4b920bc33c0e7de298ca2470e93d7b5637e14412792c6d1d",
+        "tidyboard-Inner4.g4": "ccfbec411c7fdb459f8d1621152df0ec4a37a7dd8537354d60bc827c1a37febb",
+        "tidyboard-Top Paste Mask Layer.gtp": "3aadf04419ab0a3be12813735fd00aeca259f24fad524dc624f410df362f271d",
+        "tidyboard-Inner2.g2": "977002b2b7cf7df5bf3077b03b7176c4a0d7140b4eeecde50498a62662f4e71b",
+        "tidyboard-Bottom Layer.gbl": "e6130bdf5d17fd96170ce17deca84d561ee3f202c819c91e96c2ebd95d35ed88",
+        "tidyboard-Top Layer.gtl": "1090a930959589a81cbb1aefef60d1f85f906b3de17df2aad1ad812f0b412089",
+        "tidyboard-NPTH.drl": "0ee43c5c715a4284f0152a70c59d3782a7b880bb6a070a313f1fa643aaef584c",
+        "tidyboard-Inner3.g3": "543324d74cf11939c36cc5300b74f08e8c2ed0d9888b0a9f093319a8a40aefbc",
+        "tidyboard-job.gbrjob": "095c31a1068854fe25f192c80234356fe6477540441b4a682dbbf197c2de58e9",
+        "tidyboard-PTH.drl": "31778bc5bba26837e27128fa1be198a593a02740c6f4df40dfa1b4d408c43d6e",
+        "tidyboard-Top Solder Mask Layer.gts": "59de052c68f38aeabf5a52662abd2b0a6a0d3a9459581ac44d4b8dba7d19ccb4",
+        "tidyboard-Bottom Solder Mask Layer.gbs": "a95990e77683b4085bc24c902c6552e50d31e857f29db9a33d38361fee8e679f"
+      },
+      "named_nets": 325,
+      "signed_pins": 1081,
+      "plated": 899,
+      "NPTH": 12,
+      "flags": {
+        "via": 311,
+        "PTH": 6
+      },
+      "saved_drc_open_parity": [
+        0,
+        0,
+        0
+      ],
+      "refilled_drc_open_parity": [
+        0,
+        0,
+        0
+      ],
+      "erc_inherited_warnings": 41
+    }
+  ],
+  "land": {
+    "board": "9c2a43bf30cfe42a3568ee9ab0d5dbfbd71156204d900a57d8272f1bd9c55b24",
+    "drawing": "77631 / 63919 signed case + AN826 doc 72597 p7, unsigned pad sizes alone do not suffice",
+    "sites": {
+      "Q101": {
+        "xy_mm": [
+          118.83237,
+          170.2
+        ],
+        "rotation": -90,
+        "net": {
+          "1": "/battery/AC_GATE",
+          "2": "/battery/ADAPTER",
+          "3": "/battery/AC_SOURCE"
+        },
+        "GDS_hausdorff_mm": {
+          "1": 0.0,
+          "2": 2.842170943040401e-14,
+          "3": 1.4210854715202004e-14
+        },
+        "mask_hausdorff_mm": 0.0,
+        "paste_hausdorff_mm": 2.842170943040401e-14,
+        "open_paste_mm2": 4.823000000000077,
+        "paste_count": 12,
+        "G_xy_film_mm": [
+          117.84237000000002,
+          -168.765
+        ]
+      },
+      "Q102": {
+        "xy_mm": [
+          116.97712,
+          161.72
+        ],
+        "rotation": 90,
+        "net": {
+          "1": "/battery/AC_GATE",
+          "2": "/battery/ACP",
+          "3": "/battery/AC_SOURCE"
+        },
+        "GDS_hausdorff_mm": {
+          "1": 0.0,
+          "2": 2.842170943040401e-14,
+          "3": 0.0
+        },
+        "mask_hausdorff_mm": 0.0,
+        "paste_hausdorff_mm": 2.842170943040401e-14,
+        "open_paste_mm2": 4.823000000000076,
+        "paste_count": 12,
+        "G_xy_film_mm": [
+          117.96711999999998,
+          -163.15500000000003
+        ]
+      }
+    }
+  },
+  "bom": {
+    "board_sha256": "9c2a43bf30cfe42a3568ee9ab0d5dbfbd71156204d900a57d8272f1bd9c55b24",
+    "sheet_sha256": {
+      "battery.kicad_sch": "022e774055d5d0b5562d37e2949756821bb1cfd9b5c6cf885dd8a5713cb02820",
+      "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
+      "guard.kicad_sch": "257df962939bf6e1bd83d71b37e01ca15ed703e1c241fa15410b22a6c07840ed",
+      "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
+      "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
+      "rail5.kicad_sch": "d0af18e9465c86ad9cce631de78cbdc6d4e2044d2ae1d350259bb103b4e65731",
+      "service.kicad_sch": "7395b86ce98d64448b98453eef6f0360da6116b993e009ebeb9342c51687d8a7",
+      "servo.kicad_sch": "edb20105922aea20ff459cce67793c46c18c47a0606f6e8911927653f97e0ec1",
+      "servo12.kicad_sch": "53ff8066ba2ecd7c9b81db9812e4f1cadece58ef4ae1f1406ef924daf400d5b8",
+      "tidyboard.kicad_sch": "8213d2d119163ac31b9b776f56361add7a3149790a3270303602c46304d66cd7",
+      "usb-argo.kicad_sch": "8b9cf656757d9f2ba98c24e36126774d40b5f909d63de5c9fabf854da9bf6b1d",
+      "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
+    },
+    "selections_sha256": "1fec181030d750b0849de8dde5ea50c630eef9736a5f75cd25e6a501557625e7",
+    "catalog_sha256": "be6fde711992feafcbeba41aa67133f6d75b923e6b4f2f0186abdb6ee845e726",
+    "schematic_refs": 279,
+    "board_only": 5,
+    "numbered_land_instances": 1138,
+    "distinct_ref_pads": 1081,
+    "named_nets": 325,
+    "population": {
+      "fit": 256,
+      "DNP": 1,
+      "copper only": 22
+    },
+    "assembly": {
+      "SMT": 243,
+      "secondary PTH": 9,
+      "NO PLACE": 28,
+      "SMT+shell PTH": 4
+    },
+    "side": {
+      "Top": 176,
+      "Bottom": 80
+    },
+    "lcsc_matched": 249,
+    "result": "engineering reconciliation only; NOT RELEASED"
+  },
+  "source_sha256": {
+    "hardware/lowz-select/tidyboard.kicad_pcb": "9c2a43bf30cfe42a3568ee9ab0d5dbfbd71156204d900a57d8272f1bd9c55b24",
+    "hardware/lowz-select/battery.kicad_sch": "022e774055d5d0b5562d37e2949756821bb1cfd9b5c6cf885dd8a5713cb02820",
+    "hardware/lowz-select/bom-per-ref.csv": "6ad412142f40b745f424ccd707be38515d7df76970936d584718542ab86a57bc",
+    "hardware/lowz-select/mechanical/SiSS76LDN.step": "f519c8505a7bf17db11098f54e73354c43920d042436a14a5f5a8f5304ea5b5e",
+    "hardware/lowz-select/TidyJoined.pretty/PowerPAK_1212_8S_GDS.kicad_mod": "6af85e5866f576180b2d6609fada85fc927fe7f22d37ed2ceec968b2271019c5"
+  },
+  "STEP": {
+    "sha256": "628c8958a4c73b35b05476a85c8135e7fcf6310e1bf68bc1d14960feadfacf61",
+    "occurrences": 257,
+    "pairs": 32896,
+    "mates": [
+      [
+        "CN1",
+        "MODULE1",
+        2.4758696512374896
+      ],
+      [
+        "CN2",
+        "MODULE1",
+        2.4733382869547875
+      ]
+    ],
+    "clashes": [],
+    "z": [
+      [
+        -20.103,
+        20.3284
+      ],
+      [
+        -20.103,
+        17.2534001
+      ]
+    ],
+    "boxes": {
+      "Q101": [
+        [
+          117.18236999999999,
+          -171.85,
+          1.6284
+        ],
+        [
+          120.48237,
+          -168.54999999999998,
+          2.3784
+        ]
+      ],
+      "Q102": [
+        [
+          115.32712,
+          -163.37,
+          1.6284
+        ],
+        [
+          118.62712,
+          -160.07,
+          2.3784
+        ]
+      ],
+      "Q201": [
+        [
+          173.8919999,
+          -164.5700001,
+          -1.1600001000000004
+        ],
+        [
+          179.8920001,
+          -159.5699999,
+          -0.15999999999999973
+        ]
+      ],
+      "Q202": [
+        [
+          174.3919999,
+          -159.6500001,
+          1.6284
+        ],
+        [
+          180.3920001,
+          -154.6499999,
+          2.6284001
+        ]
+      ],
+      "Q301": [
+        [
+          155.7414799,
+          -154.7150001,
+          1.6284
+        ],
+        [
+          160.7414801,
+          -148.7149999,
+          2.6284001
+        ]
+      ],
+      "C510": [
+        [
+          151.16011,
+          -136.16701,
+          1.5534
+        ],
+        [
+          158.96011000000001,
+          -129.56700999999998,
+          9.253400099999999
+        ]
+      ],
+      "C560": [
+        [
+          156.25,
+          -119.73,
+          -7.7850001
+        ],
+        [
+          162.85000000000002,
+          -111.92999999999999,
+          -0.08499999999999996
+        ]
+      ],
+      "C526": [
+        [
+          148.97460999999998,
+          -107.62190000000001,
+          1.5534
+        ],
+        [
+          156.77461,
+          -101.02189999999999,
+          7.3534001
+        ]
+      ],
+      "C561": [
+        [
+          148.97460999999998,
+          -107.62190000000001,
+          -5.8850001
+        ],
+        [
+          156.77461,
+          -101.02189999999999,
+          -0.08499999999999996
+        ]
+      ],
+      "C911": [
+        [
+          164.69278,
+          -132.03294,
+          -20.103
+        ],
+        [
+          174.69278,
+          -122.02594,
+          2.615
+        ]
+      ],
+      "K301": [
+        [
+          151.6278099,
+          -186.0700001,
+          -1.9466000000001715
+        ],
+        [
+          164.33781,
+          -157.0699999,
+          17.2534001
+        ]
+      ],
+      "F500": [
+        [
+          140.88291,
+          -124.16189,
+          -2.785
+        ],
+        [
+          143.58291,
+          -118.06189,
+          -0.08499999999999974
+        ]
+      ]
+    },
+    "courtyards": {
+      "Q101": [
+        51.2961,
+        17.0771
+      ],
+      "Q102": [
+        51.2961,
+        17.0771
+      ]
+    }
+  },
+  "hot_contact_min_V": {
+    ".12": {
+      "0.2": 4.7650016,
+      "0.211": 4.762672425836965,
+      "0.25": 4.704219513939766
+    },
+    ".30": {
+      "0.2": 4.7654699,
+      "0.211": 4.762739591096849,
+      "0.25": 4.7042909978477825
+    }
+  },
+  "feed": {
+    ".12": {
+      "W": {
+        "run_steady": 1.6379367557823783,
+        "run_1s": 2.3132888699935923,
+        "mobile_steady": 1.084190598978973,
+        "mobile_1s": 1.3700770614484898,
+        "usb_priority_steady": 0.9972724639285975,
+        "usb_priority_1s": 1.299895814294134,
+        "charge_only": 0.6161507357670579,
+        "guard_9A": 1.8490161476353884,
+        "guard_11A": 2.823604590413877
+      },
+      "signed_charge_cu": [
+        {
+          "net": "/battery/ACP",
+          "branches": [
+            [
+              "Q102.2",
+              "R105.1",
+              3
+            ]
+          ],
+          "max_residual_A": 3.637978807091713e-11,
+          "sheet_loss_W": 0.1556054752025627,
+          "actual_drop_mV": [
+            51.8685
+          ]
+        },
+        {
+          "net": "/battery/AC_SOURCE",
+          "branches": [
+            [
+              "Q101.3",
+              "Q102.3",
+              3
+            ]
+          ],
+          "max_residual_A": 2.7284841053187847e-11,
+          "sheet_loss_W": 0.03004959239523734,
+          "actual_drop_mV": [
+            10.0165
+          ]
+        },
+        {
+          "net": "/battery/ADAPTER",
+          "branches": [
+            [
+              "J401.1",
+              "Q101.2",
+              3
+            ]
+          ],
+          "max_residual_A": 3.9463543544115964e-11,
+          "sheet_loss_W": 0.06628462625914658,
+          "actual_drop_mV": [
+            22.0949
+          ]
+        },
+        {
+          "net": "/battery/CHARGE_BAT",
+          "branches": [
+            [
+              "R116.2",
+              "K301.14",
+              2.4
+            ]
+          ],
+          "max_residual_A": 1.322404408199418e-10,
+          "sheet_loss_W": 0.221151940381286,
+          "actual_drop_mV": [
+            92.1466
+          ]
+        },
+        {
+          "net": "/battery/FET_D",
+          "branches": [
+            [
+              "Q201.2",
+              "Q202.2",
+              2.4
+            ]
+          ],
+          "max_residual_A": 5.820677273504771e-12,
+          "sheet_loss_W": 0.006985508931966872,
+          "actual_drop_mV": [
+            2.9106
+          ]
+        },
+        {
+          "net": "/battery/HARNESS_FUSED_POS",
+          "branches": [
+            [
+              "K301.11",
+              "J201.2",
+              2.4
+            ]
+          ],
+          "max_residual_A": 6.88160639583657e-12,
+          "sheet_loss_W": 0.009846897794300343,
+          "actual_drop_mV": [
+            4.1029
+          ]
+        },
+        {
+          "net": "/battery/L_SENSE",
+          "branches": [
+            [
+              "L101.2",
+              "R116.1",
+              2.4
+            ]
+          ],
+          "max_residual_A": 1.7279511155265936e-12,
+          "sheet_loss_W": 0.02250353343336253,
+          "actual_drop_mV": [
+            9.3765
+          ]
+        },
+        {
+          "net": "/battery/PVCC",
+          "branches": [
+            [
+              "R105.2",
+              "U101.2",
+              1.5
+            ],
+            [
+              "R105.2",
+              "U101.3",
+              1.5
+            ]
+          ],
+          "max_residual_A": 1.013944483929663e-11,
+          "sheet_loss_W": 0.05083044795089644,
+          "actual_drop_mV": [
+            16.4193,
+            17.4677
+          ]
+        },
+        {
+          "net": "/battery/RAW_NEG",
+          "branches": [
+            [
+              "J201.1",
+              "R201.1",
+              2.4
+            ]
+          ],
+          "max_residual_A": 5.189182417097982e-13,
+          "sheet_loss_W": 0.006129125897257472,
+          "actual_drop_mV": [
+            2.5538
+          ]
+        },
+        {
+          "net": "/battery/SHUNT_LOW",
+          "branches": [
+            [
+              "R201.2",
+              "Q201.3",
+              2.4
+            ]
+          ],
+          "max_residual_A": 7.184919326164163e-12,
+          "sheet_loss_W": 0.009615707373663802,
+          "actual_drop_mV": [
+            4.0065
+          ]
+        },
+        {
+          "net": "/battery/SW",
+          "branches": [
+            [
+              "U101.24",
+              "L101.1",
+              1.2
+            ],
+            [
+              "U101.1",
+              "L101.1",
+              1.2
+            ]
+          ],
+          "max_residual_A": 2.1826984664130578e-12,
+          "sheet_loss_W": 0.02534640183021021,
+          "actual_drop_mV": [
+            9.6209,
+            11.5011
+          ]
+        },
+        {
+          "net": "GND",
+          "branches": [
+            [
+              "Q202.3",
+              "U101.25",
+              2.4
+            ],
+            [
+              "U101.25",
+              "J401.2",
+              3.0
+            ]
+          ],
+          "max_residual_A": 2.4013235844222436e-11,
+          "sheet_loss_W": 0.01180147831716758,
+          "actual_drop_mV": [
+            1.3759,
+            2.8331
+          ]
+        }
+      ]
+    },
+    ".30": {
+      "W": {
+        "run_steady": 1.622960216664105,
+        "run_1s": 2.292745360738356,
+        "mobile_steady": 1.0749024675498355,
+        "mobile_1s": 1.3585013249554823,
+        "usb_priority_steady": 0.9880628661445994,
+        "usb_priority_1s": 1.2881712488751513,
+        "charge_only": 0.6110547178909742,
+        "guard_9A": 1.832109595799607,
+        "guard_11A": 2.7985291457564396
+      },
+      "signed_charge_cu": [
+        {
+          "net": "/battery/ACP",
+          "branches": [
+            [
+              "Q102.2",
+              "R105.1",
+              3
+            ]
+          ],
+          "max_residual_A": 3.637978807091713e-11,
+          "sheet_loss_W": 0.1543498118881496,
+          "actual_drop_mV": [
+            51.4499
+          ]
+        },
+        {
+          "net": "/battery/AC_SOURCE",
+          "branches": [
+            [
+              "Q101.3",
+              "Q102.3",
+              3
+            ]
+          ],
+          "max_residual_A": 1.2377654456940945e-11,
+          "sheet_loss_W": 0.029833280684376844,
+          "actual_drop_mV": [
+            9.9444
+          ]
+        },
+        {
+          "net": "/battery/ADAPTER",
+          "branches": [
+            [
+              "J401.1",
+              "Q101.2",
+              3
+            ]
+          ],
+          "max_residual_A": 2.7895907805941533e-11,
+          "sheet_loss_W": 0.06597014499961806,
+          "actual_drop_mV": [
+            21.99
+          ]
+        },
+        {
+          "net": "/battery/CHARGE_BAT",
+          "branches": [
+            [
+              "R116.2",
+              "K301.14",
+              2.4
+            ]
+          ],
+          "max_residual_A": 1.9153967301122066e-10,
+          "sheet_loss_W": 0.22010420014188117,
+          "actual_drop_mV": [
+            91.7101
+          ]
+        },
+        {
+          "net": "/battery/FET_D",
+          "branches": [
+            [
+              "Q201.2",
+              "Q202.2",
+              2.4
+            ]
+          ],
+          "max_residual_A": 8.276490603975617e-12,
+          "sheet_loss_W": 0.0069116369102024105,
+          "actual_drop_mV": [
+            2.8798
+          ]
+        },
+        {
+          "net": "/battery/HARNESS_FUSED_POS",
+          "branches": [
+            [
+              "K301.11",
+              "J201.2",
+              2.4
+            ]
+          ],
+          "max_residual_A": 4.916955731459893e-12,
+          "sheet_loss_W": 0.009781911961935631,
+          "actual_drop_mV": [
+            4.0758
+          ]
+        },
+        {
+          "net": "/battery/L_SENSE",
+          "branches": [
+            [
+              "L101.2",
+              "R116.1",
+              2.4
+            ]
+          ],
+          "max_residual_A": 6.687983500341943e-13,
+          "sheet_loss_W": 0.022179929977955416,
+          "actual_drop_mV": [
+            9.2416
+          ]
+        },
+        {
+          "net": "/battery/PVCC",
+          "branches": [
+            [
+              "R105.2",
+              "U101.2",
+              1.5
+            ],
+            [
+              "R105.2",
+              "U101.3",
+              1.5
+            ]
+          ],
+          "max_residual_A": 7.609912699990673e-12,
+          "sheet_loss_W": 0.05012201088844882,
+          "actual_drop_mV": [
+            16.1831,
+            17.2315
+          ]
+        },
+        {
+          "net": "/battery/RAW_NEG",
+          "branches": [
+            [
+              "J201.1",
+              "R201.1",
+              2.4
+            ]
+          ],
+          "max_residual_A": 3.0468960687812796e-12,
+          "sheet_loss_W": 0.005961026364643997,
+          "actual_drop_mV": [
+            2.4838
+          ]
+        },
+        {
+          "net": "/battery/SHUNT_LOW",
+          "branches": [
+            [
+              "R201.2",
+              "Q201.3",
+              2.4
+            ]
+          ],
+          "max_residual_A": 9.868106332078241e-12,
+          "sheet_loss_W": 0.009516892398573803,
+          "actual_drop_mV": [
+            3.9654
+          ]
+        },
+        {
+          "net": "/battery/SW",
+          "branches": [
+            [
+              "U101.24",
+              "L101.1",
+              1.2
+            ],
+            [
+              "U101.1",
+              "L101.1",
+              1.2
+            ]
+          ],
+          "max_residual_A": 1.7279511155265936e-12,
+          "sheet_loss_W": 0.024663490815603414,
+          "actual_drop_mV": [
+            9.3816,
+            11.1714
+          ]
+        },
+        {
+          "net": "GND",
+          "branches": [
+            [
+              "Q202.3",
+              "U101.25",
+              2.4
+            ],
+            [
+              "U101.25",
+              "J401.2",
+              3.0
+            ]
+          ],
+          "max_residual_A": 1.752109568542437e-11,
+          "sheet_loss_W": 0.01166038085958497,
+          "actual_drop_mV": [
+            1.362,
+            2.7972
+          ]
+        }
+      ]
+    }
+  },
+  "local_6mm_copper_K_W": {
+    ".075": {
+      "Q101.drain": 421.9659252025576,
+      "Q101.source": 345.19942646066414,
+      "Q102.drain": 459.55366148345865,
+      "Q102.source": 313.98056376274656
+    },
+    ".15": {
+      "Q101.drain": 430.74485687422026,
+      "Q101.source": 344.2359517691511,
+      "Q102.drain": 459.61240025021783,
+      "Q102.source": 314.7276966133469
+    }
+  }
+}
