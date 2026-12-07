@@ -1,7 +1,7 @@
 """Copper-only local spreading sensitivity, not board-to-air Rtheta. Physical hot pad injection, six actual foils and 18um plated barrels. Compare identical 6mm isothermal radius boundary across boards."""
 from pathlib import Path
 import gzip,json,sys
-R=Path.cwd();sys.path.insert(0,str(R/'manufacturing/size25/power'));mode,b,out=sys.argv[1:4];groups={'K301.common':['K301.11'],'K301.NO':['K301.12'],'K301.NC':['K301.14'],'Q201.tab':['Q201.2'],'U500.out':['U500.4'],'U12.in':['U12.2'],'U530.VBUS':['U530.2','U530.3'],'U22.VDD5':['U22.30'],'U508.ground':['U508.2']}
+R=Path.cwd();sys.path.insert(0,str(R/'manufacturing/size25/power'));mode,b,out=sys.argv[1:4];groups={'K301.common':['K301.11'],'K301.NC_RUN_12':['K301.12'],'K301.NO_CHARGE_14':['K301.14'],'Q201.tab':['Q201.2'],'U500.out':['U500.4'],'U12.in':['U12.2'],'U530.VBUS':['U530.2','U530.3'],'U22.VDD5':['U22.30'],'U508.ground':['U508.2']}
 if mode=='export':
  import pcbnew as k,host_copper as hc
  br=k.LoadBoard(b);fps={f.GetReference():f for f in br.GetFootprints()};nets={fps[r].FindPadByNumber(i).GetNetname()for refs in groups.values() for r,i in (a.split('.')for a in refs)if r in fps};hc.export(b,out,nets=nets,terminal_refs={r.split('.')[0] for refs in groups.values()for r in refs},all_occurrences=True);sys.exit()

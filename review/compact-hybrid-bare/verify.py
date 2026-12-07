@@ -1,0 +1,16 @@
+"""Offline receipts; does not replace fresh native & hardware qualification. --release must fail."""
+import csv,gzip,hashlib,itertools,json,sys
+from pathlib import Path
+D=Path(__file__).resolve().parent;R=D.parents[1];E=D/'evidence';B=R/'hardware/compact-first-bay/tidyboard.kicad_pcb';J=lambda p:json.loads(gzip.decompress(p.read_bytes())if p.suffix=='.gz'else p.read_bytes());H=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();s=J(E/'summary.json');sha=H(B);assert s['native_sha256']==sha and not s['release'];p=J(E/'partition.json.gz');assert not p['padless_or_mislabelled_routes'] and len(p['components'])==325 and s['pins']==1075;sheets=J(E/'register.json.gz');assert sha==sheets['board_sha256']==s['process']['board_sha256'] and s['registered_artifacts']==p['film_sha256']==sheets['films_sha256'];assert len(s['registered_artifacts'])==16 and s['drills']=={'PTH':809,'NPTH':12} and not s['process']['mismatches'] and s['erc']=={'warning':41};assert [round(v,2)for v in s['board_wh']]==[89.82,93.95] and [round(v,3)for v in s['assembled_XYZ']]==[89.82,94.597,40.431];assert s['placed']==253 and s['mpns']==158 and len(J(E/'orientation.json.gz')['registered'])==254;assert s['all_pairs']==32131 and s['unintended_collisions']==0;assert s['actual_plug_fixture']['native']==sha and all(not r['other_fitted_body_AABB_overlaps']for r in s['actual_plug_fixture']['rows']);assert any(r['nominal_mate_common_mm3']>1 for r in s['actual_plug_fixture']['rows']);
+for den in ['fine','coarse']:
+ h=J(E/('hot-'+den+'.json.gz'));assert h['native_sha256']==sha and len(h['rows'])==216 and max(q['kcl_A']for q in h['rows'])<2e-5
+ for cc in [.20,.211,.25]:
+  v=[r for r in h['rows']if r['loaded']and r['VCONN1_A']==cc and r['CM5_A']==2.95];assert {(tuple(r['flips']),r['mode'])for r in v}==set(itertools.product(itertools.product(range(2),repeat=2),['host','run','pulse']));assert all(abs(r['rail_A']-8.5)<.0001 for r in v);assert (min(min(r['contact_volts_lo'].values())for r in v)>=4.75)==(cc<.225);assert s['loads'][str(cc)]['service_DC_screen']==(cc<.225)
+ f=J(E/('feed-'+den+'.json.gz'));assert f['board_sha256']==sha and max(r['max_residual_A']for case in f['case'].values()for r in case)<2e-5
+P=J(E/'paths.json.gz');assert max(abs(p['length_proxy_skew_mm'])for p in P if p['channel']=='USB30_D')<=4.11;sur=J(E/'surfaces.json.gz');assert max(p['mm']for p in sur['transitions']['USB30_D_P'])<=1.531 and max(p['mm']for p in sur['transitions']['USB30_D_N'])<=1.81
+assert s['local_spread']['native']==sha and 'K301.NC_RUN_12' in s['local_spread']['cases'];assert s['cost']['groups']==158
+for r in s['cooling']:assert r['boards']['packed-bias']['native']==sha
+if '--private'in sys.argv:
+ W=Path(sys.argv[sys.argv.index('--private')+1]);t=sys.argv[sys.argv.index('--private')+2];m=W/('fit'+t);c=W/('cam'+t);assert H(m/'native-all.step')==s['private_step_sha256'] and H(m/'assembled.kicad_pcb')==s['overlay'] and all(H(m/(n+'.png'))==d for n,d in s['private_imgs'].items());assert {p.name:H(p)for p in (c/'films').iterdir()}==s['registered_artifacts']
+print('Exact-board geometric and conditional DC receipts OK; not a certified supply or fit.');
+if '--release'in sys.argv:raise SystemExit('REFUSED: trim/load-step/high/fault bounds, contacts, cooling, USB mating solids, procurement and manufacturing qualification open.')
