@@ -6,7 +6,7 @@ Fast offline checks (no new CAD results asserted by hash verification):
 
 ```bash
 python3 -B review/lowz-select/verify.py
-python3 -B review/lowz-select/verify.py --private "$PWD/.git/lowz"
+python3 -B review/lowz-select/verify.py --private "$PWD/.git/lowz-fr"
 ! python3 -B review/lowz-select/verify.py --release
 ! python3 -B review/lowz-select/verify.py --board hardware/compact-bias/tidyboard.kicad_pcb
 ```
@@ -19,7 +19,7 @@ Fresh scratch **inside this checkout’s private `.git/`**, never in a tracked d
 set -eu
 umask 077; export W=$(mktemp -d "$PWD/.git/integrated-recheck.XXXXXX")
 D=review/lowz-select; P=/var/tmp/hybrid-selection-dz12OC/promoted/fit1
-# Exact native-ID three-way replay, guard original five footprints/traces/symbols/assets:
+# Exact donor integration, then restore only the original C911 footprint/schematic/library:
 bash "$D/rebuild.sh" "$W/rebuild"
 # Real saved/refilled DRC + parity, XML+ERC, X2 films and Excellons, independent unions, process + access:
 bash "$D/verify-cam.sh" "$W/cam2"
@@ -36,6 +36,6 @@ bash "$D/verify-cam.sh" "$W/repeatcam3"
 python3 "$D/repeat.py" "$W/cam2" "$W/repeatcam3"
 ```
 
-New STEP solid runtime can take minutes; wait for the scripts to exit successfully **before** post/collector, not just for an empty output file to appear. `post.sh` needs the regenerated hot `.12` rows. `verify-cam.sh` demands a fresh scratch, checks warning signatures against the base; fixed project has only baseline DRC ignore policy. Electrical graph: `compact-bias/expected.py` uses original independent oracle + pinned existing bias changes, then checks six specified new capacitor pins and original Q G/D/S alias nets. `cam_audit.py` constructs per-film geometric metal components, drills/slots and plated bridges across actual layers before checking attributed pin memberships, not visual dot counting. No process mismatches may be waived. `verify-fit.sh` imports the 257-occurrence assembly, registers unchanged exact bodies to parent and new bodies to actual poses/face; `orient.py` checks all 284 footprint records beyond just model lists. `land.py` separately checks the handed p9 TI G/D/S copper/paste in signed X2. Original Q5B and RYHT dimensional model generation sources are included for inspection; do not simply replace STEP models in a different PCB.
+New STEP solid runtime can take minutes; wait for the scripts to exit successfully **before** post/collector, not just for an empty output file to appear. `post.sh` needs the regenerated hot `.12` rows. `verify-cam.sh` demands a fresh scratch, checks warning signatures against the base; fixed project has only baseline DRC ignore policy. Electrical graph: `compact-bias/expected.py` uses original independent oracle + pinned existing bias changes, then checks six specified new capacitor pins and original Q G/D/S alias nets. `cam_audit.py` constructs per-film geometric metal components, drills/slots and plated bridges across actual layers before checking attributed pin memberships, not visual dot counting. No process mismatches may be waived. `verify-fit.sh` imports the 257-occurrence assembly, registers unchanged exact bodies to parent and new bodies to actual poses/face; `orient.py` checks all 284 footprint records beyond just model lists. `land.py` separately checks the handed p9 TI G/D/S copper/paste in signed X2. The RYHT generator is historical only (archive `0c9b57c`); the installed default uses original FR. Inspect installed Q5B lands/solids; do not simply replace STEP models in a different PCB.
 
-**Observed private run** `.git/lowz/{cam2,repeatcam3,fit2,bom}`; fresh rendered profile-before/after and top/bottom angles under `fit2`. [Repeat receipt](repeat.json): two full physical partitions and all reported geometry match, not a concatenation of the donor passes. Early interrupted scratch directories and an incomplete `repeatcam` script invocation do not form evidence. Diagnostic font fallback, duplicate image-handler messages and Excellon G90 notices are distinct from DRC/ERC. [Index](evidence/index.json) binds every fitted item, public scalar receipts and private CAM/render hashes. No private vendor solids, inspection films, images, temporary lockfiles, external service calls or production instructions in the new Git files.
+**Observed private run** `.git/lowz-fr/{cam2,repeatcam3,fit2,bom}` (old `.git/lowz/` applies to the non-default Honor study); fresh rendered profile-before/after and top/bottom angles under `fit2`. [Repeat receipt](repeat.json): two full physical partitions and all reported geometry match, not a concatenation of the donor passes. Early interrupted scratch directories and an incomplete `repeatcam` script invocation do not form evidence. Diagnostic font fallback, duplicate image-handler messages and Excellon G90 notices are distinct from DRC/ERC. [Index](evidence/index.json) binds every fitted item, public scalar receipts and private CAM/render hashes. No private vendor solids, inspection films, images, temporary lockfiles, external service calls or production instructions in the new Git files.
