@@ -18,7 +18,7 @@ F={f.GetReference():f for f in b.GetFootprints()}
 for p in F['J105'].Pads():
  if p.GetNetname() in mov:setnet(p,'J105')
 reg=s.box(96,100,186.8,194);obs=copper(b,reg);shield=[x for x,n in boxes[0]];tree=s.STRtree(shield);court=[x for x,n in boxes[2]];ct=s.STRtree(court);block={l:s.STRtree([g for g,n in q]) for l,q in obs.items()};newc=[];newpads=[];poses={};owned=[];aux={};
-for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C1005','C1006','C1000','C1001','C1002','R1004','R1005','R1001','R1000','R1002','R1003','R1006','R1007']:
+for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C1005','C1006','C1000','C1001','C1002','R1004','R1005','R1001','R1000','R1002','R1003','R1006','R1007','U1003','U1004','U1005','C1007','C1008','C1009','C1010','R1008','R1009']:
  p=parts[r];lib,n=p['fp'].split(':');f=k.FootprintLoad(os.environ['KICAD10_FOOTPRINT_DIR']+'/'+lib+'.pretty',n);f.SetFPID(k.LIB_ID(lib,n));f.SetUuid(k.KIID(uid('fp'+r)));f.SetReference(r);f.SetValue(p['val']);f.SetPath(k.KIID_PATH('/'+sheetid+'/'+uid(r)));f.SetSheetname('Audio');f.SetSheetfile('audio.kicad_sch');f.SetDNP(p['dnp']);f.Reference().SetVisible(False);f.Value().SetVisible(False);x,y,angle=p['seed'];b.Add(f);f.Flip(vec((0,0)),k.FLIP_DIRECTION_TOP_BOTTOM);angle=-angle if r=='J1000' else angle
  if r=='U1000' or r in ('C1000','R1000','R1001','R1002','R1003'):y+=22
  elif r not in ('U1001','C1001','C1002','R1004','R1005'):y+=14
@@ -37,6 +37,9 @@ for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C10
   x,y,angle={'R1003':(169.8,190.0,90),'R1004':(185.55,166.25,-90),'R1005':(185.6,168.35,90),'FB1000':(180.2,177.3,180),'FB1001':(180.2,175.5,180)}[r]
  if os.getenv('ALT')=='east' and r in ('U1000','U1001','U1002'):
   x,y={'U1000':(174.5,187),'U1001':(181.5,169.5),'U1002':(178.75,173.5)}[r]
+ if r in ('U1003','U1004','U1005','C1007','C1008','C1009','C1010','R1008','R1009'):
+  group={'C1007':'U1003','C1008':'U1003','C1009':'U1004','C1010':'U1005','R1008':'U1005','R1009':'U1005'}.get(r);x,y,angle=p['seed'];
+  if group:x+=poses[group][0]-parts[group]['seed'][0];y+=poses[group][1]-parts[group]['seed'][1]
  choices=[]
  for a in ([angle] if r=='J1000' else [angle,angle+180,angle+90,angle-90]):
   f.SetOrientationDegrees(a);g=s.union_all(list(polys(f.GetCourtyard(k.B_CrtYd))));pads=s.union_all([g for pp in f.Pads() for g in polys(pp.GetEffectivePolygon(2))]);hole=next((xy(z.GetPosition()) for z in f.Pads() if not z.GetNumber()),None);choices.append((a,g,pads,hole));
@@ -52,7 +55,7 @@ for r in ['J1000','U1002','U1001','U1000','C1003','C1004','FB1000','FB1001','C10
     travel=(s.box(xx+.5,yy-2.55,xx+12,yy+2.55) if a==-90 else s.box(max(96.9,xx-12),yy-2.55,xx-.5,yy+2.55))
     if len(ct.query(travel,predicate='intersects')):continue
    if r!='J1000' and travel.intersects(cg):continue
-   if os.getenv('ALT')=='east' and r.startswith('U') and len(block[2].query(cg,predicate='dwithin',distance=.35)):continue
+   if os.getenv('ALT')=='east' and r in ('U1000','U1001','U1002') and len(block[2].query(cg,predicate='dwithin',distance=.35)):continue
    if r=='U1000' and os.getenv('ALT')=='east' and a not in (90,-90):continue
    if h:
     port=s.Point(h[0]+xx,h[1]+yy)

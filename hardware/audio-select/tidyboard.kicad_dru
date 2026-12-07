@@ -19,6 +19,12 @@
     (condition "A.memberOfGroup('Argo retained carrier') && (A.NetName == 'PCIE_TX*' || A.NetName == 'PCIE_RX*' || A.NetName == 'PCIE_CLK*')")
     (constraint track_width (min 0.142mm) (max 0.142mm)))
 
+# Single group of new classified audio escapes only; same existing six-layer Type VII process.
+(rule "Audio local recovered signal" (condition "A.memberOfGroup('Audio bounded repair 20000')") (constraint track_width (min 0.15mm)))
+(rule "Audio local recovered spacing" (condition "A.memberOfGroup('Audio bounded repair 20000') || B.memberOfGroup('Audio bounded repair 20000')") (constraint clearance (min 0.15mm)))
+(rule "Audio local recovered via" (condition "A.Type == 'Via' && A.memberOfGroup('Audio bounded repair 20000')") (constraint via_diameter (min 0.40mm)))
+(rule "Audio local recovered drill" (condition "A.Type == 'Via' && A.memberOfGroup('Audio bounded repair 20000')") (constraint hole_size (min 0.20mm)))
+
 # BEGIN qualified-feature process scope
 # See PROCESS-CLOSURE.md; only applicable on this exact six-layer stack.
 (rule "3313: USB / integrated neck widths"
