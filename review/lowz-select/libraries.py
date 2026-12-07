@@ -4,7 +4,7 @@ from pathlib import Path
 import pcbnew as k
 W=Path(sys.argv[1]);H=Path('hardware/lowz-select');src=H/'tidyboard.kicad_pcb';sys.path.insert(0,'manufacturing/size25');from overlay import pad_signature
 h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();b=k.LoadBoard(str(src));bf=k.LoadBoard('hardware/compact-bias/tidyboard.kicad_pcb');F={f.GetReference():f for f in b.GetFootprints()};jj=json.load((W/'fit2/items.json').open());assert h(src)==jj['board_sha256'];libs={}
-for r in jj['changed']:
+for r in sorted(set(jj['changed'])|{'C911'}):
  f=F[r];lib,name=f.GetFPIDAsString().split(':');folder=H/(lib+'.pretty');folder=folder if folder.is_dir() else Path('/usr/share/kicad/footprints')/(lib+'.pretty');l=k.FootprintLoad(str(folder),name);assert l and pad_signature(l)==pad_signature(f),r;libs[r]=dict(library=f.GetFPIDAsString(),file_sha256=h(folder/(name+'.kicad_mod')),pad_signature=pad_signature(l),model_filename=[m.m_Filename for m in l.Models()],native_nets={p.GetNumber():p.GetNetname()for p in f.Pads()if p.GetNumber()})
 via=lambda br:{v.m_Uuid.AsString():v for v in br.GetTracks() if isinstance(v,k.PCB_VIA)};old,new=via(bf),via(b);features=json.load((W/'cam2/features.json').open())['plated_in_land'];lands=collections.defaultdict(set)
 for v in features:

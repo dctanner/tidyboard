@@ -1,9 +1,9 @@
 {
-  "board_sha256": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
   "sheet_sha256": {
     "battery.kicad_sch": "15599233d437afa572192cfb316e5b9971cbd9e1fc3c6712f89c17c4a809d664",
     "cm5.kicad_sch": "e8f9ba46723c8bc324e5e4038f6a2dbb5880c185aef40baeabb71ccea910d600",
-    "guard.kicad_sch": "7a5776b80b61010da758e1cc15948e30eb976ddee545ae11592c21e28c4fb5dc",
+    "guard.kicad_sch": "257df962939bf6e1bd83d71b37e01ca15ed703e1c241fa15410b22a6c07840ed",
     "io.kicad_sch": "358f9465643f74f12668f5ea9a2f79ee5c1937dd479f3a9bc5f89868438a74b5",
     "pcie.kicad_sch": "418ffeded22c211a1926d3aae336b0d8ebe429b94a82532504db28cd12807afb",
     "rail5.kicad_sch": "d0af18e9465c86ad9cce631de78cbdc6d4e2044d2ae1d350259bb103b4e65731",
@@ -14,7 +14,7 @@
     "usb-argo.kicad_sch": "8b9cf656757d9f2ba98c24e36126774d40b5f909d63de5c9fabf854da9bf6b1d",
     "usb31.kicad_sch": "13f63eb65d39b6526c8c88cfbcc7f73c50ec6318651c3fe1f0542bcbcd1775b4"
   },
-  "selections_sha256": "3e47234d4e279cbaa376f60b513cf364f12c225aaf5ee1a29c2a18ddba182ce3",
+  "selections_sha256": "b710314b1e880c43e93a2e78fcce22da61d81a8ac7086ec58811554f39227c79",
   "catalog_sha256": "afcda2c01489ce3ef39fef51c193d17467b0c14f74dc7cd6fa73fc1060571675",
   "schematic_refs": 279,
   "board_only": 5,

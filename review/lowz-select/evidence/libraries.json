@@ -1,5 +1,5 @@
 {
-  "board_sha256": "efb511f081635b09de58f5735d720c8c842d02eb030fec72c72623e100e7ce34",
+  "board_sha256": "03f69d6187d06cda9abeff551627899f72d70b100fbc32ed4f797fd07813f0fe",
   "installed_land_libraries": {
     "C510": {
       "library": "Capacitor_SMD:CP_Elec_6.3x7.7",
@@ -62,11 +62,11 @@
       }
     },
     "C911": {
-      "library": "Bias:RYHT_D10_L12_P5",
-      "file_sha256": "631c0d77d88fd1fa9f1d4bdb34a7d782ed476b801ac61f194f9b12e22c29fdf1",
+      "library": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+      "file_sha256": "4dc92dfba15e9e5f6e7a5d62f182619d7116b1f802aa5bc6654ff2a7746416b4",
       "pad_signature": "04ba222cf23a36d9416998744249909b074c5eb33562fe75206573adfc0a6dd8",
       "model_filename": [
-        "${KIPRJMOD}/mechanical/Honor-RYHT25V1000UF10x12.step"
+        "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D10.0mm_P5.00mm.step"
       ],
       "native_nets": {
         "1": "SERVO_12V_SW",

@@ -13,7 +13,6 @@ for r,f in a.items():
   assert all(abs(x-1)<1e-6 for x in (m.m_Scale.x,m.m_Scale.y,m.m_Scale.z));assert all(abs(x)<1e-6 for x in (m.m_Rotation.x,m.m_Rotation.y,m.m_Rotation.z,m.m_Offset.x,m.m_Offset.y));assert abs(m.m_Offset.z-(.075 if r.startswith('Q') else 0))<1e-6
   if r.startswith('Q'):
    assert p.name=='TI-Q5B.step'; marks=[('1',-2.72,-1.905,.051),*[('3',-2.72,y,.051) for y in (1.905,.635,-.635)],*[('2',2.665,y,.50) for y in (1.905,.635,-.635,-1.905)]]
-  elif r=='C911':assert p.name=='Honor-RYHT25V1000UF10x12.step';marks=[('1',0,0,.001),('2',5,0,.001)]
   else:
    wanted={'C510':'CP_Elec_6.3x7.7.step','C560':'CP_Elec_6.3x7.7.step','C526':'CP_Elec_6.3x5.8.step','C561':'CP_Elec_6.3x5.8.step','C562':'C_1206_3216Metric.step'}; assert p.name==wanted[r];dx=1.475 if r=='C562' else 2.7;marks=[('1',-dx,0,.001),('2',dx,0,.001)]
   err=registered(f,dict(offset=[0,0,0],rotate=[0,0,0],scale=[1,1,1],landmarks=marks))

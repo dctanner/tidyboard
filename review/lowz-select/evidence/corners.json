@@ -1,11 +1,16 @@
 {
   "C911_unscreened_min_initial_uF": 800.0,
-  "C911_unscreened_min_post_endurance_uF": 640.0,
-  "C911_screen_example_uF": [
+  "C911_unscreened_min_post_endurance_uF": 600.0,
+  "C911_unscreened_max_post_endurance_uF": 1500.0,
+  "not_installed_Honor_unscreened_uF": [
+    640,
+    1440
+  ],
+  "not_installed_Honor_screen_example_uF": [
     721.68,
     1198.92
   ],
-  "C911_screen_assumptions": "true installed initial 930..970uF; family \u00b120% endurance at reference; separately establish <=3% additional combined effective departure to bound temp, bias, event bandwidth and measurement error incl after ageing. Not measured.",
+  "not_installed_Honor_screen_assumptions": "true installed initial 930..970uF; family \u00b120% endurance at reference; separately establish <=3% additional combined effective departure to bound temp, bias, event bandwidth and measurement error incl after ageing. Not measured.",
   "C911_stored_j_at12V60": 0.09525599999999998,
   "R921_hot_W": 0.4859504132231405,
   "tau_s": 0.39996,
