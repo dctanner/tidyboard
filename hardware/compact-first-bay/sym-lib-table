@@ -10,4 +10,5 @@
 (lib (name "GuardSymbols") (type "KiCad") (uri "${KIPRJMOD}/GuardSymbols.kicad_sym") (options "") (descr ""))
 (lib (name "AssembledPower") (type "KiCad") (uri "${KIPRJMOD}/AssembledPower.kicad_sym") (options "") (descr "Physical board supply roles"))
 (lib (name "PackCM5") (type "KiCad") (uri "${KIPRJMOD}/PackCM5.kicad_sym") (options "") (descr "CM5R5 mating pin views"))
-(lib (name "KeyedEco") (type "KiCad") (uri "${KIPRJMOD}/KeyedEco.kicad_sym") (options "") (descr "GH keyed harness")))
+(lib (name "KeyedEco") (type "KiCad") (uri "${KIPRJMOD}/KeyedEco.kicad_sym") (options "") (descr "GH keyed harness"))
+(lib (name "Bias") (type "KiCad") (uri "${KIPRJMOD}/Bias.kicad_sym") (options "") (descr "")))
