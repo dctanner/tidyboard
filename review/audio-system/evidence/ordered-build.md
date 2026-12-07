@@ -1,6 +1,6 @@
 # Offline CM5 codec receipt — no verified operation
 
-Target: firmware `676efed1194de38975889a34276091da1f5aadd3`; kernel `3dd2c2c507c271d411fab2e82a2b3b7e0b6d3f16`, release `6.12.25-v8-16k+`. Built with [the replacement / offline install recipe](../../../audio-driver/README.md), not the stock codec. Only `tidy-audio.dts`, GPIO17/CN1.25/U1002.4; no vendor GPIO16 overlay or module override. Native comparison board SHA256 `0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803`.
+Target: firmware `676efed1194de38975889a34276091da1f5aadd3`; kernel `3dd2c2c507c271d411fab2e82a2b3b7e0b6d3f16`, release `6.12.25-v8-16k+`. Built with [the replacement / offline install recipe](../../../audio-driver/README.md), not the stock codec. Only `tidy-audio.dts`, GPIO17/CN1.25/U1002.4; no vendor GPIO16 overlay or module override. Original lane ran on `0c8f214a…`; joined rebuild, private staging, pin/DT, order and PCM rechecks on the 4.7k board `90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac` are described in [joined decision](../../audio-select/CLOSURE.md). The same module hash was reproduced. The PCM example on the joined revision is −25 dBFS, not a power limiter.
 
 | Check executed | Observed |
 |---|---|

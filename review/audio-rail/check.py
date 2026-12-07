@@ -19,7 +19,7 @@ for area in ('.12','.30'):
   modes[m]={'A_3V3':nr(r['total']),'A_5V_reflected_including_1V8':nr(r['reflected']),'local_min_V':pl,'local_max_V':ph}
  hosts={}
  for cc in (.20,.211,.25):
-  ss=[r for r in rs if r['cc']==cc and r['mode'] not in ('challenge','control')];klist=ss[0]['hostlo'];low={k:nr(min(q['box']['hostlo'][k] for q in ss)) for k in klist};high={k:nr(max(q['box']['hosthi'][k] for q in ss)) for k in klist};assert (min(low.values())>=4.75)==(cc!=.25) and high['cm5']<=5.25 and max(high.values())<=5.50
+  ss=[r for r in rs if r['cc']==cc and r['mode'] not in ('challenge','control')];klist=ss[0]['hostlo'];low={k:nr(min(q['box']['hostlo'][k] for q in ss)) for k in klist};high={k:nr(max(q['box']['hosthi'][k] for q in ss)) for k in klist};assert (min(low.values())>=4.75)==(cc!=.25) and max(high[k] for k in ('cm5','j530','j611'))<=5.25 and max(high.values())<=5.50
   dev={k:[nr(min(q['box']['host_device'][k][0] for q in ss)),nr(max(q['box']['host_device'][k][1] for q in ss))] for k in ss[0]['box']['host_device']};assert all(4.50<v[0]<v[1]<5.50 for v in dev.values())
   hosts[str(cc)]={'min_V':low,'max_V':high,'local_5V_devices':dev}
  ccmax=lambda pred,ss:max((v,k,q['mode'],q['contact']) for q in ss for k,v in q['box']['contact_abs_A'].items() if pred(k))
@@ -28,6 +28,8 @@ for area in ('.12','.30'):
  worst={}
  for k in legal[0]['pads']:
   q=min(legal,key=lambda r:r['box']['padlo'][k]);local=k in ('mic','buffer');worst[k]={'min_V':nr(q['box']['padlo'][k]),'droop_mV_vs_regulator_min':nr(1000*((2.45 if local else 3.135)-q['box']['padlo'][k])),'separate_max_feed_return_mV':[nr(max(r['box']['worst_feed_return_mV'][k][i] for r in legal)) for i in (0,1)],'argmin':[q[x] for x in ('mode','kind','cc','flips','contact')]}
- R[area]={'mode':modes,'matched_host_service':hosts,'worst_pad_across_admitted':worst,'max_abs_contact_A':[dict(type=k,A=nr(v),contact=p,mode=m,source_state=s) for k,(v,p,m,s) in cns.items()],'mic_to_comparator_buffer_abs_GND_mV':[nr(max(r['box']['mic_relative_gnd_mV'][i] for r in legal)) for i in (0,1)],'sheet_nodes':obj['mesh_nodes'],'cases':len(rs),'max_KCL_A':float('%.2g'%max(r['kcl'] for r in rs)),'control_max_abs_error_vs_signed_mV':nr(1000*obj['baseline_delta_V'])}
+ gdiff={k:nr(max(r['box']['logic_ground_abs_mV'][k] for r in legal)) for k in legal[0]['box']['logic_ground_abs_mV']};assert max(gdiff.values())<50,'50mV idle PCB/ground allowance exhausted even before noise'
+ R[area]={'mode':modes,'logic_ground_abs_mV':gdiff,'matched_host_service':hosts,'worst_pad_across_admitted':worst,'max_abs_contact_A':[dict(type=k,A=nr(v),contact=p,mode=m,source_state=s) for k,(v,p,m,s) in cns.items()],'mic_to_comparator_buffer_abs_GND_mV':[nr(max(r['box']['mic_relative_gnd_mV'][i] for r in legal)) for i in (0,1)],'sheet_nodes':obj['mesh_nodes'],'cases':len(rs),'max_KCL_A':float('%.2g'%max(r['kcl'] for r in rs)),'control_max_abs_error_vs_signed_mV':nr(1000*obj['baseline_delta_V'])}
 a,b=R.values();d=max(abs(a['mode'][m][s][k]-b['mode'][m][s][k]) for m in MODES for s in ('local_min_V','local_max_V') for k in a['mode'][m][s]);h=max(abs(a['matched_host_service'][c][s][k]-b['matched_host_service'][c][s][k]) for c in a['matched_host_service'] for s in ('min_V','max_V') for k in a['matched_host_service'][c][s]);assert max(d,h)<.001
-print(json.dumps(dict(native='0c8f214a5c20dbc04d50c2459432fb164d15920b0e75873a4daf230c68a58803',mesh_max_delta_local_mV=nr(1000*d),mesh_max_delta_host_mV=nr(1000*h),results=R),indent=1))
+from native import H
+print(json.dumps(dict(native=H,mesh_max_delta_local_mV=nr(1000*d),mesh_max_delta_host_mV=nr(1000*h),results=R),indent=1))

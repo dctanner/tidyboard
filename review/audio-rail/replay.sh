@@ -10,9 +10,9 @@ for area in .12 .30; do
  for s in reduce solve; do env -u PYTHONPATH -u LD_LIBRARY_PATH "$FEM" "$D/$s.py" "$W" "$area";done
 done
 python3 "$D/check.py" "$W" > "$W/receipt.json"; cmp "$D/receipt.json" "$W/receipt.json"
-python3 "$D/loads.py" --total-A .22418 --amp-A .120
-if python3 "$D/loads.py" --total-A .26058 --amp-A .220 >"$W/negative.log" 2>&1; then echo 'excessive local load accepted' >&2;exit 1;fi
+python3 "$D/loads.py" --total-A .22934 --amp-A .120
+if python3 "$D/loads.py" --total-A .26574 --amp-A .220 >"$W/negative.log" 2>&1; then echo 'excessive local load accepted' >&2;exit 1;fi
 grep -q 'outside conditional' "$W/negative.log"
-if python3 "$D/loads.py" --total-A .5493 --amp-A .131 >"$W/aggregate-negative.log" 2>&1; then exit 1;fi
+if python3 "$D/loads.py" --total-A .55527 --amp-A .110 >"$W/aggregate-negative.log" 2>&1; then exit 1;fi
 grep -q 'outside conditional' "$W/aggregate-negative.log"
 python3 review/audio-select/verify.py >"$W/original-gates.log"; echo 'PASS: signed geometry/controls, joint DC boxes, overlap, excessive-local and aggregate negatives. No powered claim.'

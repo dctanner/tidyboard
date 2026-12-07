@@ -1,0 +1,52 @@
+{
+  "native": "90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac",
+  "rail_sha256": "a53b08ee2bc6367c5d2fd908562967451afd32782abcd404b5394b18e42f9f98",
+  "ordered_DTBO": "199d84c787bff509b2b1a9b2d4bcbb59322947701457cef8ae7d219ae3bd95cf",
+  "pcm_example_peak_dBFS": -25,
+  "pcm_estimated_peak_V": 0.31610864386718435,
+  "results": {
+    ".12": {
+      "max_signal_ground_abs_mV": 11.1765351,
+      "weak_SD_MODE_upper_mV": 74.05034004084227,
+      "weak_selected_clock_V": 0.5359066568890785,
+      "clock_driven_low_high_V": [
+        0.4113115351,
+        2.6944299649
+      ],
+      "mic_SD_low_high_margin_V": [
+        0.2905663497000002,
+        0.2746889382000002
+      ],
+      "buffer_output_min_margin_V": 0.5621160043,
+      "restored_RX_low_high_V": [
+        0.069320227,
+        2.950080573
+      ],
+      "remaining_RX_ns_before_setup_jitter": 5.224558678662657,
+      "amp_supply_min_V": 3.011386
+    },
+    ".30": {
+      "max_signal_ground_abs_mV": 11.131066,
+      "weak_SD_MODE_upper_mV": 74.0319729959255,
+      "weak_selected_clock_V": 0.5359066568890785,
+      "clock_driven_low_high_V": [
+        0.41126606600000004,
+        2.6944758340000003
+      ],
+      "mic_SD_low_high_margin_V": [
+        0.2906095117000001,
+        0.27473538220000004
+      ],
+      "buffer_output_min_margin_V": 0.5621402852999999,
+      "restored_RX_low_high_V": [
+        0.06929444879999999,
+        2.9503224512
+      ],
+      "remaining_RX_ns_before_setup_jitter": 5.2261391450333825,
+      "amp_supply_min_V": 3.011664
+    }
+  },
+  "hardware_current_limit": false,
+  "verified_analog_silence": false,
+  "operating_release": false
+}

@@ -2,6 +2,8 @@
 
 Pull-down ECO PCB `90394a26a1a07f6f98aa0972130e6511ef3bd14f0c0ec08f26de5a642e4209ac`, unchanged copper versus protected feeder repair `0c8f214a…` at `d227539`. This is a **conditional unpowered engineering pass**, not a release. Early audio board `169054b0…` at `7abb876` is a failed control; its otherwise clean CAM did not protect VBUS delivery. The original `24349a6b…` low-Z project remains unchanged. See [exact computed control table](evidence/integration.json), [final power/thermal/safety screens](evidence/power.json) and [actual footprint/feeder accounting](evidence/account.json).
 
+**Scope of this table:** the unchanged 5 V/CC control, not the local 3V3 allocation. [Joined pad-to-pad results and first audit](CLOSURE.md) add population-specific supply and return currents without changing this control.
+
 |Fine 0.12 mm² mesh; full legacy envelope|J530 VBUS|J611 VBUS|J611 CC|
 |---|---:|---:|---:|
 |Low-Z source, .200 A J611 VCONN|4.77470|4.76480|4.77916|

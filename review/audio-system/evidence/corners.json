@@ -50,8 +50,8 @@
     "ideal_BTL_clean_sine_3V465_8ohm_W_before_losses": 0.7503890624999999,
     "full_duty_8ohm_DC_or_clipped_voltage_upper_W_not_signal_rating": 1.5007781249999999,
     "1W_audio_current_A_sensitivity_not_permitted": 0.44930568846358326,
-    "provisional_all_sample_peak_digital_cap_dBFS": -15,
-    "speaker_Vpeak_at_cap_screen": 0.9996233026873191
+    "provisional_all_sample_peak_digital_cap_dBFS": -25,
+    "speaker_Vpeak_at_cap_screen": 0.31610864386718435
   },
   "holds": [
     "750-ohm shunt screens one weak pullup, not a hung-high driver or arbitrary powered harness",

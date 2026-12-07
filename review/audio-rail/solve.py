@@ -10,11 +10,13 @@ from scipy.sparse.csgraph import connected_components
 from loads import MODES,loads,admitted
 from bounds import screen
 W=Path(sys.argv[1]); area=sys.argv[2]; src=np.load(W/('ports'+area+'.npz')); ids=json.loads(str(src['ids'])); nets=json.loads(str(src['nets'])); A0=src['A']; size=A0.shape[0]; pins0=list(ids); extras=['P0+','P1+','P0-','P1-','CC0','CC1','CM+','CM-'];ids.update({s:size+i for i,s in enumerate(extras)});N=size+len(extras)
-mesh=Path.home()/'.cache/audio-select-work/integrated/mesh2'; signed=json.load(open(mesh/('hot'+area+'.json'))); fb=src['fb'].item()
+from native import C
+mesh=C/'mesh2'; signed=json.load(open(mesh/('hot'+area+'.json'))); fb=src['fb'].item()
 OBS={'mux':('U1000.16','U1000.8'),'amp7':('U1002.7','U1002.3'),'amp8':('U1002.8','U1002.11'),'amp_EP':('U1002.7','U1002.17'),'amp_G15':('U1002.8','U1002.15'),'LDO_IN':('U1003.1','U1003.2'),'mic':('U1001.5','U1001.3'),'buffer':('U1004.5','U1004.2'),'comparator':('U1005.4','U1005.2'),'J105g5':('J105.10','J105.5'),'J105g9':('J105.10','J105.9'),'J103':('J103.2','J103.1'),'U22':('U22.8','U22.31'),'IMU':('U23.8','U23.7'),'mag':('U24.5','U24.3'),'VREF_land':('CN1.39','CM-'),'SD_if_enabled':('J104.4','J104.6'),'servo_OD':('U800.5','U800.3'),'servo_RX':('U801.5','U801.3')}
 for pos,neg in it.product(('7','8'),('3','11','15','17')):
  ab=('U1002.'+pos,'U1002.'+neg)
  if ab not in OBS.values(): OBS['amp'+pos+'g'+neg]=ab
+OBS['reference_divider_supply']=('R1008.1','R1009.2')
 OBS.update({'IMU_IO':('U23.5','U23.6'),'mag_IO':('U24.6','U24.3'),'U7_in':('U7.5','U7.2'),'LED_logic':('U16.5','U16.3')})
 trim=14_300*(1+.0005)*(1+.001);gain=trim/(1800*(1-.0002)*(1-.0005));lo=min(.591,.6*(1-.042))*(1+14300*(1-.0005)*(1-.001)/(1800*(1+.0002)*(1+.0005)))-30e-9*trim-.025;hi=max(.609,.6*(1+.002))*(1+gain)+30e-9*trim+.025
 keys=('j530','j611','cc530','cc611','cm5'); rows=[]; base_error=0
@@ -57,7 +59,7 @@ for flips,contact in it.product(it.product(range(2),repeat=2),('both','42-open',
     except ValueError: pass
     else: raise AssertionError('excessive amplifier accepted')
     reflected=(3.465*total+1.89*.100)/(4.75*.80)
-   else:reflected=admitted(total,amp)
+   else:reflected=admitted(total,amp,gpio=sum(i for a,ret,i in x if a=='CN1.39'))
    for a,b,mA in x:
     assert nets[a] in ('+3V3','SD_PWR','/Audio/MIC_2V5') and (b=='CM-' or nets[b]=='GND')
     pair(I,a,b,mA*.001)

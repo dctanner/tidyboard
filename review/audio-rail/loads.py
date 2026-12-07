@@ -17,14 +17,14 @@ def loads(mode,side=0):
  leg=mode.startswith('legacy'); play=mode.startswith('play') or mode in ('overlap','challenge'); active=mode=='capture' or play;amp=('U1002.'+('7','8')[side],'U1002.'+('3','11')[side]);x=INC+AUX+[
   ('J105.10',('J105.5','J105.9')[side],100 if leg else 0),('J103.2','J103.1',50 if leg else 0),
   ('R1000.1','R1001.2',0 if leg else .36),('U1001.5','U1001.3',1 if active else .1),('U1004.5','U1004.2',1 if active else .15),
-  ('CN1.39','R1002.2',.040),('CN1.39','R1003.2',.040),('CN1.39','R1007.2',.040),('CN1.39','R1006.2',4.8),(*amp, (4+1000*VRMS**2/(COIL*EFF*AMP_FLOOR) if mode=='play-average' else 220 if mode=='challenge' else 120 if mode in ('play-peak','overlap') else 4))]
+  ('CN1.39','R1002.2',.760),('CN1.39','R1003.2',.760),('CN1.39','R1007.2',.760),('CN1.39','U1004.2',3.00),('CN1.39','R1006.2',4.8),(*amp, (4+1000*VRMS**2/(COIL*EFF*AMP_FLOOR) if mode=='play-average' else 220 if mode=='challenge' else 120 if mode in ('play-peak','overlap') else 4))]
  if mode in ('ramp','legacy-ramp','overlap'):
   # Simultaneous positive charging at every cap up to 2 V/ms; no credit for delayed LDO or card switch.
   for c,uf in CAP.items():
    pos,neg=('2','1') if c in REV else ('1','2'); x.append((c+'.'+pos,c+'.'+neg,1.20*uf*2))
  return x
 
-def admitted(total,amp,*,gpio=12.92,eta=.8):
+def admitted(total,amp,*,gpio=18.08,eta=.8):
  # No favorable sharing necessary for the conditional <=.300 A profile. .400 retained for the prior worksheet.
  reflected=(3.465*total+1.89*.100)/(4.75*eta)
  if not (0<=total<=.300 and 0<=amp<=min(total,.120) and 0<=gpio<=50 and .8<=eta<=1 and reflected<=.450):
