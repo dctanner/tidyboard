@@ -3,7 +3,7 @@
 import json, math
 vmin,vmax=3.3*.95,3.3*1.05
 # Preserve incumbent system worksheet (.400 A 3V3, .100 A 1V8), do not consume the independent 600 mA absolute allowance.
-P=.25; R=8.; eta=.80; aux=.010 # intentional hot overhead budget, not a measured bound
+P=.25; R=8.; eta=.75; aux=.018 # intentional hot overhead budget, not a measured bound
 I=P/(eta*vmin)+aux
 N=48000; bclk=64*N
 # CM5 low/high holding at its pad, not just a pinctrl request; selected 750 ohm +/-1%, internal 92..108k.
@@ -33,8 +33,8 @@ a={
    '1W_audio_current_A_sensitivity_not_permitted':1/(eta*vmin)+aux,
    'provisional_all_sample_peak_digital_cap_dBFS':-15,
    'speaker_Vpeak_at_cap_screen':math.sqrt(2)*10**((2.1+9.6+.2-15)/20)*1.01},
- 'holds':['750-ohm shunt screens one weak pullup, not a hung-high driver or arbitrary powered harness','mic VOL fails even in Table 5 voltage range; >3.3V lacks digital timing/DC guarantee','pending measured rail/current share, transient and acoustic/thermal/EMI qualification; no concurrent service claim']}
+ 'holds':['750-ohm shunt screens one weak pullup, not a hung-high driver or arbitrary powered harness','rejected direct interface fails even in Table 5 voltage range; selected U1003/4/5 condition mic rail, clocks and SD, as checked separately in audio-select/logic.py','pending measured rail/current share, transient and acoustic/thermal/EMI qualification; no concurrent service claim']}
 assert a['signal_V']['direct_low_margin_at_3p135']<0<a['signal_V']['direct_high_margin_at_3p135']
-assert 0<P<=.25 and R==8 and .10<I<.12 and a['power_screen']['same_if_audio_on_top_A']>.45
+assert 0<P<=.25 and R==8 and .12<I<.13 and a['power_screen']['same_if_audio_on_top_A']>.45
 assert a['signal_V']['SDMODE_worst_weakpull_and_extra_3uA_sensitivity']<.080 and bclk==3072000
 print(json.dumps(a,indent=2))

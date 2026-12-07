@@ -16,9 +16,9 @@
     fragment@1 {
         target = <&rp1_gpio>;
         __overlay__ {
-            tidy_sd16: tidy-audio-sd16 {
+            tidy_sd17: tidy-audio-sd17 {
                 function = "gpio";
-                pins = "gpio16";
+                pins = "gpio17";
                 bias-pull-down;
                 drive-strength = <8>; // mA pad setting; R1006 is 750 ohms
             };
@@ -32,8 +32,8 @@
                 compatible = "google,voicehat";
                 #sound-dai-cells = <0>;
                 pinctrl-names = "default";
-                pinctrl-0 = <&tidy_sd16>;
-                sdmode-gpios = <&rp1_gpio 16 0>; // active-high LEFT; probe requests OUT_LOW
+                pinctrl-0 = <&tidy_sd17>;
+                sdmode-gpios = <&rp1_gpio 17 0>; // active-high LEFT; probe requests OUT_LOW
                 voicehat_sdmode_delay = <5>;
                 status = "okay";
             };

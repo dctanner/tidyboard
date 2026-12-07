@@ -43,20 +43,20 @@ with tempfile.TemporaryDirectory(dir=T) as td:
             if string(z[path].get('status',b'okay')) not in ('ok','okay'): return False
             if path=='/': return True
             path=path.rsplit('/',1)[0] or '/'
-    g,prod,cons,sound,pins,sd=map(sym,['rp1_gpio','i2s_clk_producer','i2s_clk_consumer','sound','rp1_i2s0_18_21','tidy_sd16'])
+    g,prod,cons,sound,pins,sd=map(sym,['rp1_gpio','i2s_clk_producer','i2s_clk_consumer','sound','rp1_i2s0_18_21','tidy_sd17'])
     codec='/voicehat-codec'; assert 'raspberrypi,5-compute-module' in string(z['/']['compatible']).split('\0')
     assert prod==sym('rp1_i2s0') and prod.endswith('/i2s@a0000') and pins.startswith(g+'/')
     assert cells(z[prod]['pinctrl-0'])==[ph(pins)] and string(z[pins]['function'])=='i2s0'
     assert string(z[pins]['pins']).split('\0')==['gpio18','gpio19','gpio20','gpio21']
     assert string(z[prod]['dma-names']).split('\0')==['tx','rx'] and len(cells(z[prod]['dmas']))==4
-    assert string(z[codec]['compatible'])=='google,voicehat' and cells(z[codec]['sdmode-gpios'])==[ph(g),16,0]
-    assert cells(z[codec]['pinctrl-0'])==[ph(sd)] and string(z[sd]['function'])=='gpio' and string(z[sd]['pins'])=='gpio16' and 'bias-pull-down' in z[sd]
+    assert string(z[codec]['compatible'])=='google,voicehat' and cells(z[codec]['sdmode-gpios'])==[ph(g),17,0]
+    assert cells(z[codec]['pinctrl-0'])==[ph(sd)] and string(z[sd]['function'])=='gpio' and string(z[sd]['pins'])=='gpio17' and 'bias-pull-down' in z[sd]
     assert cells(z[sd]['drive-strength'])==[8]
     assert cells(z[codec]['voicehat_sdmode_delay'])==[5] and cells(z[sound]['i2s-controller'])==[ph(prod)] and string(z[sound]['compatible'])=='googlevoicehat,googlevoicehat-soundcard'
     assert all(is_enabled(s) for s in (g,prod,codec,sound)) and not any(is_enabled(s) for s in (cons,sym('spi1')))
     assert set(z)-set(a)=={sd,codec} and not set(a)-set(z)
     changed={s:sorted(k for k in set(a[s])|set(z[s]) if a[s].get(k)!=z[s].get(k)) for s in a if a[s]!=z[s]}
-    assert changed=={prod:['status'],sound:['compatible','i2s-controller','status'],'/__symbols__':['tidy_sd16']},changed
+    assert changed=={prod:['status'],sound:['compatible','i2s-controller','status'],'/__symbols__':['tidy_sd17']},changed
     # Default active pinctrl owners for these RP1 pins, including nested groups.
     by_ph={ph(s):s for s in z if 'phandle' in z[s]}; owners={}
     for s,props in z.items():
@@ -68,6 +68,6 @@ with tempfile.TemporaryDirectory(dir=T) as td:
             for n in z:
                 if n!=grp and not n.startswith(grp+'/'): continue
                 for pin in string(z[n].get('pins',b'')).split('\0'):
-                    if pin in ('gpio16','gpio18','gpio19','gpio20','gpio21'): owners.setdefault(pin,[]).append(s)
-    assert owners=={**{f'gpio{i}':[prod] for i in range(18,22)},'gpio16':[codec]},owners
+                    if pin in ('gpio17','gpio18','gpio19','gpio20','gpio21'): owners.setdefault(pin,[]).append(s)
+    assert owners=={**{f'gpio{i}':[prod] for i in range(18,22)},'gpio17':[codec]},owners
     print(json.dumps(dict(dtc=sp.check_output(['dtc','-v'],text=True).strip(),base_sha256=sha(base),overlay_sha256=sha(o),merged_sha256=sha(p),kernel=(W/'git_hash').read_text().strip(),added=sorted(set(z)-set(a)),changed=changed,active_default_pin_owners=owners,dma=['tx','rx'],module_index=modules,target='real CM5/CM5IO, static application only'),indent=2))

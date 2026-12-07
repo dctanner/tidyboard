@@ -9,7 +9,7 @@
   {
     "project": "lowz-select",
     "pcb_sha256": "24349a6b59d3e1578b27f195ba7f1bd11bf39106ea1cc164cc27186e4ed1d3fd",
-    "pin_checks": 32,
+    "pin_checks": 33,
     "incumbent_pin_name_changes": [],
     "base_single_pad_GPIOS": [
       4,
@@ -44,8 +44,8 @@
   },
   {
     "project": "audio-select",
-    "pcb_sha256": "553c732be371768239196ec07dad270e813ad61e2cc2cf14b1639eae963fd43d",
-    "pin_checks": 107,
+    "pcb_sha256": "169054b091a5eb30e2dcbbdb051e1e7463af006b425a7c0cd12d21474cbf8841",
+    "pin_checks": 137,
     "incumbent_pin_name_changes": [
       "J105.1",
       "J105.2",
@@ -67,6 +67,6 @@
       "GND",
       "GND"
     ],
-    "audio_schematic_sha256": "d7ff6af0f1764832f9e55eb462d041135535a15a3992da5e651aa6f9f0b3f55a"
+    "audio_schematic_sha256": "4e8743b5196ba30bbee1e3d7625f18f550a65e2a45e19ec4f98c57617441ddbc"
   }
 ]
