@@ -10671,7 +10671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/gpn/PCM2900C"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -10919,7 +10919,7 @@
 			(roundrect_rratio 0.25)
 			(net 17 "/AUDIO_DP")
 			(pinfunction "D+")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "09bc5c1b-3327-478e-9b1f-eeae105f74ef")
 		)
 		(pad "2" smd roundrect
@@ -10929,7 +10929,7 @@
 			(roundrect_rratio 0.25)
 			(net 18 "/AUDIO_DM")
 			(pinfunction "D-")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "3c51ee66-daad-4353-a256-b9fdda94b71a")
 		)
 		(pad "3" smd roundrect
@@ -10939,7 +10939,7 @@
 			(roundrect_rratio 0.25)
 			(net 19 "/CODEC_VBUS")
 			(pinfunction "VBUS")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "1e469518-95fd-42f0-91e4-f377e1b56b69")
 		)
 		(pad "4" smd roundrect
@@ -10949,7 +10949,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "DGNDU")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "73f11a60-b54c-4f9a-920b-16e8310dfaa5")
 		)
 		(pad "5" smd roundrect
@@ -10959,7 +10959,7 @@
 			(roundrect_rratio 0.25)
 			(net 285 "unconnected-(U4-HID0-Pad5)")
 			(pinfunction "HID0")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "8b997aaa-10d4-4df3-a173-b2292ee3ad4b")
 		)
 		(pad "6" smd roundrect
@@ -10969,7 +10969,7 @@
 			(roundrect_rratio 0.25)
 			(net 286 "unconnected-(U4-HID1-Pad6)")
 			(pinfunction "HID1")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "f7dba603-d863-4b44-8c8b-c006a9363bea")
 		)
 		(pad "7" smd roundrect
@@ -10979,7 +10979,7 @@
 			(roundrect_rratio 0.25)
 			(net 287 "unconnected-(U4-HID2-Pad7)")
 			(pinfunction "HID2")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "6182c780-2857-4b56-b228-49b1b0005767")
 		)
 		(pad "8" smd roundrect
@@ -10989,7 +10989,7 @@
 			(roundrect_rratio 0.25)
 			(net 19 "/CODEC_VBUS")
 			(pinfunction "SEL0")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "b4ddf17c-afef-42bb-8973-359e056a8308")
 		)
 		(pad "9" smd roundrect
@@ -10999,7 +10999,7 @@
 			(roundrect_rratio 0.25)
 			(net 19 "/CODEC_VBUS")
 			(pinfunction "SEL1")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "3581a5d8-a1cb-4393-87fe-7b6b8c7fbfcd")
 		)
 		(pad "10" smd roundrect
@@ -11009,7 +11009,7 @@
 			(roundrect_rratio 0.25)
 			(net 289 "unconnected-(U4-VCCCI-Pad10)")
 			(pinfunction "VCCCI")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "2da9dd29-e7a0-4149-ae5f-5b44dd00d767")
 		)
 		(pad "11" smd roundrect
@@ -11019,7 +11019,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "AGNDC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "86c450b2-d28e-4813-8932-864911e6a140")
 		)
 		(pad "12" smd roundrect
@@ -11029,7 +11029,7 @@
 			(roundrect_rratio 0.25)
 			(net 20 "/VINL")
 			(pinfunction "VINL")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "c3606af4-3456-4362-9786-bc333eda292d")
 		)
 		(pad "13" smd roundrect
@@ -11039,7 +11039,7 @@
 			(roundrect_rratio 0.25)
 			(net 21 "/VINR")
 			(pinfunction "VINR")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "c3b12f3a-3cc4-4300-abf0-94cd46d8c5df")
 		)
 		(pad "14" smd roundrect
@@ -11049,7 +11049,7 @@
 			(roundrect_rratio 0.25)
 			(net 293 "unconnected-(U4-VCOM-Pad14)")
 			(pinfunction "VCOM")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "91483344-85cc-40dc-b787-3e3b3339ff94")
 		)
 		(pad "15" smd roundrect
@@ -11059,7 +11059,7 @@
 			(roundrect_rratio 0.25)
 			(net 22 "/VOUTR")
 			(pinfunction "VOUTR")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "48c895a4-4f7d-40d2-9ef9-6be8537a5b02")
 		)
 		(pad "16" smd roundrect
@@ -11069,7 +11069,7 @@
 			(roundrect_rratio 0.25)
 			(net 23 "/VOUTL")
 			(pinfunction "VOUTL")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "6ec8858a-fe5c-4193-89be-8afddf86f2da")
 		)
 		(pad "17" smd roundrect
@@ -11079,7 +11079,7 @@
 			(roundrect_rratio 0.25)
 			(net 290 "unconnected-(U4-VCCP1I-Pad17)")
 			(pinfunction "VCCP1I")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "230031e2-d53d-4ba4-94d3-f4c5363a6df4")
 		)
 		(pad "18" smd roundrect
@@ -11089,7 +11089,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "AGNDP")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "8dc917a2-0a40-4c22-9575-49bd667215dd")
 		)
 		(pad "19" smd roundrect
@@ -11099,7 +11099,7 @@
 			(roundrect_rratio 0.25)
 			(net 291 "unconnected-(U4-VCCP2I-Pad19)")
 			(pinfunction "VCCP2I")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "caaa9a00-b457-421e-86a6-b6d1d1cc2509")
 		)
 		(pad "20" smd roundrect
@@ -11109,7 +11109,7 @@
 			(roundrect_rratio 0.25)
 			(net 24 "/XTO")
 			(pinfunction "XTO")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "50af5c70-e269-45cd-93d9-929055f55788")
 		)
 		(pad "21" smd roundrect
@@ -11119,7 +11119,7 @@
 			(roundrect_rratio 0.25)
 			(net 25 "/XTI")
 			(pinfunction "XTI")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "229f9ddc-dadf-46db-89e2-2e9a4d0bdd33")
 		)
 		(pad "22" smd roundrect
@@ -11129,7 +11129,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "AGNDX")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "8ff53504-6d6a-4993-93ed-7bf81a9169a0")
 		)
 		(pad "23" smd roundrect
@@ -11139,7 +11139,7 @@
 			(roundrect_rratio 0.25)
 			(net 292 "unconnected-(U4-VCCXI-Pad23)")
 			(pinfunction "VCCXI")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "af81409b-d6d5-442b-a854-852df625a91d")
 		)
 		(pad "24" smd roundrect
@@ -11149,7 +11149,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "TEST0")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "618d026f-ada8-45f6-bc34-5f69f09951bd")
 		)
 		(pad "25" smd roundrect
@@ -11159,7 +11159,7 @@
 			(roundrect_rratio 0.25)
 			(net 288 "unconnected-(U4-TEST1-Pad25)")
 			(pinfunction "TEST1")
-			(pintype "passive")
+			(pintype "no_connect")
 			(uuid "ff81ca4b-cb45-4367-b6a8-7dd0cf0527ca")
 		)
 		(pad "26" smd roundrect
@@ -11169,7 +11169,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "DGND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "0d65327a-2444-49f0-8145-2d418fa064b1")
 		)
 		(pad "27" smd roundrect
@@ -11179,7 +11179,7 @@
 			(roundrect_rratio 0.25)
 			(net 294 "unconnected-(U4-VDDI-Pad27)")
 			(pinfunction "VDDI")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "a985780b-57cc-4cdd-a3d7-2e3143040dc7")
 		)
 		(pad "28" smd roundrect
@@ -11189,7 +11189,7 @@
 			(roundrect_rratio 0.25)
 			(net 26 "/SSPND")
 			(pinfunction "SSPND")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "f8a22693-29e5-4428-a77c-d724b4855df5")
 		)
 		(embedded_fonts no)
@@ -18390,7 +18390,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn-learn.adafruit.com/assets/assets/000/134/549/original/CH343DS1.PDF?1737477957"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18766,7 +18766,7 @@
 			(roundrect_rratio 0.25)
 			(net 321 "unconnected-(U6-VIO-Pad1)")
 			(pinfunction "VIO")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "72e022bf-632e-4c17-890c-8ccc97d66a23")
 		)
 		(pad "2" smd roundrect
@@ -18776,7 +18776,7 @@
 			(roundrect_rratio 0.25)
 			(net 1 "/GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "a2c67e0f-4eef-46fb-91b1-f8474f894ea9")
 		)
 		(pad "3" smd roundrect
@@ -18786,7 +18786,7 @@
 			(roundrect_rratio 0.25)
 			(net 320 "unconnected-(U6-VDD5-Pad3)")
 			(pinfunction "VDD5")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "feffabe4-9dd3-48fe-83a0-dfdcd854aad9")
 		)
 		(pad "4" smd roundrect
@@ -18796,7 +18796,7 @@
 			(roundrect_rratio 0.25)
 			(net 27 "/UART_TX")
 			(pinfunction "TXD")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "b07c4c7c-4c94-4e97-a35e-935e485f9e0e")
 		)
 		(pad "5" smd roundrect
@@ -18806,7 +18806,7 @@
 			(roundrect_rratio 0.25)
 			(net 28 "/UART_RX")
 			(pinfunction "RXD")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "c2c27be9-31bc-4cde-901c-fb2b9a2df12b")
 		)
 		(pad "6" smd roundrect
@@ -18816,7 +18816,7 @@
 			(roundrect_rratio 0.25)
 			(net 318 "unconnected-(U6-V3-Pad6)")
 			(pinfunction "V3")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "6fe806ec-a4c4-4bf2-af4d-d4328e6c3419")
 		)
 		(pad "7" smd roundrect
@@ -18826,7 +18826,7 @@
 			(roundrect_rratio 0.25)
 			(net 29 "/UART_DP")
 			(pinfunction "UD+")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "d0fec998-9252-4ff7-841a-b35bc932072e")
 		)
 		(pad "8" smd roundrect
@@ -18836,7 +18836,7 @@
 			(roundrect_rratio 0.25)
 			(net 30 "/UART_DM")
 			(pinfunction "UD-")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "fa090e4a-1047-4013-9cc1-0be12c06760b")
 		)
 		(pad "9" smd roundrect
@@ -18846,7 +18846,7 @@
 			(roundrect_rratio 0.25)
 			(net 319 "unconnected-(U6-VBUS-Pad9)")
 			(pinfunction "VBUS")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "180a9c49-aa80-45c6-ba01-99878a079612")
 		)
 		(pad "10" smd roundrect
@@ -18856,7 +18856,7 @@
 			(roundrect_rratio 0.25)
 			(net 311 "unconnected-(U6-ACT#-Pad10)")
 			(pinfunction "ACT#")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "155d0649-f24a-480e-88d3-2d644fb607ec")
 		)
 		(pad "11" smd roundrect
@@ -18866,7 +18866,7 @@
 			(roundrect_rratio 0.25)
 			(net 313 "unconnected-(U6-DCD-Pad11)")
 			(pinfunction "DCD")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "a0338789-999d-437f-9490-07974cf0b029")
 		)
 		(pad "12" smd roundrect
@@ -18876,7 +18876,7 @@
 			(roundrect_rratio 0.25)
 			(net 315 "unconnected-(U6-DTR{slash}TNOW-Pad12)")
 			(pinfunction "DTR/TNOW")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "fd594633-ecb8-4170-9865-1fbf17882f2f")
 		)
 		(pad "13" smd roundrect
@@ -18886,7 +18886,7 @@
 			(roundrect_rratio 0.25)
 			(net 317 "unconnected-(U6-RTS-Pad13)")
 			(pinfunction "RTS")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "24edb5f1-90de-478e-9771-3e80c8a18645")
 		)
 		(pad "14" smd roundrect
@@ -18896,7 +18896,7 @@
 			(roundrect_rratio 0.25)
 			(net 314 "unconnected-(U6-DSR-Pad14)")
 			(pinfunction "DSR")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "4f106ce5-7a5a-423a-a845-e49887d625b3")
 		)
 		(pad "15" smd roundrect
@@ -18906,7 +18906,7 @@
 			(roundrect_rratio 0.25)
 			(net 312 "unconnected-(U6-CTS-Pad15)")
 			(pinfunction "CTS")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "4bef4dfa-aa6a-4fc9-ac48-3487534e6273")
 		)
 		(pad "16" smd roundrect
@@ -18916,7 +18916,7 @@
 			(roundrect_rratio 0.25)
 			(net 316 "unconnected-(U6-RI-Pad16)")
 			(pinfunction "RI")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "f1a416ea-58e1-45c5-bb62-d1ca65dbffcf")
 		)
 		(pad "17" smd rect
@@ -18926,7 +18926,7 @@
 			(layers "F.Cu" "F.Mask")
 			(net 1 "/GND")
 			(pinfunction "EP")
-			(pintype "passive")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "4e84d11f-57c3-4ed3-8d01-e092007f82d9")
 		)
@@ -21187,7 +21187,7 @@
 			)
 		)
 		(path "/d7512a4c-44ae-444f-8a16-e0f2cc55fe3b/43ed2c54-af8a-5cdb-97bf-f2f6710cd697")
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(pad "1" smd rect
 			(at -2.925 0)
 			(size 1.2 2.15)
@@ -21642,7 +21642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpa3116d2.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21910,7 +21910,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 278 "unconnected-(U3-MODSEL-Pad1)")
 			(pinfunction "MODSEL")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "87ce189a-abe3-41de-be98-9df1550d0683")
 		)
 		(pad "2" smd rect
@@ -21919,7 +21919,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 283 "unconnected-(U3-SDZ-Pad2)")
 			(pinfunction "SDZ")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "db300669-a6f8-4d8a-a7e4-73ea12a6af0f")
 		)
 		(pad "3" smd rect
@@ -21928,7 +21928,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 273 "unconnected-(U3-FAULTZ-Pad3)")
 			(pinfunction "FAULTZ")
-			(pintype "passive")
+			(pintype "open_collector")
 			(uuid "4c8cccc5-3234-4b09-b465-0e0ea6975c17")
 		)
 		(pad "4" smd rect
@@ -21937,7 +21937,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 282 "unconnected-(U3-RINP-Pad4)")
 			(pinfunction "RINP")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "9ee49a7c-be51-433c-acd2-4f289e3c63c7")
 		)
 		(pad "5" smd rect
@@ -21946,7 +21946,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 281 "unconnected-(U3-RINN-Pad5)")
 			(pinfunction "RINN")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "6c624259-1c01-424f-966a-ce19cb549952")
 		)
 		(pad "6" smd rect
@@ -21955,7 +21955,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 280 "unconnected-(U3-PLIMIT-Pad6)")
 			(pinfunction "PLIMIT")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "17e72b9d-1df1-44ff-80df-f9dd8cc49dda")
 		)
 		(pad "7" smd rect
@@ -21964,7 +21964,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 275 "unconnected-(U3-GVDD-Pad7)")
 			(pinfunction "GVDD")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "9e216ba4-fd5a-41a3-9f33-452fb7b34d59")
 		)
 		(pad "8" smd rect
@@ -21973,7 +21973,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 274 "unconnected-(U3-GAIN{slash}SLV-Pad8)")
 			(pinfunction "GAIN/SLV")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "6ab784b7-2563-41db-8fb9-6b432b014785")
 		)
 		(pad "9" smd rect
@@ -21982,7 +21982,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 1 "/GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "45ecaa89-fc6e-43ef-b894-91ff3fb58920")
 		)
 		(pad "10" smd rect
@@ -21991,7 +21991,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 277 "unconnected-(U3-LINP-Pad10)")
 			(pinfunction "LINP")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "e9eefb9b-d26d-48a3-b542-3394ca61180d")
 		)
 		(pad "11" smd rect
@@ -22000,7 +22000,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 276 "unconnected-(U3-LINN-Pad11)")
 			(pinfunction "LINN")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "0aefdf58-db21-4e1b-90f1-b13765efb874")
 		)
 		(pad "12" smd rect
@@ -22009,7 +22009,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 279 "unconnected-(U3-MUTE-Pad12)")
 			(pinfunction "MUTE")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "ea90a1ea-b775-43fd-b22c-0207548eec79")
 		)
 		(pad "13" smd rect
@@ -22018,7 +22018,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 271 "unconnected-(U3-AM2-Pad13)")
 			(pinfunction "AM2")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "1528c10e-f9a9-4680-bff1-90f7b62c9301")
 		)
 		(pad "14" smd rect
@@ -22027,7 +22027,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 270 "unconnected-(U3-AM1-Pad14)")
 			(pinfunction "AM1")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "7cae5999-2650-46ce-a4c7-61b5280913d4")
 		)
 		(pad "15" smd rect
@@ -22036,7 +22036,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 269 "unconnected-(U3-AM0-Pad15)")
 			(pinfunction "AM0")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "c5c68ee5-759c-45be-b0a1-61bd17dff0c4")
 		)
 		(pad "16" smd rect
@@ -22045,7 +22045,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 284 "unconnected-(U3-SYNC-Pad16)")
 			(pinfunction "SYNC")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "71f94d69-b575-4119-b41c-b5b95ab1767c")
 		)
 		(pad "17" smd rect
@@ -22054,7 +22054,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 272 "unconnected-(U3-AVCC-Pad17)")
 			(pinfunction "AVCC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "943f82f2-3ff7-4d4f-9b11-14c451ef1fb1")
 		)
 		(pad "18" smd rect
@@ -22063,7 +22063,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/AMP_PVCC")
 			(pinfunction "PVCC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "1d0cf742-7c20-4998-b86a-4b404eecb3c2")
 		)
 		(pad "19" smd rect
@@ -22072,7 +22072,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/AMP_PVCC")
 			(pinfunction "PVCC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "c6f1c7b0-c902-4046-93fc-2ef8c0e7a56c")
 		)
 		(pad "20" smd rect
@@ -22090,7 +22090,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 10 "/OUTNL")
 			(pinfunction "OUTNL")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "fd731391-c7d6-423d-bba6-91f9503c5247")
 		)
 		(pad "22" smd rect
@@ -22099,7 +22099,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 1 "/GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "024d3ef8-185a-49d5-a2ca-df00b569ef45")
 		)
 		(pad "23" smd rect
@@ -22108,7 +22108,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 11 "/OUTPL")
 			(pinfunction "OUTPL")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "b2be9758-287b-4549-959d-999703de1bfe")
 		)
 		(pad "24" smd rect
@@ -22126,7 +22126,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 1 "/GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "4772b02e-4f77-453c-abf2-5eb13962554a")
 		)
 		(pad "26" smd rect
@@ -22144,7 +22144,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 14 "/OUTNR")
 			(pinfunction "OUTNR")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "624856fc-0c05-4055-b9fb-ba5e9069dd12")
 		)
 		(pad "28" smd rect
@@ -22153,7 +22153,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 1 "/GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "d4ca729d-29e1-4db2-b038-63a92fb67701")
 		)
 		(pad "29" smd rect
@@ -22162,7 +22162,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 15 "/OUTPR")
 			(pinfunction "OUTPR")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "b36c970f-e84c-469f-a5d7-afe8d5b1d76e")
 		)
 		(pad "30" smd rect
@@ -22180,7 +22180,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/AMP_PVCC")
 			(pinfunction "PVCC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "bb947b1b-3c1b-4208-a98b-cc7490f11686")
 		)
 		(pad "32" smd rect
@@ -22189,7 +22189,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/AMP_PVCC")
 			(pinfunction "PVCC")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "03cf78a3-b319-4ce9-9107-d608a3d4d04f")
 		)
 		(pad "33" smd rect
@@ -22198,7 +22198,7 @@
 			(layers "F.Cu")
 			(net 1 "/GND")
 			(pinfunction "EP")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "a5f13f79-f73d-4014-bef5-f8570c64e315")
 		)
 		(embedded_fonts no)
