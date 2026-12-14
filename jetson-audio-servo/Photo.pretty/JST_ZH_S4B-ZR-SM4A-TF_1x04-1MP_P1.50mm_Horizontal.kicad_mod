@@ -1,0 +1,340 @@
+(footprint "JST_ZH_S4B-ZR-SM4A-TF_1x04-1MP_P1.50mm_Horizontal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "JST ZH series connector, S4B-ZR-SM4A-TF (http://www.jst-mfg.com/product/pdf/eng/eZH.pdf), generated with kicad-footprint-generator")
+	(tags "connector JST ZH horizontal")
+	(property "Reference" "REF**"
+		(at 0 -4.2 0)
+		(layer "F.SilkS")
+		(uuid "e6f1f375-c638-4510-86d8-81bd417c94f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "JST_ZH_S4B-ZR-SM4A-TF_1x04-1MP_P1.50mm_Horizontal"
+		(at 0 5.2 0)
+		(layer "F.Fab")
+		(uuid "e98631b6-78bb-4985-8610-67da57fb283d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9ce1a9b-4e54-457f-9f8b-c7f37e5d06b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13f80681-4521-4a62-95fa-17bbf1d0f60b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.25 0.59)
+		(end -5 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0ad4d1f8-22ba-4f5f-ac60-b7bca0925107")
+	)
+	(fp_line
+		(start -5.25 3.5)
+		(end -5.25 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9410bc96-97b5-4d46-906f-8df856018d44")
+	)
+	(fp_line
+		(start -5 -2.5)
+		(end -3.1 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "042ea16c-e44e-4017-b94f-57b1487d47ff")
+	)
+	(fp_line
+		(start -5 0.59)
+		(end -5 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e107fc6b-bd22-4d98-91fc-f02b2bf2a503")
+	)
+	(fp_line
+		(start -5 3.5)
+		(end -5.25 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89199c0e-f2c3-4ca9-bb42-9efb412e9b80")
+	)
+	(fp_line
+		(start -5 4.5)
+		(end -5 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "81dbf396-7ce9-4181-9203-3bf0ae8976df")
+	)
+	(fp_line
+		(start -3.1 -3.5)
+		(end 3.1 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2e9582a4-ebd8-49a7-b765-c9b2ff42da48")
+	)
+	(fp_line
+		(start -3.1 -2.5)
+		(end -3.1 -3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ed7aca4-ccce-4ea0-a237-a1d7eccf80b3")
+	)
+	(fp_line
+		(start 3.1 -3.5)
+		(end 3.1 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "695d840d-f4a3-4921-b7b7-7e7e329d0246")
+	)
+	(fp_line
+		(start 3.1 -2.5)
+		(end 5 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3c89414b-24a1-410a-b295-b1ae8dcfbc6b")
+	)
+	(fp_line
+		(start 5 -2.5)
+		(end 5 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "21a61c6f-12de-4f7a-9747-1c5bea29de6c")
+	)
+	(fp_line
+		(start 5 0.59)
+		(end 5.25 0.59)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2ecb6164-adee-4f2b-9cce-1e2296679f29")
+	)
+	(fp_line
+		(start 5 3.5)
+		(end 5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93c0bf32-5508-4ec4-a4e5-cb88f8d135a6")
+	)
+	(fp_line
+		(start 5 4.5)
+		(end -5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3003b9bf-496c-4672-b725-0f3e068293fe")
+	)
+	(fp_line
+		(start 5.25 0.59)
+		(end 5.25 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9b0e93bd-3078-4713-a8a5-faab197101c1")
+	)
+	(fp_line
+		(start 5.25 3.5)
+		(end 5 3.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dc4c7006-0aa7-4731-9121-6b5be2ae399f")
+	)
+	(fp_line
+		(start -4.5 -2)
+		(end -4.5 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ae9ec453-5619-4923-88e3-0fdea775886f")
+	)
+	(fp_line
+		(start -4.5 -2)
+		(end 4.5 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2ba492a1-4b69-4c7d-aa01-f7bfd437c0b9")
+	)
+	(fp_line
+		(start -4.5 4)
+		(end 4.5 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5040ce37-9821-4667-9230-41c562785ab9")
+	)
+	(fp_line
+		(start -2.75 -2)
+		(end -2.25 -1.292893)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd1fb397-98ce-495e-ad77-6dd144000c78")
+	)
+	(fp_line
+		(start -2.25 -1.292893)
+		(end -1.75 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "64228438-fbab-4de0-a426-35379bb736a8")
+	)
+	(fp_line
+		(start 4.5 -2)
+		(end 4.5 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26e7ba3d-1db1-4ab0-a963-ee90e1d7f39a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9c9f4ecc-0455-41bd-9773-56ee28744f3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.25 -1.65)
+		(size 0.7 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1ee12c76-2342-4acf-bf4e-6cb4426df960")
+	)
+	(pad "2" smd roundrect
+		(at -0.75 -1.65)
+		(size 0.7 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1a4eaee9-56b7-48e7-b7aa-2fe7472ba1ac")
+	)
+	(pad "3" smd roundrect
+		(at 0.75 -1.65)
+		(size 0.7 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ad3214ec-aa2c-437e-ad9d-49ef4b58142b")
+	)
+	(pad "4" smd roundrect
+		(at 2.25 -1.65)
+		(size 0.7 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "6b85f7a4-1393-4b69-b3d5-c07e74d3b205")
+	)
+	(pad "MP" smd roundrect
+		(at -4.2 2.05)
+		(size 1.1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "2b563740-4cc9-4975-9fdd-7685713788e9")
+	)
+	(pad "MP" smd roundrect
+		(at 4.2 2.05)
+		(size 1.1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "63317ab5-f151-442f-a469-20a86c5cd301")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/ZH.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,263 @@
+(footprint "Molex_SPOX_5268-03A_1x03_P2.50mm_Horizontal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Molex SPOX Connector System, 5268-03A, 3 Pins per row (https://www.molex.com/pdm_docs/sd/022057045_sd.pdf), generated with kicad-footprint-generator")
+	(tags "connector Molex SPOX horizontal")
+	(property "Reference" "REF**"
+		(at 2.5 -2.51 0)
+		(layer "F.SilkS")
+		(uuid "88b7626f-824c-406d-a4bb-f06e9aa08600")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Molex_SPOX_5268-03A_1x03_P2.50mm_Horizontal"
+		(at 2.5 7.8 0)
+		(layer "F.Fab")
+		(uuid "dcbc9890-c30f-4bb0-8b40-3e0492ee72e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb5a6917-ffd7-4137-ad4d-7ad11e7c6ddc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af376cff-3478-4d39-8de4-58c6ef968d71")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.86 -1.71)
+		(end -0.45 -1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "613c5d01-7df2-4f2b-85c1-c5b62a716263")
+	)
+	(fp_line
+		(start -2.86 0.7)
+		(end -2.86 -1.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "01a132d3-a35f-4f33-af1a-0d98f87fce75")
+	)
+	(fp_line
+		(start -2.56 -1.41)
+		(end -2.56 6.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee8bdbd9-5cd0-4fd2-8ed5-ae9cefd7f37f")
+	)
+	(fp_line
+		(start -2.56 6.71)
+		(end 7.56 6.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ef651b2-9736-4e00-966c-f4bdab80cde8")
+	)
+	(fp_line
+		(start 7.56 -1.41)
+		(end -2.56 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fe5025ed-f591-4e40-b1a4-9fd0657fccf0")
+	)
+	(fp_line
+		(start 7.56 6.71)
+		(end 7.56 -1.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3cd2e0cc-8b0a-4454-8eec-33ce6e642634")
+	)
+	(fp_line
+		(start -2.95 -1.81)
+		(end -2.95 7.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2916e00d-54a7-463b-9c85-8e4a186dcfee")
+	)
+	(fp_line
+		(start -2.95 7.1)
+		(end 7.95 7.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fa8a8b90-cde9-40de-b7e6-eb248274b590")
+	)
+	(fp_line
+		(start 7.95 -1.81)
+		(end -2.95 -1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cc324665-5b93-4b35-aaf0-fcd762069bb4")
+	)
+	(fp_line
+		(start 7.95 7.1)
+		(end 7.95 -1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a9c4695b-6549-41ea-87ce-97626efcd340")
+	)
+	(fp_line
+		(start -2.45 -1.3)
+		(end -2.45 6.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d12df044-7b3e-4b36-b46c-4e14862498df")
+	)
+	(fp_line
+		(start -2.45 0.5)
+		(end -1.742893 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d9ad7036-b797-4690-a077-e656e44f68ea")
+	)
+	(fp_line
+		(start -2.45 6.6)
+		(end 7.45 6.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8d410158-eaf8-4d9e-98d7-0b4cdbd6c6cb")
+	)
+	(fp_line
+		(start -1.742893 0)
+		(end -2.45 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9afd06ae-bfe5-4d44-bbbd-e3b7a5542d9a")
+	)
+	(fp_line
+		(start 7.45 -1.3)
+		(end -2.45 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2a908f10-2ffa-4be3-98db-bbbc483a9ca9")
+	)
+	(fp_line
+		(start 7.45 6.6)
+		(end 7.45 -1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0d8f9d92-7dc6-44bf-a90b-d1b9e0f4948e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 5.9 0)
+		(layer "F.Fab")
+		(uuid "59f4aecd-24e4-4dbc-b435-61a066893042")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.7 1.85)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.147059)
+		(uuid "43b8d12f-a9f9-4916-ac82-e14b7ddd17e2")
+	)
+	(pad "2" thru_hole oval
+		(at 2.5 0)
+		(size 1.7 1.85)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e765ce58-c584-4e67-9b87-982039195540")
+	)
+	(pad "3" thru_hole oval
+		(at 5 0)
+		(size 1.7 1.85)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "23de4757-65f7-4178-b16c-3bc901ff49f0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/SPOX.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

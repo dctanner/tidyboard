@@ -1,0 +1,82 @@
+(footprint "USB_Pads_1x04_P1.95"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "a5570552-dd7e-4786-a5e5-d9954b13f75d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "USB_Pads_1x04_P1.95"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "cca5b785-9962-4283-9872-0f2301579601")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffefee3d-9b16-41d3-a185-5124faa93f6b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d6d9379-ae1a-4527-97f7-88e888a28cf9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd rect
+		(at -2.925 0)
+		(size 1.2 2.15)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ce90ff10-f761-47a0-98d8-717f109d5f73")
+	)
+	(pad "2" smd rect
+		(at -0.975 0)
+		(size 1.2 2.15)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "bc5147e2-2ee4-40b9-acaa-97bec18a6a20")
+	)
+	(pad "3" smd rect
+		(at 0.975 0)
+		(size 1.2 2.15)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "82714a7e-83f4-4efc-86e3-1f7762615e5f")
+	)
+	(pad "4" smd rect
+		(at 2.925 0)
+		(size 1.2 2.15)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ec96d773-d574-4864-9b51-bce2c311e095")
+	)
+	(embedded_fonts no)
+)
